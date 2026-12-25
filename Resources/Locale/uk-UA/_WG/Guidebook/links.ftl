@@ -1,11 +1,11 @@
 guide-entry-wg-glossary = Глосарій
-guide-entry-wg-guide-writing = Як писати сторінки посібника
+guide-entry-wg-guide-writing = Як писати сторінки довідника
 
 wg-guidebook-links-see-also = Див. також
 wg-guidebook-links-linked-from = Посилаються сюди
 wg-guidebook-links-more = і ще { $count }
-wg-guidebook-links-card = Посібник: { $page }
-wg-guidebook-links-card-tooltip = Відкрити сторінку посібника про цей предмет.
+wg-guidebook-links-card = Довідник: { $page }
+wg-guidebook-links-card-tooltip = Відкрити сторінку довідника про цей предмет.
 wg-guidebook-links-preview-section = { $page } › { $section }
 
 wg-guidebook-callout-tip = Порада
