@@ -1,1 +1,1 @@
-guide-entry-wg-planet-flight = Польоти на планетах
+guide-entry-wg-planet-flight = Політ над планетами

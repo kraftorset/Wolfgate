@@ -1,5 +1,6 @@
-# Fishing
-Cast a line from any lake or pond on a world with a fishing rod, and stay put while you wait. Out on the worlds, the lakes and ponds are full of fish for anyone with a little patience, and what you land makes for a fine supper.
+# Риболовля
+
+Закинь вудку в озері чи ставку будь-якого світу й залишайся на місці, поки чекаєш. Озера та ставки у світах повні риби для тих, кому вистачить терпіння, а улов стане чудовою вечерею.
 
 <Box>
 <GuideEntityEmbed Entity="WGFishingRod"/>
@@ -9,56 +10,56 @@ Cast a line from any lake or pond on a world with a fishing rod, and stay put wh
 <GuideEntityEmbed Entity="WGCrabCage"/>
 </Box>
 
-## Getting Started
-- You'll need a **fishing rod**. The Homestead Supply vendor sells them, and cargo sells a fishing crate with a couple of rods and some bait. It fits on your back when you are not using it.
-- Any lake or pond out on a world will do. If there's no water near home, build a **fish pond** from the construction menu or buy one from the Homestead Supply. It comes stocked.
+## Початок
+- Тобі знадобиться **вудка**. Її продає торговець Homestead Supply, а в карго можна замовити ящик із кількома вудками й наживкою. Коли вудка не потрібна, її можна носити на спині.
+- Підійде будь-яке озеро чи ставок у світі. Якщо біля дому немає води, побудуй **рибний ставок** через меню будівництва або купи його в Homestead Supply. У ньому вже буде риба.
 
-## Casting and Reeling In
-- Use the rod on the water to cast your line, then settle in and wait. Stay put, though: wander off, and the line goes slack.
-- When something bites, you'll know it. Use the rod right away to reel it in. Pull too soon and you'll scare it off, but wait too long and it slips the hook.
-- If nothing seems to live in the water, try somewhere else.
+## Закидання й витягування
+- Скористайся вудкою біля води, щоб закинути волосінь, а тоді вмощуйся й чекай. Не відходь: якщо відійти, волосінь провисне.
+- Коли щось клюне, ти це помітиш. Одразу скористайся вудкою, щоб витягти улов. Потягнеш зарано — налякаєш рибу, запізнишся — вона зірветься з гачка.
+- Якщо у воді, схоже, нічого не водиться, спробуй в іншому місці.
 
-## Bait
-Bait the hook by using bait on the rod. It holds a good few at once, and each cast takes one. Examine the rod to see how much is left.
+## Наживка
+Насади наживку, скориставшись нею на вудці. На ній поміститься кілька штук, по одній на кожен закид. Оглянь вудку, щоб побачити, скільки наживки лишилося.
 
-- **Worms** are the best bait. Dig them up from worm casts while you're out [foraging](WGForaging).
-- **Shellfish meat** is as good as a worm. Chop a shellfish on a prep board for it.
-- **Dough balls** will do in a pinch. Chop a slice of dough on a prep board to roll a few.
+- **Черв'яки** — найкраща наживка. Викопуй їх із купок черв'яків, поки [збираєш дикороси](WGForaging).
+- **М'ясо молюсків** не гірше за черв'яків. Щоб добути його, порубай молюска на кухонній дошці.
+- **Кульки тіста** теж згодяться. Наріж скибку тіста на кухонній дошці, щоб скачати кілька кульок.
 
-A baited hook brings the fish in sooner, and it lands finer ones: [color=#C0C0C0]silver[/color], [color=#FFD700]gold[/color], or now and then even [color=#B57EDC]iridium[/color]. Worms and shellfish meat do better than dough balls.
+З наживкою риба клює швидше, а улов буде кращим: [color=#C0C0C0]срібна[/color], [color=#FFD700]золота[/color], а іноді навіть [color=#B57EDC]іридієва[/color] якість. Черв'яки й м'ясо молюсків кращі за кульки тіста.
 
-## Better Rods
-As you get the hang of it, a better rod makes every trip by the water a little sweeter. You can buy one from the Homestead Supply or build one from the construction menu.
-- The **fiberglass rod** gets bites sooner, gives you longer to reel in, and lands finer fish.
-- The **iridium rod** does all of that even better, and luck seems to follow it.
+## Кращі вудки
+Коли призвичаїшся, краща вудка зробить кожну вилазку до води приємнішою. Її можна купити в Homestead Supply або побудувати через меню будівництва.
+- **Скловолоконна вудка** пришвидшує клювання, дає більше часу на витягування й приносить кращу рибу.
+- **Іридієва вудка** робить усе це ще краще, а удача, здається, сама пливе до рук.
 
 <Box>
 <GuideEntityEmbed Entity="WGFishingRodFiberglass"/>
 <GuideEntityEmbed Entity="WGFishingRodIridium"/>
 </Box>
 
-## Crab Cages
-A **crab cage** does the fishing while you get on with your day. Load it with bait, then use it on the water right beside you to set it. Every so often something wanders in; when you see movement inside, use it with an empty hand to take out the catch. Each catch uses up one bait, so keep it stocked. Pick the cage up to bring it home.
+## Крабові пастки
+**Крабова пастка** ловить рибу, поки ти займаєшся своїми справами. Завантаж її наживкою, а тоді постав у воду поруч із собою. Час від часу туди щось запливає. Помітиш рух усередині — скористайся пасткою з порожньою рукою, щоб забрати улов. На кожен улов витрачається наживка, тож поповнюй запас. Забери пастку, щоб віднести її додому.
 
-Cages catch the shellfish of the water they sit in: crabs, shrimp, clams, oysters and lobsters. You can buy them from the Homestead Supply or build them from a little steel.
+Пастки ловлять молюсків, які водяться у водоймі: крабів, креветок, молюсків, устриць і омарів. Їх можна купити в Homestead Supply або побудувати з невеликої кількості сталі.
 
-## What's Biting
-Fish follow the weather, so each kind of world has its own catch:
-- **Frozen worlds**: arctic char, cod, salmon, plaice, crab, lanternfish and monkfish.
-- **Cool worlds**: carp, perch, pike, salmon, cod, sole, crab, clams and eels.
-- **Warm worlds**: carp, catfish, perch, eels, sea bass, shrimp, sunfish, oysters and goldfish.
-- **Hot worlds**: clownfish, anglerfish, lobster, octopus, squid, stingray, mudskippers, pufferfish, sand surfers and swordfish.
-- **A fish pond**: carp, catfish, perch, shrimp and goldfish.
+## Яка риба клює
+Риба залежить від погоди, тож у кожному типі світу свій улов:
+- **Крижані світи**: арктичний голець, тріска, лосось, камбала, краб, ліхтарна риба й морський чорт.
+- **Прохолодні світи**: короп, окунь, щука, лосось, тріска, морський язик, краб, молюски й вугрі.
+- **Теплі світи**: короп, сом, окунь, вугрі, морський окунь, креветки, місячна риба, устриці й золота рибка.
+- **Спекотні світи**: риба-клоун, вудильник, омар, восьминіг, кальмар, скат, стрибуни, риба-фугу, піщані серфери й риба-меч.
+- **Рибний ставок**: короп, сом, окунь, креветки й золота рибка.
 
-Some fish only come out at certain times, so it's worth trying the same water again later:
-- **After dark**: moonfish on frozen worlds, cardinalfish on cool worlds, soulfish on warm worlds and firefish on hot worlds.
-- **In the rain**: needlefish on frozen worlds, sockeye on cool and warm worlds, and zipzaps on hot worlds.
+Деякі види виходять лише в певний час, тож спробуй знову закинути в те саме місце пізніше:
+- **Після настання темряви**: місячна риба в крижаних світах, кардиналова риба в прохолодних, риба-душа в теплих і вогняна риба у спекотних.
+- **Під час дощу**: сарган у крижаних світах, нерка в прохолодних і теплих, зіпзапи у спекотних.
 
-## Something Special
-Every so often the water gives up more than a fish.
-- Each kind of water hides one **legendary fish**: the glacier king crab, the elder eel, the golden carp, the abyssal angler, and in a fish pond, the pond angel. You might fish for a long time before you meet one. Good bait and a good rod help, and when one does bite, you'll know. They fetch a fortune, but plenty of anglers keep theirs to show off.
-- Now and then you'll reel in **junk**: seaweed, driftwood, an old boot or a scrap of soggy paper. Good bait keeps it off the hook, and seaweed has its uses in the kitchen.
-- Very rarely, a **sunken chest** comes up along with your catch. Use it in your hand to prise it open. Inside there are always a few worms, and maybe geodes, gold, money, a pearl, a lucky coin, or even a diamond.
+## Особливий улов
+Час від часу вода віддає щось цікавіше за рибу.
+- У кожній водоймі ховається одна **легендарна риба**: краб-король льодовика, старий вугор, золотий короп, глибинний вудильник, а в рибному ставку — янгол ставка. Можливо, доведеться довго чекати на клювання. Хороша наживка й вудка допоможуть. Коли вона клюне, ти це помітиш. Такий улов коштує цілий статок, але багато рибалок залишають його собі на показ.
+- Іноді на гачок потрапляє **мотлох**: водорості, плавник, старий черевик або мокрий клапоть паперу. Хороша наживка допомагає його уникнути, а водорості стануть у пригоді на кухні.
+- Дуже рідко разом з уловом витягується **затонула скриня**. Скористайся нею в руці, щоб відкрити. Усередині завжди є кілька черв'яків, а ще можуть бути жеоди, золото, гроші, перлина, щаслива монета чи навіть діамант.
 
 <Box>
 <GuideEntityEmbed Entity="WGFishLegendGoldenCarp"/>
@@ -66,16 +67,16 @@ Every so often the water gives up more than a fish.
 <GuideEntityEmbed Entity="WGPearl"/>
 </Box>
 
-## From the Water to the Table
-- Chop a fish on a prep board to fillet it, or a shellfish to pick out its meat. See [Cooking](WGCooking).
-- Fry or bake a fillet, or fry the shellfish meat. In the pot, fillets make fish broth, or fish chowder with potato and onion, and shellfish meat makes a rich seafood bisque.
-- Cooked fish and shellfish count as home cooking, so a good fish supper does you good.
-- Raw fish makes fine sushi, put together on a prep board: **sashimi** from two fillets, **nigiri** from a fillet or some shellfish meat with rice, and a **futomaki roll** from a fillet or some shellfish meat with rice, sliced cucumber and seaweed. Sushi counts as a fine dish.
-- Any recipe that asks for carp takes a fillet of fish you caught, on a prep board or in the food-o-mat.
-- Filleting a fish sometimes turns up **fish roe**. Cure it in a preserves jar to make **caviar**, a real luxury.
-- Shucking an oyster or a clam on a prep board now and then finds a **pearl** inside.
-- A smoking rack turns fillets into dried fish that never goes stale. See [Hunting](WGHunting).
-- The outpost order board often wants fresh fish and shellfish, and now and then caviar or pearls. The packing table packs fish into supplies crates, and caviar and pearls into luxuries crates.
+## Від водойми до столу
+- Порубай рибу на кухонній дошці, щоб обробити на філе, або молюска, щоб дістати м'ясо. Див. [Готування](WGCooking).
+- Підсмаж чи запечи філе або підсмаж м'ясо молюска. У казані з філе можна зварити рибний бульйон або юшку з картоплею та цибулею, а з м'яса молюска — густий суп із морепродуктів.
+- Приготована риба й молюски вважаються домашньою їжею, тож гарна рибна вечеря піде тобі на користь.
+- Із сирої риби на кухонній дошці можна приготувати чудове суші: **сашимі** з двох філе, **ніґірі** з філе або м'яса молюска з рисом, а **рол футо-макі** — із філе або м'яса молюска, рису, нарізаного огірка й водоростей. Суші вважається вишуканою стравою.
+- У будь-якому рецепті з коропом можна використати філе впійманої риби — на кухонній дошці або в харчоматі.
+- Під час обробки риби іноді знаходиться **риб'яча ікра**. Засоли її в банці для консервації, щоб отримати **чорну ікру** — справжній делікатес.
+- Іноді в устриці чи молюску, розкритому на кухонній дошці, знаходиться **перлина**.
+- Коптильня висушує філе, і така риба ніколи не зіпсується. Див. [Полювання](WGHunting).
+- На дошці замовлень форпосту часто шукають свіжу рибу й молюсків, а часом — ікру чи перлини. Пакувальний стіл пакує рибу в ящики з припасами, а ікру й перлини — у ящики з розкошами.
 
 <Box>
 <GuideEntityEmbed Entity="WGFoodFutomaki"/>

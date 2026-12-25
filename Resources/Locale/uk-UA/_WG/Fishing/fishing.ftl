@@ -36,4 +36,4 @@ wg-cage-waiting = It sits in the water, waiting for something to wander in.
 wg-cage-full = Something is moving inside. Use it with an empty hand to empty it.
 wg-cage-no-bait = It has run out of bait, so nothing will come to it.
 
-guide-entry-wg-fishing = Fishing
+guide-entry-wg-fishing = Риболовля

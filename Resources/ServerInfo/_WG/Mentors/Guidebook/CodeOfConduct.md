@@ -1,19 +1,19 @@
-  # Mentor Code of Conduct
+  # Правила поведінки наставника
 
-  Mentors help players learn the game. Players see you as a person of trust, so how you behave reflects on Wolfgate.
+  Наставники допомагають гравцям розібратися в грі. Гравці довіряють тобі, тож твоя поведінка впливає на репутацію Wolfgate.
 
-  ## Answering
+  ## Відповіді
 
-  Be kind and patient. Give accurate answers, link the guidebook where it helps, and say so when you aren't sure. Ask another Mentor in Mentor chat rather than guess.
+  Будь доброзичливим і терплячим. Давай точні відповіді, посилайся на довідник, коли це допоможе, і кажи, якщо не впевнений. Краще запитай іншого наставника в чаті наставників, ніж вгадуй.
 
-  ## What Mentors don't do
+  ## Чого наставники не роблять
 
-  Mentors don't rule on the rules, moderate players or settle disputes. You should always send those to Staff. Never use anything you learn through a ticket in character. Don't ask who a player is out of character.
+  Наставники не ухвалюють рішень щодо правил, не модеруйте гравців і не розв'язують суперечки. Завжди передавай такі питання адміністрації. Ніколи не використовуй у грі відомості, отримані через звернення. Не запитуй поза грою, хто цей гравець.
 
-  ## Sending to Staff
+  ## Передавання адміністрації
 
-  Send a question to Staff when it's about rules, other players, bugs, or anything you can't fix. Use Send to Staff on the ticket.
+  Передавай питання адміністрації, якщо воно стосується правил, інших гравців, помилок або того, що ти не можеш виправити. Скористайся кнопкою «Передати адміністрації» у зверненні.
 
-  ## Who knows it's you
+  ## Хто знає, що це ти
 
-  Players only ever see "Mentor" in their question. When you're the only Mentor on duty, though, the on-duty count and the tag on your OOC name point to you. Go off duty if you'd rather not be known. Your character isn't marked as a Mentor while it's an antagonist.
+  У зверненні гравці завжди бачать лише слово «Наставник». Але коли ти єдиний наставник на чергуванні, кількість чергових і позначка біля твого позаігрового імені видають тебе. Якщо не хочеш, щоб тебе впізнали, припини чергування. Коли твій персонаж грає антагоніста, його не позначають як наставника.

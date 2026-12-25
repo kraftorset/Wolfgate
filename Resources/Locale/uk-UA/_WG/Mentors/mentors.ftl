@@ -36,7 +36,7 @@ wg-examine-chip-mentor = Ментор
 wg-mentor-card-tooltip = Цей гравець є Ментором. Запитайте його, як працює гра, в Допомозі Ментора (Shift+F1).
 wg-mentor-crown-option = Показати мою корону Ментора
 
-guide-entry-wg-mentor-coc = Кодекс поведінки Ментора
+guide-entry-wg-mentor-coc = Правила поведінки наставника
 
 cmd-mentorban-desc = Заборонити гравцю бути Ментором або користуватися Допомогою Ментора.
 cmd-mentorban-help = Використання: mentorban <гравець> <mentor|help> <хвилини або 0 для назавжди> <причина>
@@ -99,7 +99,7 @@ wg-mentor-board-col-first-answer = Перша відповідь
 wg-mentor-board-col-assists = Допомога
 wg-mentor-board-col-watches = Спостереження
 wg-mentor-board-col-critters = Візити істот
-guide-entry-wg-mentor-staff = Керування Менторами
+guide-entry-wg-mentor-staff = Керування наставниками
 
 
 # ЧЕРНЕТКА: ще не на сторінці рядків; Moon має підтвердити або переписати перед PR.

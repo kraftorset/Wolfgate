@@ -1,102 +1,102 @@
-  # Safety Deposit Box System
+  # Система приватних скриньок
 
-The [color=#44cc00]Safety Deposit Box System[/color] allows you to securely store items across shifts in a persistent database. Your stored items will remain available even after the round ends or the server restarts.
+Система [color=#44cc00]приватних скриньок[/color] дає змогу надійно зберігати предмети між змінами в постійній базі даних. Збережені предмети залишаться доступними навіть після завершення раунду чи перезапуску сервера.
 
-## Safety Deposit Console
+## Консоль приватних скриньок
   <Box>
     <GuideEntityEmbed Entity="SafetyDepositConsole"/>
   </Box>
-  The [color=#44cc00]Safety Deposit Console[/color] is your interface for managing your deposit boxes. Located at Camelot, Zvezda, and Caelestinius Central's shipyards, it allows you to:
-  - **Purchase** new safety deposit boxes
-  - **Deposit** boxes to store items in the database
-  - **Withdraw** stored boxes to retrieve your items
-  - **Reclaim** lost boxes that were never returned
+  [color=#44cc00]Консоль приватних скриньок[/color] — це інтерфейс для керування ними. На верфях Камелота, Звєзди й Центральної верфі Каелестінія ти можеш:
+  - **Придбати** нові приватні скриньки
+  - **Здати** скриньки на зберігання в базі даних
+  - **Забрати** збережені скриньки з предметами
+  - **Відновити** втрачені скриньки, які не повернули
 
-## Box Sizes and Pricing
+## Розмір і ціна скриньок
   <Box>
     <GuideEntityEmbed Entity="SafetyDepositBoxSmall"/>
     <GuideEntityEmbed Entity="SafetyDepositBoxMedium"/>
     <GuideEntityEmbed Entity="SafetyDepositBoxLarge"/>
   </Box>
-  Three box sizes are available, each with different storage capacity:
-  - **Small (4x3)** - Þ2,000,000
-  - **Medium (6x4)** - Þ3,500,000
-  - **Large (9x4)** - Þ5,000,000
+Є три розміри скриньок із різною місткістю:
+  - **Мала (4x3)** — Þ2,000,000
+  - **Середня (6x4)** — Þ3,500,000
+  - **Велика (9x4)** — Þ5,000,000
 
-The cost is deducted from your [color=#44cc00]bank account[/color] when you purchase a box.
+Під час покупки вартість списується з [color=#44cc00]банківського рахунку[/color].
 
-## How to Use
+## Як користуватися
 
-### Purchasing a Box
-1. Access a [color=#44cc00]Safety Deposit Console[/color]
-2. Select the size you want (Small, Medium, or Large)
-3. The cost will be deducted from your bank account
-4. A physical box will spawn for you to use
+### Купівля скриньки
+1. Знайди [color=#44cc00]консоль приватних скриньок[/color].
+2. Вибери потрібний розмір — малий, середній або великий.
+3. Вартість спишеться з банківського рахунку.
+4. Для тебе з'явиться фізична скринька.
 
-### Storing Items
-1. Place items inside your safety deposit box
-2. Insert the box into the console's [color=#33bbff]box slot[/color]
-3. Click the **Deposit Box** button
-4. Your items are now safely stored in the database!
+### Зберігання предметів
+1. Поклади предмети у приватну скриньку.
+2. Встав скриньку у [color=#33bbff]слот скриньки[/color] на консолі.
+3. Натисни кнопку **Здати скриньку**.
+4. Твої предмети збережено в базі даних!
 
-The physical box will be consumed when deposited, but your items are now protected across shifts.
+Під час здавання фізична скринька зникне, але предмети збережуться між змінами.
 
-### Retrieving Items
-1. Access a [color=#44cc00]Safety Deposit Console[/color]
-2. Find your box in the list (boxes show as [color=#00ff00]"Stored"[/color] when they have items)
-3. Click the **Withdraw** button
-4. A physical box containing your items will spawn
+### Отримання предметів
+1. Знайди [color=#44cc00]консоль приватних скриньок[/color].
+2. Знайди свою скриньку у списку. Якщо в ній є предмети, її стан буде [color=#00ff00]«Збережено»[/color].
+3. Натисни кнопку **Забрати**.
+4. Для тебе з'явиться фізична скринька з предметами.
 
-[color=#ff6600]Important:[/color] Once withdrawn, the box and items exist in the world. If you lose the box or it's destroyed before re-depositing, your items are gone!
+[color=#ff6600]Важливо:[/color] після отримання скринька й предмети існують у світі. Якщо скринька загубиться або її знищать до повторного здавання, предмети буде втрачено!
 
-## Box Status Indicators
+## Позначки стану скриньки
 
-Your boxes can have several status indicators:
-  - [color=#00ff00]**Stored**[/color] - Box has items safely stored in the database
-  - [color=#ffff00]**In World**[/color] - Box was withdrawn recently (less than 7 days ago)
-  - [color=#ff0000]**Lost (Empty)**[/color] - Box was withdrawn over 7 days ago and never returned
+Стан скриньки може бути таким:
+  - [color=#00ff00]**Збережено**[/color] — предмети скриньки надійно збережені в базі даних.
+  - [color=#ffff00]**У світі**[/color] — скриньку недавно забрали, менш ніж 7 днів тому.
+  - [color=#ff0000]**Втрачено (порожня)**[/color] — скриньку забрали понад 7 днів тому, але не повернули.
 
-## Reclaiming Lost Boxes
+## Відновлення втраченої скриньки
 
-If you lost a box after withdrawing it (disconnected, round ended, etc.), and it shows as [color=#ff0000]"Lost (Empty)"[/color]:
-1. Access a [color=#44cc00]Safety Deposit Console[/color]
-2. Find the lost box in your list
-3. Click the **Reclaim** button
-4. A new empty box with the same ID will be issued to you
+Якщо ти загубив скриньку після отримання (наприклад, від'єднався чи завершився раунд) і її стан показано як [color=#ff0000]«Втрачено (порожня)»[/color]:
+1. Знайди [color=#44cc00]консоль приватних скриньок[/color].
+2. Знайди в списку втрачену скриньку.
+3. Натисни **Відновити**.
+4. Тобі видадуть нову порожню скриньку з тим самим ID.
 
-[color=#ff6600]Note:[/color] Reclaiming removes the old database record. Any items that were in the box when it was lost are gone permanently.
+[color=#ff6600]Увага:[/color] відновлення видаляє старий запис із бази даних. Усі предмети, що були у скриньці під час втрати, зникли назавжди.
 
-## Tips
+## Поради
 
-  - **Label your boxes** - Use a hand labeler to give your boxes nicknames for easy identification
-  - **Deposit before leaving** - Always re-deposit your boxes before ending your shift
-  - **Keep valuables safe** - Store important documents, rare items, or valuable equipment
-  - **Multiple boxes** - You can own multiple boxes to organize different types of items
-  - **ID cards can't be stored** - The system won't allow ID cards to be deposited for security reasons
+  - **Підписуй скриньки** — скористайся ручним маркувальником, щоб дати скринькам назви й легше їх розрізняти.
+  - **Здавай скриньки перед виходом** — завжди зберігай їх знову до завершення зміни.
+  - **Бережи цінне** — зберігай важливі документи, рідкісні предмети й дороге спорядження.
+  - **Користуйся кількома скриньками** — їх можна мати кілька, щоб розділити різні типи предметів.
+  - **ID-картки не зберігаються** — з міркувань безпеки система не дозволяє здавати ID-картки.
 
-## Item Preservation
+## Збереження властивостей предметів
 
-The safety deposit system preserves:
-  - **Paper content** - Written documents, stamps, and signatures
-  - **Labels** - Custom names you've applied to items
-  - **Stack counts** - The exact number of items in stacks
-  - **Box nicknames** - Custom labels on the boxes themselves
+Система приватних скриньок зберігає:
+  - **Вміст паперів** — написані документи, штампи й підписи.
+  - **Мітки** — власні назви, які ти дав предметам.
+  - **Кількість у стосі** — точну кількість предметів у стосах.
+  - **Назви скриньок** — власні назви, які ти дав самим скринькам.
 
-## What Can Be Stored
+## Що можна зберігати
 
-A box takes ordinary items that fit its grid and its size limit: Small boxes hold up to Normal items, while Medium and Large boxes hold up to Huge items, such as armour vests and hardsuits. Tools, weapons, clothing, ammunition, paperwork, food, drinks and most other gear are fine, and so are bags, boxes and backpacks to keep it tidy, though not bags of holding. Faction weapons are fine up to tier 3, faction armour and stock parts up to tier 2, with a limit on tier 2 parts and on medicine across the whole box; rocket and grenade launchers, other machine parts and anything built into a body or a machine are not.
+У скриньку можна класти звичайні предмети, які вміщуються в її сітку та відповідають обмеженню за розміром. Мала скринька приймає предмети розміру «Звичайний» або менші, середня й велика — до «Величезного», зокрема бронежилети й скафандри. Інструменти, зброю, одяг, боєприпаси, папери, їжу, напої та більшість спорядження зберігати можна. Також можна складати в скриньку сумки, ящики й рюкзаки, але не сумки з блу-спейсом. Фракційну зброю можна зберігати до 3-го рівня включно, фракційну броню та стандартні деталі — до 2-го. Для деталей 2-го рівня й ліків діють обмеження на всю скриньку. Ракетні й гранатомети, решту деталей машин і все, що вбудоване в тіло чи машину, зберігати не можна.
 
-Civilian cyborg modules are fine too; weapon, munitions, military and faction ones are not. A module is stored whole, so its hands have to be empty or hold what they came with. Put down everything else first, such as a used ID card or a cell you picked up. Whatever a module has used up stays used up.
+Цивільні модулі кіборгів також можна зберігати, а збройові, боєприпасні, військові й фракційні — ні. Модуль зберігається цілком, тому його руки мають бути порожні або тримати лише початкове оснащення. Спершу поклади все інше, наприклад використану ID-картку чи підібраний елемент живлення. Витрачене модулем не відновиться.
 
-A cyborg handles its own boxes with the two loose hands of its gripper module. A box it buys or withdraws goes in one of them, or on the floor if neither is free. Hold the box in one hand and use the other to put things in and take them out. The gripper can also pick up a hand labeler to name the box.
+Кіборг керує власними скриньками двома вільними руками модуля-захвата. Придбана чи отримана скринька опиниться в одній із них, а якщо обидві зайняті — на підлозі. Тримай скриньку в одній руці, а іншою клади до неї предмети або діставай їх. Модулем-захватом також можна підняти ручний маркувальник і підписати скриньку.
 
-[color=#ff6600]The box refuses these:[/color]
+[color=#ff6600]Скринька відмовляється приймати:[/color]
   <SafetyDepositRefusedEmbed/>
 
-[color=#44cc00]It still takes these, though some fall under the list above:[/color]
+[color=#44cc00]А ці предмети вона приймає, хоча деякі також відповідають наведеним вище категоріям:[/color]
   <SafetyDepositRefusedEmbed List="Allowed"/>
 
-Whatever is inside a stored item, such as a bag's contents or a gun's magazine, is held to the same rules. Anything the box refuses is handed back when you deposit it; the rest stays where it was. The hidden pocket in a plushie or a cake has to be empty, so whatever is in one is handed back too.
+Усі предмети всередині збереженого предмета, наприклад вміст сумки чи магазин зброї, мають відповідати тим самим правилам. Предмети, які скринька не приймає, повертаються під час здавання; решта залишається на місці. Прихована кишеня плюшевої іграшки чи торта має бути порожньою, тому все з неї також повернеться.
 
-Anything holding reagents may carry food, drink and welding fuel freely, and medicine beyond what it came with up to a limit across the whole box, but any other reagent only as much as it came with. A beaker holding any other lab-mixed chemical is refused; a refuelled welder or a pack of cigarettes is not.
-  - **Monolithic Crystals**
+У предметах із реагентами можна без обмежень зберігати їжу, напої та зварювальне пальне. Також можна зберігати ліки понад початковий вміст, у межах загального ліміту на скриньку. Інших реагентів можна зберігати не більше, ніж було в предметі спочатку. Склянку з будь-якою іншою змішаною в лабораторії хімією не приймуть, а заправлений зварювальний апарат чи пачку сигарет — приймуть.
+  - **Монолітні кристали**

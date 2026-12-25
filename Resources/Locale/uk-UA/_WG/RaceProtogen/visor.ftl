@@ -38,7 +38,7 @@ wg-protogen-visor-examine-dark = { CAPITALIZE(POSS-ADJ($target)) } { $kind ->
     [screen] екран
    *[visor] візор
 } не світиться.
-wg-visor-own-face = Власний вигляд
+wg-visor-own-face = Власне обличчя
 wg-visor-none = { $kind ->
     [screen] Тобі нема на чому показати настрій.
    *[visor] Тобі нема на чому показати настрій.

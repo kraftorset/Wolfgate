@@ -1,55 +1,59 @@
-  # Modular Outerwear Devices
+  # Модульні костюми
 
-  MODsuits are back-mounted sealed suits that deploy a helmet, chestplate, gauntlets and boots from a
-  control unit. Parts, plating, cores and modules are printed at the **Exosuit Fabricator** after
-  researching **Modular Technologies**; department-specific modules and plating are printed at the
-  department techfabs.
+  Модкостюми — герметичні костюми з блоком керування на спині, з якого розгортаються шолом,
+  нагрудник, рукавиці й черевики. Частини, бронепластини, ядра та модулі друкують на
+  **фабрикаторі екзокостюмів** після дослідження **Модульних технологій**; модулі й бронепластини
+  для окремих відділів друкують на відділових фабрикаторах.
 
-  ## Assembling a MODsuit
+  ## Збирання модкостюма
 
-  1. Print a **MOD shell**, **MOD core**, **MOD helmet**, **MOD chestplate**,
-     **MOD gauntlets**, **MOD boots** and a **plating**.
-  2. Click the shell with the core to insert it, then **screwdriver** the core in place.
-  3. Click the shell with the helmet, then the chestplate, the gauntlets and the boots.
-  4. **Wrench** the assembly, then **screwdriver** it.
-  5. Add the plating, then wrench the finished unit. The plating decides the suit's appearance, armour and
-     complexity cap.
-  6. Wear the control unit on your back.
+  1. Надрукуй **корпус MOD-костюма**, **ядро MOD**, **шолом MOD**, **нагрудник MOD**,
+     **рукавиці MOD**, **черевики MOD** і **бронепластину MOD**.
+  2. Клацни корпусом по ядру, щоб вставити його, а тоді закріпи ядро **викруткою**.
+  3. Клацни корпусом по шолому, а тоді встанови нагрудник, рукавиці й черевики.
+  4. Закріпи конструкцію **гайковим ключем**, а потім **викруткою**.
+  5. Додай бронепластину й закріпи готовий костюм гайковим ключем. Бронепластина визначає вигляд
+     костюма, захист і максимальну складність.
+  6. Надягни блок керування на спину.
 
-  ## Using the Suit
+  ## Використання костюма
 
-  - Right-click the control unit and pick **MOD interface** to see its parts, modules, complexity and
-    charge. The interface works while worn or on the ground.
-  - Use the **Deploy MOD parts** action to deploy or retract the four parts, then
-    **Toggle MOD activation** to seal the suit.
-  - All parts must be deployed before sealing, and modules cannot be installed or removed while the suit is
-    active. The maintenance panel also has to be open.
-  - Modules require the parts they list and count against the suit's complexity. A module cannot be installed
-    if it duplicates an existing one or would exceed the cap.
-  - The suit's drain plus every module's idle and active draw comes out of the battery in the core. When the
-    battery empties the suit cuts power and slows the wearer until it is charged or replaced.
-  - To swap the cell, open the panel with a **screwdriver** and use the **Remove power cell**
-    verb. To take the core out, open the panel and hit the unit with a **wrench**.
+  - Клацни правою кнопкою по блоку керування й вибери **Інтерфейс MOD**, щоб побачити частини,
+    модулі, складність і заряд. Інтерфейс працює, коли блок на тобі або лежить на землі.
+  - Дією **Розгорнути частини модкостюма** розгорни чи прибери всі чотири частини, а потім
+    дією **Перемкнути активацію модкостюма** герметизуй костюм.
+  - Перед герметизацією треба розгорнути всі частини. Модулі не можна встановлювати чи знімати,
+    поки костюм активний. Панель обслуговування також має бути відкрита.
+  - Для модулів потрібні зазначені ними частини, і вони додають складності костюму. Модуль не
+    встановиться, якщо дублює вже встановлений або перевищує ліміт складності.
+  - Костюм і кожен модуль споживають заряд батареї в ядрі в режимах очікування та роботи.
+    Коли батарея розрядиться, костюм вимкнеться й сповільнить власника, доки батарею не зарядять
+    або не замінять.
+  - Щоб замінити елемент живлення, відкрий панель **викруткою** й заміни його. Щоб вийняти ядро,
+    відкрий панель і вдар блок керування **гайковим ключем**.
 
-  ## Cores
+  ## Ядра
 
-  - **Standard core**: takes a power cell and holds 1 MJ at full charge.
-  - **Microreactor core**: sealed, holds 1.08 MJ and slowly recharges itself.
-  - **Plasma core**: holds 720 kJ and is refuelled by feeding it plasma sheets or fuel-grade plasma.
+  - **Стандартне ядро** приймає елемент живлення й у повністю зарядженому стані зберігає 1 МДж.
+  - **Ядро з мікрореактором** герметичне, зберігає 1,08 МДж і повільно заряджається самостійно.
+  - **Плазмове ядро** зберігає 720 кДж. Його заправляють плазмовими листами або плазмою
+    паливного ґатунку.
 
-  ## Modules
+  ## Модулі
 
-  Modules are printed at the Exosuit Fabricator and unlocked by research. They include storage, flashlights,
-  welding and medical visors, health analysers, GPS, injectors, defibrillators, patient transport, jetpacks,
-  magboots, clamps, drills, holsters, cloaks, energy shields, EMP shielding, radiation protection, t-ray
-  scanners, a chameleon projector and many more. Department techfabs sell their own themed modules and
-  plating, and some themes come with built-in modules that cannot be removed.
+  Модулі друкують на фабрикаторі екзокостюмів і відкривають дослідженнями. Серед них є сховища,
+  ліхтарі, зварювальні й медичні візори, аналізатори здоров'я, GPS, ін'єктори, дефібрилятори,
+  засоби транспортування пацієнтів, джетпаки, магнітні черевики, затискачі, бури, кобури, плащі,
+  енергетичні щити, захист від ЕМІ та радіації, сканери т-променів, проєктор-хамелеон та багато
+  іншого. Фабрикатори відділів пропонують власні тематичні модулі й бронепластини. Деякі теми мають
+  вбудовані модулі, які не можна зняти.
 
-  ## Built-In Themes
+  ## Вбудовані теми
 
-  - **Loader**: hydraulic arms, a loader clamp and a hydraulic magnet, worn by the Quartermaster.
-  - **Mining**: sphere transform and ash accretion, for asteroid work.
-  - **Syndicate** and **Elite**: flash protection, night vision and insulation built in.
+  - **Вантажна**: гідравлічні руки, вантажний затискач і гідравлічний магніт. Нею користується
+    квартирмейстер.
+  - **Гірнича**: перетворення на кулю й накопичення попелу для роботи на астероїдах.
+  - **Синдикат** та **Еліта**: вбудований захист від спалахів, нічне бачення й теплоізоляція.
 
-  The **MOD interface** lists every installed module, its complexity and draw, and lets you use,
-  toggle, pin or eject it.
+  **Інтерфейс MOD** показує всі встановлені модулі, їхню складність і споживання енергії, а також
+  дає змогу використовувати, перемикати, закріплювати чи виймати модулі.

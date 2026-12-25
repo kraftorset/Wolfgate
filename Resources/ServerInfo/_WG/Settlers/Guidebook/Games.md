@@ -1,3 +1,3 @@
-  # Games
+  # Ігри
 
-  This section gives the rules for the games that you can play in the sector. Select a game from the list.
+  Тут зібрані правила ігор, у які можна зіграти в секторі. Вибери гру зі списку.

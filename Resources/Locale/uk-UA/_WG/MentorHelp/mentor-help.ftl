@@ -88,7 +88,7 @@ wg-mhelp-canned-insert = Вставити
 wg-mhelp-canned-edit = Редагувати
 wg-mhelp-sound-option = Відтворювати звук для нових питань
 
-guide-entry-wg-mentor-help = Отримання допомоги
+guide-entry-wg-mentor-help = Як отримати допомогу
 
 # ЧЕРНЕТКА: ще не на сторінці рядків; Moon має підтвердити або переписати перед PR.
 wg-mhelp-setting-button = Налаштування

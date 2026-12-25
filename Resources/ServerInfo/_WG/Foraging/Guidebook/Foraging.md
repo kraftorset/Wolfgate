@@ -1,5 +1,5 @@
-# Foraging
-Wild plants spring up on open, dry ground near people out on a world: berries, mushrooms and worms.
+# Збирання дикоросів
+На відкритій сухій землі поблизу людей у світах ростуть дикороси: ягоди, гриби й черв'яки.
 
 <Box>
 <GuideEntityEmbed Entity="WGForageBerryBush"/>
@@ -8,17 +8,17 @@ Wild plants spring up on open, dry ground near people out on a world: berries, m
 <GuideEntityEmbed Entity="WGForageWorms"/>
 </Box>
 
-## Picking
-Keep an eye on the ground as you go. Forage spots grow on open, dry ground near people out on a world. Click one with an empty hand and take a moment to gather what it has. They don't last forever, though: a spot left unpicked withers away after a while.
+## Збирання
+Поглядай під ноги, поки йдеш. Дикороси ростуть на відкритій сухій землі поблизу людей у світах. Клацни по знахідці порожньою рукою й зачекай трохи, поки збереш урожай. Але він не ростиме вічно: незбиране місце з часом зів'яне.
 
-## What Grows Where
-What you find follows the weather:
-- **Frozen worlds**: wild berry bushes, mushroom rings, rocknut trees and worm casts.
-- **Cool worlds**: wild berry bushes, wild strawberries, wild raspberry canes, mushroom rings, wild onions and worm casts.
-- **Warm worlds**: wild berry bushes, wild brambles heavy with blackberries, wild sunflowers, wild poppies, wild tea shrubs, wild onions and worm casts.
-- **Hot worlds**: wild coffee shrubs, wild sunflowers, wild poppies, wild tea shrubs and worm casts.
+## Що де росте
+Знахідки залежать від погоди:
+- **Крижані світи**: кущі дикої ягоди, грибні кільця, дерева кам'яного горіха й купки черв'яків.
+- **Прохолодні світи**: кущі дикої ягоди, суниці, малини, грибні кільця, дика цибуля й купки черв'яків.
+- **Теплі світи**: кущі дикої ягоди, ожинові зарості, дикі соняшники, маки, чайні кущі, дика цибуля й купки черв'яків.
+- **Спекотні світи**: дикі кавові кущі, соняшники, маки, чайні кущі й купки черв'яків.
 
-## Making the Most of It
-- Now and then a spot gives up a few seeds along with its fruit: berries, strawberries, raspberries, blackberries, sunflowers, coffee and rocknuts. Take them home and plant them. See [Farming](WGFarming).
-- Worm casts give worms, the best bait there is. See [Fishing](WGFishing).
-- Wild fruit, onions and mushrooms all go into the pot or onto the prep board. See [Cooking](WGCooking).
+## Як використати знахідки
+- Іноді разом із плодами трапляється насіння: ягід, суниць, малини, ожини, соняшників, кави й кам'яних горіхів. Забери його додому й посади. Див. [Фермерство](WGFarming).
+- У купках черв'яків водяться черв'яки — найкраща наживка. Див. [Риболовля](WGFishing).
+- Дикі фрукти, цибуля й гриби годяться для казана або кухонної дошки. Див. [Готування](WGCooking).

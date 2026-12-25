@@ -1,33 +1,33 @@
-  # Planet Flight
+  # Політ над планетами
 
-  The worlds of the Kyphrus system, and what lives on them, are in the lore book under [Star System](lore:MonoStarSystem).
+  Світи системи Кіфрус і їхніх мешканців описано в книзі лору на сторінці [Зоряна система](lore:MonoStarSystem).
 
-  Over a planet, your gravity generator does nothing. Your thrusters hold the ship up. The flight panel on the shuttle console shows whether they can.
+  Над планетою гравітаційний генератор нічого не дає. Корабель утримують двигуни. Панель польоту на консолі шатла показує, чи вистачає їм сили.
 
-  ## The Flight Panel
+  ## Панель польоту
 
-  - The top line says what the ship is doing: in orbit, landed, lifting off, climbing, hovering, descending, or [color=#ff3030]LIFT LOST[/color].
-  - **Lift** is thrust against the ship's weight on this planet. You need [color=#3fe05a]100%[/color] to hover, climb or take off. Under 100% the ship sinks, always at least a quarter as fast as a fall, so it comes down. Under 50% it falls.
-  - **Power** says whether your grid can run every thruster that is switched on. If it is short, thrusters cut out and lift drops; the Lift row then reads [color=#ffd23f]power-limited[/color]. Only lift decides whether you can take off.
-  - When landed, the panel says [color=#3fe05a]READY FOR LIFTOFF[/color] or [color=#ff3030]NOT READY[/color], and why.
-  - A [color=#ffd23f]Fix[/color] line tells you how many thrusters to convert or add, or how much power you are missing.
-  - The console's **Engines** page switches thrusters on and off, and shows which have no power.
+  - У верхньому рядку показано стан корабля: на орбіті, приземлився, злітає, набирає висоту, завис, знижується або [color=#ff3030]ВТРАТА ПІДЙОМУ[/color].
+  - **Підйом** — це тяга проти ваги корабля на цій планеті. Щоб зависнути, набрати висоту чи злетіти, потрібно [color=#3fe05a]100%[/color]. Нижче 100% корабель опускається зі швидкістю щонайменше чверть від вільного падіння, аж поки не приземлиться. Нижче 50% він падає.
+  - **Живлення** показує, чи може електромережа запустити всі ввімкнені двигуни. Якщо живлення бракує, двигуни вимикаються, а підйомна сила падає. У рядку «Підйом» з'явиться позначка [color=#ffd23f]обмежено живленням[/color]. Для зльоту важлива лише підйомна сила.
+  - Коли корабель приземлений, панель повідомляє [color=#3fe05a]ГОТОВИЙ ДО ЗЛЬОТУ[/color] або [color=#ff3030]НЕ ГОТОВИЙ[/color] і пояснює причину.
+  - У рядку [color=#ffd23f]Виправлення[/color] вказано, скільки двигунів треба переробити чи додати або скільки живлення бракує.
+  - На сторінці **Двигуни** консолі можна вмикати й вимикати двигуни та побачити, яким із них бракує живлення.
 
-  ## Thrusters in Atmosphere
+  ## Двигуни в атмосфері
 
-  - Ordinary thrusters give **half thrust** below orbit.
-  - Landing thrusters give **full thrust**. Convert an anchored thruster with a landing thruster conversion kit, or have a drydock fit atmospheric thrusters to the whole ship.
-  - Heavier planets need more lift. The ship previewer estimates the strongest gravity a ship can lift off in.
+  - Звичайні двигуни дають **половину тяги** нижче орбіти.
+  - Посадкові двигуни дають **повну тягу**. Перероби закріплений двигун набором для встановлення посадкового двигуна або замов установлення атмосферних двигунів на весь корабель у сухому доку.
+  - Масивнішим планетам потрібна більша підйомна сила. Переглядач кораблів оцінює, за якої найсильнішої гравітації корабель зможе злетіти.
 
-  ## Going Down and Coming Back Up
+  ## Спуск і повернення на орбіту
 
-  1. Fly to the planet and press **Enter orbit**.
-  2. Check the panel. With 100% lift, hold **descend** or press **Enter atmosphere**. With less, the console asks you to confirm, because the ship will not be able to climb back out.
-  3. In the air, ascend and descend change altitude. Land gently.
-  4. To leave, hold **ascend** or press **Liftoff**. Keep climbing to reach orbit, then press **Leave orbit**.
+  1. Долети до планети й натисни **Увійти на орбіту**.
+  2. Перевір панель. Якщо підйомна сила становить 100%, утримуй **зниження** або натисни **Увійти в атмосферу**. Якщо її менше, консоль попросить підтвердити дію, бо корабель не зможе знову набрати висоту.
+  3. В атмосфері набирай і втрачай висоту командами «Підйом» і «Зниження». Приземляйся м'яко.
+  4. Щоб покинути планету, утримуй **набір висоти** або натисни **Зліт**. Набирай висоту до орбіти, а потім натисни **Покинути орбіту**.
 
-  ## When It Goes Wrong
+  ## Якщо щось пішло не так
 
-  - A ship that loses lift glides down and the alarms call out its height. Restore power or thrust and it recovers.
-  - Hitting the ground too fast is a crash: hull damage, a skid and broken systems.
-  - Force-anchored ships and ships held by something on the ground cannot lift off. The panel says what is holding you.
+  - Якщо корабель втрачає підйомну силу, він планерує вниз, а сигналізація повідомляє висоту. Віднови живлення або тягу, і корабель знову зможе піднятися.
+  - Надто швидке зіткнення із землею спричиняє аварію: пошкоджується корпус, корабель ковзає, а системи ламаються.
+  - Кораблі з примусовим кріпленням або ті, що утримуються чимось на землі, не можуть злетіти. Панель показує, що саме їх тримає.

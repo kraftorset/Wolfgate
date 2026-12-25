@@ -11,7 +11,7 @@ wg-mass-transceiver-examine-offworld = [color=#ffd23f]It is not on a planet[/col
 wg-planet-comms-no-signal = No signal. This world's mass transceiver is down.
 wg-planet-comms-no-uplink = No uplink. This world's mass transceiver is down, so a global announcement can't leave it.
 
-guide-entry-wg-planet-comms = Planetary Comms
+guide-entry-wg-planet-comms = Планетарний зв’язок
 
 # The outpost every world has, where its mass transceiver stands.
 wg-poi-comms-outpost = Comms outpost

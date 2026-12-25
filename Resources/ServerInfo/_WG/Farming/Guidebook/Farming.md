@@ -1,5 +1,5 @@
-# Farming
-Farming grows crops from seed. A plant needs water, light and the right weather, and fertilizer lifts the harvest's quality. Look after your plants well, and the harvest comes out all the finer for it.
+# Фермерство
+Фермерство дає змогу вирощувати врожай із насіння. Рослині потрібні вода, світло й відповідна погода, а добриво покращує якість урожаю. Доглядай за рослинами, і врожай буде ще кращим.
 
 <Box>
 <GuideEntityEmbed Entity="hydroponicsTray"/>
@@ -9,21 +9,21 @@ Farming grows crops from seed. A plant needs water, light and the right weather,
 <GuideEntityEmbed Entity="WGFertilizerBasic"/>
 </Box>
 
-## Getting Set Up
-- The **Homestead Supply** vendor stocks the seeds, sprinklers, scarecrows, water collectors and every farm machine on this page, along with kitchen and fishing gear. Its machines come flatpacked: set one down where it should stand and use a wrench on it to unpack it. A wrench also fastens a machine down, or frees it to be moved. If there isn't a vendor nearby, cargo can order one as a flatpack.
-- Its seeds are for the homestead crops: blackberries, coffee, cucumbers, pears, plums, raspberries, rocknuts, strawberries, sunflowers, tangerines and turnips. Cargo also sells a crate of them, and wild seeds turn up while [foraging](WGForaging).
-- Every farm machine, and the grow lamp, can also be built from the construction menu.
-- Planting, harvesting and plant genetics work just as they always have. See [Botany](Botany) for the basics.
+## Підготовка
+- У торговця **Homestead Supply** є насіння, дощувачі, опудала, збирачі води й усі фермерські машини з цієї сторінки, а також кухонне та рибальське спорядження. Машини постачаються в пласких наборах: постав таку машину на місце й скористайся гайковим ключем, щоб розпакувати її. Ключ також закріплює машину або звільняє її для переміщення. Якщо торговця поблизу немає, можна замовити плаский набір через карго.
+- Його насіння призначене для домашніх культур: ожини, кави, огірків, груш, слив, малини, кам'яних горіхів, суниць, соняшників, мандаринів і ріпи. У карго також продається ящик із цим насінням, а дике насіння можна знайти під час [збирання дикоросів](WGForaging).
+- Усі фермерські машини, а також лампу для вирощування можна побудувати через меню будівництва.
+- Посадка, збір урожаю й генетика рослин працюють як завжди. Основи див. у розділі [Ботаніка](Botany).
 
-## What a Plant Needs
-- **Water**: keep the soil wet. A plant that runs dry stops growing.
-- **Light**: on a station or ship, the room lights are enough. On a world, plants grow by day and rest through the night, out in the open or under a greenhouse roof alike. A **grow lamp** overhead keeps them growing through the night.
-- **The right weather**: every crop has its own idea of what's comfortable. Out in the open, a crop stops growing when it's too hot or too cold. A roofed greenhouse with a grow lamp lets it grow whatever the weather is doing outside.
-- **A little peace**: on a world, birds will now and then swoop down to peck at crops left out in the open. A **scarecrow** keeps them away.
+## Потреби рослини
+- **Вода**: підтримуй ґрунт вологим. Рослина перестає рости, якщо ґрунт пересихає.
+- **Світло**: на станції чи кораблі вистачає кімнатного освітлення. У світі рослини ростуть удень і відпочивають уночі як просто неба, так і під дахом теплиці. Підвішена **лампа для вирощування** допоможе їм рости всю ніч.
+- **Відповідна погода**: кожній культурі потрібні свої умови. Просто неба культура припиняє рости, якщо стає надто спекотно чи холодно. У критій теплиці з лампою вона ростиме незалежно від погоди надворі.
+- **Трохи спокою**: у світах птахи час від часу налітають і клюють залишені просто неба культури. **Опудало** відлякає їх.
 
-A plant short of light or the right weather simply waits until things improve. A thirsty or hungry plant still suffers, just as it always has. Examine a plant to see how it's getting on and what it's waiting for.
+Якщо рослині бракує світла чи тепла, вона просто зачекає на кращі умови. Рослина без води чи поживних речовин усе одно страждає, як і раніше. Оглянь рослину, щоб побачити, як вона почувається й чого чекає.
 
-## Watering
+## Полив
 <Box>
 <GuideEntityEmbed Entity="WGSprinklerBasic"/>
 <GuideEntityEmbed Entity="WGSprinklerQuality"/>
@@ -32,28 +32,28 @@ A plant short of light or the right weather simply waits until things improve. A
 <GuideEntityEmbed Entity="WGMoistureVaporator"/>
 <GuideEntityEmbed Entity="WGSnowMelter"/>
 </Box>
-A bucket does the job, but sprinklers save your back. Fill a sprinkler's tank with water, and it keeps the plant holders around it watered. A plain **sprinkler** reaches the holders right beside it, a **quality sprinkler** waters all the way around itself, and an **advanced sprinkler** reaches further still, as long as it has power.
+Зробити це можна відром, але дощувачі бережуть сили. Наповни бак дощувача водою, і він поливатиме рослинні горщики навколо себе. Звичайний **дощувач** дістає до горщиків поруч, **якісний дощувач** поливає довкола себе, а **покращений дощувач** дістає ще далі, якщо має живлення.
 
-On a world, water collectors keep the sprinklers near them topped up for you:
-- A **rain catcher** costs nothing to run, but it only fills while rain falls on it.
-- A **moisture vaporator** draws water out of the air on power. It does best on hot worlds and gives up below freezing.
-- A **snow melter** turns snow and frost into water on power, for the frozen worlds.
+У світах збирачі води підтримують запас у розташованих поруч дощувачах:
+- **Збирач дощу** не потребує живлення, але наповнюється лише під дощем.
+- **Випарник вологи** працює від живлення й витягує воду з повітря. Найкраще він працює у спекотних світах і вимикається на морозі.
+- **Танучка снігу** працює від живлення й перетворює сніг та іній на воду в крижаних світах.
 
-## Quality
-Every crop you pick by hand comes out **normal**, [color=#C0C0C0]silver[/color] or [color=#FFD700]gold[/color]. Keep a plant watered and fed with nutrients all through its growing, and it comes out finer more often. Fertilizer helps even more, and quality fertilizer can bring out the rare [color=#B57EDC]iridium[/color].
+## Якість
+Кожен зібраний вручну врожай має **звичайну**, [color=#C0C0C0]срібну[/color] або [color=#FFD700]золоту[/color] якість. Якщо рослина отримує воду й поживні речовини протягом усього росту, вищу якість отримуєш частіше. Добриво допомагає ще більше, а якісне добриво може дати рідкісну [color=#B57EDC]іридієву[/color] якість.
 
-Finer produce sells for more, and it stays fine through everything you make from it: gold fruit makes gold wine. It also makes for stronger home-cooked meals. See [Cooking](WGCooking).
+Якісніші продукти дорожче продаються й зберігають свою якість у всіх стравах: із золотих фруктів виходить золоте вино. Вони також покращують домашні страви. Див. [Готування](WGCooking).
 
-## Fertilizer and Compost
-Use fertilizer on a plant holder, before or after planting. It stays in the soil until that plant is gone, so a crop that regrows keeps it harvest after harvest.
-- **Basic fertilizer**: the harvest may come out a step finer.
-- **Quality fertilizer**: the harvest may come out up to two steps finer, even iridium.
-- **Speed-gro**: the crop grows faster.
-- **Retaining soil**: on a world, it gives a dry plant a drink once a day.
+## Добрива й компост
+Використай добриво на горщику до або після посадки. Воно лишається в ґрунті, доки рослину не приберуть, тож культура, що відростає, зберігатиме його від урожаю до врожаю.
+- **Звичайне добриво**: урожай може стати на один рівень якіснішим.
+- **Якісне добриво**: урожай може стати на два рівні якіснішим, аж до іридієвого.
+- **Прискорювач росту**: культура росте швидше.
+- **Вологоутримувальний ґрунт**: у світі він раз на день напуває суху рослину.
 
-You can make all of these yourself. A **composter** rots spare produce, meat and eggs down into compost, and a **biogas digester** does the same faster, on power. A **fertilizer barrel** ages compost into basic fertilizer, and basic fertilizer into quality fertilizer. A **nutrient mixer** turns compost into speed-gro, sand or clay ore into retaining soil, and bones from the hunt into quality fertilizer.
+Усе це можна виготовити самостійно. **Компостер** перетворює зайві продукти, м'ясо й яйця на компост, а **біогазовий реактор** робить те саме швидше, споживаючи живлення. **Бочка для добрив** переробляє компост на звичайне добриво, а звичайне — на якісне. **Змішувач поживних речовин** перетворює компост на прискорювач росту, піщану чи глиняну руду — на вологоутримувальний ґрунт, а кістки з полювання — на якісне добриво.
 
-## From the Field to the Pantry
+## З поля до комори
 <Box>
 <GuideEntityEmbed Entity="WGFarmKeg"/>
 <GuideEntityEmbed Entity="WGFarmPreservesJar"/>
@@ -61,33 +61,33 @@ You can make all of these yourself. A **composter** rots spare produce, meat and
 <GuideEntityEmbed Entity="WGFarmBeeHive"/>
 <GuideEntityEmbed Entity="WGFarmCask"/>
 </Box>
-A basket of fresh produce is worth a little, but what you make from it is worth a good deal more. Use produce on a machine to start a batch, and the goods turn up beside it when it's done. Examine a machine to see how it's coming along. Machines must be anchored to work, and some need power too. Whatever comes out keeps the quality of what went in. A busy machine will take more of the same while it works and get to each in turn, so you can hand it a whole stack and come back later. Use **Empty it out** to take back anything still waiting.
+Свіжі продукти коштують трохи, а з перероблених можна виручити значно більше. Поклади продукти в машину, щоб запустити партію. Коли вона буде готова, товар з'явиться поруч. Оглянь машину, щоб побачити стан роботи. Для роботи машини треба закріпити, а деяким із них потрібне живлення. Готовий продукт зберігає якість складників. Завантажена машина приймає той самий продукт і переходить до кожного по черзі, тож можна віддати їй цілу стопку й повернутися пізніше. Скористайся дією **Спорожнити**, щоб забрати все, що ще чекає.
 
-- **Brewing keg**: ferments fruit into wine and wheat into beer, and bottles it for you. A lump of iron, silver or gold ore and an empty bottle make stone ale, which only a dwarf can stomach.
-- **Glass kiln**: blows sheets of glass into empty glass bottles.
-- **Preserves jar**: turns fruit into preserves, vegetables into pickles and fish roe into caviar.
-- **Cheese press**: presses a carton of milk into a wheel of cheese.
-- **Mayonnaise machine**: whips eggs into mayonnaise.
-- **Mill**: grinds wheat into flour.
-- **Loom**: weaves cotton into cloth.
-- **Oak cask**: ages wine and cheese into something finer.
-- **Seed maker**: turns a crop into packets of its own seeds.
-- **Bee hive**: makes honey on its own, as long as there are crops growing nearby.
-- **Mushroom log**: grows mushrooms on its own, light or dark.
+- **Бочка для бродіння**: ферментує фрукти у вино, а пшеницю — у пиво, і розливає напої по пляшках. Шматок залізної, срібної чи золотої руди й порожня пляшка дають кам'яне пиво, яке може пити лише дворф.
+- **Скляна піч**: видуває листи скла в порожні скляні пляшки.
+- **Банка для консервації**: перетворює фрукти на варення, овочі — на соління, а риб'ячу ікру — на чорну.
+- **Сироварня**: пресує пакет молока в головку сиру.
+- **Машина для майонезу**: збиває яйця на майонез.
+- **Млин**: перемелює пшеницю на борошно.
+- **Ткацький верстат**: тче тканину з бавовни.
+- **Дубова діжка**: витримує вино й сир, покращуючи їх.
+- **Сівалка**: перетворює культуру на пакетики її власного насіння.
+- **Вулик**: сам виробляє мед, якщо поблизу ростуть культури.
+- **Грибна колода**: самостійно вирощує світлі чи темні гриби.
 
-For the workshop, there's also a **compute rack** that mines encrypted ledgers (it draws a great deal of power), an **ore washer** that turns up the odd geode, and a **geode cracker** to open them.
+Для майстерні також є **обчислювальна стійка**, яка видобуває зашифровані реєстри й споживає багато живлення, **промивач руди**, в якому часом знаходяться жеоди, і **розколювач жеод**, щоб їх відкрити.
 
-## Animals
-Hens, cows, goats and any other animal that lays eggs, gives milk or grows wool has a mood of its own.
-- **Pet them** now and then by clicking them with an empty hand. They like that.
-- **Keep them fed**. A hungry animal soon grows miserable.
+## Тварини
+Кури, корови, кози й інші тварини, що несуть яйця, дають молоко чи відрощують вовну, мають власний настрій.
+- **Гладь їх** час від часу порожньою рукою. Їм це подобається.
+- **Не забувай годувати**. Голодна тварина швидко стає нещасною.
 
-A happy animal lays, fills with milk or grows its wool sooner, and a miserable one holds back. Happy hens lay finer eggs, too. Examine an animal to see how it's feeling.
+Щаслива тварина швидше несе яйця, дає молоко чи відрощує вовну, а нещасна зволікає. Щасливі кури також несуть якісніші яйця. Оглянь тварину, щоб побачити її настрій.
 
-## Selling Your Goods
+## Продаж товарів
 <Box>
 <GuideEntityEmbed Entity="WGFarmOrderBoard"/>
 <GuideEntityEmbed Entity="WGFarmPackingTable"/>
 </Box>
-- The **outpost order board** is where buyers across the sector post what they're after: fruit, eggs, wine, cheese, honey, cloth, fertilizer, home cooking and bread, whole pies and cakes, fresh fish, caviar, pelts, jerky and more. Examine it to read the orders, then use the goods on it to deliver. You're paid into your bank account for each item, with a handsome bonus when an order is filled. Orders pay better than selling the same goods anywhere else, packed crates included. Finer goods fetch more. Orders don't stand forever, but new ones keep coming.
-- The **packing table** seals goods into trade crates for the market. Produce, home cooking and fish fill a supplies crate. Wine, cheese, preserves, pickles, honey and fine dishes fill a luxury goods crate. Cloth and leather fill a fabric crate, and bags of fertilizer fill a fertilizer crate. Keep loading it, and it seals the crate once it's full.
+- На **дошці замовлень форпосту** покупці з усього сектору шукають фрукти, яйця, вино, сир, мед, тканину, добрива, домашню їжу й хліб, цілі пироги й торти, свіжу рибу, ікру, шкури, в'ялене м'ясо та інші товари. Оглянь дошку, щоб прочитати замовлення, а тоді використай на ній товари для доставки. За кожну річ гроші надходять на банківський рахунок, а за виконане замовлення дають щедрий бонус. Замовлення вигідніші за продаж тих самих товарів будь-де, навіть у запакованих ящиках. Якісніші товари дорожчі. Замовлення не залишаються назавжди, але постійно з'являються нові.
+- **Пакувальний стіл** запечатує товари в торгові ящики. Продукти, домашня їжа й риба заповнюють ящик із припасами. Вино, сир, консерви, соління, мед і вишукані страви — ящик із розкішшю. Тканина й шкіра — ящик із тканинами, а мішки добрива — ящик із добривом. Продовжуй завантажувати стіл, і він запечатає ящик, коли той наповниться.

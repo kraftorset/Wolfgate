@@ -1,11 +1,11 @@
-  # Getting help
+  # Як отримати допомогу
 
-  There are two ways to ask for help in game. Mentor Help is for questions about how the game works. The Admin Help is for Staff: reports about other players, rule questions, bugs and getting stuck in a wall.
+  У грі можна попросити допомоги двома способами. До наставників звертайся з питаннями про те, як працює гра. Адміністраторам повідомляй про інших гравців, запитуй про правила, повідомляй про помилки або проси допомогти, якщо застряг у стіні.
 
-  ## Mentor Help
+  ## Допомога наставника
 
-  Press Shift+F1 or the Mentor Help button, pick a topic and ask your question. A Mentor claims your question and answers in the same window. Mentors show only as Mentor, and they see only your character's name. When you're done, you can rate the answer. If a Mentor behaves badly, use Report this Mentor.
+  Натисни Shift+F1 або кнопку «Допомога наставника», вибери тему й постав запитання. Наставник візьме його в роботу й відповість у тому самому вікні. Ти бачитимеш його лише як «Наставник», а він бачитиме тільки ім'я твого персонажа. Коли завершиш, зможеш оцінити відповідь. Якщо наставник поводиться неналежно, скористайся пунктом «Поскаржитися на наставника».
 
-  ## When to ask Staff
+  ## Коли звертатися до адміністрації
 
-  Use the Admin Help for anything about rules or other players, for bugs, or when you're stuck and need something done. Mentors can escalate your question to Staff if they think it needs it.
+  Звертайся до адміністрації з питань правил і поведінки інших гравців, повідомлень про помилки або якщо застряг і потрібне втручання. Якщо наставник вважатиме, що твоє питання потребує адміністратора, він передасть його далі.

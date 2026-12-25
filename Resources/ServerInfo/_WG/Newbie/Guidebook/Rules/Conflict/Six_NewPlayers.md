@@ -1,27 +1,26 @@
-# Conflict Rule 6
-## Go Easy on New Players
+# Правило конфлікту 6
+## Поблажливість до новачків
 
-*[color=#b8860b]New players have a learner plate over their head, "They are new around here." when examined, and **(L)** after their ship's name on radar and hails.[/color]*
+*[color=#b8860b]Над головою новачка є позначка учня. Під час огляду з'являється напис «Він тут новенький», а на радарі й під час виклику поруч із назвою корабля стоїть **(L)**.[/color]*
 
-- [color=#d93c3c]**Do not frag newbies.**[/color] No killing, spacing, stranding or round-removing a tagged player over low-level conflict.
--- Round-removing means gibbing, borging, selling them or refusing to clone them.
--- Arrest, fine, rob or disable them instead, then let them go.
+- [color=#d93c3c]**Не вбивай новачків.**[/color] Не вбивай, не викидай у космос, не кидай напризволяще й не виводь із раунду позначеного гравця через дрібний конфлікт.
+-- Вивести з раунду означає розчленувати, перетворити на кіборга, продати або відмовити у клонуванні.
+-- Натомість заарештуй, оштрафуй, пограбуй або виведи його з ладу, а тоді відпусти.
 
-- **Newbie ships are not for boarding or sinking.** You can hail, rob or disable a ship tagged **(L)**, but you can't board it uninvited. You can't destroy it or kill its crew unless they fight back.
--- [Demands and piracy](MonolithRuleConflictThreeFairPlay) still apply on top of this, except that you can't board in secret either.
+- **Не захоплюй і не топи кораблі новачків.** Корабель із позначкою **(L)** можна викликати, пограбувати чи вивести з ладу, але не можна захопити без запрошення. Не знищуй його й не вбивай екіпаж, якщо вони не чинять опору.
+-- Правило [Вимоги й піратство](MonolithRuleConflictThreeFairPlay) теж діє, але захоплювати корабель таємно також не можна.
 
-- **No big handouts.** Don't give a newbie more than [color=#b8860b]**20,000 thalers**[/color] in cash or gear per round.
--- No gifting ships, top-tier weapons or contraband.
+- **Не роздавай надто багато.** Не давай новачку понад [color=#b8860b]**20 000 талерів**[/color] готівкою чи спорядженням за раунд.
+-- Не даруй кораблі, зброю найвищого рівня чи контрабанду.
 
-- **Don't bait newbies.** No tricking them into breaking rules or wrecking things, no teaching them wrong as a joke, no telling them a rule isn't real.
+- **Не провокуй новачків.** Не підбурюй їх порушувати правила чи ламати речі, не навчай неправильно жартома й не кажи, що правила не існує.
 
-- **Don't use newbies as disposable crew.** You can recruit them into crime, but don't send them on suicide jobs or leave them to take the blame.
+- **Не використовуй новачків як витратний екіпаж.** Їх можна залучати до злочинів, але не відправляй на самогубні завдання й не залишай відповідати за все.
 
-- **Don't scam newbies.** No lopsided trades for their ship, deed or savings.
+- **Не ошукуй новачків.** Не укладай із ними явно невигідні угоди щодо корабля, документа на нього чи заощаджень.
 
-- **The tag is OOC.** Don't bring it up in character, and don't pick a target because of it. That falls under [metagaming](MonolithRuleRoleplaySixMetagame).
+- **Позначка лише поза грою.** Не згадуй її персонажем і не обирай ціль через неї. Це вважається [метагеймінгом](MonolithRuleRoleplaySixMetagame).
 
-- **Leniency, not immunity.** A newbie who starts the violence loses this protection for that fight. Admins will explain the rules to them before punishing.
+- **Поблажливість, але не імунітет.** Якщо новачок першим починає бійку, він втрачає цей захист на час сутички. Адміністратори пояснять йому правила перед покаранням.
 
-- **No tag, no protection.** Players can hide their tag in Options > Extra. An untagged player is treated like anyone else.
-
+- **Немає позначки — немає захисту.** Гравці можуть приховати її в «Налаштуваннях» > «Додатково». Гравця без позначки вважають звичайним гравцем.

@@ -1,86 +1,86 @@
-  # Settlers of Colossus
+  # Поселенці Колоса
 
-  Settlers of Colossus is a board game for one to four players. Each player builds lanes, outposts and colonies in the Colossus sector. The first player to get ten points wins. You can buy the game box at the Wolfgate vendor.
+  «Поселенці Колоса» — настільна гра для одного-чотирьох гравців. Гравці прокладають лінії й будують форпости та колонії в секторі Колоса. Перемагає той, хто першим набере десять очок. Коробку з грою можна придбати в торговця Wolfgate.
 
   <Box>
-    <GuideEntityEmbed Entity="WGSettlersBoard" Caption="Settlers of Colossus"/>
+    <GuideEntityEmbed Entity="WGSettlersBoard" Caption="Поселенці Колоса"/>
   </Box>
 
-  ## Start a Game
-  To open the board, use the box in your hand or on a table. You can also use the **Play** verb.
+  ## Початок гри
+  Щоб відкрити дошку, скористайся коробкою в руці або на столі. Можна також вибрати дію **Грати**.
 
-  Join an open seat. A seated player can then start the game. Other persons near the board can watch the game.
+  Займи вільне місце. Гру може почати будь-хто, хто вже зайняв місце. Ті, хто стоїть біля дошки, можуть спостерігати за грою.
 
-  To see if a game is in progress, examine the box.
+  Щоб дізнатися, чи триває гра, оглянь коробку.
 
-  ## Leave a Game
-  If you close the window or move away from the board, you leave your seat. Your pieces and cards stay in the game. Any player can join your empty seat and continue the game for you.
+  ## Вихід із гри
+  Якщо закрити вікно або відійти від дошки, твоє місце звільниться. Твої фігури й картки залишаться у грі. Будь-хто може зайняти вільне місце й продовжити гру за тебе.
 
-  When a seat is empty, the turns of that seat pass. The game discards cards and moves the pirates for that seat at random. If all players leave, the game stops until a player joins again.
+  Хід гравця, чиє місце звільнилося, пропускається. За цього гравця гра випадково вибирає, які картки скинути й куди перемістити піратів. Якщо всі вийдуть, гра зупиниться, доки хтось знову не займе місце.
 
-  ## The Board
-  The board has nineteen sectors. Each sector has a number from 2 to 12. When the dice show that number, the sector gives resources:
-  - An outpost on a corner of the sector gets one card.
-  - A colony on a corner of the sector gets two cards.
+  ## Дошка
+  На дошці дев’ятнадцять секторів. Кожен має число від 2 до 12. Коли на кубиках випадає це число, сектор дає ресурси.
+  - Форпост на куті сектора отримує одну картку.
+  - Колонія на куті сектора отримує дві картки.
 
-  Each type of sector gives one resource:
-  - **Salvage yard**: scrap.
-  - **Ice field**: ice.
-  - **Gas giant**: gas.
-  - **Farm world**: biomass.
-  - **Ore belt**: ore.
-  - **Dead zone**: no resource. The pirates start here.
+  Ресурс залежить від типу сектора.
+  - **Звалище** дає брухт.
+  - **Крижане поле** дає лід.
+  - **Газовий гігант** дає газ.
+  - **Аграрна планета** дає біомасу.
+  - **Рудний пояс** дає руду.
+  - **Мертва зона** не дає ресурсів. Тут починають пірати.
 
-  The dots below a number show how frequently the dice show that number. The red numbers, 6 and 8, occur most frequently.
+  Крапки під числом показують, як часто воно випадає. Червоні числа, 6 і 8, випадають найчастіше.
 
-  ## Setup
-  Each player builds one outpost and one lane next to it. The players do this in turn order. Then each player builds a second outpost and lane, in the reverse order.
+  ## Підготовка
+  Кожен гравець по черзі будує форпост і прокладає поруч одну лінію. Потім усі будують другий форпост і ще одну лінію, цього разу у зворотному порядку.
 
-  The second outpost gives one card for each sector around it. An outpost cannot be on a corner next to a different outpost.
+  За другий форпост одразу отримуєш по одній картці від кожного сусіднього сектора. Форпости не можна ставити на сусідніх кутах.
 
-  ## Your Turn
-  1. Roll the dice. Each sector with that number gives resources.
-  2. Build, trade and play a contract. You can do these in any order.
-  3. End your turn.
+  ## Твій хід
+  1. Кинь кубики. Сектори з числом, яке випало, дають ресурси.
+  2. Будуй, торгуй і грай контракти. Це можна робити в будь-якому порядку.
+  3. Заверши хід.
 
-  Each item has a cost:
-  - **Lane**: 1 scrap and 1 ice. Build it on a side next to your lanes or buildings.
-  - **Outpost**: 1 scrap, 1 ice, 1 gas and 1 biomass. Build it on a corner that your lanes touch.
-  - **Colony**: 2 biomass and 3 ore. It replaces one of your outposts. It gets two cards for each roll.
-  - **Contract**: 1 gas, 1 biomass and 1 ore. You get the top card of the deck.
+  Вартість будівництва й контрактів
+  - **Лінія** коштує 1 брухт і 1 лід. Прокладай її на стороні поруч зі своїми лініями або спорудами.
+  - **Форпост** коштує 1 брухт, 1 лід, 1 газ і 1 біомасу. Зведи його на куті, якого сягає твоя лінія.
+  - **Колонія** коштує 2 біомаси й 3 руди. Вона замінює один із твоїх форпостів і дає дві картки за кожен відповідний кидок.
+  - **Контракт** коштує 1 газ, 1 біомасу й 1 руду. Ти отримуєш верхню картку колоди.
 
-  The lit corners and sides on the board show where you can build.
+  Підсвічені кути й сторони показують, де можна будувати.
 
-  ## Pirates
-  A roll of 7 gives no resources. Each player with more than seven cards must discard half of the cards.
+  ## Пірати
+  Якщо випадає 7, ресурси ніхто не отримує. Кожен гравець із понад сімома картками мусить скинути половину.
 
-  Then the player who rolled moves the pirates to a different sector. That player takes one card from a player with a building next to the pirates. The sector with the pirates gives no resources until the pirates move.
+  Гравець, який кинув кубики, переміщує піратів в інший сектор і забирає одну картку в гравця, чия споруда стоїть поруч із піратами. Сектор із піратами не дає ресурсів, доки вони не перемістяться.
 
-  ## Contracts
-  You can play one contract in each turn, before or after you roll. You cannot play a contract in the turn that you buy it.
-  - **Escort**: move the pirates and take a card, as for a roll of 7.
-  - **Charter**: one point. The other players cannot see it.
-  - **Survey**: build two lanes at no cost.
-  - **Windfall**: take two resources from the bank. You select the resources.
-  - **Embargo**: select one resource. All other players give you all their cards of that resource.
+  ## Контракти
+  За хід можна зіграти один контракт до або після кидка. Зіграти щойно придбаний контракт можна з наступного ходу.
+  - **Супровід**. Перемісти піратів і забери картку, як після кидка 7.
+  - **Хартія** дає одне очко, приховане від решти гравців.
+  - **Розвідка**. Безкоштовно збудуй дві лінії.
+  - **Знахідка**. Вибери й забери два ресурси з банку.
+  - **Ембарго**. Вибери ресурс. Решта гравців віддають тобі всі свої картки з цим ресурсом.
 
-  ## Trade
-  In your turn, you can trade with the bank. Give four cards of one resource to get one card of a different resource.
+  ## Торгівля
+  У свій хід можна торгувати з банком. Віддай чотири картки одного ресурсу, щоб отримати одну картку іншого.
 
-  A dock gives a better rate if you have an outpost or a colony on it:
-  - **3:1** dock: give three cards of one resource.
-  - **2:1** dock: give two cards of the resource that the dock shows.
+  Якщо на причалі стоїть твій форпост або колонія, діє вигідніший курс.
+  - На причалі **3:1** віддай три картки одного ресурсу.
+  - На причалі **2:1** віддай дві картки ресурсу, який позначено на причалі.
 
-  All players can post an offer to the table. A player who has the cards can accept an offer. Each trade must include the player whose turn it is.
+  Будь-хто може виставити пропозицію обміну. Прийняти її може гравець, у якого є потрібні картки. Один з учасників будь-якого обміну має бути гравцем, чий зараз хід.
 
-  ## Points
-  The first player with ten points in their own turn wins. You get points from these items:
-  - **Outpost**: 1 point.
-  - **Colony**: 2 points. A colony replaces an outpost, thus you get one more point.
-  - **Charter**: 1 point. It stays hidden until the game ends.
-  - **Longest route**: 2 points. The first player with a line of five or more lanes gets it. If a different player builds a longer line, that player gets it.
-  - **Largest fleet**: 2 points. The first player to play three escorts gets it. If a different player plays more escorts, that player gets it.
+  ## Очки
+  Перемагає той, хто першим набере десять очок у свій хід.
+  - **Форпост** дає 1 очко.
+  - **Колонія** дає 2 очки. Вона замінює форпост, тож загалом ти отримуєш на одне очко більше.
+  - **Хартія** дає 1 очко. Воно приховане до кінця гри.
+  - **Найдовший маршрут** дає 2 очки. Відзнаку здобуває перший гравець, чий маршрут має щонайменше п’ять ліній. Якщо хтось збудує довший маршрут, відзнака перейде до нього.
+  - **Найбільший флот** дає 2 очки. Відзнаку здобуває перший гравець, який зіграв три супроводи. Якщо хтось зіграє більше супроводів, відзнака перейде до нього.
 
-  Each player starts with two points from the two setup outposts.
+  Кожен починає гру з двома очками за два початкові форпости.
 
-  Each player has 5 outposts, 4 colonies and 15 lanes. When you replace an outpost with a colony, you can build that outpost again.
+  У кожного гравця 5 форпостів, 4 колонії та 15 ліній. Якщо заміниш форпост колонією, цей форпост можна буде збудувати знову.

@@ -1,51 +1,36 @@
-  # Ship PA System
+  # Суднова система гучномовного зв’язку
 
-  Every powered PA speaker anchored to a ship's grid joins that ship's public address network
-  automatically - there's no wiring or configuration to do. Speakers carry the pilot's
-  announcements and the ship's alarms to anyone standing near a working one.
+  Кожен увімкнений і закріплений на сітці корабля гучномовець автоматично приєднується до його системи оповіщення. Жодного кабелю чи налаштування не потрібно. Гучномовці передають оголошення пілота й сигнали тривоги всім, хто стоїть поблизу справного пристрою.
 
   <Box>
-    <GuideEntityEmbed Entity="WGWallmountShipPaSpeaker" Caption="PA speaker"/>
+    <GuideEntityEmbed Entity="WGWallmountShipPaSpeaker" Caption="Гучномовець"/>
   </Box>
 
-  ## Placement
+  ## Розміщення
 
-  Any PA speaker anchored to the ship joins its network. A ship with no speakers at all announces
-  through its air alarms instead, so most vessels are covered until a proper network goes in. A PA
-  speaker goes together like an intercom: screw two steel sheets to a wall. Pry it back off with a
-  crowbar to reclaim the steel.
+  Будь-який гучномовець, закріплений на кораблі, приєднується до його мережі. Якщо гучномовців немає, оголошення передаються через сигналізатори атмосфери, тож більшість кораблів охоплено зв’язком ще до встановлення окремої мережі. Гучномовець монтується так само, як інтерком: прикрути до стіни два сталеві листи. Зніми його ломом, щоб повернути сталь.
 
-  ## Situation Codes
+  ## Коди стану
 
-  The pilot console's PA & Alarms panel sets a ship-wide situation code. Setting a code sounds its tone
-  over every working speaker, shows a brief subtitle at the top of the screen for everyone on the grid, and posts it in chat.
+  Панель «Оповіщення й тривоги» на консолі пілота задає код стану для всього корабля. Після встановлення коду кожен справний гучномовець відтворює його сигнал, угорі екрана для всіх на сітці з’являється короткий підпис, а сам код надходить у чат.
 
-  - [color=#3fe05a]Code Green[/color] - normal operations.
-  - [color=#ffd23f]Code Yellow[/color] - elevated readiness.
-  - [color=#ff3030]Code Red[/color] - hostile action underway.
-  - [color=#d0d0d0]Code Black[/color] - abandon ship.
+  - [color=#3fe05a]Зелений код[/color] — звичайні операції.
+  - [color=#ffd23f]Жовтий код[/color] — підвищена готовність.
+  - [color=#ff3030]Червоний код[/color] — триває ворожа атака.
+  - [color=#d0d0d0]Чорний код[/color] — покинути корабель.
 
-  ## General Quarters
+  ## Загальна тривога
 
-  The general quarters toggle sounds a looping klaxon on every speaker until it's secured again
-  from the same panel. Alarms take priority over PA music; the music resumes at its current position
-  when the alarm is secured. Walking between speakers does not restart the broadcast.
+  Перемикач загальної тривоги вмикає циклічний сигнал на кожному гучномовці, доки його не вимкнуть на тій самій панелі. Сигнали тривоги мають пріоритет над музикою з гучномовців. Коли тривогу вимикають, відтворення музики продовжується з того самого місця. Перехід між гучномовцями не перезапускає трансляцію.
 
-  ## Horn
+  ## Гудок
 
-  HORN on the same panel sounds the ship's horn. Everyone aboard hears it, and so does anyone within 200 metres of
-  the hull, with or without speakers. It needs 20 seconds between blasts.
+  Кнопка **Гудок** на тій самій панелі вмикає корабельний гудок. Його чують усі на борту й усі в межах 200 метрів від корпусу, навіть без гучномовців. Між гудками має минути 20 секунд.
 
-  ## Internet Audio
+  ## Аудіо з інтернету
 
-  Paste an HTTPS audio or video link into the PA panel and press Play. The link, any redirects,
-  and the audio stream must all use HTTPS; plain HTTP streams are not supported. If something is
-  already playing, the link joins the ship's queue (eight links at most) and plays when the track
-  ends. Skip ends the current track, X takes a link out of the queue, Clear empties it, and Stop
-  ends the track and empties the queue.
+  Встав посилання HTTPS на аудіо чи відео на панель оповіщення та натисни **Відтворити**. Посилання, усі переадресації й аудіопотік мають використовувати HTTPS. Потоки звичайного HTTP не підтримуються. Якщо щось уже відтворюється, посилання потрапляє в чергу корабля, де може бути до восьми посилань, і запускається після завершення поточного запису. **Пропустити** завершує поточний запис, **X** вилучає посилання з черги, **Очистити чергу** очищає її, а **Зупинити** завершує запис і очищає чергу.
 
-  ## Damage and Repair
+  ## Пошкодження й ремонт
 
-  A speaker takes damage like any structure: light damage makes its audio muffle and cut out,
-  heavy damage breaks it silent until repaired. Fix it with a welder, or with a ship repair tool
-  once it's part of a ship's hull.
+  Гучномовець пошкоджується, як будь-яка конструкція. Через легкі пошкодження звук глухне й переривається, а сильні пошкодження повністю вимикають його до ремонту. Полагодь його зварювачем або інструментом для ремонту кораблів, якщо він уже став частиною корпусу.

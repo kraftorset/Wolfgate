@@ -1,25 +1,25 @@
-  # Planetary Comms
+  # Планетарний зв'язок
 
-  Wolfgate's pull drags space-time around every world in the sector. Below orbit that drag smears the phase of ordinary radio until nothing can lock onto it. A **mass transceiver** gets around this by riding a world's signals on a mass-modulated carrier, which the drag doesn't scramble.
+  Просторово-часове тяжіння Wolfgate огортає кожен світ сектору. Нижче орбіти воно розмиває фазу звичайного радіосигналу, тож його неможливо налаштувати. **Масовий трансивер** обходить цю перешкоду: він передає сигнали світу на носійній хвилі з модуляцією маси, яку тяжіння не спотворює.
 
   <Box>
     <GuideEntityEmbed Entity="WGMassTransceiver"/>
     <GuideEntityEmbed Entity="WGMassTransceiverBroken"/>
   </Box>
 
-  ## When a World Is Dark
+  ## Коли світ без зв'язку
 
-  A world is [color=#3fe05a]up[/color] while any mass transceiver on it, from the caverns to orbit, has power and is in one piece. Otherwise it is [color=#ff3030]dark[/color]:
+  Світ [color=#3fe05a]на зв'язку[/color], якщо будь-який масовий трансивер на ньому, від печер до орбіти, має живлення й не зламаний. Інакше світ [color=#ff3030]без зв'язку[/color]:
 
-  - Headsets, intercoms and other radios on it can't send or hear. Talking into one says *No signal*.
-  - Announcements from off-world don't reach anyone on it, and a global announcement can't leave it.
-  - The world's own PAs and station announcements still work, since they're wired.
-  - A ship in orbit counts as on the world.
+  - Гарнітури, інтеркоми й інші радіостанції на ньому не можуть ні передавати, ні приймати. Якщо говорити в таку радіостанцію, вона повідомить *Немає сигналу*.
+  - Оголошення з інших світів не доходять до нього, а загальне оголошення не може покинути цей світ.
+  - Місцеві гучномовці й станційні оголошення продовжують працювати, бо з'єднані дротами.
+  - Корабель на орбіті вважається частиною світу.
 
-  The **crew channel** and **handheld radios** work either way.
+  **Канал екіпажу** й **портативні радіостанції** працюють в обох випадках.
 
-  ## Keeping It Running
+  ## Підтримання роботи
 
-  - The transceiver draws 3 kW from the nearest APC. Cut the power, or hit it with an EMP, and the world goes dark.
-  - Enough damage from gunfire or explosions wrecks it.
-  - To fix a wreck: add **5 steel sheets**, use a **screwdriver**, then a **welder**. It comes back working, but still needs power.
+  - Трансивер споживає 3 кВт від найближчого APC. Вимкни живлення або влуч у нього імпульсом ЕМІ — і світ втратить зв'язок.
+  - Достатньо пошкодити його пострілами чи вибухами, щоб знищити.
+  - Щоб полагодити зламаний пристрій, додай **5 сталевих листів**, скористайся **викруткою**, а потім **зварювачем**. Він знову запрацює, але йому все одно потрібне живлення.

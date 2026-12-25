@@ -1,70 +1,70 @@
-# Machine Systems
+  # Машинні системи
 
-  IPCs, Synths and Protogens have these in common. A Protogen of flesh has them too, in its visor and implants, and pays in food where a chassis pays in charge.
+    Це спільне для IPC, синтів і протогенів. Протоген із плоті теж має ці системи у візорі та імплантах і витрачає їжу там, де шасі витрачає заряд.
 
-  ## Trinary
+    ## Трійковий
 
-  [color=#1fb0ff]Trinary[/color] ([color=#1fb0ff]:\][/color]) is the machines' own radio channel. It needs no headset, no key and no telecom server, and it reaches everywhere.
+    [color=#1fb0ff]Трійковий[/color] ([color=#1fb0ff]:\][/color]) — власний радіоканал машин. Для нього не потрібні гарнітура, клавіша чи телекомунікаційний сервер, а сигнал сягає всюди.
 
-  - Every IPC, Synth and Protogen has it, and so does anyone with the Synthetic biotype, whatever their species.
-  - Every cyborg and ship AI is on it too, xenoborgs and other hostile machines included. Mind what you say.
+    - Він є в кожного IPC, синта й протогена, а також у всіх із синтетичним біотипом, незалежно від виду.
+    - На ньому також є кожен кіборг і корабельний ШІ, зокрема ксеноборги та інші ворожі машини. Зважай на те, що кажеш.
 
-  ## Give a Reading
+    ## Показання
 
-  Stand still for 3 seconds and read one gauge out loud: the air or the radiation where you stand. A chassis can also read its charge or its worst fault.
+    Стій нерухомо 3 секунди й уголос назви показання одного приладу: стан повітря або рівень радіації там, де стоїш. Шасі також може назвати свій заряд або найсерйознішу несправність.
 
-  - The line is marked in chat as a machine reading, and nobody can type one.
-  - You can give one every 15 seconds.
+    - У чаті повідомлення позначається як машинне показання, і його неможливо ввести вручну.
+    - Давати показання можна раз на 15 секунд.
 
-  ## Moving Into an AI Core
+    ## Перехід у ядро ШІ
 
-  A machine can leave its body and become the AI of an empty core. Right-click the core, pick [color=yellow]Move Into the Core[/color] and stand still beside it for 10 seconds.
+    Машина може покинути тіло й стати ШІ порожнього ядра. Клацни по ядру правою кнопкою, вибери [color=yellow]Перейти до ядра[/color] й стій нерухомо поруч 10 секунд.
 
-  - Cyborgs can do it too. A Protogen of flesh can't.
-  - You need the hours of play that core asks of a ghost, and the ship owner's leave unless the ship is yours. A faction's core takes only its own people.
-  - You keep your name, money and languages. You follow the core's laws, but have none on your own ship.
-  - Your body [color=red]lies helpless where you left it[/color] and goes on using charge.
-  - [color=yellow]Return to My Body[/color] takes 10 seconds. Your body has to be alive and on the same ship. A cyborg can be further off, as long as the AI can reach it.
-  - If your body is destroyed, you stay in the core. If the core is destroyed, you wake up in your body.
-  - If you ghost from the core, you give up both.
+    - Кіборги теж можуть це зробити. Протоген із плоті — ні.
+    - Потрібен час гри, якого це ядро вимагає від привида, а також дозвіл власника корабля, якщо корабель не твій. Ядро фракції приймає лише її учасників.
+    - Ти зберігаєш ім'я, гроші й мови. Дотримуєшся законів ядра, але на власному кораблі не маєш законів.
+    - Твоє тіло [color=red]безпорадно лишається там, де ти його покинув[/color], і продовжує витрачати заряд.
+    - [color=yellow]Повернутися у своє тіло[/color] триває 10 секунд. Тіло має бути живим і на тому самому кораблі. Кіборг може бути далі, якщо ШІ здатен до нього дістатися.
+    - Якщо тіло знищать, ти залишишся в ядрі. Якщо знищать ядро, ти прокинешся у своєму тілі.
+    - Якщо ти покинеш ядро як привид, то втратиш і тіло, і ядро.
 
-  ## Offer a Line
+    ## Запропонувати лінію зв'язку
 
-  Right-click someone within 2 tiles and pick one of your radio channels, from your built-in radio or the headset you wear. If they accept, what they say aloud goes out on it for a minute, marked as coming through you, and you play the replies.
+    Клацни правою кнопкою по комусь у межах 2 тайлів і вибери один зі своїх радіоканалів — вбудованого радіо або гарнітури. Якщо співрозмовник погодиться, його слова протягом хвилини передаватимуться цим каналом із позначкою, що вони йдуть через тебе, а відповіді чутимеш ти.
 
-  - Both of you have to stand still. Whispers don't go out, and neither do words that would set off a headset.
-  - It costs 5% of a medium cell, or as much food as that is of a full stomach. A Protogen of flesh can't do it on its last food.
-  - Then both of you wait 2 minutes: you before your next line, and they before anyone's.
-  - You can't offer Trinary. Everyone on it is a machine, and nobody there agreed to a guest.
+    - Ви обоє маєте стояти нерухомо. Шепіт не передається, як і слова, що спрацювали б на гарнітуру.
+    - Це коштує 5% заряду середньої батареї або таку частку їжі, яку це становить від повного шлунка. Протоген із плоті не може зробити цього, якщо майже не має їжі.
+    - Потім ви обоє чекаєте 2 хвилини: ти — до наступної лінії, а співрозмовник — до будь-якої.
+    - Не можна запропонувати Трійковий. Усі на ньому — машини, і ніхто не погоджувався на гостя.
 
-  ## Service Record
+    ## Службовий запис
 
-  Your body lists the last ten repairs to its machine parts this shift. Anyone who examines you up close can read the list, unless your face is hidden.
+    У тілі зберігається список десяти останніх ремонтів машинних частин за цю зміну. Будь-хто, хто огляне тебе зблизька, зможе прочитати його, якщо обличчя не приховане.
 
-  Someone else can give you a [color=yellow]full service[/color]. They right-click you with a multitool in hand, and need 5 cable and a welder with some fuel on them. You both stand still for 90 seconds.
+    Хтось інший може провести тобі [color=yellow]повне обслуговування[/color]. Для цього він клацає по тобі правою кнопкою з мультитулом у руці. Йому знадобляться 5 одиниць кабелю та зварювач із пальним. Ви обоє маєте стояти нерухомо 90 секунд.
 
-  - A chassis needs its chest open. A Protogen of flesh needs its visor uncovered.
-  - The service leaves a tag with their name for 45 minutes. A heavy hit to the torso knocks it off.
-  - Under the tag, overclocking heats a chassis a quarter less. A Protogen of flesh waits half as long between readings.
+    - Шасі потрібен відкритий торс. Протогену з плоті треба відкрити візор.
+    - Після обслуговування на 45 хвилин лишається позначка з ім'ям майстра. Сильний удар у торс її збиває.
+    - Поки позначка активна, шасі нагрівається від розгону на чверть менше. Протоген із плоті чекає між показаннями вдвічі менше.
 
-  ## Chassis Makers
+    ## Виробники шасі
 
-  An exosuit fabricator prints limb kits from the seven makers. Use one in your hand and stand still for two minutes to fit it to your own arms or legs. You get the maker's look, and one habit with a price:
+    Фабрикатор екзокостюмів друкує набори кінцівок від семи виробників. Візьми набір у руку й стій нерухомо дві хвилини, щоб установити його на власні руки або ноги. Ти отримаєш вигляд виробника й одну особливість із побічним ефектом:
 
-  - [color=yellow]Bishop arms:[/color] lights in the wrists. While they're on, they use half as much charge as a chassis does, or make you hungry faster.
-  - [color=yellow]Hephaestus arms:[/color] crates and lockers don't slow you when you drag them. Hand tools take a quarter longer.
-  - [color=yellow]Ward-Takahashi arms:[/color] an arm or a hand that comes off goes back on firmly, as long as the rest of the pair is on you. Putting it on takes twice as long. For a chassis only.
-  - [color=yellow]Zeng-Hu arms:[/color] your hands feel a pulse, and wounds under clothes. They don't feel pain or anything else only the patient knows about. They come off more easily.
-  - [color=yellow]Morpheus legs:[/color] you use a fifth less charge. The cell in you takes twice as long to fill, from an APC, a recharging station or anything else. You can still swap it for a full one. For a chassis only.
-  - [color=yellow]Shellguard legs:[/color] rushing air and crashes don't throw you. Your steps are loud.
-  - [color=yellow]Xion legs:[/color] your feet can grip a hull without magboots. You walk slowly while they do.
+    - [color=yellow]Руки Bishop:[/color] ліхтарі в зап'ястях. На шасі вони вдвічі зменшують витрату заряду, а на тілі з плоті змушують швидше голодніти.
+    - [color=yellow]Руки Hephaestus:[/color] ящики та шафки не сповільнюють тебе, коли ти їх тягнеш. Ручними інструментами працювати на чверть довше.
+    - [color=yellow]Руки Ward-Takahashi:[/color] від'єднану руку або кисть можна надійно повернути на місце, якщо інша частина пари лишається приєднаною. Установлення триває вдвічі довше. Лише для шасі.
+    - [color=yellow]Руки Zeng-Hu:[/color] долонями можна відчувати пульс і рани під одягом. Вони не відчувають болю чи інших відчуттів, відомих лише пацієнту. Знімаються легше.
+    - [color=yellow]Ноги Morpheus:[/color] ти витрачаєш на п'яту менше заряду. Батарея в тобі заряджається вдвічі довше від APC, зарядної станції чи будь-чого іншого. Її все ще можна замінити на повну. Лише для шасі.
+    - [color=yellow]Ноги Shellguard:[/color] поривчастий вітер і зіткнення не збивають тебе з ніг. Твої кроки гучні.
+    - [color=yellow]Ноги Xion:[/color] ступні можуть чіплятися за корпус без магнітних чобіт. Поки вони так роблять, ти ходиш повільно.
 
-  Only one maker's habit works at a time, and it needs both limbs of the pair, with their hands or feet. To lose a habit, fit another kit or another plain limb.
+    Одночасно працює лише одна особливість виробника. Для неї потрібні обидві кінцівки пари разом із кистями чи ступнями. Щоб позбутися особливості, установи інший набір або звичайну кінцівку.
 
-  A kit goes on machine limbs, and never on flesh:
+    Набір установлюється на машинні кінцівки, але не на плоть:
 
-  - The arms and legs of an IPC, a Synth or anyone else with a chassis.
-  - The plain cybernetic arms and legs you can pick for a Protogen in the character creator.
-  - A printed IPC arm or leg that surgery put on a Protogen.
+    - Руки й ноги IPC, синта чи будь-кого іншого із шасі.
+    - Звичайні кібернетичні руки й ноги, які можна вибрати протогену під час створення персонажа.
+    - Надрукована рука чи нога IPC, яку протогену встановили під час операції.
 
-  It doesn't go on limbs with other hardware in them, such as a J.W.L arm or a S.P.E.E.D leg. The chassis you pick for an IPC in the character creator is only a look.
+    Набір не підходить для кінцівок з іншим обладнанням усередині, наприклад руки J.W.L чи ноги S.P.E.E.D. Шасі, вибране для IPC під час створення персонажа, задає лише зовнішній вигляд.

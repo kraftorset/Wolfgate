@@ -1,27 +1,31 @@
-  # LAPC Substations
-  An APC can only raise its output by about [color=green]15 kW[/color] from one moment to the next. Every machine on an APC shares the same supply, so when one machine asks for more than that at once, **every** machine on that APC loses power until the APC catches up. Lathes and presses lose the job they were working on, and shield generators drop their field.
+  # Підстанції LAPC
 
-  Shield generators, data farms and hellfire freezers each draw 20 kW or more. For machines like these, build an [color=orange]LAPC substation[/color] instead of more APCs.
+  APC може збільшити вихідну потужність приблизно на [color=green]15 кВт[/color] за один крок. Усі машини на одному APC ділять його живлення. Якщо якась машина одразу потребує більшої потужності, живлення втрачають усі машини на цьому APC, доки він не встигне пристосуватися. Верстати й преси втрачають поточну роботу, а генератори щитів вимикають поле.
+
+  Генератори щитів, дата-ферми й морозильники пекельного полум'я споживають щонайменше 20 кВт. Для таких машин установи підстанцію [color=orange]LAPC[/color], а не додавай APC.
 
   <Box>
     <GuideEntityEmbed Entity="LargeAPC"/>
     <GuideEntityEmbed Entity="APCBasic"/>
   </Box>
 
-  ## What It Does
-  The LAPC takes power straight from [color=orange]High Voltage[/color] cable and feeds [color=green]Low Voltage[/color] cable, with no substation in between. It can supply [color=green]60 kW[/color] and add all of it at once, so a large machine switching on doesn't brown out the rest of the room, as long as everything on it together stays within that supply and the HV network has the power to feed it. It stores 150 kJ.
+  ## Принцип роботи
 
-  ## Building One
-  Put [color=#a4885c]APC electronics[/color] into a machine frame instead of building a wall APC. The frame needs:
-  - 6 capacitors
-  - 5 LV cable and 5 HV cable
-  - 15 plasma glass
-  - 8 metal rods
+  LAPC бере живлення безпосередньо з кабелю [color=orange]високої напруги[/color] і подає його в кабель [color=green]низької напруги[/color], без проміжної підстанції. Він може забезпечити потужність 60 кВт і додати її всю одразу. Тому велика машина, що вмикається, не спричиняє просідання живлення в решті кімнати, якщо сумарне споживання не перевищує цієї межі, а мережа високої напруги може її забезпечити. Усередині зберігається 150 кДж.
 
-  Run [color=orange]HV cable[/color] under the LAPC for its input and [color=green]LV cable[/color] from it to your machines.
+  ## Встановлення
 
-  ## Upgrading
-  Better capacitors raise both the LAPC's supply and how much it can add at once. Examine it and use the upgrade verb to see the current bonus.
+  Замість настінного APC встав [color=#a4885c]електроніку APC[/color] у раму машини. Для рами потрібно:
+  - 6 конденсаторів
+  - 5 кабелів низької напруги й 5 кабелів високої напруги
+  - 15 плазмового скла
+  - 8 металевих стрижнів
+
+  Проклади [color=orange]кабель високої напруги[/color] під LAPC для подачі живлення, а від нього до машин — [color=green]кабель низької напруги[/color].
+
+  ## Поліпшення
+
+  Кращі конденсатори збільшують і потужність LAPC, і те, скільки живлення він може додати за один раз. Оглянь його й скористайся дією поліпшення, щоб побачити поточну надбавку.
 
   <Box>
     <GuideEntityEmbed Entity="CapacitorStockPart"/>
@@ -30,9 +34,9 @@
     <GuideEntityEmbed Entity="QuadraticCapacitorStockPart"/>
   </Box>
 
-  - Capacitors (rating 1): 60 kW
-  - Advanced capacitors (rating 3): 120 kW
-  - Super capacitors (rating 4): 150 kW
-  - Bluespace capacitors (rating 6): 210 kW
+  - Конденсатори (рейтинг 1): 60 кВт
+  - Поліпшені конденсатори (рейтинг 3): 120 кВт
+  - Суперконденсатори (рейтинг 4): 150 кВт
+  - Блюспейс-конденсатори (рейтинг 6): 210 кВт
 
-  Mixed capacitors count as their average rating.
+  Змішані конденсатори дають середній рейтинг.

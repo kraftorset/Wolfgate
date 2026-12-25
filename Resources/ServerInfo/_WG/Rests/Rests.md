@@ -1,46 +1,46 @@
-  # Rests and Rifts
+  # Притулки й розломи
 
-  Far out in the Coda there are places where it holds still, and in the middle of each is a way through to somewhere else. For the story, see [The Lost Worlds](WGLoreLostWorlds).
+  У далеких закутках Коди є місця, де вона завмирає. У центрі кожного є шлях до іншого місця. Про історію читай у розділі [Загублені світи](WGLoreLostWorlds).
 
-  ## Finding a Rest
+  ## Пошук притулку
 
-  - Each map has two, between 82 and 118 km out.
-  - The keeper of the Lighthouse knows where the nearest is. Ask him about still water and he gives a bearing and a distance from his door.
-  - On radar, a rest is a clear round hole in the Coda's static.
-  - Within 15 km, the rift at its middle shows on scanners as a star. Its colour, and its glow, are those of the sun behind it: learn the small suns round the hole and you know where a rift leads before you pay.
+  - На кожній мапі є два притулки, за 82–118 км звідси.
+  - Доглядач Маяка знає, де найближчий. Спитай його про нерухому воду, і він підкаже напрямок і відстань від свого порога.
+  - На радарі притулок виглядає як прозора кругла діра в статиці Коди.
+  - У межах 15 км розлом у його центрі видно сканерам як зорю. Він має колір і сяйво зорі за ним. Вивчи малі зорі довкола діри, і ще до оплати знатимеш, куди веде розлом.
 
-  ## Inside a Rest
+  ## Усередині притулку
 
-  - Drift stops climbing at the band's ceiling, and the Coda's hunters, hull rot and worse pass your ship by.
-  - Your FTL drive stays dead. You fly in and out the slow way.
+  - Дрейф перестає зростати на верхній межі смуги, а мисливці Коди, гниль корпусу й гірші загрози оминають корабель.
+  - Твій двигун FTL не працює. Залітай і вилітай звичайним повільним шляхом.
 
-  ## The Rift
+  ## Розлом
 
-  - Hold your ship inside the rift for three seconds and it is carried through, with anything docked to it.
-  - The way in costs one piece of [color=#d070ff]exotic matter[/color], taken from anywhere aboard. A ship with none is turned away.
-  - You arrive in a pocket: a star, its worlds, and nothing else. No drive works there.
-  - The way back is a rift a few hundred metres from where you arrive. It costs nothing.
+  - Затримай корабель усередині розлому на три секунди — і він перенесе його разом із усім пристикованим.
+  - Для переходу потрібен один шматок [color=#d070ff]екзотичної матерії[/color] з будь-якого місця на борту. Корабель без неї не пропустять.
+  - Ти потрапиш у кишеню: зоря, її світи й більше нічого. Жоден двигун там не працює.
+  - Зворотний розлом буде за кількасот метрів від місця прибуття. Він нічого не коштує.
 
-  ## What Is in a Pocket
+  ## Що є в кишені
 
-  - Wrecks and the hulls of ships lost there, near the way back. Each has a record somewhere on its deck, and some still have what is left of their crews.
-  - A lost hull is nobody's. Bring one home through the rift, under its own power or docked to your ship, and it is yours: a salvage title is written to whoever is aboard, and a shipyard takes it like any deed.
-  - Worlds. Fly within 2 km of one and use the orbit button on the shuttle console, as in the sector. Nobody has charted them, so the console asks you first.
-  - Ruins, crashed ships and animals on the ground of every world you can land on.
+  - Біля зворотного шляху — уламки й корпуси кораблів, що там загубилися. На кожному десь на палубі є запис, а в деяких ще лишилися члени екіпажу.
+  - У загубленого корпусу немає власника. Приведи його додому через розлом — на власній тязі або пристикувавши до корабля — і він твій. Право власності на уламок оформлять на когось із борту, а верф прийме його так само, як будь-який документ на корабель.
+  - Світи. Підлети до одного з них на відстань до 2 км і скористайся кнопкою орбіти на консолі шатла, як у секторі. Їх ще ніхто не наніс на карту, тож консоль спершу попросить підтвердження.
+  - На поверхні кожного світу, куди можна приземлитися, є руїни, розбиті кораблі й тварини.
 
-  ## Vallum
+  ## Валлум
 
-  [color=#ff3030]**One pocket holds a world under a planetary shield. A ship that enters its orbit never leaves.**[/color]
+  [color=#ff3030]**В одній кишені є світ під планетарним щитом. Корабель, що вийде на його орбіту, вже не зможе звідти вибратися.**[/color]
 
-  - The console says so before it takes the order.
-  - The first order warns everyone aboard and is refused. The ship stands off for 20 seconds, so that anyone who did not choose this can get off.
-  - The same order given again after that takes her in.
-  - Both armies shoot a stranger. A squad leader wears his army's brassard: put it on and that army takes you for one of its own, and the other shoots first.
-  - A field telephone stands in a dugout here and there. Use a survey logger on it and what the logger holds is paid into your account.
+  - Консоль попередить про це, перш ніж прийняти наказ.
+  - Перший наказ попереджає всіх на борту, але не виконується. Корабель чекає на відстані 20 секунд, щоб ті, хто не обирав цього, могли зійти.
+  - Повторний наказ після цього заведе його на орбіту.
+  - Обидві армії стріляють у незнайомців. Командир загону носить нарукавну пов'язку своєї армії. Надягни її, і ця армія прийме тебе за свого, а інша відкриє вогонь першою.
+  - Подекуди в землянках є польовий телефон. Скористайся ним із реєстратором досліджень, і вміст реєстратора оплатять на твій рахунок.
 
-  ## The Survey Logger
+  ## Реєстратор досліджень
 
-  - It is made at the same lathes as the Drift logger.
-  - Kept in a pocket for three minutes, in a hand or on a deck, it records that pocket: 200,000 when sold.
-  - Kept on the ground of a world there for two minutes, it records that world: 150,000 more.
-  - Each pocket and each world is recorded once a round, by whichever logger finishes first. Examine a logger to see how far along it is.
+  - Його виготовляють на тих самих верстатах, що й реєстратор дрейфу.
+  - Якщо тримати його в кишені три хвилини — у руці чи на палубі — він запише дані про неї. За продаж дадуть 200 000.
+  - Якщо тримати його на поверхні світу дві хвилини, він запише дані про цей світ. Це принесе ще 150 000.
+  - Кожну кишеню й кожен світ за раунд запише лише один реєстратор — той, що завершить роботу першим. Оглянь реєстратор, щоб побачити перебіг запису.

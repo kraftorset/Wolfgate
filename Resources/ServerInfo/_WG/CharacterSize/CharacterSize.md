@@ -1,57 +1,57 @@
-  # Character Size
+  # Розмір персонажа
 
-  Change width and height in the character creator and check Body Stats beside the preview. The studio measures the biggest shape you show while moving. Empty space on a 64-pixel canvas adds nothing. Decorations contribute less weight.
+  Зміни ширину й зріст у редакторі персонажа та перевір «Статистику тіла» біля попереднього перегляду. Майстерня вимірює найбільшу форму, яку ти показуєш під час руху. Порожній простір на полотні 64×64 пікселі нічого не додає. Декоративні елементи мають меншу вагу.
 
-  A 32x32 drawing can grow to 200% even on a 64x64 canvas. The limit includes decorations and animation frames. A drawing that fills all 64x64 pixels still reaches 120%, and nothing limits you below that.
+  Малюнок 32×32 може збільшитися до 200% навіть на полотні 64×64. Обмеження враховує декор і кадри анімації. Навіть малюнок на все полотно 64×64 можна збільшити до 120%. Межа збільшення ніколи не опускається нижче 120%.
 
-  Large markings can also lower the limit, by how far they draw beyond your body. A big shadekin tail allows up to 139% width and 174% height. Width stays between 80% and 120% of the height setting. Both sliders have an 80% minimum.
+  Великі елементи зовнішності також можуть знизити межу залежно від того, наскільки далеко вони виступають за тіло. Великий хвіст шейдкіна дає змогу збільшити ширину до 139%, а зріст — до 174%. Ширина лишається в межах від 80% до 120% вибраного зросту. Мінімум для обох повзунків — 80%.
 
-  Examine someone nearby to compare your heights. Larger bodies leave wider tracks and take longer strides. Footprints in snow also show foot size.
+  Оглянь когось поблизу, щоб порівняти зріст. Більші тіла лишають ширші сліди й роблять довші кроки. На снігу також видно розмір ступні.
 
-  Food and drink share the same stomach. Capacity is normal for a small body and grows up to 120% for a large one. Digestion speed and the effects of each dose stay the same.
+  Їжа й напої потрапляють до спільного шлунка. У маленького тіла місткість звичайна, а у великого зростає до 120%. Швидкість травлення й ефект кожної дози не змінюються.
 
-  ## Toughness and Upkeep
+  ## Міцність і потреби
 
-  A larger body is a bigger target, so it is also tougher. The more your target size grows, the more injury you take before you go down, the more blood you have and the more damage your limbs take before they come off. At 200% that is about a quarter more. Each wound also bleeds faster, by up to 10% at the largest size, but your extra blood more than makes up for it, so you still take longer to bleed out. Check Toughness and Bleeding in Body Stats.
+  Більше тіло — більша ціль, а отже, воно міцніше. Зі збільшенням цільового розміру ти витримуєш більше ушкоджень до падіння, маєш більше крові, а твої кінцівки витримують більше ушкоджень до відриву. За розміру 200% це приблизно на чверть більше. Кожна рана також кровоточить швидше — на найбільшому розмірі до 10%, — але запасу крові стає ще більше, тож до знекровлення минає більше часу. Перевір «Міцність» і «Кровотечу» в «Статистиці тіла».
 
-  A larger body eats and drinks up to half as much again and uses up to a fifth more tank air and jetpack fuel. It also slows down when it goes hungry or thirsty: up to 10% while peckish or thirsty, and up to 20% once starving or parched, on top of the slowdown everyone gets. Eat and drink to keep your speed.
+  Більше тіло споживає до половини додаткової їжі й напоїв, а також до п'ятої частини додаткового повітря з балона й пального реактивного ранця. Воно також повільніше рухається, коли голодне чи хоче пити: до 10% у разі легкого голоду чи спраги й до 20% у разі виснажливого голоду чи сильної спраги, додатково до загального сповільнення. Їж і пий, щоб зберегти швидкість.
 
-  ## Small Bodies
+  ## Маленьке тіло
 
-  A body only counts as small below 85% of normal bulk, about 92% on both sliders, so a slightly slim build is ordinary. Below that, the effects grow smoothly down to the smallest slider size. A small body eats, drinks and burns jetpack fuel up to 12.5% less, accelerates and brakes more nimbly, climbs and crawls through vents faster, steps more quietly, slips and falls more softly and is a smaller target. Bulky gear and dragged crates slow it up to 10% more, and it is a little easier to shove. It keeps its species' toughness, blood, stamina and stomach.
+  Тіло вважається маленьким, якщо його масивність нижча за 85% звичайної — приблизно 92% за обома повзунками. Трохи струнка статура вважається звичайною. Нижче цієї межі ефекти плавно посилюються аж до найменшого значення повзунка. Маленьке тіло споживає до 12,5% менше їжі, напоїв і пального реактивного ранця, спритніше прискорюється й гальмує, швидше підіймається й повзе вентиляцією, тихіше ступає, м'якше ковзає й падає та є меншою ціллю. Громіздке спорядження й перетягування ящиків сповільнюють його до 10% більше, а штовхнути його трохи легше. Міцність, кров, витривалість і місткість шлунка лишаються такими, як у його виду.
 
-  ## Density
+  ## Щільність
 
-  The Density slider sets how heavy you are for your size, from 80% to 120%. It changes your mass by that much. A dense body eats and drinks up to 10% more, takes up to 6% longer to climb, steps louder, slips a little faster, falls a little harder and is harder to drag. Wind and blasts move it less. A light body gets the opposite.
+  Повзунок щільності задає вагу відносно розміру — від 80% до 120%. Маса змінюється відповідно. Щільне тіло споживає до 10% більше їжі й напоїв, до 6% довше підіймається, голосніше ступає, трохи швидше ковзає, сильніше б'ється під час падіння й важче перетягується. Вітер і вибухи зсувають його менше. Легке тіло має протилежні властивості.
 
-  Density never changes your looks, target size, toughness, stamina, reach, speed, gear slowdown or how well you shove and break grabs. Those follow height and width.
+  Щільність не змінює зовнішній вигляд, розмір цілі, міцність, витривалість, досяжність, швидкість, сповільнення від спорядження, силу штовхання чи здатність вириватися із захоплення. Це залежить від зросту й ширини.
 
-  ## Getting Around
+  ## Рух
 
-  Heavy bodies accelerate and brake a little more slowly and make deeper, louder footsteps and landing sounds. Wading and carrying patients cost stamina. A powered modsuit helps with the load.
+  Важкі тіла трохи повільніше прискорюються й гальмують, а їхні кроки та приземлення звучать гучніше й глибше. Пересування у воді й перенесення пацієнтів витрачають витривалість. Модкостюм із живленням полегшує навантаження.
 
-  A body too wide for a vent cannot enter it.
+  Тіло, надто широке для вентиляції, не зможе в неї пролізти.
 
-  A larger body reaches up to a fifth further with melee attacks. A body with at least 1.75 times its patient's mass, about a third taller than someone of the same species, carries them in one hand. The other hand stays free to drag a second body or a crate.
+  Більше тіло дістає в рукопашному бою на п'яту далі. Тіло, маса якого принаймні в 1,75 раза перевищує масу пацієнта — приблизно на третину вище за когось того самого виду, — може нести його однією рукою. Друга рука лишається вільною, щоб тягти ще одне тіло чи ящик.
 
-  A heavier body has more stamina in reserve and loses less speed to bulky gear. It can reposition crates more easily, but slips faster and takes more damage from hard landings between levels. Heavy bodies heat up and cool down more slowly.
+  У важчого тіла більший запас витривалості, і громіздке спорядження менше сповільнює його. Воно легше пересуває ящики, але швидше ковзає й отримує більше шкоди від жорстких приземлень між рівнями. Важкі тіла повільніше нагріваються й охолоджуються.
 
-  ## Low Ceilings
+  ## Низькі стелі
 
-  Height never slows you down indoors, in doorways or anywhere else. Tall, narrow characters are easier to shove indoors. These height effects stop on open ground, exposed decks and in space.
+  Зріст ніколи не сповільнює тебе в приміщенні, дверних отворах чи деінде. Високих і вузьких персонажів легше штовхнути в приміщенні. Ці ефекти зросту не діють на відкритій місцевості, відкритих палубах і в космосі.
 
-  At 288 cm or taller you need a taller locker indoors. An ordinary indoor bed also gives tall sleepers up to 30% less healing. Oversized beds and medical beds give their full benefit.
+  Якщо твій зріст 288 см або більше, у приміщенні потрібна висока шафка. Звичайне ліжко в приміщенні лікує високих сплячих на 30% повільніше. Великі й медичні ліжка дають повний ефект.
 
-  ## Riding Along
+  ## Підвезення
 
-  If you are at least 25% taller and 50% heavier than a nearby crewmate, choose Offer a ride in their context menu. They have 15 seconds to choose Accept ride in yours. Stay close until they accept.
+  Якщо ти щонайменше на 25% вищий і на 50% важчий за члена екіпажу поруч, вибери «Запропонувати підвезти» в його контекстному меню. У нього буде 15 секунд, щоб вибрати «Прийняти підвезення» у твоєму меню. Не відходь, доки він не погодиться.
 
-  They ride piggyback, or on your shoulders if you are at least 50% taller. You move 15% slower. Either of you can select End ride on the other. Falling ends the ride too.
+  Він їхатиме в тебе на спині або на плечах, якщо ти щонайменше на 50% вищий. Ти рухатимешся на 15% повільніше. Будь-хто з вас може вибрати «Завершити підвезення» в меню іншого. Падіння також припиняє підвезення.
 
-  ## On Board
+  ## На борту
 
-  Order a large crew accommodation kit from Supply for the weighing platform and furniture. Living huge and massive bodies need oversized lockers; the dead fit in any locker or crate. Wooden chairs cannot hold very heavy bodies, but reinforced seating can. Step on a weighing platform or hover over the species on a health analyzer to check measurements.
+  Замов у карго великий набір житлового обладнання екіпажу, щоб отримати платформу для зважування й меблі. Живим величезним і масивним тілам потрібні великі шафки. Померлі помістяться в будь-яку шафку чи ящик. Дерев'яні стільці не витримують дуже важких тіл, а укріплені сидіння витримують. Стань на платформу для зважування або наведи курсор на вид у аналізаторі здоров'я, щоб перевірити показники.
 
-  ## Helping a Patient
+  ## Допомога пацієнту
 
-  If you cannot lift a large patient alone, have another rescuer select Assist lift on the prone patient. Use Carry and finish the lift within 15 seconds of the offer. The helper must stay close and keep both hands free. If you separate, the patient is set down. You can also drag a patient or use a stretcher.
+  Якщо сам не можеш підняти великого пацієнта, нехай інший рятувальник вибере «Допомогти підняти» на пацієнті, що лежить. Скористайся дією «Нести» й заверши підняття протягом 15 секунд після пропозиції. Помічник має бути поруч і тримати обидві руки вільними. Якщо ви розійдетеся, пацієнта опустять. Також можна тягти пацієнта або використати ноші.

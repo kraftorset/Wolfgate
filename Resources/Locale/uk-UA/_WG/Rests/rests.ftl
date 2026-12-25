@@ -1,4 +1,4 @@
-guide-entry-wg-rests = Rests and Rifts
+guide-entry-wg-rests = Притулки й розломи
 cmd-wgrest-desc = Places the Coda's Rests, says where they are and what each opens on, or chooses what the nearest opens on.
 cmd-wgrest-help = Usage: wgrest place | wgrest where | wgrest set <pocket>
 cmd-wgrest-placed = Rests placed: {$count}

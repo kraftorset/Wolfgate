@@ -1,20 +1,20 @@
-  # Managing Mentors
+  # Керування наставниками
 
-  The Mentors tab in the admin menu lists every Mentor, their tier and their tickets. Pick a Mentor to see their record and history. With the Moderator flag you can change their tier, restore them, revoke them with a reason they see, keep staff notes, and add a new Mentor by name. The [color=#a4885c]mentor[/color] command does the same from the console.
+  На вкладці «Наставники» в меню адміністратора перелічено всіх наставників, їхній рівень і звернення. Вибери наставника, щоб побачити його запис і історію. З правами модератора можна змінити його рівень, поновити, відкликати його статус із зазначенням причини, яку він побачить, залишити службові нотатки й додати нового наставника за ім'ям. Команда [color=#a4885c]mentor[/color] виконує те саме з консолі.
 
-  ## Applications
+  ## Заявки
 
-  Players apply from Mentoring in the Esc menu once they have the hours and a clean record: no ban and no serious note in the clean-record window, and no wait left after a denial, a revocation or a resignation. How an application goes depends on the server's mode:
-  - **auto**: every application makes a Trainee Mentor at once.
-  - **review**: every application waits for review.
-  - **hybrid**: a spotless record makes a Trainee at once; anything else waits for review.
+  Гравці подають заявку через «Наставництво» в меню виходу після того, як награють потрібну кількість годин і матимуть чисту історію: без банів і серйозних нотаток у вікні перевірки історії, а також без періоду очікування після відмови, відкликання статусу чи відставки. Порядок розгляду заявки залежить від режиму сервера:
+  - **auto**: кожна заявка одразу призначає гравця наставником-стажером.
+  - **review**: кожна заявка очікує на розгляд.
+  - **hybrid**: гравець із бездоганною історією одразу стає наставником-стажером, решта заявок очікують на розгляд.
 
-  Staff with Moderator review in the Applications part of the Mentors tab, and Senior Mentors in their Mentor Help window. A Senior Mentor doesn't see what is on a player's record and can't approve an application that needs a Staff look. A denial needs a reason; the player sees it with the date they can apply again.
+  Модератори розглядають заявки у відповідній частині вкладки «Наставники», а старші наставники — у вікні допомоги наставника. Старший наставник не бачить історію гравця й не може схвалити заявку, для якої потрібен розгляд адміністрації. У разі відмови треба вказати причину. Гравець побачить її та дату, коли зможе податися знову.
 
-  ## Suspension and promotion
+  ## Відсторонення й підвищення
 
-  A Mentor with a ban in force, or a mentor ban, is suspended. The suspension lifts by itself once the ban is over, at the next round start or when they reconnect. Restore is for an inactive Mentor, or a suspension you want to end early once the ban is gone. A Trainee is promoted to Mentor after enough resolved tickets, rated helpful often enough, and enough days as a Trainee. A demotion to Trainee starts that count again.
+  Наставника з активним баном або баном наставника відсторонено. Відсторонення знімається автоматично після завершення бану, на початку наступного раунду або після повторного входу. Поновлення застосовується до неактивного наставника або для дострокового завершення відсторонення після завершення бану. Наставника-стажера підвищують після достатньої кількості вирішених звернень, достатньо частих позитивних оцінок і потрібної кількості днів на посаді стажера. Після пониження до стажера цей відлік починається спочатку.
 
-  ## Bans
+  ## Бани
 
-  The Ban Panel's Mentor group has a mentor ban, which suspends a Mentor and stops them applying, and a Mentor Help mute, which stops them opening or writing in Mentor Help tickets. The [color=#a4885c]mentorban[/color] command places either from the console.
+  У групі наставників на панелі банів є бан наставника, який відсторонює його й забороняє подавати заявки, та обмеження допомоги наставника, яке забороняє відкривати звернення й писати в них. Команда [color=#a4885c]mentorban[/color] застосовує будь-яке з цих обмежень із консолі.
