@@ -19,7 +19,7 @@
 
 <Box>
   <GuideEntityEmbed Entity="StationMap"/>
-  <GuideEntityEmbed Entity="SignDirectionalDoors" Caption="Напрямні таблички"/>
+  <GuideEntityEmbed Entity="SignDirectionalBridge" Caption="Напрямні таблички"/>
   <GuideEntityEmbed Entity="SignBridge" Caption="Маркерні таблички"/>
 </Box>
 

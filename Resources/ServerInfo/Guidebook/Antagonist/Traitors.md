@@ -31,7 +31,7 @@
 
   <Box>
     <GuideEntityEmbed Entity="WeaponPistolCobra" Caption="Озброєння"/>
-    <GuideEntityEmbed Entity="AmmoBox7.62x39mmFMJ" State="icon" Caption="Боєприпаси"/>
+    <GuideEntityEmbed Entity="AmmoBox762x39mmFMJ" State="icon" Caption="Боєприпаси"/>
     <GuideEntityEmbed Entity="C4" Caption="Вибухівка"/>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie" Caption="Одяг"/>
     <GuideEntityEmbed Entity="Stimpack" Caption="Хімікати"/>

@@ -46,7 +46,7 @@
   Ви можете купувати ті ж види спорядження, що і зрадники, але вам доступне спорядження вищої якості і більше телекристалів для витрат.
   <Box>
     <GuideEntityEmbed Entity="WeaponLightMachineGunL6" Caption="Озброєння"/>
-    <GuideEntityEmbed Entity="Magazine7.62x39mmBox" State="icon" Caption="Боєприпаси"/>
+    <GuideEntityEmbed Entity="Magazine762x39mmBox" State="icon" Caption="Боєприпаси"/>
     <GuideEntityEmbed Entity="C4" Caption="Вибухівка"/>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitJuggernaut" Caption="Одяг"/>
     <GuideEntityEmbed Entity="Stimpack" Caption="Хімікати"/>

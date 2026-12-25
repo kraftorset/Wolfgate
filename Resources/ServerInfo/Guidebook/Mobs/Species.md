@@ -24,11 +24,11 @@
   # Види Дельта-Ві
   <Box>
     <GuideEntityEmbed Entity="MobVulpkanin" Caption="Вульпканін"/>
-    <GuideEntityEmbed Entity="MobFelind" Caption="Фелінід"/>
+    <GuideEntityEmbed Entity="MobFelinidDummy" Caption="Фелінід"/>
     <GuideEntityEmbed Entity="MobHarpy" Caption="Гарпія"/>
     <GuideEntityEmbed Entity="MobOni" Caption="Оні"/>
-    <GuideEntityEmbed Entity="MobChitnid" Caption="Хітинід"/>
-    <GuideEntityEmbed Entity="MobFerox" Caption="Ферокс"/>
+    <GuideEntityEmbed Entity="MobChitinid" Caption="Хітинід"/>
+    <GuideEntityEmbed Entity="MobFeroxiDummy" Caption="Ферокс"/>
     <GuideEntityEmbed Entity="MobRodentia" Caption="Родентія"/>
     <GuideEntityEmbed Entity="RMCMobSkrell" Caption="Скрелл"/>
   </Box>
