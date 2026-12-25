@@ -1,0 +1,76 @@
+wg-program-batch = Серійна робота
+wg-program-batch-desc = Виконай роботу інструментом, і він повторить її на наступному відповідному об'єкті поруч, до 12 разів. За кожне виконання треба платити. Робота зупиниться, якщо ти поворухнешся, отримаєш удар або прибереш інструмент. Лише будівництво, зварювання й ремонт.
+wg-program-two-hands = Дві руки
+wg-program-two-hands-desc = Почни роботу одним інструментом, зміни руку й почни іншу. Обидві роботи триватимуть у півтора раза довше. Лише будівництво, зварювання й ремонт, не в бойовому режимі.
+wg-program-heat-routing = Відведення тепла
+wg-program-heat-routing-desc = Тепло від розгону надходить у вибрану руку або ногу, а не в груди. Коли кінцівка розжариться, її серводвигуни згорять, і тепло знову надходитиме в груди. Якщо з будь-якої причини нагрівання припиниться, протягом 3 хвилин тепло не надходитиме в жодну кінцівку.
+wg-program-brownout = Знижене споживання
+wg-program-brownout-desc = Поки ти нерухомий, споживаєш чверть звичайної кількості енергії.
+wg-software-stick-examine = На ньому записано програму [color=#ffb000]{ $program }[/color] для Синта, IPC або протогена. Вона займає { $blocks ->
+    [one] { $blocks } блок пам'яті
+    [few] { $blocks } блоки пам'яті
+    [many] { $blocks } блоків пам'яті
+   *[other] { $blocks } блока пам'яті
+  }.
+wg-software-stick-no-core = Зчитати це може лише Синт, IPC або протоген.
+wg-software-stick-known = Ти вже знаєш цю програму.
+wg-software-stick-read = Ти зчитав програму { $program }. Тепер накопичувач порожній.
+wg-software-loaded = Програму { $program } запущено.
+wg-software-closed = Програму { $program } закрито.
+wg-software-busy = Ти вже завантажуєш іншу програму.
+wg-software-full = Для цього не вистачає вільної пам'яті. Спершу закрий щось.
+wg-software-needs-chassis = Для цієї програми потрібне шасі з елементом живлення та сервоприводами. Твоє тіло — з плоті.
+wg-software-needs-food = Програми в тілі з плоті потребують їжі, а ти не їси.
+wg-software-starving = Ти голодуєш. Поїж перед запуском програми.
+wg-software-starved = Ти голодуєш, тому програми закриваються.
+wg-software-batch-done = Серійна робота зупиняється після { $count } виконань.
+wg-software-heat-wait = Ця кінцівка нагрівалася менш ніж { $minutes } хвилин тому. Поки що не можна вибрати іншу.
+wg-software-heat-ruined = Серводвигуни у твоїй кінцівці «{ $part }» згорають!
+wg-software-offer-radio = У мене є копія програми { $program }. Попроси її в мене у своєму списку програм.
+wg-software-offer-wait = Ти щойно пропонував програму. Зачекай пів хвилини.
+wg-software-offer-gone = Цю пропозицію відкликано.
+wg-software-no-trinary = Копії передаються через Тринар, але в тебе немає вбудованого каналу.
+wg-software-ask = { $name } просить у Тринарі копію програми { $program }. Натисни сповіщення, щоб надіслати її.
+wg-software-ask-sent = Ти попросив копію.
+wg-software-ask-busy = Відповіді ще немає. Спробуй трохи згодом.
+wg-software-copy-start = Копіювання почалося. Це займе хвилину.
+wg-software-copy-busy = Одночасно можна передавати лише одну копію.
+wg-software-copy-done = Тепер у тебе є копія програми { $program }.
+wg-software-copy-sent = Копію надіслано.
+wg-software-copy-stopped = Копіювання зупинено.
+wg-software-copy-lost = Зв'язок перервався, тож копіювання зупинилося.
+wg-software-alert-name = Запит програми
+wg-software-alert-desc = Хтось просить копію програми, яку ти пропонуєш. Натисни, щоб надіслати її через Тринар, або не відповідай, щоб відмовити.
+wg-software-window = Програми
+wg-software-ui-heading = ПРОГРАМИ
+wg-software-ui-memory = ПАМ'ЯТЬ { $gauge } { $used } З { $max } БЛОКІВ
+wg-software-ui-tip-memory = Завантаження програми займає 5 секунд. Кожна програма, крім «Зниженого споживання», збільшує витрати енергії на чверть. Перезавантаження закриває всі програми. Нові програми можна знайти на накопичувачах даних: візьми такий у руку й зчитай програму.
+wg-software-ui-tip-memory-flesh = Завантаження програми займає 5 секунд. Кожна програма змушує тебе в півтора раза швидше голодувати, а коли ти голодуєш, усі вони закриваються. Нові програми можна знайти на накопичувачах даних: візьми такий у руку й зчитай програму.
+wg-software-ui-empty = ПРОГРАМ ПОКИ НЕМАЄ. ЗЧИТАЙ ЇХ З НАКОПИЧУВАЧА.
+wg-software-ui-needs-chassis = ПОТРІБНЕ ШАСІ
+wg-software-ui-needs-food = ПОТРІБНА ЇЖА
+wg-software-ui-starving = СИЛЬНИЙ ГОЛОД
+wg-software-ui-loading = ЗАВАНТАЖЕННЯ { $program }: { $seconds } С
+wg-software-ui-idle = ГОТОВО
+wg-software-ui-program = { $program } ({ $blocks })
+wg-software-ui-running = ПРАЦЮЄ
+wg-software-ui-closed = ЗАКРИТО
+wg-software-ui-load = ЗАВАНТАЖИТИ
+wg-software-ui-close = ЗАКРИТИ
+wg-software-ui-tip-load = Завантажити або закрити цю програму.
+wg-software-ui-offer = ЗАПРОПОНУВАТИ
+wg-software-ui-unoffer = ВІДКЛИКАТИ
+wg-software-ui-tip-offer = Повідомляє всіх у Тринарі, що в тебе можна попросити копію. Перед її надсиланням у тебе знову запитають дозвіл. Твоя копія залишиться в тебе.
+wg-software-ui-heat = ТЕПЛО НАДХОДИТЬ У: { $limb }
+wg-software-ui-heat-none = ГРУДИ
+wg-software-ui-heat-next = НАСТУПНА КІНЦІВКА
+wg-software-ui-tip-heat = Вибирає наступну руку або ногу, куди надходитиме тепло від розгону. Під час розгону нога нагрівається сама, тож вибір руки дає більше часу.
+wg-software-ui-copying = КОПІЮВАННЯ { $program } ВІД { $name }: { $seconds } С
+wg-software-ui-stop = ЗУПИНИТИ
+wg-software-ui-tip-stop = Зупинити копіювання.
+wg-software-ui-offers = ПРОПОЗИЦІЇ В ТРИНАРІ
+wg-software-ui-unlinked = НЕМАЄ КАНАЛУ ТРИНАРА: ПРОГРАМАМИ НЕ ПОДІЛИТИСЯ
+wg-software-ui-tip-unlinked = Копії передаються каналом Тринара, який має бути вбудований у твоє тіло.
+wg-software-ui-offer-line = { $program } ВІД { $name }
+wg-software-ui-ask = ПОПРОСИТИ
+wg-software-ui-tip-ask = Попросити копію. Якщо власник погодиться, це займе хвилину.

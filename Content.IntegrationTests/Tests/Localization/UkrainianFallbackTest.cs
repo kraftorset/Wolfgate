@@ -1,13 +1,55 @@
 using System.Globalization;
+using Content.Shared.Localizations;
+using Robust.Shared.ContentPack;
+using Robust.Shared.IoC;
 using Robust.Shared.Localization;
+using Robust.Shared.Utility;
+using Robust.UnitTesting;
 
 namespace Content.IntegrationTests.Tests.Localization;
 
 [TestFixture]
-public sealed class UkrainianFallbackTest
+public sealed class UkrainianFallbackTest : RobustUnitTest
 {
     [Test]
-    public async Task CatalogsAndEnglishFallback()
+    public void UsesEnglishForMissingUkrainianMessage()
+    {
+        using var resources = new MemoryContentRoot();
+        resources.AddOrUpdateFile(new ResPath("Locale/uk-UA/fallback-test.ftl"),
+            "localization-test-present = Український текст");
+        resources.AddOrUpdateFile(new ResPath("Locale/en-US/fallback-test.ftl"), """
+            localization-test-present = English text
+            localization-test-missing = { MANY("sheet", $amount) }
+            """);
+        IoCManager.Resolve<IResourceManager>().AddRoot(ResPath.Root, resources);
+
+        var previousCulture = CultureInfo.CurrentCulture;
+        var previousUiCulture = CultureInfo.CurrentUICulture;
+        try
+        {
+            var loc = IoCManager.Resolve<ILocalizationManager>();
+            loc.Initialize();
+            var contentLoc = new ContentLocalizationManager();
+            IoCManager.InjectDependencies(contentLoc);
+            contentLoc.Initialize();
+
+            Assert.That(loc.DefaultCulture?.Name, Is.EqualTo("uk-UA"));
+            Assert.That(loc.GetString("localization-test-present"), Is.EqualTo("Український текст"));
+            Assert.That(loc.GetString("localization-test-missing", ("amount", 2)), Is.EqualTo("sheets"));
+        }
+        finally
+        {
+            CultureInfo.CurrentCulture = previousCulture;
+            CultureInfo.CurrentUICulture = previousUiCulture;
+        }
+    }
+}
+
+[TestFixture]
+public sealed class UkrainianCatalogTest
+{
+    [Test]
+    public async Task LoadsBothCatalogs()
     {
         await using var pair = await PoolManager.GetServerClient();
         var server = pair.Server;
@@ -17,9 +59,6 @@ public sealed class UkrainianFallbackTest
         {
             Assert.That(loc.DefaultCulture?.Name, Is.EqualTo("uk-UA"));
             Assert.That(loc.HasCulture(new CultureInfo("en-US")), Is.True);
-
-            // A new upstream Harpy string is not in the Ukrainian catalog yet.
-            Assert.That(loc.GetString("wg-harpy-refuse-cuffed"), Is.EqualTo("Your hands are bound."));
 
             var previous = loc.DefaultCulture!;
             try

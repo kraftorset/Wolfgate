@@ -5,3 +5,5 @@ command-description-nukechatmessages-userids = Видалити всі пові�
 command-error-deletechatmessage-id-notexist = Повідомлення з вказаним ID не існує
 command-error-nukechatmessages-usernames-username-notexist = Користувач {$username} не існує
 command-error-nukechatmessages-usernames-username-nomessages = UserID {$userId} не має повідомлень для видалення
+command-error-nukechatmessages-usernames-usernamenotexist = Ім'я користувача {$username} не існує
+command-error-nukechatmessages-usernames-usernamenomessages = Для UserID {$userId} немає повідомлень для видалення

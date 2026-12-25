@@ -14,3 +14,9 @@ wg-savings-error-ironman = Ironman characters can't touch savings.
 
 # Round end
 wg-savings-interest-paid = Your savings earned {$amount} in interest this round ({$rate}%). Savings: {$total}.
+wg-savings-error-starting = Новий персонаж зберігає перші {$held} у банку ще {$minutes ->
+    [one] 1 хвилину
+    [few] {$minutes} хвилини
+    [many] {$minutes} хвилин
+   *[other] {$minutes} хвилини
+  } гри. Зараз можна переказати {$room}.

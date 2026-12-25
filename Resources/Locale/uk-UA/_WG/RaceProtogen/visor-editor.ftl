@@ -1,23 +1,69 @@
 # The Visor tab of the character creator.
-wg-visor-tab = Visor
-wg-visor-own = Make my own visor
-wg-visor-own-tooltip = It takes the place of your visor marking. Untick it to go back to the marking.
-wg-visor-note = Pick a mood below to see its face and change it. The preview of your character shows the same mood. Masks, helmets and cloaks hide the visor.
-wg-visor-note-body = Your custom body has no visor. In Character Studio, pick the part that is its screen and tick Visor. What you change here is saved until then.
-wg-visor-drawn = Drawn in Character Studio. The art of the visor part, seen from each side, is the outline of the screen.
+wg-visor-tab = { $kind ->
+    [screen] Екран
+   *[visor] Візор
+  }
+wg-visor-own = { $kind ->
+    [screen] Створити власний екран
+   *[visor] Створити власний візор
+  }
+wg-visor-own-tooltip = { $kind ->
+    [screen] Він замінить мітку екрана. Зніми позначку, щоб повернутися до мітки.
+   *[visor] Він замінить мітку візора. Зніми позначку, щоб повернутися до мітки.
+  }
+wg-visor-note = { $kind ->
+    [screen] Нижче вибери настрій, щоб побачити й змінити відповідне обличчя. У попередньому перегляді персонажа показано той самий настрій. Перезавантаження, низький заряд або вимкнення перекривають усі вирази. Шоломи й плащі закривають екран.
+   *[visor] Нижче вибери настрій, щоб побачити й змінити відповідне обличчя. У попередньому перегляді персонажа показано той самий настрій. Маски, шоломи й плащі закривають візор.
+  }
+wg-visor-note-body = { $kind ->
+    [screen] У твого власного тіла немає екрана. У Студії персонажа вибери частину, яка буде екраном, і познач її як екран. Зміни тут збережуться до того часу.
+   *[visor] У твого власного тіла немає візора. У Студії персонажа вибери частину, яка буде екраном, і познач її як візор. Зміни тут збережуться до того часу.
+  }
+wg-visor-note-head = У цієї голови немає екрана. У розділі «Мітки», у категорії корпусу, вибери голову з монітором, і на ній з'явиться твій екран. Зміни тут збережуться до того часу.
+wg-visor-drawn = { $kind ->
+    [screen] Малюється у Студії персонажа. Зображення частини екрана з кожного боку утворює його контур.
+   *[visor] Малюється у Студії персонажа. Зображення частини візора з кожного боку утворює контур екрана.
+  }
 wg-visor-open-studio = Open Character Studio
-wg-visor-open-studio-tooltip = Draw, move or resize the part of your custom body that is the visor.
-wg-visor-window = Visor
+wg-visor-open-studio-tooltip = { $kind ->
+    [screen] Намалюй, перемісти або зміни розмір частини власного тіла, яка є екраном.
+   *[visor] Намалюй, перемісти або зміни розмір частини власного тіла, яка є візором.
+  }
+wg-visor-window = { $kind ->
+    [screen] Екран
+   *[visor] Візор
+  }
 
 # The visor of a custom body, in Character Studio.
-wg-visor-part = Visor
-wg-visor-studio = Visor
-wg-visor-studio-tooltip = This part's art becomes the outline of your visor's screen. Your faces show inside it and nowhere else. A body has one visor.
-wg-visor-studio-reason-kind = Only a decoration can be the visor.
-wg-visor-studio-reason-merge = This part is the visor. Untick Visor to merge it.
+wg-visor-part = { $kind ->
+    [screen] Екран
+   *[visor] Візор
+  }
+wg-visor-studio = { $kind ->
+    [screen] Екран
+   *[visor] Візор
+  }
+wg-visor-studio-tooltip = { $kind ->
+    [screen] Зображення цієї частини стане контуром екрана. Обличчя показуватимуться лише всередині нього. У тіла може бути один екран.
+   *[visor] Зображення цієї частини стане контуром екрана візора. Обличчя показуватимуться лише всередині нього. У тіла може бути один візор.
+  }
+wg-visor-studio-reason-kind = { $kind ->
+    [screen] Екраном може бути лише декоративна частина.
+   *[visor] Візором може бути лише декоративна частина.
+  }
+wg-visor-studio-reason-merge = { $kind ->
+    [screen] Ця частина є екраном. Зніми позначку з екрана, щоб об'єднати її.
+   *[visor] Ця частина є візором. Зніми позначку з візора, щоб об'єднати її.
+  }
 wg-visor-studio-edit = Edit faces and screen
-wg-visor-studio-edit-tooltip = Opens the visor editor beside the studio. The dolls show what you change.
-wg-visor-studio-chip = Visor
+wg-visor-studio-edit-tooltip = { $kind ->
+    [screen] Відкриває редактор екрана поруч зі студією. На манекенах видно внесені зміни.
+   *[visor] Відкриває редактор візора поруч зі студією. На манекенах видно внесені зміни.
+  }
+wg-visor-studio-chip = { $kind ->
+    [screen] Екран
+   *[visor] Візор
+  }
 wg-body-rig-error-visors = The body has more than one visor.
 wg-body-rig-error-visor-kind = Only a decoration can be the visor.
 wg-visor-reset = Start over
@@ -153,3 +199,29 @@ wg-visor-glyph-doze = Z
 wg-visor-glyph-whiskers = Whiskers
 wg-visor-glyph-signal = Signal
 wg-visor-glyph-triangle = Triangle
+wg-visor-face-idle = Власна анімація для цього настрою
+wg-visor-face-idle-tooltip = Якщо анімації немає, екран рухається так само, як у стані спокою.
+wg-visor-material = Матеріал
+wg-visor-material-tooltip = З чого зроблено екран. Параметр «Блиск» визначає, наскільки помітний матеріал.
+wg-visor-material-glass = Скло
+wg-visor-material-nanites = Наніти
+wg-visor-material-tube = Стара електронно-променева трубка
+wg-visor-material-matrix = Лампова матриця
+wg-visor-material-hologram = Голограма
+wg-visor-speed = Швидкість
+wg-visor-speed-1 = Повільна
+wg-visor-speed-2 = Звичайна
+wg-visor-speed-3 = Швидка
+wg-visor-strength = Інтенсивність
+wg-visor-strength-1 = Незначна
+wg-visor-strength-2 = Звичайна
+wg-visor-strength-3 = Сильна
+wg-visor-outline-tube = Заокруглена трубка
+wg-visor-outline-letterbox = Широкоформатна
+wg-visor-glyph-prompt = Запрошення
+wg-visor-glyph-cursor = Курсор
+wg-visor-glyph-hourglass = Пісочний годинник
+wg-visor-glyph-battery = Батарея
+wg-visor-glyph-power = Символ живлення
+wg-visor-glyph-trace = Пульсова крива
+wg-visor-glyph-static = Перешкоди

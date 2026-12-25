@@ -128,3 +128,7 @@ safety-deposit-allowed-power-cells = Power cells
 safety-deposit-allowed-tier1-parts = Tier 1 stock parts
 safety-deposit-allowed-tier2-parts = Tier 2 stock parts, up to {$limit} per box
 safety-deposit-allowed-reagents-medicine = Medicine beyond what an item comes with, up to {$units}u per box
+
+safety-deposit-console-box-on-floor = Вільної руки, щоб узяти скриньку, не знайшлося, тож вона біля твоїх ніг.
+safety-deposit-refused-borg-modules = Зброярські, боєприпасні, військові та фракційні модулі кіборгів
+safety-deposit-allowed-borg-modules = Цивільні модулі кіборгів, що містять лише початкове оснащення

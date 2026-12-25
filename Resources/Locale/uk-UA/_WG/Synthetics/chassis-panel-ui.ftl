@@ -105,3 +105,6 @@ wg-chassis-ui-rad-collector-none = НЕМАЄ
 wg-chassis-ui-radiation = РАД {$value} р/с
 wg-chassis-ui-tip-rad-collector = Наскільки повний радіаційний колектор. Повний — більше радіації напружує його і протікає в ядро; витягніть через відсік, щоб вентилювати. НЕМАЄ: відсутній або згорів, і ядро приймає все.
 wg-chassis-ui-tip-radiation = Радіація, що зараз досягає шасі, у радах за секунду.
+wg-chassis-slot-sparebay = ЗАПАС
+wg-chassis-slot-energycoil = ЕНЕРГОКОТУШКА
+wg-chassis-slot-converter = ПЕРЕТВОРЮВАЧ

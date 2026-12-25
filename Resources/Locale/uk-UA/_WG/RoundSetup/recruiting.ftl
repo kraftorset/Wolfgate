@@ -45,3 +45,4 @@ cmd-crewunpost-help = Usage: crewunpost <crew id>. The id is in the admin log en
 cmd-crewunpost-invalid = Give one crew id.
 cmd-crewunpost-missing = No crew with id { $id }.
 cmd-crewunpost-done = Withdrew crew { $id }'s posting.
+wg-round-setup-formed-no-ship-lobby = Цей екіпаж сформувався під час раунду й ще не має корабля, тому з лобі до нього не приєднатися. Попроси лідера вибрати корабель у розділі «Твій корабель» або спершу увійди в раунд, а тоді приєднайся до екіпажу цим персонажем.

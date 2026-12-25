@@ -138,3 +138,6 @@ drydock-ui-modules-fitted-elsewhere = Встановлено в слоті { $sl
 drydock-ui-modules-free = Вільно для встановлення.
 drydock-ui-modules-kit-needed = Потрібне дослідження: { $technology }. Принесіть { $kit } на борт, щоб встановити.
 drydock-ui-modules-kit-aboard = Дослідження: { $technology }. { $kit } на борту.
+drydock-ui-modules-slot-taken = Спершу звільніть слот { $slot }
+drydock-ui-repair-estimate = Орієнтовна вартість ремонту
+drydock-ui-refit-estimate = Орієнтовна вартість переробки

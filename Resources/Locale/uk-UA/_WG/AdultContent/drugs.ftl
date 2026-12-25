@@ -40,7 +40,7 @@ wg-drug-popup-aphrodisiac-crash-2 = У голові паморочиться.
 wg-drug-popup-aphrodisiac-crash-3 = Стриманість повертається до норми.
 
 # On examine, for an examiner with Adult content on.
-wg-drug-cue-aphrodisiac-face = [color=#d9b382]Зіниці розширені, обличчя зашарілося.[/color]
+wg-drug-cue-aphrodisiac-face = [color=#d9b382]Зіниці { CAPITALIZE(POSS-ADJ($target)) } розширені, обличчя зашарілося.[/color]
 wg-drug-cue-aphrodisiac-body-heavy = [color=#d9b382]{ CAPITALIZE(SUBJECT($target)) } мляво похитується, затримуючи погляд на інших.[/color]
 wg-drug-cue-aphrodisiac-body-overdose = [color=#e08a5c]{ CAPITALIZE(SUBJECT($target)) } переминається з ноги на ногу, млосно й неспокійно.[/color]
 

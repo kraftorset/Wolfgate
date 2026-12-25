@@ -1,0 +1,17 @@
+wg-harpy-lullaby-verb = Заспівати колискову
+wg-harpy-lullaby-verb-message = Спершу запитай дозволу. Потрібно грати мелодію, мати вільні руки, а слухач має лежати не далі ніж за дві клітинки. Поки пісня триває, біль притуплюється, а за десять секунд слухач може заснути. Пісня перерветься, якщо хтось із вас поворухнеться або отримає удар.
+wg-harpy-lullaby-ask = { CAPITALIZE(THE($user)) } хоче заспівати тобі колискову. Натисни ноту, щоб погодитися.
+wg-harpy-lullaby-ask-self = Ти наспівуєш для { THE($target) } й чекаєш на кивок.
+wg-harpy-lullaby-asked = Зачекай трохи.
+wg-harpy-lullaby-taken = Одночасно може бути лише один співак і один слухач.
+wg-harpy-lullaby-silent = Спершу почни грати мелодію.
+wg-harpy-lullaby-hands = Обидві руки мають бути вільні.
+wg-harpy-lullaby-standing = Вони мають лежати.
+wg-harpy-lullaby-late = Час для колискової минув.
+wg-harpy-lullaby-start = { CAPITALIZE(THE($user)) } тихо співає для { THE($target) }.
+wg-harpy-lullaby-end = Колискова уривається.
+wg-harpy-lullaby-drowsy = Повіки важчають. Натисни нічний ковпак, щоб заснути.
+wg-harpy-lullaby-ask-alert-name = Колискова?
+wg-harpy-lullaby-ask-alert-desc = Хтось хоче тобі заспівати. Поки пісня триває, біль притуплюється. Натисни, щоб погодитися, або не відповідай, щоб відмовити.
+wg-harpy-lullaby-sleep-alert-name = Сонливість
+wg-harpy-lullaby-sleep-alert-desc = Пісня може приспати тебе. Натисни, щоб дозволити це, або не відповідай, щоб не заснути. Будь-який удар тебе розбудить.
