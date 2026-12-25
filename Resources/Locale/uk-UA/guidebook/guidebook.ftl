@@ -1,11 +1,11 @@
-guidebook-window-title = Guidebook
-guidebook-placeholder-text = Select an entry.
+guidebook-window-title = Довідник
+guidebook-placeholder-text = Вибери статтю.
 # WOLFGATE(Guidebook): matches the Title Case entry name
-guidebook-placeholder-text-2 = If you're new, head over to "New? Start Here!"
-guidebook-filter-placeholder-text = Filter items
+guidebook-placeholder-text-2 = Якщо граєш уперше, відкрий «Новачок? Почни тут!»
+guidebook-filter-placeholder-text = Пошук статей
 
-guidebook-parser-error = Parser Error
-guidebook-error-message = Error Message
+guidebook-parser-error = Помилка розбору
+guidebook-error-message = Повідомлення про помилку
 
-guidebook-monkey-unspin = Unspin Monkey
-guidebook-monkey-disco = Disco Monkey
+guidebook-monkey-unspin = Зупинити мавпу
+guidebook-monkey-disco = Потанцювати з мавпою

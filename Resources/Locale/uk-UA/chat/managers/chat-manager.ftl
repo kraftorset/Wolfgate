@@ -1,16 +1,16 @@
 ### UI
 
 chat-manager-max-message-length = Ваше повідомлення перевищує ліміт у {$maxMessageLength} символів
-chat-manager-ooc-chat-enabled-message = OOC чат увімкнено.
-chat-manager-ooc-chat-disabled-message = OOC чат вимкнено.
-chat-manager-looc-chat-enabled-message = LOOC чат увімкнено.
-chat-manager-looc-chat-disabled-message = LOOC чат вимкнено.
-chat-manager-dead-looc-chat-enabled-message = Мертві гравці тепер можуть використовувати LOOC.
-chat-manager-dead-looc-chat-disabled-message = Мертві гравці більше не можуть використовувати LOOC.
-chat-manager-crit-looc-chat-enabled-message = Гравці в критичному стані тепер можуть використовувати LOOC.
-chat-manager-crit-looc-chat-disabled-message = Гравці в критичному стані більше не можуть використовувати LOOC.
-chat-manager-admin-ooc-chat-enabled-message = Адмінський OOC чат увімкнено.
-chat-manager-admin-ooc-chat-disabled-message = Адмінський OOC чат вимкнено.
+chat-manager-ooc-chat-enabled-message = ООС-чат увімкнено.
+chat-manager-ooc-chat-disabled-message = ООС-чат вимкнено.
+chat-manager-looc-chat-enabled-message = ЛООС-чат увімкнено.
+chat-manager-looc-chat-disabled-message = ЛООС-чат вимкнено.
+chat-manager-dead-looc-chat-enabled-message = Мертві гравці тепер можуть використовувати ЛООС.
+chat-manager-dead-looc-chat-disabled-message = Мертві гравці більше не можуть використовувати ЛООС.
+chat-manager-crit-looc-chat-enabled-message = Гравці в критичному стані тепер можуть використовувати ЛООС.
+chat-manager-crit-looc-chat-disabled-message = Гравці в критичному стані більше не можуть використовувати ЛООС.
+chat-manager-admin-ooc-chat-enabled-message = Адмінський ООС-чат увімкнено.
+chat-manager-admin-ooc-chat-disabled-message = Адмінський ООС-чат вимкнено.
 
 chat-manager-max-message-length-exceeded-message = Ваше повідомлення перевищило ліміт у {$limit} символів
 chat-manager-no-headset-on-message = У вас немає гарнітури!
@@ -46,18 +46,18 @@ chat-manager-entity-me-wrap-message = [italic]{ PROPER($entity) ->
      [true] [bolditalic][Name]{CAPITALIZE($entityName)}[/Name][/bolditalic] {$message}[/italic]
     }
 
-chat-manager-entity-looc-wrap-message = LOOC: [bold]{$entityName}:[/bold] {$message}
-chat-manager-send-ooc-wrap-message = OOC: [bold]{$playerName}:[/bold] {$message}
-chat-manager-send-ooc-patron-wrap-message = OOC: [bold][color={$patronColor}]{$playerName}[/color]:[/bold] {$message}
+chat-manager-entity-looc-wrap-message = ЛООС: [bold]{$entityName}:[/bold] {$message}
+chat-manager-send-ooc-wrap-message = ООС: [bold]{$playerName}:[/bold] {$message}
+chat-manager-send-ooc-patron-wrap-message = ООС: [bold][color={$patronColor}]{$playerName}[/color]:[/bold] {$message}
 
 chat-manager-send-dead-chat-wrap-message = {$deadChannelName}: [bold][BubbleHeader]{$playerName}[/BubbleHeader]:[/bold] [BubbleContent]{$message}[/BubbleContent]
 chat-manager-send-admin-dead-chat-wrap-message = {$title}: [bold]([BubbleHeader]{$userName}[/BubbleHeader]):[/bold] [BubbleContent]{$message}[/BubbleContent]
 chat-manager-send-admin-chat-wrap-message = {$adminChannelName}: [bold]{$playerName}:[/bold] {$message}
 chat-manager-send-admin-announcement-wrap-message = [bold]{$adminChannelName}: {$message}[/bold]
 
-chat-manager-send-hook-ooc-wrap-message = OOC: [bold](DC) {$senderName}:[/bold] {$message}
-chat-manager-send-hook-admin-wrap-message = ADMIN: [bold](DC) {$senderName}:[/bold] {$message}
-chat-manager-send-hook-dead-wrap-message = ADMIN: [bold](DC) {$senderName}:[/bold] {$message}
+chat-manager-send-hook-ooc-wrap-message = ООС: [bold](DC) {$senderName}:[/bold] {$message}
+chat-manager-send-hook-admin-wrap-message = АДМІН: [bold](DC) {$senderName}:[/bold] {$message}
+chat-manager-send-hook-dead-wrap-message = АДМІН: [bold](DC) {$senderName}:[/bold] {$message}
 
 chat-manager-dead-channel-name = МЕРТВІ
 chat-manager-admin-channel-name = АДМІН
