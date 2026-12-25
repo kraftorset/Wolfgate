@@ -1,69 +1,73 @@
 ## The contract board, its messages and the Contracts PDA app.
 
-wg-contract-board-title = Contract Board
-wg-contract-board-name = the contract board
-wg-contract-program-name = Contracts
-wg-contract-station-unknown = an unlisted station
-wg-contract-designation-unknown = (unconfirmed)
+wg-contract-board-title = Дошка контрактів
+wg-contract-board-name = дошка контрактів
+wg-contract-program-name = Контракти
+wg-contract-station-unknown = станція поза списком
+wg-contract-designation-unknown = (не підтверджено)
 wg-contract-thalers = {$amount} {$amount ->
-        [one] thaler
-       *[other] thalers
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
     }
 
-wg-contract-rank-hostile = Hostile
-wg-contract-rank-distrusted = Distrusted
-wg-contract-rank-applicant = Applicant
-wg-contract-rank-junior = Junior Contractor
-wg-contract-rank-member = Contractor
-wg-contract-rank-experienced = Experienced Contractor
-wg-contract-rank-senior = Senior Contractor
-wg-contract-rank-partner = Partner
+wg-contract-rank-hostile = Ворожий
+wg-contract-rank-distrusted = Недовірений
+wg-contract-rank-applicant = Заявник
+wg-contract-rank-junior = Молодший підрядник
+wg-contract-rank-member = Підрядник
+wg-contract-rank-experienced = Досвідчений підрядник
+wg-contract-rank-senior = Старший підрядник
+wg-contract-rank-partner = Партнер
 
-wg-contract-category-delivery = Delivery
-wg-contract-category-hauling = Hauling
-wg-contract-category-supply = Supply
-wg-contract-category-mining = Mining
-wg-contract-category-bounty = Bounties
-wg-contract-category-salvage = Salvage
-wg-contract-category-escort = Escort
-wg-contract-category-science = Science
-wg-contract-category-planetary = Planetside
+wg-contract-category-delivery = Доставлення
+wg-contract-category-hauling = Перевезення
+wg-contract-category-supply = Постачання
+wg-contract-category-mining = Видобуток
+wg-contract-category-bounty = Винагороди за ціль
+wg-contract-category-salvage = Утилізація
+wg-contract-category-escort = Супровід
+wg-contract-category-science = Наука
+wg-contract-category-planetary = На поверхні планети
 
-wg-contract-status-offered = Offered
-wg-contract-status-active = In progress
-wg-contract-status-completed = Completed
-wg-contract-status-failed = Failed
-wg-contract-status-abandoned = Abandoned
-wg-contract-status-void = Called off
+wg-contract-status-offered = Запропоновано
+wg-contract-status-active = Виконується
+wg-contract-status-completed = Виконано
+wg-contract-status-failed = Провалено
+wg-contract-status-abandoned = Покинуто
+wg-contract-status-void = Скасовано
 
-wg-contract-time-left = {$time} left
+wg-contract-time-left = Залишилося {$time}
 
 ## Board window
 
-wg-contract-tab-history = History
-wg-contract-tab-standing = Standing
+wg-contract-tab-history = Історія виконання
+wg-contract-tab-standing = Репутація
 wg-contract-rail-entry = {$name} ({$count})
 wg-contract-board-slots = {$crew ->
     [1] Solo: {$slots} contract slot. A crew of {$next} can take more jobs.
    *[other] Your crew of {$crew} shares {$slots} contract slots. You get another slot at {$next} members.
 } Track them in the Contracts app on your PDA.
-wg-contract-board-no-character = Contracts are signed in a character's name. Ghosts can read the board but can't sign.
-wg-contract-board-owed = You are owed {$pay} {$pay ->
-        [one] thaler
-       *[other] thalers
-    }. It will be paid when you next open a contracts board.
+wg-contract-board-no-character = Контракт підписується від імені персонажа. Привиди можуть читати дошку, а для підпису потрібен персонаж.
+wg-contract-board-owed = Тобі належить {$pay} {$pay ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }. Оплату отримаєш, коли наступного разу відкриєш дошку контрактів.
 
-wg-contract-empty-offers = Nothing on the board matches your filters. New work goes up every few minutes.
-wg-contract-empty-accepted = You have no contracts. Any contract board will have work.
-wg-contract-empty-search = No contract or contractor by that name here. Clear the search to see the rest.
-wg-contract-search = Search contracts
-wg-contract-empty-history = Nothing finished yet this shift.
+wg-contract-empty-offers = За цими фільтрами пропозицій немає. Нові завдання з’являються кожні кілька хвилин.
+wg-contract-empty-accepted = У тебе немає підписаних контрактів. Знайти роботу можна на будь-якій дошці контрактів.
+wg-contract-empty-search = Контракту або замовника з такою назвою немає. Очисть пошук, щоб побачити решту.
+wg-contract-search = Пошук контрактів
+wg-contract-empty-history = Цієї зміни ще нічого не завершено.
 
-wg-contract-details-none = Pick a contract to read its terms.
-wg-contract-details-objectives = OBJECTIVES
-wg-contract-details-coordinates = Coordinates: {$x}, {$y}. Enter them on your helm's waypoint panel.
-wg-contract-details-terms = TERMS
-wg-contract-details-deposit = Deposit
+wg-contract-details-none = Вибери контракт, щоб прочитати умови.
+wg-contract-details-objectives = ЦІЛІ
+wg-contract-details-coordinates = Координати — {$x}, {$y}. Введи їх на панелі маршрутних точок консолі пілота.
+wg-contract-details-terms = УМОВИ
+wg-contract-details-deposit = Застава
 
 wg-contract-standing-help = Standing carries over, and bad standing drifts back toward neutral each shift. Finish jobs to earn it. Failed or abandoned jobs and working against a contractor lower it. Hostile contractors won't hire you. Distrusted limits you to tier 1. Tier 2 requires Applicant, then each tier needs a higher rank.
 wg-contract-standing-absent = {$description} (not in the sector this shift)
@@ -108,7 +112,7 @@ wg-contract-service-vehicles = vehicles
 wg-contract-service-medical = medical care
 wg-contract-service-deposit = deposit boxes
 wg-contract-service-shipyard = ships
-wg-contract-details-standing = Your rank
+wg-contract-details-standing = Твій ранг
 
 ## Why standing changed, as each contractor's card lists it
 
@@ -168,8 +172,8 @@ wg-contract-price-rule = {$rank} rate with {$contractor}
 wg-contract-price-surcharge = {$rank} with {$contractor}
 wg-contract-price-refused = {$contractor} won't serve you here until your standing with it improves.
 
-wg-contract-pda-title = Contracts
-wg-contract-pda-back = ‹ Back to the list
+wg-contract-pda-title = Контракти
+wg-contract-pda-back = ‹ До списку
 wg-contract-pda-hint = {$offers ->
     [one] {$offers} offer you can see.
    *[other] {$offers} offers you can see.
@@ -196,8 +200,10 @@ wg-contract-locked-no-site = All suitable sites are occupied. This offer will st
 wg-contract-error-gone = Someone else signed that contract first.
 wg-contract-error-no-board = No board that posts this contract is in the sector to hand out its cargo.
 wg-contract-error-deposit = Your account can't cover the deposit of {$deposit} {$deposit ->
-        [one] thaler
-       *[other] thalers
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
     }.
 wg-contract-error-start = The contract couldn't be started. Your deposit was returned.
 wg-contract-error-no-site = Couldn't reserve a site. Your deposit has been refunded and the job is still available.
@@ -220,9 +226,11 @@ wg-contract-completed = "{$title}" is done. {$pay} {$pay ->
        *[other] {" "}Your company took {$cut}.
     }
 wg-contract-completed-owed = "{$title}" is done. You are owed {$pay} {$pay ->
-        [one] thaler
-       *[other] thalers
-    }. It will be paid when you next open a contracts board.
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }. Оплату отримаєш, коли наступного разу відкриєш дошку контрактів.
 wg-contract-failed = "{$title}" failed: {$reason} Any deposit is forfeit.
 wg-contract-void = "{$title}" was called off: {$reason} {$deposit ->
         [0] {""}
@@ -346,9 +354,9 @@ wg-contract-briefing-depth = {$depth ->
 wg-contract-row-holder = held by {$holder}
 wg-contract-harms = -{$points} with {$contractor}
 wg-contract-credits = {$amount} {$credit}
-wg-contract-details-bonus = Bonus
-wg-contract-details-holder = Held by
-wg-contract-details-harms = Standing
+wg-contract-details-bonus = Бонус
+wg-contract-details-holder = Зарезервовано за
+wg-contract-details-harms = Репутація
 wg-contract-employer = Working for {$contractor}, on behalf of {$employer}.
 wg-contract-requires-rope = a coil of load-bearing rope or tow cable
 wg-contract-requires-tether-installer = a tether installer
@@ -366,20 +374,24 @@ cmd-contractpost-hint = wgContract id
 cmd-contractpost-invalid = Expected one wgContract prototype id.
 cmd-contractpost-failed = Could not post {$template}: there is no board, its contractor's station is not in the round, or it has no valid destination.
 cmd-contractpost-done = Posted #{$id} "{$title}" for {$reward} {$reward ->
-        [one] thaler
-       *[other] thalers
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
     }.
 cmd-contractlist-desc = Lists every offer and live contract on the contract board.
 cmd-contractlist-help = Usage: contractlist
 cmd-contractlist-none = Nothing on the contract board.
 cmd-contractlist-entry = #{$id} [{$status}] {$title}: {$reward} {$reward ->
-        [one] thaler
-       *[other] thalers
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
     }, held by {$holder}
 
 ## Guidebook
 
-guide-entry-wg-contracts = Contracts
+guide-entry-wg-contracts = Контракти
 
 ## The second set of objectives.
 

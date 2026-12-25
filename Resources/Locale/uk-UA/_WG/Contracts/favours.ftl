@@ -1,6 +1,6 @@
 ## The Favours tab: what contractors will do, for favours they owe, standing, or both.
 
-wg-contract-tab-favours = Favours
+wg-contract-tab-favours = Послуги
 wg-contract-favours-help = A contractor owes you a favour each time you reach a new rank with it, on every 4th job in a row, when you finish most stories and for low-paid jobs that say so. Favours pay for the bigger things on this tab. The rest costs standing or thalers. Standing can't be spent below neutral, and most things are once a shift.
 wg-contract-favours-empty = No contractor has anything for you yet.
 wg-contract-favours-usable-only = Only what I can use now

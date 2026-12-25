@@ -1,6 +1,6 @@
-  # Contracts
+  # Контракти
 
-  [color=#5fc3e4]Contract boards[/color] stand at the crossing of the central plaza on Caelestinus Central, and beside each of its dock arms. Every station in the sector that pays for work posts there: deliveries, hauling, supply orders, mining quotas, bounties, salvage, science and escorts. Anyone can sign a contract, Vagrants included, and the first tier asks for nothing but a shuttle.
+  [color=#5fc3e4]Дошки контрактів[/color] стоять на перехресті центральної площі Caelestinus Central і біля кожного її причалу. Там публікують роботу всі станції сектору, що платять за неї: доставлення, перевезення, замовлення припасів, квоти на видобуток, винагороди за цілі, утилізацію, наукові роботи й супровід. Контракт може взяти будь-хто, навіть волоцюга, а для першого рівня потрібен лише шатл.
 
   <Box>
     <GuideEntityEmbed Entity="WGContractBoard"/>
@@ -9,155 +9,155 @@
     <GuideEntityEmbed Entity="WGContractFlightRecorder"/>
   </Box>
 
-  The board opens on a chart of the sector: Kyphrus, its worlds, the Lattice bands and the stations, with each offer drawn where its work lies. The rail beside the chart filters offers by the kind of work, career, band, tier and contractor. The search box finds contracts by title or contractor, here and in the PDA app.
+  На дошці відкривається карта сектору: Кіфрус, його світи, смуги Lattice й станції. Кожна пропозиція позначена там, де треба виконувати роботу. Панель збоку фільтрує пропозиції за видом роботи, професією, смугою, рівнем і замовником. Пошук знаходить контракти за назвою чи замовником — на дошці або в застосунку КПК.
 
-  ## Signing a Contract
+  ## Підписання контракту
 
-  1. Open a board, or the [color=#5fc3e4]Contracts[/color] app on your PDA, and pick an offer. Each offer says who you are working for, and on behalf of which faction or company. It shows the reward, any deposit, the time allowed and exactly what is asked: the stations, the counts and the goods.
-  2. Sign it. Any deposit comes out of your bank, and it is paid back with the reward. A contract signed from the PDA hands out its cargo at the nearest board that posts it. The cargo is left on the [color=#5fc3e4]contract pad[/color], the blue marking beside the board, or at the station named as the pickup. With no pad nearby, it goes on the nearest clear floor in front of the board. You get a message saying where it is, and the contract in your PDA shows which way to walk until you pick it up.
-  3. Track it in the Contracts app, which shows the objectives, the time left, where to go and coordinates for anything out in space. Type the coordinates into your helm's waypoint panel to fly there.
-  4. Finish before the clock runs out. The reward and the deposit go straight to your bank.
+  1. Відкрий дошку або застосунок [color=#5fc3e4]«Контракти»[/color] на КПК і вибери пропозицію. У кожній зазначено, на кого ти працюєш і від імені якої фракції чи компанії. Також показано винагороду, заставу, час на виконання й точні вимоги: станції, кількість і товари.
+  2. Підпиши контракт. Заставу знімуть із твого рахунку й повернуть разом із винагородою. Якщо підписати контракт на КПК, вантаж видадуть на найближчій дошці, де його розміщено. Його залишать на [color=#5fc3e4]контрактному майданчику[/color] — синій позначці біля дошки — або на станції, зазначеній як місце отримання. Якщо поруч немає майданчика, вантаж залишать на найближчому вільному місці перед дошкою. Ти отримаєш повідомлення про місце, а в контракті на КПК буде маршрут, яким можна дійти до вантажу.
+  3. Відстежуй контракт у застосунку «Контракти». Там показано цілі, час, що лишився, місце призначення та координати всього, що є в космосі. Введи координати в панель маршрутних точок за штурвалом, щоб долетіти.
+  4. Заверши роботу до кінця відліку. Винагорода й застава одразу надійдуть на твій рахунок.
 
-  Abandoning a contract, losing its cargo or running out of time forfeits the deposit.
+  Якщо покинути контракт, загубити його вантаж або не вкластися в час, заставу буде втрачено.
 
-  ## Crews
+  ## Екіпажі
 
-  Contracts belong to your crew from Crew Setup. On your own, you are a crew of one. A crew holds one contract at a time, and one more each time it doubles: two members hold two, four hold three, eight hold four and sixteen hold five.
+  Контракти належать твоєму екіпажу з меню «Налаштування екіпажу». Сам собі ти екіпаж з однієї людини. Екіпаж може мати один активний контракт, а щоразу після подвоєння кількості учасників — ще один: двоє учасників можуть мати два контракти, четверо — три, восьмеро — чотири, шістнадцятеро — п'ять.
 
-  When a public contract is done, the reward is split evenly between everyone in the crew who is playing this shift. A member's company takes its cut of their share, and the deposit goes back to whoever signed. Crewmates see each other's contracts in the Signed tab and in the Contracts app. Only the crewmate who signed a contract can abandon it.
+  Після виконання публічного контракту винагороду порівну ділять учасники екіпажу, які грають цього раунду. Компанія учасника забирає свою частку з його виплати, а заставу повертають тому, хто підписав контракт. У вкладці «Підписані» й у застосунку «Контракти» учасники бачать контракти одне одного. Покинути контракт може лише той, хто його підписав.
 
-  At the Filthy Grail one signature takes a private job for the whole crew: everyone on it shares the pay, the standing and the heat. It uses a separate slot. The Bench sometimes posts a competing assignment. Judges and the Overseer have 60 seconds to claim it in Dispatch. It opens to civilian crews immediately if no officer can take it. A response contract grants no police powers. Both jobs involve the same target, and only the first side to finish gets paid.
+  У «Брудному кубку» один підпис бере приватне завдання для всього екіпажу: всі учасники ділять виплату, репутацію й рівень розшуку. Для нього є окремий слот. Часом контора суддів публікує суперницьке завдання. Судді й наглядач мають 60 секунд, щоб забрати його в диспетчерській. Якщо жоден офіцер не візьме контракт, його одразу відкриють цивільним екіпажам. Контракт у відповідь не дає поліцейських повноважень. Обидва завдання стосуються тієї самої цілі, і заплатять лише стороні, яка завершить роботу першою.
 
-  Work a crew does together pays more as the crew grows. Mining contracts add up to 50% of their pay for each crewmate after the first. Bounties, salvage, escorts and surveys add 25% or more. The bonus counts up to four extra crewmates. Before you sign, the board shows what your crew would be paid in all and each member's share.
+  Спільна робота приносить екіпажу більше зі збільшенням його складу. Шахтарські контракти додають до виплати до 50% за кожного учасника після першого. За винагороди, утилізацію, супровід і дослідження дають ще 25% або більше. Бонус враховує до чотирьох додаткових учасників. Перед підписанням дошка показує загальну виплату екіпажу й частку кожного.
 
-  Some contracts are [color=#e0b050]crew work[/color]: bulk quotas, strip claims and infested hulks. They need a crew of a given size in the sector, and they pay for that whole crew, so each share beats a solo contract.
+  Деякі контракти призначені для [color=#e0b050]спільної роботи екіпажу[/color]: великі квоти, претензії на ділянки й заражені корпуси. Для них у секторі потрібен екіпаж визначеного розміру. Виплату нараховують на весь екіпаж, тож кожен отримає більше, ніж за самостійний контракт.
 
-  ## Kinds of Work
+  ## Види роботи
 
-  - **Delivery**: sealed parcels, carried by hand. They count as delivered the moment you walk them aboard the destination station.
-  - **Hauling**: contract crates that need a hold or a lot of dragging. The same rule applies: get them aboard the destination station.
-  - **Supply** and **Mining**: you are handed a manifest parcel. Use goods on it, or use it on goods, an ore bag or a crate, and it takes only what the manifest still needs, splitting stacks as it goes. Carry it aboard the contractor's station once it is full. Examine the parcel to see what is still missing.
-  - **Bounties**: a target ship appears out in space and shows on the sector radar. Destroy it. The hull it leaves is yours to claim if you can. Targets appear well outside the Lattice's anchors, further out at higher tiers. The hardest bounties are searches instead, described below.
-  - **Groups**: some bounties are two to four ships that fight together. Light ships circle you from different sides and take turns closing in. A heavy ship stands off and shoots. They pick one of your ships to fire on and aim for its engines. A ship that is hurt pulls back while the others keep you busy. They call these moves on the radio.
-  - **Salvage**: a wreck appears out in space with something worth recovering aboard. Find it and bring it to the station named.
-  - **Escort**: a freighter waits for you at a rendezvous near the contractor's station. Once you arrive, it sets off for its destination, and raiders may be waiting. The contract is done when it gets there.
-  - **Science**: a derelict with anomalies aboard appears out in space. Scan every one with an anomaly scanner before any of them collapses. Scanners are in the contractor tool loadout and on any protolathe. Some derelicts are infested, so bring weapons.
-  - **Mail runs**: one parcel for each of several stations. Each parcel counts only at the station it is addressed to.
-  - **Sweeps**: fly within range of each survey point. The next one is always on your waypoints.
-  - **Buoy runs**: collect the buoys at the board, and set one adrift in open space at each marked point. Throw it out of an airlock or carry it out on a spacewalk. A buoy left aboard a ship doesn't count.
-  - **Pickets**: hold a point in open space for a few minutes. Raiders come once you arrive. The clock only runs while someone is there, and destroying the raiders also finishes the job.
-  - **Clearing**: destroy every carp nest aboard a wreck. The nests keep spawning carp until they are gone.
-  - **Beacon repairs**: weld a derelict beacon back together and fit a power cell. The derelict jumps away a while later.
-  - **Downloads**: stay beside a derelict terminal while it downloads. It only runs with someone beside it, and hostiles come in waves.
-  - **Inspections**: board a stopped smuggler and inspect its suspect cargo crate by right-clicking it. Its crew will fight.
-  - **Salvage operations**: one battle wreck that needs its anomalies scanned, its flight recorder brought home and its hull towed.
-  - **Chains**: some bounties turn up a lead. The next contract is posted for your crew alone, for a short while.
-  - **Tows**: a dead hull appears out in space. Tether it to within range of the contractor's station. You must be carrying a coil of rope and a tether installer to sign one. It fails if the hull is destroyed.
-  - **Planetside**: recoveries, rescues, den clearing, relay repairs, downloads, caches and anomaly surveys at a site on one of the sector's worlds. The board names the world, and once you sign, the site's signal is marked in orbit. Land and find it. The world's wildlife holds the site, and it gets worse on tougher contracts. No contracts are posted for Carcinoma.
-  - **Construction**: collect prefab kits at the board and set each one down on the ground at the site. Each unfolds by itself into what it is: a beacon, a generator, a solar panel, a colony fab and more. What you build stays.
-  - **Outpost build**: six contracts in a row on one site, for the Colonial Development Office at Central or the USSP. Stake the claim, clear the ground, raise power and set up fabrication. Then hold the outpost while the fab core works, and commission it with a parcel of materials. It takes about two hours and pays roughly a million thalers in all, a share at every stage.
+  - **Доставлення**: запечатані пакунки, які треба нести в руках. Вони вважаються доставленими, щойно ти занесеш їх на цільову станцію.
+  - **Перевезення**: контрактні ящики, для яких потрібен вантажний відсік або багато тягати. Правило те саме — занеси їх на цільову станцію.
+  - **Постачання** й **видобуток**: тобі видають пакунок із переліком. Скористайся товарами на ньому або ним на товарах, мішку руди чи ящику. Він забере тільки те, чого ще бракує за переліком, і розділить стопки. Заповнений пакунок занеси на станцію замовника. Оглянь його, щоб побачити, чого ще не вистачає.
+  - **Винагороди за ціль**: корабель-ціль з'являється в космосі й на радарі сектору. Знищ його. Залишений ним корпус можна привласнити. Цілі з'являються далеко за якорями Lattice, а з вищим рівнем — ще далі. Найскладніші контракти на ціль є пошуками, про які йдеться нижче.
+  - **Групи кораблів**: деякі цілі — це два-чотири кораблі, що б'ються разом. Легкі кораблі кружляють із різних боків і атакують по черзі. Важкий корабель тримається на відстані й стріляє. Вони вибирають один із твоїх кораблів і ціляться в двигуни. Пошкоджений корабель відступає, поки інші відволікають тебе. По радіо вони повідомляють про ці маневри.
+  - **Утилізація**: у космосі з'являється уламок із цінністю, яку треба забрати. Знайди його й доправ на вказану станцію.
+  - **Супровід**: біля станції замовника тебе чекатиме вантажний корабель. Коли ти прибудеш, він вирушить до місця призначення, де можуть чатувати рейдери. Контракт завершиться, коли корабель туди дістанеться.
+  - **Наука**: у космосі з'являється покинутий корабель з аномаліями. Проскануй кожну сканером аномалій, поки вона не зникла. Сканери є в комплекті інструментів замовника й на будь-якому протолаті. Деякі покинуті кораблі заражені, тож візьми зброю.
+  - **Поштова доставка**: по одному пакунку для кількох станцій. Кожен зараховується лише на станції, якій його адресовано.
+  - **Обліт**: підлети до кожної точки дослідження. Наступна завжди є серед маршрутних точок.
+  - **Доставка буїв**: забери буї на дошці й розмісти по одному у відкритому космосі в кожній позначеній точці. Викинь їх через шлюз або винеси під час виходу в космос. Буй, залишений на кораблі, не зараховується.
+  - **Пікети**: кілька хвилин утримуй точку у відкритому космосі. Коли ти прибудеш, прийдуть рейдери. Відлік триває, лише поки там хтось є. Знищення рейдерів також завершує завдання.
+  - **Зачистка**: знищ усі гнізда коропів на уламку. Поки вони не зникли, з них і далі з'являються коропи.
+  - **Ремонт маяка**: зварюй покинутий маяк і встанови батарею. Згодом він стрибне геть.
+  - **Завантаження даних**: залишайся біля термінала покинутого корабля, поки триває завантаження. Він працює лише за чиєїсь присутності, а вороги приходять хвилями.
+  - **Інспекція**: візьми на абордаж зупиненого контрабандиста й оглянь підозрілий вантажний ящик, клацнувши по ньому правою кнопкою. Його екіпаж битиметься.
+  - **Операції з утилізації**: один бойовий уламок, на якому треба просканувати аномалії, забрати додому бортовий самописець і відбуксирувати корпус.
+  - **Ланцюги**: деякі контракти на ціль дають зачіпку. На короткий час наступний контракт публікують лише для твого екіпажу.
+  - **Буксирування**: у космосі з'являється нерухомий корпус. Прибуксируй його в зону досяжності станції замовника. Щоб підписати контракт, потрібні котушка троса й установник троса. Якщо корпус знищать, контракт провалиться.
+  - **На планеті**: пошук, порятунок, зачистка лігва, ремонт ретранслятора, завантаження даних, пошук схованок і дослідження аномалій на ділянці одного зі світів сектору. Дошка вказує світ, а після підписання сигнал ділянки позначається на орбіті. Приземлись і знайди її. Ділянку охороняє місцева фауна, і на складних контрактах вона небезпечніша. Для Карциноми контрактів не публікують.
+  - **Будівництво**: забери на дошці готові набори й розклади їх на землі на ділянці. Кожен сам розгорнеться у відповідний об'єкт: маяк, генератор, сонячну панель, фабрикатор колонії тощо. Побудоване залишиться.
+  - **Будівництво форпосту**: шість послідовних контрактів на одній ділянці для Управління колоніального розвитку в Централі або USSP. Закріпи ділянку, розчисть її, забезпеч живленням і запусти виробництво. Потім захищай форпост, поки працює фабрикатор, і введи його в експлуатацію пакунком матеріалів. Це займає близько двох годин і приносить загалом приблизно мільйон талерів — виплату за кожен етап.
 
-  ## Bonuses, Complications and Stages
+  ## Бонуси, ускладнення й етапи
 
-  - **Bonuses**: some offers list optional bonuses, each paying a share more when met. They include finishing within a set time, bringing every crewmate home alive and delivering every parcel undamaged. Fragile parcels dent if they are thrown. The contract's page shows each bonus as open, met or lost.
-  - **Complications**: an offer marked "Complications possible" may change once you are under way. The drop-off may be an ambush, the target may have friends, a rival crew may come for the same salvage, or the wreck may be rigged. You are told when it happens, and it pays extra. After one, your next two contracts run without a complication.
-  - **Another buyer**: some deliveries have a rival who would pay more for the cargo. Take it to their station instead and set it down there, and the sale stands, but the client holds it against you. Cargo carried aboard in your hands or a bag is not sold.
-  - **Searches**: the hardest bounties give no waypoint at first. A circle on the chart shows where the target was last sighted, and each new sighting narrows it until the target is pinned down.
-  - **Stages**: some contracts run in stages, such as finding a raider's trail and then bringing it down. Each stage has its own waypoint and pays its share as it is done.
+  - **Бонуси**: у деяких пропозиціях є додаткові цілі, за які платять більше. Наприклад, встигнути до визначеного часу, повернути всіх членів екіпажу живими або доставити всі пакунки неушкодженими. Крихкі пакунки мнуться, якщо їх кинути. На сторінці контракту кожен бонус позначено як доступний, виконаний або втрачений.
+  - **Ускладнення**: пропозиція з позначкою «Можливі ускладнення» може змінитися вже після початку роботи. Місце доставки може виявитися засідкою, у цілі можуть бути союзники, суперницький екіпаж може прийти по ті самі уламки або корабель може бути замінований. Ти отримаєш повідомлення, а винагорода зросте. Після ускладнення наступні два контракти пройдуть без нього.
+  - **Інший покупець**: за деякі доставлення конкурент готовий заплатити більше. Відвези вантаж на його станцію й залиш там, щоб продаж відбувся, але замовник цього не забуде. Вантаж, який ти несеш у руках чи сумці на борту корабля, не продається.
+  - **Пошуки**: за найскладніші винагороди за ціль спершу не дають маршрутної точки. Коло на карті показує останнє відоме місце цілі. Кожне нове спостереження звужує зону пошуку, доки ціль не знайдуть.
+  - **Етапи**: деякі контракти складаються з етапів, наприклад пошуку сліду рейдера й подальшого знищення. Для кожного етапу є власна маршрутна точка й окрема частина виплати.
 
-  ## Risk Tiers and Standing
+  ## Рівні ризику й репутація
 
-  Every contract has a risk tier from 1 to 5. Tiers 1 and 2 suit a civilian shuttle and are open to everyone. Higher tiers want a real hold, a gunboat or a crewed warship, and they need standing with whoever posts them.
+  Кожен контракт має рівень ризику від 1 до 5. Рівні 1 і 2 підходять для цивільного шатла й доступні всім. Для вищих потрібен повноцінний вантажний відсік, канонерський човен або військовий корабель з екіпажем, а також репутація в замовника.
 
-  Your standing with each contractor is kept between shifts, for each character. Finishing a contract raises it, and higher tiers raise it more. Each bonus met adds a little. Work two tiers or more beneath what your rank opens earns only 25% of the usual standing. Failing or abandoning a contract lowers it.
+  Репутація з кожним замовником зберігається між змінами окремо для кожного персонажа. Виконання контракту підвищує її, а вищі рівні дають більше. Кожен виконаний бонус додає трохи. Якщо працювати на два або більше рівнів нижче доступного за рангом, нараховується лише 25% звичайної репутації. Провал або відмова від контракту її знижують.
 
-  Some work for one side costs standing with its rival, and the contract says so before you sign. Good standing never decays. Bad standing recovers a little each shift you play.
+  Деякі завдання для однієї сторони знижують репутацію в її суперника. Про це попереджають перед підписанням. Хороша репутація не погіршується з часом. Погана трохи відновлюється після кожної зміни, у якій ти граєш.
 
-  - [color=#e06060]Hostile[/color]: they won't deal with you at all.
-  - [color=#e0b050]Distrusted[/color]: tier 1 work only.
-  - Applicant (neutral): tiers 1 and 2.
-  - Junior Contractor opens tier 3, pays a little more and takes a little off at the contractor's station.
-  - Contractor opens tier 4, pays more again and waives deposits.
-  - Experienced Contractor opens tier 5, and the contractor starts paying you a retainer each shift you play.
-  - Senior Contractor and Partner see new work a couple of minutes before anyone else. They are paid the most, get the best prices and draw the largest retainers.
+  - [color=#e06060]Ворожий[/color]: замовник узагалі не матиме з тобою справ.
+  - [color=#e0b050]Недовірений[/color]: доступні лише контракти рівня 1.
+  - Заявник, нейтральний: рівні 1 і 2.
+  - Молодший підрядник: відкриває рівень 3, дає трохи кращу оплату й невелику знижку на станції замовника.
+  - Підрядник: відкриває рівень 4, платить ще більше й не вимагає застави.
+  - Досвідчений підрядник: відкриває рівень 5, а замовник починає платити тобі регулярну винагороду за кожну зміну, у якій ти граєш.
+  - Старший підрядник і партнер бачать нові контракти на кілька хвилин раніше за інших. Вони отримують найбільшу оплату, найкращі ціни й найбільші регулярні винагороди.
 
-  Only one contractor pays you a retainer each shift: whichever pays the most.
+  За зміну регулярну винагороду платить лише один замовник — той, що платить найбільше.
 
-  At most contractors' own stations, each rank from Junior Contractor up takes a little more off at the vending machines and traders' counters. Some contractors also take a little off their trade wherever it is sold: the Port Authority's deposit boxes, Mieyo's drydock work and Colonial Development's vehicles. If you're Distrusted, you pay more at the contractor's station. If you're Hostile, you're turned away there, except at Central, where you pay 25% more instead.
+  На більшості станцій замовників кожен ранг від молодшого підрядника дає трохи більшу знижку у торговельних автоматах і крамницьких прилавках. Деякі замовники також надають знижку на власні послуги де б їх не продавали: депозитні скриньки Портової адміністрації, роботу сухого доку Mieyo й транспорт Управління колоніального розвитку. Недовірений платить більше на станції замовника. Ворожого туди не пускають, окрім Централі, де він натомість платить на 25% більше.
 
-  The board's Standing tab shows where you are with each contractor, what your rank gives you, what the next one adds and the latest changes this shift.
+  У вкладці «Репутація» дошка показує твої відносини з кожним замовником, переваги поточного рангу, наступні переваги й останні зміни за цей раунд.
 
-  ## Runs, Favours and Newcomers
+  ## Серії, послуги й новачки
 
-  Jobs in a row for the same contractor in one shift earn a little more standing each time. After three in a row, the contractor pays you its regular's rate. Failing or abandoning one of its jobs, or working against it, ends the run.
+  За кілька завдань поспіль для того самого замовника протягом зміни репутація зростає трохи швидше. Після трьох поспіль замовник платить за звичайним тарифом для постійних виконавців. Провал, відмова від його завдання або робота проти нього переривають серію.
 
-  A contractor owes you a favour the first time you reach each rank with it, on every 4th job in a row, when you finish most stories and for low-paid jobs that say so. You can hold up to three with each contractor, and you lose them if your standing with it falls below neutral. On an offer's page, a favour swaps the offer for a different job or holds it for you for a while. On your own contract's page, a favour adds time or lets you off without losing standing.
+  Замовник надає тобі послугу, коли ти вперше досягаєш кожного рангу, за кожне 4-те завдання поспіль, після завершення більшості історій і за низькооплачувані роботи, де це вказано. Можна накопичити до трьох послуг від кожного замовника, але вони зникають, якщо репутація падає нижче нейтральної. На сторінці пропозиції послуга замінює її іншим завданням або ненадовго резервує для тебе. На сторінці власного контракту послуга додає час або дає відмовитися без втрати репутації.
 
-  The board's Favours tab lists what each contractor offers. Favours pay for the bigger things: an escort wing for your ship, a supply drop on a world, a recall beacon, danger money on a live job, warrant intel, a drydock credit note, a vehicle loan or a commendation on the cargo channel.
+  У вкладці «Послуги» на дошці перелічено пропозиції замовників. Вони дають значні переваги: крило супроводу для корабля, вантаж припасів на світ, маяк відкликання, доплату за ризик для активного завдання, розвіддані щодо ордера, кредитну записку сухого доку, позику транспортного засобу або подяку в каналі карго.
 
-  Standing pays for the smaller things, and it can't be spent below neutral: gear loans, food, shop chits, a pay advance, a new job held for you, the hidden market feed, a market tip, a counter credit note or an import licence. Some things are sold for thalers instead, at your rank's price.
+  Репутація дає дрібніші переваги, і її не можна витратити нижче нейтрального рівня: позики спорядження, їжу, крамницькі талони, аванс, нове завдання в резерві, доступ до закритої стрічки ринку, пораду щодо ринку, кредитну записку прилавка або ліцензію на імпорт. Деякі речі продають за талери за ціною, що залежить від рангу.
 
-  From Senior Contractor, a contractor gives you a commendation ribbon to wear. At Partner, it gives you a loyalty card for its station's shops, which stacks with your rank's prices. Sevastopol exchanges one faction's scrip for another's. Most things are once a shift, and the better ones need a higher rank. Loaned gear is taken back when its time is up, and almost nothing a contractor hands over can be resold. A contractor can also put in a word for you with any contractor that isn't its rival.
+  Починаючи зі старшого підрядника, замовник видає стрічку подяки, яку можна носити. На ранзі партнера він дає картку постійного покупця для своїх крамниць. Вона додається до знижки за ранг. Sevastopol обмінює скрип однієї фракції на скрип іншої. Більшість послуг доступна раз на зміну, а для кращих потрібен вищий ранг. Позичене спорядження забирають після завершення строку, і майже нічого з виданого замовником не можна перепродати. Замовник також може замовити за тебе добре слово в будь-якого свого конкурента.
 
-  Senior Contractors and Partners who finish a job with a newcomer in their crew earn extra standing for bringing them along. A newcomer is a player new to the sector, still an Applicant with that contractor. A newcomer's first finished contract each shift pays 50% more. Work on a dangerous world earns more standing as well as more money.
+  Старші підрядники й партнери, які виконують завдання з новачком у екіпажі, отримують додаткову репутацію за те, що взяли його із собою. Новачок — це гравець, який нещодавно прибув у сектор і досі має статус заявника в цього замовника. За перший виконаний контракт новачок отримує за зміну на 50% більше. Робота на небезпечному світі також дає більше репутації й грошей.
 
-  ## Stories
+  ## Історії
 
-  Stories are chains of contracts, told a chapter at a time. Your progress is saved with your character, and the next chapter is held on the board for you. A story pays well at the end, usually with a favour and standing with its contractor, and some chapters pay something of their own. When a chapter is on the board, click its story's card on the Stories tab to open it, then take it like any other job.
+  Історії — це ланцюжки контрактів, поділені на розділи. Прогрес зберігається для персонажа, а наступний розділ резервується для тебе на дошці. За завершення історії добре платять, зазвичай послугою й репутацією в замовника. Деякі розділи також мають окрему винагороду. Коли розділ з'явиться на дошці, відкрий його картку у вкладці «Історії», а потім візьми завдання як звичайний контракт.
 
-  New players are offered **First steps**, a story that walks them through their first jobs. Anyone who doesn't need it can turn it off in the Interface tab of the Wolfgate options. Their place in it is kept if they turn it back on.
+  Новачкам пропонують історію **Перші кроки**, яка проводить їх через перші завдання. Якщо вона не потрібна, її можна вимкнути у вкладці «Інтерфейс» параметрів Wolfgate. Якщо ввімкнути знову, прогрес збережеться.
 
-  Now and then a story is open to the whole sector as a sector event. Each chapter goes up on every board for anyone to sign, at any rank. The cargo channel announces when enough of it is done, and the next chapter follows. Everyone who took part shares the reward at the end, or part of it if the shift ends first. The Stories tab lists a running event first, with the sector's progress.
+  Час від часу історію відкривають усьому сектору як подію. Кожен її розділ з'являється на всіх дошках і доступний на будь-якому ранзі. Канал карго повідомляє, коли достатньо гравців завершать роботу, після чого з'являється наступний розділ. Наприкінці всі учасники ділять винагороду, або її частину, якщо раунд завершиться раніше. У вкладці «Історії» активну подію показано першою разом із прогресом сектору.
 
-  Your standing and stories belong to the character. If you rename the character, the record goes with it. If you delete the character, the record is set aside, so a new character with the same name starts afresh.
+  Репутація й історії належать персонажу. Після зміни його імені записи зберігаються. Якщо видалити персонажа, записи відкладуть убік, тож новий персонаж із тим самим ім'ям почне спочатку.
 
-  ## Shops
+  ## Крамниці
 
-  A vending machine's list shows what you pay there, with a line at the top saying which rate or surcharge applies.
+  У переліку торговельного автомата показано ціни для тебе, а у верхньому рядку — застосований тариф або надбавку.
 
-  A shop chit takes 20% off one purchase at its station's vending machines or traders' counters. Hold it in your hand when you buy and it's used up. Anyone can use one, so chits can be given away, traded or sold. They come from the Favours tab, the Port Authority's parcel runs and the faction requisition stores.
+  Крамницький талон знижує ціну однієї покупки на 20% у торговельних автоматах чи крамницьких прилавках своєї станції. Тримай його в руці під час покупки, і він витратиться. Ним може скористатися будь-хто, тож талони можна дарувати, обмінювати чи продавати. Їх видають у вкладці «Послуги», за доставлення пакунків Портової адміністрації та у фракційних крамницях постачання.
 
-  Each shift, one contractor is short-handed, and the cargo channel says which. Finish a job for it and you get a discount at its station for the rest of the shift. Another station holds a sale day, with everything in its vending machines cheaper for everyone.
+  Щозміни одному замовнику бракує працівників, і канал карго повідомляє, якому. Виконай для нього завдання й отримай знижку на його станції до кінця зміни. На іншій станції триває день розпродажу, коли в усіх торговельних автоматах дешевше.
 
-  From Contractor, what you sell over a station's cargo pallets fetches a little more if its contractor knows you, and more again at each rank after. Trade crates are left out, because they have their own market.
+  Починаючи з рангу підрядника, продаж товарів на вантажних піддонах станції приносить трохи більше, якщо її замовник тебе знає. З кожним наступним рангом виплата зростає. Торговельні ящики не враховуються, бо мають власний ринок.
 
-  Some faction requisition stores keep stock for those in good standing with the faction's board. The UN fleet's and Mieyo's sell a shop chit from Junior Contractor, a drydock voucher from Experienced Contractor and a Drift stabiliser from Senior Contractor. The Dynasty's and the ASF's sell the voucher and the stabiliser, and the ASF's a Lattice relay as well.
+  У деяких фракційних крамницях постачання є товари для тих, хто має добру репутацію в керівництва фракції. Флот ООН і Mieyo продають крамницький талон від рангу молодшого підрядника, ваучер сухого доку від досвідченого й стабілізатор дрейфу від старшого. Династія й ASF продають ваучер і стабілізатор, а ASF також продає ретранслятор Lattice.
 
-  New to the sector? The board's **No ship needed** switch shows only work you can do on foot from where you are: errands across a station, pest control or jobs on the world you're on. An errand's label names the contract pad it goes to. Examine the cargo or open the contract in your PDA to see which way that pad is, then set the cargo down on it. For pest control, the PDA shows which way the nearest pest is. The Port Authority's ferry calls at three or four stations a trip and carries passengers for free while it's docked. For a favour, the Port Authority lends you a shuttle for 45 minutes.
+  Щойно прибув у сектор? Увімкни на дошці фільтр **Без корабля**, щоб бачити роботу, яку можна виконати пішки там, де ти є: доручення на станції, боротьбу зі шкідниками чи роботу на місцевому світі. У назві доручення вказано контрактний майданчик. Оглянь вантаж або відкрий контракт на КПК, щоб дізнатися, де майданчик, а тоді поклади на нього вантаж. Для боротьби зі шкідниками КПК показує напрямок до найближчого шкідника. Пором Портової адміністрації за рейс заходить на три-чотири станції й безплатно перевозить пасажирів, поки стоїть біля причалу. За послугу Портова адміністрація позичить тобі шатл на 45 хвилин.
 
-  ## Claimed Work
+  ## Закріплена робота
 
-  Bounty targets and salvage wrecks show who holds the contract on every radar: *claimed: their crew*. Your crew get a waypoint for your contract's target on the ships you are aboard, and it follows the target as it moves.
+  На будь-якому радарі біля цілі з винагородою чи уламка для утилізації видно, кому належить контракт: *закріплено: їхній екіпаж*. На кораблях, де перебуває твій екіпаж, для цілі за контрактом з'являється маршрутна точка, що рухається разом із нею.
 
-  The claim shows whose job it is. Firing on someone else's target costs no standing, so defend yourself if it turns on you, but the pay still goes to the crew that holds the contract.
+  Позначка лише вказує, чия це робота. За постріл у чужу ціль репутацію не знижують, тож захищайся, якщо вона нападе. Але виплату отримає екіпаж, за яким закріплено контракт.
 
-  ## Faction Boards
+  ## Фракційні дошки
 
-  Each faction keeps its own boards by its docks. The TSF posts on the Halcyon, the USSP Commissariat on Camelot and the Dynasty Quartermaster on Helios. The Settlers' Council posts on the Stellar Blessing, and the ASF Field Research Office on the Lantern Post. The Viper Group posts in its office hall on Camelot, and Mieyo in its operations office on Hokkaido.
+  Кожна фракція має власні дошки біля своїх причалів. TSF публікує роботу на Halcyon, комісаріат USSP — на Camelot, а квартирмейстер Династії — на Helios. Рада поселенців розміщує контракти на Stellar Blessing, а польовий дослідницький відділ ASF — на Lantern Post. Група Viper має дошку в офісному коридорі Camelot, а Mieyo — у своєму операційному офісі на Hokkaido.
 
-  These boards post work for their own members only. On top of thalers, they pay in UN military credits, data chits, reward grants, ship component crates or MMC industrial credits. Work for one faction costs standing with its rivals. The Vipers' work is deniable and rarely costs anything, and Mieyo sells to everyone.
+  Ці дошки пропонують роботу лише членам відповідних фракцій. Крім талерів, вони платять військовими кредитами ООН, жетонами даних, грантами винагород, ящиками корабельних компонентів або промисловими кредитами MMC. Робота для однієї фракції знижує репутацію в її суперників. Завдання Viper можна заперечити й вони рідко чогось коштують, а Mieyo продає всім.
 
-  Supplies you deliver to a faction's own station stay with that faction. Materials go into its material silo, and what the silo won't take is left in a receiving crate at its contract pad.
+  Припаси, доставлені на станцію фракції, лишаються в неї. Матеріали потрапляють до її силосу, а все, що туди не вміщується, кладуть у приймальний ящик на контрактному майданчику.
 
-  - **UN fleet**: hunt Dynasty patrols and warships, escort UN convoys through Dynasty ambushes, impound prizes, run customs blockades, repair lane beacons, sweep for jammers, recover classified data and keep the fleet supplied.
-  - **Dynasty**: raid UN convoys, break patrols, sink warships, hunt the bounty hunters sent after you, take hostages and collect the ransom, run contraband and strongboxes, and plunder wrecks.
-  - **USSP**: the Union's planet builders. Claims, site surveys and the outpost build, with rations, reactor fuel, defence, convoys and ammunition for the freeport.
-  - **Viper Group**: raids on UN convoys and Dynasty patrols, rival culls, prize hulls, relic hunts, data heists, extractions and protection work. They pay in ship component crates on top, the parts their ship vouchers are printed from.
-  - **Settlers' Council** (UN civilians): seeds, rations and clinic stock, greenhouse and housing builds, letters home, settler escorts, and keeping the colony's approaches clear.
-  - **ASF**: anomaly surveys, artifact and probe recovery, gravimetry, exotic samples and anomaly cores, research vessel escorts and xeno nest studies, paid in reward grants on top.
+  - **Флот ООН**: полюй на патрулі й військові кораблі Династії, супроводжуй конвої ООН через засідки Династії, затримуй трофеї, проривай митні блокади, ремонтуй маяки маршрутів, шукай глушники, повертай секретні дані й постачай флот.
+  - **Династія**: нападай на конвої ООН, знищуй патрулі, топи військові кораблі, полюй на мисливців за головами, яких на тебе нацькували, бери заручників і вимагай викуп, перевозь контрабанду й скрині та грабуй уламки.
+  - **USSP**: спілка будівельників планет. Закріплення ділянок, їхнє дослідження та будівництво форпостів, постачання пайків, палива реакторів, засобів оборони, конвоїв і боєприпасів для вільного порту.
+  - **Група Viper**: рейди на конвої ООН і патрулі Династії, зачистка суперників, захоплення кораблів, пошуки реліквій, крадіжка даних, евакуація й охорона. Додатково вони платять ящиками корабельних компонентів — деталями, з яких видають ваучери на кораблі.
+  - **Рада поселенців** (цивільні ООН): насіння, пайки й запаси клініки, будівництво теплиць і житла, листи додому, супровід поселенців і зачистка підступів до колонії.
+  - **ASF**: дослідження аномалій, пошук артефактів і зондів, гравіметрія, екзотичні зразки й ядра аномалій, супровід дослідницьких суден і вивчення гнізд чужинців. Додатково платять грантами винагород.
 
-  The heaviest raids and hunts are not posted while the sector is under a Contested invasion.
+  Найскладніші рейди й полювання не публікують, поки в секторі триває вторгнення в режимі «Contested Sector».
 
-  ## Who Posts
+  ## Хто публікує контракти
 
-  - [color=#37946e]Caelestinus Port Authority[/color]: mail and freight out of Central.
-  - [color=#4d8fd6]The Bench[/color]: bounties near Central, and evidence recovery.
-  - [color=#d9d9d9]Mieyo Manufacturing Concern[/color] (MMC Hokkaido): ore quotas, refined stock and claim jumpers.
-  - [color=#009dff]Sevastopol Data Storage[/color]: data couriers, hardware, lost cores and data thieves.
-  - [color=#5fb0e0]Stellar Blessing Colony Board[/color]: colony stores and building stock. It is a good first contractor, next door to Central.
-  - [color=#5b7fe0]TSFMC Logistics Command[/color] (Halcyon): munitions, reactor parts, dispatches and pirate hunting.
-  - [color=#d0573f]Camelot Harbourmaster[/color]: provisions and fuel for the far freeport, exports and smugglers.
-  - [color=#a07fff]Anomalous Lab Directorate[/color]: samples, instruments, anomaly cores and exotic ore.
-  - [color=#7aa35a]Colonial Development Office[/color] (Central): outpost builds on the sector's worlds.
+  - [color=#37946e]Портова адміністрація Caelestinus[/color]: пошта й вантажі з Централі.
+  - [color=#4d8fd6]Контора суддів[/color]: винагороди за цілі поблизу Централі й пошук доказів.
+  - [color=#d9d9d9]Виробничий концерн Mieyo[/color] (MMC Hokkaido): квоти руди, очищені запаси й викрадачі ділянок.
+  - [color=#009dff]Сховище даних Sevastopol[/color]: кур'єри даних, обладнання, загублені ядра й крадії даних.
+  - [color=#5fb0e0]Рада колонії Stellar Blessing[/color]: запаси колонії й будівельні матеріали. Це добрий перший замовник поруч із Централлю.
+  - [color=#5b7fe0]Логістичне командування TSFMC[/color] (Halcyon): боєприпаси, деталі реактора, депеші й полювання на піратів.
+  - [color=#d0573f]Капітан порту Camelot[/color]: припаси й пальне для далекого вільного порту, експорт і контрабандисти.
+  - [color=#a07fff]Управління аномальних лабораторій[/color]: зразки, прилади, ядра аномалій і екзотична руда.
+  - [color=#7aa35a]Управління колоніального розвитку[/color] (Централь): будівництво форпостів у світах сектору.
 
-  A contractor whose station is not in the sector this shift posts nothing.
+  Якщо станції замовника цього раунду немає в секторі, він нічого не публікує.
