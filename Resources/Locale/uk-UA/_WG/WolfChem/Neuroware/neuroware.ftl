@@ -2,28 +2,28 @@ ent-WGNeurowareStick = data stick
     .desc = A small data stick with an unlabelled port and a sampling pin. This one looks blank.
 
 ent-WGNeurowareStickWhiteline = data stick (Whiteline)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickNullLoop = data stick (Null Loop)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickBurst = data stick (Burst)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickRedline = data stick (Redline)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickDamper = data stick (Damper)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickChoir = data stick (Choir.sig)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickHalo = data stick (Halo)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickIdle = data stick (Idle)
-    .desc = A data stick with a hand-written label. The port only fits a synthetic's maintenance jack.
+    .desc = Флешка з написаною від руки наліпкою. Роз’єм підходить лише до сервісного порту синтетика.
 
 ent-WGNeurowareStickBooze = data stick ({ wg-neuroware-booze })
     .desc = A mass-market bar program on a cheap stick, sold wherever drinks are. The port only fits a synthetic's maintenance jack.

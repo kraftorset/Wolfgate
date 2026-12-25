@@ -1,11 +1,11 @@
 ## RoundEndSystem
 
-round-end-system-shuttle-called-announcement = Monolithic Emission Detected. ETA: {$time} {$units}. Enter cryogenic preservation for your safety.
-round-end-system-shuttle-already-called-announcement = An emergency shuttle has already been sent.
-round-end-system-shuttle-auto-called-announcement = Monolithic Emission Detected. ETA: {$time} {$units}. Enter cryogenic preservation for your safety.
-round-end-system-shuttle-recalled-announcement = The Monolithic Emission has receded.
-round-end-system-shuttle-sender-announcement = Sector
-round-end-system-round-restart-eta-announcement = Restarting the round in {$time} {$units}...
+round-end-system-shuttle-called-announcement = Виявлено монолітне випромінювання. Орієнтовний час: {$time} {$units}. Перейдіть у кріосон заради власної безпеки.
+round-end-system-shuttle-already-called-announcement = Аварійний шатл уже відправлено.
+round-end-system-shuttle-auto-called-announcement = Виявлено монолітне випромінювання. Орієнтовний час: {$time} {$units}. Перейдіть у кріосон заради власної безпеки.
+round-end-system-shuttle-recalled-announcement = Монолітне випромінювання відступило.
+round-end-system-shuttle-sender-announcement = Сектор
+round-end-system-round-restart-eta-announcement = Перезапуск раунду через {$time} {$units}...
 
-eta-units-minutes = minutes
-eta-units-seconds = seconds
+eta-units-minutes = хв
+eta-units-seconds = с

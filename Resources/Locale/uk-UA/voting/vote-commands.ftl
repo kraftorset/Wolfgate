@@ -36,7 +36,7 @@ cmd-listvotes-help = Використання: listvotes
 ## Команда 'cancelvote'
 
 cmd-cancelvote-desc = Скасовує активне голосування
-cmd-cancelvote-help = Usage: cancelvote <id>
+cmd-cancelvote-help = Використання: cancelvote <id>
                       ID можна отримати з команди listvotes.
 cmd-cancelvote-error-invalid-vote-id = Невірний ID голосування
 cmd-cancelvote-error-missing-vote-id = Відсутній ID
