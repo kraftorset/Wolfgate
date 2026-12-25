@@ -3,7 +3,7 @@
 guide-entry-nf14 = Основи Wolfgate
 guide-entry-basics = Початковий посібник
 guide-entry-bank = Центральний банк Колосса
-guide-entry-safety-deposit-box = Система сейфових скриньок
+guide-entry-safety-deposit-box = Система приватних скриньок
 guide-entry-piloting = Пілотування
 guide-entry-startinggear = Стартове спорядження
 guide-entry-hiring = Наймання екіпажу

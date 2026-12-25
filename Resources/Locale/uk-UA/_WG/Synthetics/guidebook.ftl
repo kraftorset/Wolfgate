@@ -1,2 +1,2 @@
 # Synthetics: the guidebook page and the book that carries it (SynthsAndYou.xml, book.yml).
-guide-entry-synths-and-you = Синти і ти
+guide-entry-synths-and-you = Синти й ти

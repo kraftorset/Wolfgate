@@ -1,9 +1,9 @@
 
-# Synths and You
+# Синти й ти
 
-A synthetic walks in with a dent in its arm and a battery light blinking. You have never repaired one.
+Синт заходить із вм'ятиною на руці й миготливим індикатором батареї. Ти ще ніколи не ремонтував синта.
 
-You do not need surgery for most of it. You need a few tools, a free pair of hands and the patience to read what the analyzer says.
+Для більшості несправностей хірургія не потрібна. Знадобляться кілька інструментів, вільні руки й терпіння прочитати показники аналізатора.
   <Box>
     <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
     <GuideEntityEmbed Entity="Welder"/>
@@ -12,53 +12,53 @@ You do not need surgery for most of it. You need a few tools, a free pair of han
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-## What a Synthetic Is
+## Що таке синтетик
 
-A synthetic is anyone with the **Synthetic** biotype, which a player picks in the character creator for any species, plus every IPC and Synth. It looks like whatever species it is. Underneath it is a chassis: hydraulic fluid instead of blood, a power cell, a coolant pump, and a positronic core or CCU where the brain would be. It also has a radio on Trinary ([color=#1fb0ff]:\][/color]), the channel all machine people share.
+Синтетик — це будь-який персонаж із біотипом **Синтетичний**, який гравець вибирає під час створення персонажа будь-якого виду, а також кожен IPC і Синт. Зовні він схожий на свій вид. Усередині — шасі: замість крові гідравлічна рідина, а також елемент живлення, помпа охолодження й позитронне ядро або CCU замість мозку. У ньому також є радіо на **Трійковому каналі** ([color=#1fb0ff]:\][/color]), спільному для всіх машинних істот.
 
-Medicine does nothing to a chassis, whether it is a topical, a pill or an injection. The Synth species is the one exception: it digests what it swallows, and swallowed **nanites** repair it. More than about 10 units is an overdose. A synth never bleeds out, never suffocates and never gets infected. It leaks, overheats, shorts and runs flat instead.
+Ліки не діють на шасі, чи то мазь, пігулка або ін'єкція. Вид Синт — виняток: він перетравлює проковтнуте, а **наніти** його ремонтують. Понад приблизно 10 одиниць — передозування. Синт не спливає кров'ю, не задихається й не заражається. Натомість у нього витікає рідина, він перегрівається, коротить і розряджається.
 
-Painkillers do nothing either. A synth's "pain" is sensor load: damage readings piling up in its diagnostics, which a reboot clears (see the end of this page). It is not a reason to reach for a pen.
+Знеболювальні також не діють. «Біль» синта — це навантаження на сенсори: показники пошкоджень накопичуються в діагностиці, а перезавантаження їх очищає (див. кінець цієї сторінки). Це не привід хапатися за шприц-ручку.
 
-Every synthetic speaks the **Encoded Audio Language** as well as the languages of its species, and so do Protogens, cyborgs and AIs. Pick it in the language menu or start a message with ^rob. To anyone else it is a string of scrambled letters, unless they have an encoded audio translator implant.
+Кожен синтетик розмовляє **Encoded Audio Language** та мовами свого виду. Нею також розмовляють протогени, кіборги й ШІ. Вибери її в меню мов або почни повідомлення з ^rob. Для інших це лише набір безладних літер, якщо в них немає імпланта-перекладача закодованого аудіо.
 
-## Reading One
+## Перше сканування
 
-Use a **diagnostic HUD** to see the chassis bar and a **health analyzer** to read the faults. See [Health Bars and Crew Monitoring](WGWolfmedHealthBars) for the full key.
+Використовуй **діагностичний HUD**, щоб бачити шкалу шасі, і **аналізатор здоров'я**, щоб прочитати несправності. Повний опис дивись у розділі [Шкали здоров'я та спостереження за екіпажем](WGWolfmedHealthBars).
 
-**Rebooting** shows a blue bolt with pulsing lights. A sensor overload usually clears on its own after at least ten seconds. A damaged frame takes longer, especially after repeated overloads. Listen for a beep as it comes back online.
+**Перезавантажується** позначено синьою блискавкою з пульсівними вогнями. Зазвичай перевантаження сенсорів зникає саме за десять або більше секунд. Пошкоджене шасі відновлюється довше, особливо після повторних перевантажень. Коли воно знову запуститься, пролунає сигнал.
 
-**Offline** shows a red power symbol. There is no countdown. Scan for faults before trying a manual reboot. A third overload on a damaged frame can force a shutdown until you repair it.
+**Відключено** позначено червоним символом живлення. Зворотного відліку немає. Перед ручним перезавантаженням проскануй несправності. Третє перевантаження пошкодженого шасі може вимкнути його до завершення ремонту.
 
-**Dying** shows a purple flatline. Check the pump, fluid level and core temperature immediately. A badly damaged chassis can shut down after the impact as hydraulic fluid leaks away. Stop the leak, refill the chassis and repair the damaged parts. A grey skull means the core has failed.
+**Вмираючий** позначено фіолетовою прямою лінією. Негайно перевір помпу, рівень рідини й температуру ядра. Сильно пошкоджене шасі може вимкнутися після удару, коли витече гідравлічна рідина. Зупини витік, поповни рідину й відремонтуй пошкоджені частини. Сірий череп означає, що ядро відмовило.
 
-The synth sees its own readout: a list of faults on its screen. You can see the same list. Put a **multitool** on the body (two seconds, hold still) and you link into its **chassis panel**, the window it opens for itself, showing every part, every component and every control. It knows you are there.
+Синт бачить на своєму екрані список несправностей. Ти теж можеш його переглянути. Застосуй **мультитул** до тіла (дві секунди, не рухайся), щоб відкрити його **панель шасі** — вікно, у якому синт бачить усі частини, компоненти й елементи керування. Він знатиме, що ти під'єднався.
   <Box>
     <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-## Repairs by Hand
+## Ремонт вручну
 
-None of this needs an incision. Scan, match the finding to the tool, and work.
+Жоден із цих ремонтів не потребує розрізу. Проскануй шасі, зістав показання з інструментом і беріться до роботи.
 
-**Dent:** a welder or a wrench. The wrench needs no fuel.
+**Вм'ятина:** зварювач або гайковий ключ. Для гайкового ключа пальне не потрібне.
 
-**Breach:** the leak. Hydraulic fluid is running out of a hole in the casing. If a round or a fragment is lodged in it, pull that out first with a **hemostat**; nothing closes the hole while it is there. Then seal it with a welder.
+**Пробоїна:** витік. Гідравлічна рідина витікає крізь отвір у корпусі. Якщо там застрягла куля чи уламок, спершу витягни його **гемостатом**: поки він усередині, отвір не закрити. Потім запаяй його зварювачем.
 
-**Cold and acid damage:** a welder, like a dent.
+**Пошкодження від холоду й кислоти:** зварювач, як і для вм'ятини.
 
-**Short circuit, electrical damage:** a cable coil.
+**Коротке замикання, електричне пошкодження:** котушка кабелю.
 
-**Servo damage:** a cut actuator, and a slow or lame limb. Welding does nothing for it. Lay the synth down and run **Replace Damaged Servo** with a cable coil in hand. Nothing is opened, so a synth can do it to itself.
+**Пошкодження сервопривода:** перерізаний привод, повільна або кульгава кінцівка. Зварювання не допоможе. Поклади синта й виконай дію **Замінити пошкоджений сервопривід**, тримаючи котушку кабелю. Шасі не розкривається, тож синт може зробити це собі сам.
 
-**Overheating:** nothing reaches it but time. A cold room helps, anything cold helps more, and an extinguisher helps most.
+**Перегрів:** допоможе лише час. Холодне приміщення пришвидшить охолодження, холодний предмет — ще більше, а вогнегасник допоможе найкраще.
 
-**Optics:** bright flashes and welding without eye protection blur the view. A **sheet of glass** used on the chassis replaces the lenses. The Heal Eyes surgery does it too.
+**Оптика:** яскраві спалахи й зварювання без захисту очей затуманюють зір. Приклади до шасі **лист скла**, щоб замінити лінзи. Допоможе й операція «Лікування очей».
 
-**Fluid:** a **hydraulic fluid pack** used on the chassis refills it. So does an IV, and so does the autodoc. Never oil; a chassis refuses it. A standard chassis also regenerates fluid slowly by itself. Below half its fluid a synth is down; below about a third its pump has nothing to move and it shuts down (**hydraulic pressure lost**) until refilled.
+**Рідина:** використай на шасі **пакет гідравлічної рідини**, щоб поповнити запас. Також допоможуть крапельниця й автодок. Не використовуй мастило: шасі його не приймає. Стандартне шасі повільно відновлює рідину самостійно. Коли її менше половини, синт знерухомлений; коли лишається приблизно третина, помпі вже нічого перекачувати й шасі вимикається (**гідравлічний тиск втрачено**) до поповнення рідини.
 
-A **nanite applicator** does the welder's job on a chassis and runs on its own fuel. The **autodoc** handles all of it, surgery included.
+**Аплікатор нанітів** ремонтує шасі так само, як зварювач, і має власний запас пального. **Автодок** виконує всі ці роботи, зокрема хірургічні.
   <Box>
     <GuideEntityEmbed Entity="Welder"/>
     <GuideEntityEmbed Entity="Wrench"/>
@@ -70,82 +70,82 @@ A **nanite applicator** does the welder's job on a chassis and runs on its own f
     <GuideEntityEmbed Entity="NaniteApplicator"/>
   </Box>
 
-## The Chassis Bay
+## Відсік шасі
 
-The torso plating opens. Alt-click the synth and choose **Open chassis bay**: three seconds, hold still. A synth can open its own from its chassis panel, which takes it six.
+Відкривається бронепластина на тулубі. Клацни по синту, утримуючи Alt, і вибери **Відкрити відсік шасі**: три секунди, не рухайся. Синт може відкрити власний відсік через панель шасі, але це займає шість секунд.
 
-While it is open, alt-click the synth again and every component shows up as a **Pull** verb. Use one with an empty hand: two seconds, and the part comes out into your hand. The core, the pump, the optics, the cooling loop, the power cell and the rest all come out this way. To put one back, click it on the body: two seconds, and it seats in its own slot. Working on your own chassis takes twice as long.
+Коли відсік відкритий, знову клацни по синту з Alt. Біля кожного компонента з'явиться дія **Витягти**. Використай її з порожньою рукою: за дві секунди деталь опиниться в руці. Так можна витягти ядро, помпу, оптику, контур охолодження, елемент живлення та решту компонентів. Щоб повернути компонент, приклади його до тіла: за дві секунди він сяде у свій слот. Робота над власним шасі займає вдвічі більше часу.
 
-Know what you are pulling. Pull the **pump** and the chassis shuts down. Pull the **core** and the mind ends with it; put it back and it returns.
+Перш ніж витягати компонент, зваж на наслідки. Після вилучення **помпи** шасі вимкнеться. Якщо витягти **ядро**, разом із ним зникне свідомість; поверни його — і вона відновиться.
 
-While the bay is open the synth is slower, and every hit on its torso reaches the components inside instead of stopping at the plating. Close it when you are done: alt-click, **Close chassis bay**.
+З відкритим відсіком синт рухається повільніше, а кожен удар у тулуб досягає внутрішніх компонентів замість бронепластини. Завершивши роботу, клацни з Alt і вибери **Закрити відсік шасі**.
   <Box>
     <GuideEntityEmbed Entity="PowerCellMedium"/>
   </Box>
 
-## Limbs
+## Кінцівки
 
-Chassis limbs come off more readily than flesh does, and they keep: a limb that is off is just a part until somebody puts it back.
+Кінцівки шасі знімаються легше за органічні й не зникають: знята кінцівка залишається деталлю, доки її хтось не встановить назад.
 
-To reattach one, click it on the body. Four seconds, or eight on yourself. It clicks in **loose**: the limb works, but slowly and clumsily, and the analyzer reads **loose coupling**. Use a **cable coil** on it, aimed at that limb, to recouple it: it takes about fourteen passes of cable, and each pass says how many are left. Then it is as good as new.
+Щоб приєднати кінцівку, приклади її до тіла. Це займає чотири секунди або вісім, якщо працюєш над собою. Вона зафіксується **нещільно**: кінцівка працюватиме повільно й незграбно, а аналізатор покаже **нещільне з'єднання**. Щоб закріпити її, спрямуй на кінцівку **котушку кабелю**. Знадобиться приблизно чотирнадцять проходів кабелю; після кожного буде видно, скільки лишилося. Після цього кінцівка працюватиме як нова.
 
-A hand comes off with its arm and goes back on the arm separately, so put the arm on first. A missing foot or leg slows the synth just as a disabled one would.
+Кисть знімається разом із рукою, але встановлюється на руку окремо, тож спершу приєднай руку. Відсутня стопа чи нога сповільнює синта так само, як несправна.
   <Box>
     <GuideEntityEmbed Entity="CableApcStack"/>
   </Box>
 
-## Power
+## Живлення
 
-An empty or missing cell is **low power**, not death. The synth stays up and conscious, but it crawls, and only one arm is powered. Its HUD says LOW POWER. The synth chooses which arm stays live from its own right-click menu (a few seconds to settle after each switch).
+Порожній або відсутній елемент живлення означає **низький заряд**, а не смерть. Синт залишається на ногах і при свідомості, але ледве повзе, а живлення отримує лише одна рука. На HUD з'явиться НИЗЬКИЙ ЗАРЯД. Синт вибирає, яка рука працюватиме, у власному меню правого клацання. Після кожного перемикання потрібно зачекати кілька секунд.
 
-Seat a charged cell through the bay and it is back to normal.
+Встав заряджений елемент живлення через відсік — і шасі повернеться до норми.
 
-A missing **pump** shuts the chassis down and puts the core at risk. Restore circulation as soon as possible.
+Без **помпи** шасі вимкнеться, а ядро опиниться під загрозою. Якнайшвидше віднови циркуляцію рідини.
   <Box>
     <GuideEntityEmbed Entity="PowerCellMedium"/>
   </Box>
 
-## Radiation
+## Радіація
 
-Radiation does not build up on a chassis. A **radiation collector** in the torso soaks it up instead, and the synth notices nothing until it is full (about 300 rads). Its HUD then says RAD COLLECTOR FULL: more radiation strains the collector and leaks slowly into the positronic core.
+Радіація не накопичується в шасі. Її поглинає **радіаційний колектор** у тулубі, і синт нічого не помічає, поки колектор не заповниться (приблизно 300 рад). Тоді на HUD з'явиться RAD COLLECTOR FULL: подальше опромінення навантажує колектор, і радіація повільно просочується в позитронне ядро.
 
-To empty it, pull it through the bay; out of the body it vents in about a minute. Examine it to see its charge and integrity. A **welder** on a pulled collector restores its integrity. Run it at full for too long (around a thousand rads more) and it **burns out** and is gone; print a new one at the exosuit fabricator and seat it.
+Щоб розрядити колектор, витягни його через відсік. Поза тілом він випустить радіацію приблизно за хвилину. Оглянь колектор, щоб побачити його заряд і цілісність. Зварювання витягнутого колектора відновлює цілісність. Якщо занадто довго тримати його заповненим (ще приблизно тисяча рад), він **згорить** і зникне. Надрукуй новий на фабрикаторі екзокостюмів і встанови його.
 
-With no working collector every rad goes into the core, and a core corrupted to nothing is death.
+Без справного колектора вся радіація потрапляє в ядро, а повністю зіпсоване ядро означає смерть.
   <Box>
     <GuideEntityEmbed Entity="WGOrganRadCollector"/>
     <GuideEntityEmbed Entity="Welder"/>
   </Box>
 
-## Death and Revival
+## Смерть і повернення до життя
 
-A destroyed core is death, but not the end. A core that is only damaged (by hits, heat or radiation) is fixed the same way, before it gets there. Lay the synth down and run **Repair Positronic Core** on the torso; a Synth's core, the **CCU**, sits in the head, and its surgery is **Repair Synth Core** on the head. Unbolt the housing with a wrench, re-flash the core with a multitool, weld the housing shut. A destroyed core then needs a **Reboot** (alt-click the body).
+Знищене ядро означає смерть, але це ще не кінець. Ядро, яке лише пошкодили ударами, перегрівом або радіацією, можна полагодити так само, поки воно не зруйноване. Поклади синта й виконай на тулубі дію **Відремонтувати позитронне ядро**. У Синта ядро — це **CCU**, розташоване в голові, тож операцію **Відремонтувати ядро Синта** виконують на голові. Відкрути корпус гайковим ключем, перепроший ядро мультитулом і заварюй корпус. Після ремонту знищеного ядра його треба **Перезавантажити** (клацни по тілу з Alt).
 
-The Reboot checks what the chassis needs to run and names whatever is still missing: a head, a core, a pump, a charged cell. Fix what it names and press it again.
+Перезавантаження перевіряє, чого бракує для роботи шасі, і показує, що саме треба встановити: голову, ядро, помпу або заряджений елемент живлення. Усуни вказану проблему й запусти перезавантаження знову.
 
-A repaired core is the same person. A replacement core is a new one. A chassis has no heartbeat to restart, so a defibrillator is not how you bring a dead one back.
+Відремонтоване ядро повертає ту саму особу. Заміна ядра створює нову особу. У шасі немає серцебиття, яке можна відновити, тож дефібрилятор не поверне синта до життя.
   <Box>
     <GuideEntityEmbed Entity="Wrench"/>
     <GuideEntityEmbed Entity="Multitool"/>
     <GuideEntityEmbed Entity="Welder"/>
   </Box>
 
-## What the Synth Does for Itself
+## Що синт може зробити сам
 
-So you know what you are looking at. Every synthetic has a **chassis panel** action, and it works even while the synth is downed.
+Це допоможе зрозуміти, що саме ти бачиш. У кожного синтетика є дія **Панель шасі**. Вона працює, навіть коли синт непритомний.
 
-**Isolate a limb.** The synth cuts the servos and sensors to an arm, hand, leg or foot. The limb goes dead and stops hurting; the panel says ISOLATED. The synth can restore the limb from the panel. Isolation silences its sensors, but any actual damage to the limb still counts toward structural failure.
+**Ізолювати кінцівку.** Синт вимикає сервоприводи й сенсори руки, кисті, ноги або стопи. Кінцівка перестає працювати й боліти; на панелі з'являється ІЗОЛЬОВАНО. Синт може відновити кінцівку з панелі. Ізоляція вимикає її сенсори, але фактичне пошкодження все одно враховується під час перевірки цілісності конструкції.
 
-**Detach a limb.** The limb comes off whole, with no stump, and can be put back the same way you would any other.
+**Від'єднати кінцівку.** Кінцівка знімається цілою, без кукси, і повертається так само, як будь-яка інша.
 
-**Disconnect a component.** Once the bay is open, the synth can pull its own parts from the panel.
+**Від'єднати компонент.** Відкривши відсік, синт може витягти власні компоненти з панелі.
 
-**Reboot.** The chassis goes down for four seconds and spends a tenth of its charge. A successful reboot clears sensor load and lockups. If the panel refuses a reboot because of structural damage, repair the frame first. Damage during the restart can also interrupt it. A reboot also kills any **neuroware** running on the core, the synthetic's drugs; the Narcotics and Neuroware page covers them.
+**Перезавантажити.** Шасі вимикається на чотири секунди й витрачає десяту частину заряду. Успішне перезавантаження очищає навантаження сенсорів і зависання. Якщо панель відмовляється перезавантажувати шасі через пошкодження конструкції, спершу відремонтуй його. Пошкодження під час запуску також можуть перервати перезавантаження. Воно також зупиняє будь-яке **neuroware**, що працює на ядрі, — цифрові наркотики синтетика. Докладніше про них читай на сторінці «Наркотики й neuroware».
 
-**Overclock.** The servos run 25% faster and burn about three times their normal draw on top. They heat up as they go, and as they heat they throw sparks, then short out limbs, then cook the torso. It cuts out on its own at 15% charge or when the torso overheats, and it will not start on low power. Expect a synth that has overclocked for a while to need a welder, a cable coil and a cold room.
+**Розгін.** Сервоприводи працюють на 25% швидше й додатково споживають енергію, що дорівнює приблизно трьом звичайним витратам. Під час роботи вони нагріваються, сиплють іскрами, коротять у кінцівках, а зрештою перегрівають тулуб. Розгін автоматично вимикається за заряду 15% або коли перегрівається тулуб. За низького заряду він не запуститься. Після тривалого розгону синту, ймовірно, знадобляться зварювач, котушка кабелю й холодне приміщення.
 
-**Mute software.** Leaves running neuroware out of your readout, along with its advice to reboot, so a drink or a smoke does not fill the screen with fault lines. Damage always shows, and so do an overdose and the slow-down after a hard program.
+**Приховати повідомлення програм.** Прибирає з діагностики повідомлення активного neuroware та його пораду перезавантажитися, щоб напій або цигарка не засмічували екран несправностями. Пошкодження завжди показуються, як і передозування та сповільнення після ресурсоємної програми.
 
-**Open its own bay.** See above.
+**Відкрити власний відсік.** Дивись вище.
 
-The synth's HUD beeps quietly when its chassis is close to going down.
+Коли шасі синта ось-ось вимкнеться, його HUD тихо подає сигнал.
