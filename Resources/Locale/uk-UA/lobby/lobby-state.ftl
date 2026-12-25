@@ -1,23 +1,27 @@
-lobby-state-paused = Paused
-lobby-state-soon = Round starting soon
-lobby-state-right-now-question = Right Now?
-lobby-state-right-now-confirmation = Right Now
-lobby-state-round-start-countdown-text = Round starts In: {$timeLeft}
-lobby-state-ready-button-join-state = Join
-lobby-state-ready-button-ready-up-state = Ready Up
-lobby-state-player-status-not-ready = Not Ready
-lobby-state-player-status-ready = Ready
-lobby-state-player-status-observer = Observer
-lobby-state-player-status-round-not-started = The round hasn't started yet
+lobby-state-paused = На паузі
+lobby-state-soon = Раунд незабаром почнеться
+lobby-state-right-now-question = Прямо зараз?
+lobby-state-right-now-confirmation = Зараз
+lobby-state-round-start-countdown-text = До початку раунду — {$timeLeft}
+lobby-state-ready-button-join-state = Приєднатися
+lobby-state-ready-button-ready-up-state = Готовність
+lobby-state-player-status-not-ready = Не готовий
+lobby-state-player-status-ready = Готовий
+lobby-state-player-status-observer = Спостерігач
+lobby-state-player-status-round-not-started = Раунд ще не розпочався
 lobby-state-player-status-round-time =
-    The round time is: {$hours} {$hours ->
-    [1]hour
-    *[other]hours
-    } and {$minutes} {$minutes ->
-    [1]minute
-    *[other]minutes
+    Тривалість раунду: {$hours} {$hours ->
+    [one] година
+    [few] години
+    [many] годин
+    *[other] годин
+    } і {$minutes} {$minutes ->
+    [one] хвилина
+    [few] хвилини
+    [many] хвилин
+    *[other] хвилин
     }
-lobby-state-song-text = Playing: [color=white]{$songTitle}[/color] by [color=white]{$songArtist}[/color]
-lobby-state-song-no-song-text = No lobby song playing.
-lobby-state-song-unknown-title = [color=dimgray]Unknown title[/color]
-lobby-state-song-unknown-artist = [color=dimgray]Unknown artist[/color]
+lobby-state-song-text = Лунає: [color=white]{$songTitle}[/color] — [color=white]{$songArtist}[/color]
+lobby-state-song-no-song-text = Зараз у лобі не лунає музика.
+lobby-state-song-unknown-title = [color=dimgray]Невідома назва[/color]
+lobby-state-song-unknown-artist = [color=dimgray]Невідомий виконавець[/color]

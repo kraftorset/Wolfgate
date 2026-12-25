@@ -1,7 +1,7 @@
-observe-nevermind = Nevermind
-observe-confirm = Observe
-observe-warning-1 = Are you sure you want to observe?
-observe-warning-2 = You can still respawn after observing.
-observe-warning-window-title = Warning
-observe-as-admin = Admin Observe
-observe-as-player = Player Observe
+observe-nevermind = Скасувати
+observe-confirm = Спостерігати
+observe-warning-1 = Точно хочеш перейти в режим спостереження?
+observe-warning-2 = Після переходу в режим спостереження ти все ще зможеш відродитися.
+observe-warning-window-title = Попередження
+observe-as-admin = Спостереження адміністратора
+observe-as-player = Спостереження гравця
