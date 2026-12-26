@@ -1,6 +1,10 @@
 #nullable enable
 using Content.IntegrationTests.Pair;
 using Content.Server._NF.Shipyard.Systems;
+using Content.Shared._NF.Shipyard;
+using Content.Shared._NF.Shipyard.Events;
+using Content.Shared.Access.Components;
+using Robust.Server.GameObjects;
 using Content.Shared._NF.Bank.Components;
 using Content.Shared._Mono.Economy;
 using Content.Shared._Mono.Economy.Components;
@@ -25,6 +29,51 @@ public sealed class ShipyardAsyncPurchaseTest
     private const string Cash = "SpaceCash100000";
     private const int CashAmount = 100000;
     private const string VesselProto = "Guppy";
+
+    [Test]
+    public async Task SentinelCostsTwoHundredThousandWithoutVoucher()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true, Dirty = true });
+        var server = pair.Server;
+        var map = await pair.CreateTestMap();
+        var entities = server.EntMan;
+        var shipyard = entities.System<ShipyardSystem>();
+        var credit = entities.System<SharedCreditReceiverSystem>();
+        var session = server.PlayerMan.GetSessionById(pair.Client.Session!.UserId);
+        EntityUid console = default, customer = default, card = default;
+        await server.WaitPost(() =>
+        {
+            server.CfgMan.SetCVar(WGShipyardCVars.AsyncPurchase, true);
+            (console, customer, card) = IronmanShipPurchaseTest.SpawnShipyard(entities, map, session, "ComputerShipyardNfsd");
+            entities.EnsureComponent<AccessComponent>(card).Tags.Add("Tsfmc");
+            entities.EnsureComponent<BankAccountComponent>(customer);
+        });
+        await pair.RunTicksSync(5);
+        await server.WaitAssertion(() =>
+        {
+            var cash = entities.SpawnAttachedTo("SpaceCash1000000", map.GridCoords);
+            var receiver = entities.GetComponent<CreditReceiverComponent>(console);
+            Assert.That(entities.System<ItemSlotsSystem>().TryInsert(console, receiver.CashSlotName, cash, null), Is.True);
+            Assert.That(entities.System<UserInterfaceSystem>().TryOpenUi(console, ShipyardConsoleUiKey.Security, customer), Is.True);
+            Assert.That(shipyard.GetAvailableShuttles(console, targetId: card).available, Does.Contain("Sentinel"));
+            entities.EventBus.RaiseLocalEvent(console, new ShipyardConsolePurchaseMessage("Sentinel")
+            {
+                Actor = customer,
+                UiKey = ShipyardConsoleUiKey.Security,
+            });
+            Assert.That(shipyard.WGIsPreparing(console), Is.True, shipyard.LastConsolePopup);
+        });
+        var hull = await WaitForHull(pair, shipyard, console);
+        await pair.RunTicksSync(1);
+        await server.WaitAssertion(() =>
+        {
+            var deed = entities.GetComponent<ShuttleDeedComponent>(card);
+            Assert.That(deed.ShuttleUid, Is.EqualTo(hull));
+            Assert.That(deed.PurchasedWithVoucher, Is.False);
+            Assert.That(credit.GetCashBalance(console), Is.EqualTo(800000));
+        });
+        await pair.CleanReturnAsync();
+    }
 
     [Test]
     public async Task PurchaseWaitsForItsHullThenGoesThrough()
