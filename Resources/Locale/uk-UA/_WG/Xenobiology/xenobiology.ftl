@@ -1,132 +1,136 @@
 ## Ported from Goobstation via Trauma Station (_Goobstation/xenobio).
 
-research-technology-wg-xenobiology = Xenobiology
+research-technology-wg-xenobiology = Ксенобіологія
 
 mob-growth-stage-name = {$stage} {$name}
 
 ## Slimes
 
-slime-action-latch-success = The {$slime} latches onto the {$target}!
-slime-latch-attempt = The {$slime} tries to latch onto the {$ent}!
-slime-latch-fail-max-entities = You cannot consume the {$ent}, you are full!
-slime-examined-stomach = [color=red]You can see something moving inside of it![/color]
-slime-examined-tamer = [color=green]It looks happy to see you![/color]
-slime-interaction-tame = It seems to like you now!
-slime-interaction-tame-fail = It doesn't seem interested in you.
+slime-action-latch-success = {$slime} чіпляється за ціль «{$target}»!
+slime-latch-attempt = {$slime} намагається вчепитися в ціль «{$ent}»!
+slime-latch-fail-max-entities = Ви вже ситі й не можете проковтнути «{$ent}»!
+slime-examined-stomach = [color=red]Усередині щось рухається![/color]
+slime-examined-tamer = [color=green]Здається, слайм радіє вам![/color]
+slime-interaction-tame = Здається, ви тепер йому подобаєтеся!
+slime-interaction-tame-fail = Здається, ви його не цікавите.
 
 ## Extracts
 
-xeno-extract-reaction = The extract bubbles!
-xeno-extract-reaction-evil = The extract bubbles and shakes! Better stand back!
-xeno-extract-reaction-reagent = The extract bubbles! Its contents are being shaped into an unknown substance!
-xeno-extract-reaction-fail = The extract bubbles! But nothing happened...
-xeno-extract-reaction-unreactive = [color=cyan]The extract feels dry to the touch. It belongs in the bin.[/color]
+xeno-extract-reaction = Екстракт піниться!
+xeno-extract-reaction-evil = Екстракт піниться й тремтить! Краще відійти!
+xeno-extract-reaction-reagent = Екстракт піниться! Його вміст перетворюється на невідому речовину!
+xeno-extract-reaction-fail = Екстракт піниться! Нічого більше не сталося…
+xeno-extract-reaction-unreactive = [color=cyan]Екстракт висох на дотик. Його час викинути.[/color]
 
 reagent-effect-guidebook-xenobio-modify-slime = { $chance ->
-    [1] Changes
-   *[other] change
-    } a slime's breeding traits
+    [1] Змінює
+   *[other] Може змінити
+    } особливості розмноження слайма
 
 ## Scanner
 
-slime-scanner-examine-slime-description = It is a [color={$color}]{$name}[/color].
-slime-scanner-examine-slime-mutations = Its chance of mutation on mitosis is [color=yellow]{$chance}%[/color]. Its possible mutations are:
-slime-scanner-examine-slime-extracts = If you were to grind it right now, it would yield [color=yellow]{$num}[/color] extracts.
-slime-scanner-examine-extract = This extract reacts violently with: {$reagents}
-slime-scanner-examine-extract-unreactive = [color=red]This extract has withered and will no longer react.[/color]
+slime-scanner-examine-slime-description = Це [color={$color}]{$name}[/color].
+slime-scanner-examine-slime-mutations = Імовірність мутації під час мітозу: [color=yellow]{$chance}%[/color]. Можливі мутації:
+slime-scanner-examine-slime-extracts = Якщо подрібнити слайма зараз, отримаєте екстракти ([color=yellow]{$num}[/color] шт.).
+slime-scanner-examine-extract = Цей екстракт бурхливо реагує з такими речовинами: {$reagents}
+slime-scanner-examine-extract-unreactive = [color=red]Екстракт висох і більше не вступає в реакції.[/color]
 
 ## Xenovac
 
-xeno-vacuum-examined = It contains [color=yellow]{$n}[/color] entities.
-xeno-vacuum-clear-popup = You eject the {$ent}!
-xeno-vacuum-suction-succeed-popup = You suction the {$ent}!
-xeno-vacuum-suction-fail-no-tank-popup = You do not have a tank attached!
-xeno-vacuum-suction-fail-invalid-entity-popup = You cannot suction {$ent}!
-xeno-vacuum-suction-fail-tank-full-popup = Your tank is full!
-xeno-vacuum-suction-fail-alive-popup = {CAPITALIZE(THE($ent))} is still alive!
+xeno-vacuum-examined = Об’єктів усередині: [color=yellow]{$n}[/color].
+xeno-vacuum-clear-popup = Ви викидаєте об’єкт «{$ent}»!
+xeno-vacuum-suction-succeed-popup = Ви всмоктуєте об’єкт «{$ent}»!
+xeno-vacuum-suction-fail-no-tank-popup = Резервуар не під’єднано!
+xeno-vacuum-suction-fail-invalid-entity-popup = Не вдається всмоктати об’єкт «{$ent}»!
+xeno-vacuum-suction-fail-tank-full-popup = Ваш резервуар повний!
+xeno-vacuum-suction-fail-alive-popup = {CAPITALIZE(THE($ent))} досі живе!
 
 ## Floors
 
-tiles-xeno-bluespace = bluespace
-tiles-xeno-sepia = sepia
-stack-bluespace-tile = bluespace tile
-stack-sepia-tile = sepia tile
+tiles-xeno-bluespace = блюспейс
+tiles-xeno-sepia = сепія
+stack-bluespace-tile = блюспейсова плитка
+stack-sepia-tile = плитка сепії
 
 ## Reagents
 
-xenobio-reagent-jelly-purple-name = slime steroid
-xenobio-reagent-jelly-purple-desc = Makes a live slime produce one more extract when processed, up to two more. Its offspring don't keep the bonus.
-xenobio-reagent-jelly-blue-name = slime stabilizer
-xenobio-reagent-jelly-blue-desc = Lowers a slime's mutation chance by 25 percent. Carries over to its offspring.
-xenobio-reagent-jelly-darkblue-name = slime chilling jelly
-xenobio-reagent-jelly-darkblue-desc = Makes whoever drinks it immune to heat for a while.
-xenobio-reagent-jelly-cerulean-name = slime boost
-xenobio-reagent-jelly-cerulean-desc = Lets a slime split into up to two more offspring. The offspring don't keep the bonus.
-xenobio-reagent-jelly-red-name = slime destabilizer
-xenobio-reagent-jelly-red-desc = Raises a slime's mutation chance by 25 percent. Carries over to its offspring.
-xenobio-reagent-jelly-pink-name = slime docility extract
-xenobio-reagent-jelly-pink-desc = Makes hostile creatures docile while it is in their system.
+xenobio-reagent-jelly-purple-name = стероїд для слаймів
+xenobio-reagent-jelly-purple-desc = Під час перероблення живий слайм дає на один екстракт більше. Максимальна надбавка — два екстракти. Нащадки її не успадковують.
+xenobio-reagent-jelly-blue-name = стабілізатор для слаймів
+xenobio-reagent-jelly-blue-desc = Знижує імовірність мутації слайма на 25 відсотків. Ефект успадковують нащадки.
+xenobio-reagent-jelly-darkblue-name = охолоджувальне желе слайма
+xenobio-reagent-jelly-darkblue-desc = Тимчасово захищає від жару того, хто його вип’є.
+xenobio-reagent-jelly-cerulean-name = стимулятор поділу слаймів
+xenobio-reagent-jelly-cerulean-desc = Під час поділу слайм може дати до двох додаткових нащадків. Нащадки цього бонусу не успадковують.
+xenobio-reagent-jelly-red-name = дестабілізатор для слаймів
+xenobio-reagent-jelly-red-desc = Підвищує імовірність мутації слайма на 25 відсотків. Ефект успадковують нащадки.
+xenobio-reagent-jelly-pink-name = заспокійливий екстракт слайма
+xenobio-reagent-jelly-pink-desc = Заспокоює ворожих істот, доки перебуває в їхньому організмі.
 
 ## Bounty console
 
-xenobiology-bounty-menu-title = Xenobiological bounty console
-xenobiology-bounty-fulfill-button = Fulfill
-xenobiology-bounty-skip-button = Skip
-xenobiology-bounty-tab-available = Available
-xenobiology-bounty-tab-history = History
-xenobiology-bounty-history-empty = No bounties completed yet.
-xenobiology-bounty-history-completed = Completed.
-xenobiology-bounty-history-skipped = Skipped by {$id}.
-xenobiology-bounty-reward-label = Reward: [color=purple]{$reward} research points[/color]
-xenobiology-bounty-refresh-label = {"   "}Next refresh: [color=orange]{$time}[/color]
-xenobiology-bounty-manifest-label = Requested: {$item}
-xenobiology-bounty-manifest-entry = {$amount}x {$item}
+xenobiology-bounty-menu-title = Консоль ксенобіологічних замовлень
+xenobiology-bounty-fulfill-button = Виконати
+xenobiology-bounty-skip-button = Пропустити
+xenobiology-bounty-tab-available = Доступні
+xenobiology-bounty-tab-history = Історія
+xenobiology-bounty-history-empty = Виконаних замовлень поки немає.
+xenobiology-bounty-history-completed = Виконано.
+xenobiology-bounty-history-skipped = Пропущено. Ідентифікатор: {$id}.
+xenobiology-bounty-reward-label = Винагорода: [color=purple]{$reward} оч. досліджень[/color]
+xenobiology-bounty-refresh-label = {"   "}Наступне оновлення: [color=orange]{$time}[/color]
+xenobiology-bounty-manifest-label = Замовлено: {$item}
+xenobiology-bounty-manifest-entry = {$amount} шт. · {$item}
 xenobiology-bounty-id-label = [color=gray]{$id}[/color]
-xenobiology-bounty-flavor-left = A slime a day keeps the doctors at bay.
+xenobiology-bounty-flavor-left = По слайму на день — і лікар зайвий.
 xenobiology-bounty-flavor-right = v6.5
 
-bounty-item-extract-any-three = Any Three Slime Extracts
-bounty-item-extract-any-three-tier1 = Any Three Tier 1 Slime Extracts
-bounty-item-extract-any-three-tier2 = Any Three Tier 2 Slime Extracts
-bounty-item-extract-any-three-tier3 = Any Three Tier 3 Slime Extracts
-bounty-item-extract-any-three-tier4 = Any Three Tier 4 Slime Extracts
-bounty-item-grey-extract = Grey Slime Extract
-bounty-item-orange-extract = Orange Slime Extract
-bounty-item-purple-extract = Purple Slime Extract
-bounty-item-blue-extract = Blue Slime Extract
-bounty-item-metal-extract = Metal Slime Extract
-bounty-item-yellow-extract = Yellow Slime Extract
-bounty-item-dark-purple-extract = Dark-Purple Slime Extract
-bounty-item-dark-blue-extract = Dark-Blue Slime Extract
-bounty-item-silver-extract = Silver Slime Extract
-bounty-item-bluespace-extract = Bluespace Slime Extract
-bounty-item-sepia-extract = Sepia Slime Extract
-bounty-item-cerulean-extract = Cerulean Slime Extract
-bounty-item-pyrite-extract = Pyrite Slime Extract
-bounty-item-red-extract = Red Slime Extract
-bounty-item-green-extract = Green Slime Extract
-bounty-item-pink-extract = Pink Slime Extract
-bounty-item-gold-extract = Gold Slime Extract
-bounty-item-oil-extract = Oil Slime Extract
-bounty-item-light-pink-extract = Light-Pink Slime Extract
-bounty-item-black-extract = Black Slime Extract
-bounty-item-adamantine-extract = Adamantine Slime Extract
+bounty-item-extract-any-three = Три будь-які екстракти слаймів
+bounty-item-extract-any-three-tier1 = Три будь-які екстракти слаймів 1-го рівня
+bounty-item-extract-any-three-tier2 = Три будь-які екстракти слаймів 2-го рівня
+bounty-item-extract-any-three-tier3 = Три будь-які екстракти слаймів 3-го рівня
+bounty-item-extract-any-three-tier4 = Три будь-які екстракти слаймів 4-го рівня
+bounty-item-grey-extract = Екстракт сірого слайма
+bounty-item-orange-extract = Екстракт помаранчевого слайма
+bounty-item-purple-extract = Екстракт фіолетового слайма
+bounty-item-blue-extract = Екстракт синього слайма
+bounty-item-metal-extract = Екстракт металевого слайма
+bounty-item-yellow-extract = Екстракт жовтого слайма
+bounty-item-dark-purple-extract = Екстракт темно-фіолетового слайма
+bounty-item-dark-blue-extract = Екстракт темно-синього слайма
+bounty-item-silver-extract = Екстракт срібного слайма
+bounty-item-bluespace-extract = Екстракт блюспейсового слайма
+bounty-item-sepia-extract = Екстракт слайма сепії
+bounty-item-cerulean-extract = Екстракт блакитного слайма
+bounty-item-pyrite-extract = Екстракт піритового слайма
+bounty-item-red-extract = Екстракт червоного слайма
+bounty-item-green-extract = Екстракт зеленого слайма
+bounty-item-pink-extract = Екстракт рожевого слайма
+bounty-item-gold-extract = Екстракт золотого слайма
+bounty-item-oil-extract = Екстракт нафтового слайма
+bounty-item-light-pink-extract = Екстракт світло-рожевого слайма
+bounty-item-black-extract = Екстракт чорного слайма
+bounty-item-adamantine-extract = Екстракт адамантинового слайма
 
-guide-entry-wg-xenobiology = Xenobiology
+guide-entry-wg-xenobiology = Ксенобіологія
 
 ## Slime heart
 
-wg-slime-heart-examine-beating = It is [color=lime]beating[/color], and will go hungry in about { $minutes } { $minutes ->
-    [one] minute
-   *[other] minutes
+wg-slime-heart-examine-beating = Серце [color=lime]б’ється[/color] й зголодніє приблизно за { $minutes } { $minutes ->
+    [one] хвилину
+    [few] хвилини
+    [many] хвилин
+   *[other] хвилини
 }.
-wg-slime-heart-examine-loose = It is fed for about { $minutes } { $minutes ->
-    [one] minute
-   *[other] minutes
-}, but does nothing until it is [color=yellow]bolted to a hull[/color].
-wg-slime-heart-examine-outbeaten = It lies [color=yellow]idle[/color]: another slime heart already beats in this hull.
-wg-slime-heart-examine-dormant = It is [color=red]dormant[/color]. Feed it an extract of its own breed.
-wg-slime-heart-feed = The heart swallows the extract and beats harder.
-wg-slime-heart-feed-full = The heart is too full to eat that yet.
-wg-slime-heart-feed-spent = The heart ignores the dried-out extract.
-wg-slime-heart-anchor-second = Another slime heart already beats in this hull.
+wg-slime-heart-examine-loose = Поживи вистачить приблизно на { $minutes } { $minutes ->
+    [one] хвилину
+    [few] хвилини
+    [many] хвилин
+   *[other] хвилини
+}. Серце запрацює, лише коли його [color=yellow]прикрутять до корпусу[/color].
+wg-slime-heart-examine-outbeaten = Серце [color=yellow]завмерло[/color]. У цьому корпусі вже б’ється інше серце слайма.
+wg-slime-heart-examine-dormant = Серце [color=red]спить[/color]. Нагодуйте його екстрактом слайма того самого виду.
+wg-slime-heart-feed = Серце поглинає екстракт і б’ється сильніше.
+wg-slime-heart-feed-full = Серце ще надто сите, щоб проковтнути цей екстракт.
+wg-slime-heart-feed-spent = Серце не реагує на висохлий екстракт.
+wg-slime-heart-anchor-second = У цьому корпусі вже б’ється інше серце слайма.
