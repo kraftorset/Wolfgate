@@ -82,19 +82,19 @@ wg-trade-service-patrols = Патрулі
 
 ## Радіо секторальної біржі
 
-wg-trade-shortage-start = {$station} бракує {$goods}: платить {$factor}x протягом {$minutes} хвилин.
-wg-trade-shortage-report = {$station} бракує {$goods}: {$cause}. Платить до {$factor}x.
+wg-trade-shortage-start = Станція {$station} оголосила дефіцит. Товар — {$goods}. Виплата ×{$factor} протягом {$minutes} хв.
+wg-trade-shortage-report = Станція {$station} оголосила дефіцит. Товар — {$goods}. Причина — {$cause}. Виплата до ×{$factor}.
 wg-trade-shortage-cause-blockade = блокада відрізала її
-wg-trade-shortage-cause-lost = вантажівка так і не прибула
+wg-trade-shortage-cause-lost = вантажне судно не прибуло
 wg-trade-shortage-cause-input = немає {$input}, щоб їх виготовити
 wg-trade-shortage-cause-supply = постачання відстало
 wg-trade-boom-start = {CAPITALIZE($goods)} бум: кожна станція платить на {$percent}% більше протягом {$minutes} хвилин.
 wg-trade-war-demand = Військовий попит: {$stations} платять {$factor}x за боєприпаси, деталі зброї та медичні припаси.
-wg-trade-blockade-landed = {$station} заблокована. Платить до {$factor}x за essentials, поки триває блокада.
-wg-trade-blockade-broken = Блокаду {$station} прорвано рухом: {$ships}.
-wg-trade-blockade-driven-off = Блокадний флот біля {$station} відігнано.
-wg-trade-blockade-withdrawn = Рейдери біля {$station} пішли.
-wg-trade-relief-name = прорив блокади {$station}
+wg-trade-blockade-landed = Станція {$station} під блокадою. Поки вона триває, за товари першої потреби платять до ×{$factor}.
+wg-trade-blockade-broken = Блокаду прорвано. Станція — {$station}. Кораблі, що прорвали блокаду — {$ships}.
+wg-trade-blockade-driven-off = Блокадний флот відігнано. Станція — {$station}.
+wg-trade-blockade-withdrawn = Рейдери відступили. Станція — {$station}.
+wg-trade-relief-name = прорив блокади станції {$station}
 wg-trade-rush-start = { $bulk ->
         [true] ВЕЛИКЕ ЗАМОВЛЕННЯ
        *[false] ТЕРМІНОВЕ ЗАМОВЛЕННЯ
@@ -107,8 +107,8 @@ wg-trade-rush-expired = { $bulk ->
         [true] велике замовлення
        *[false] термінове замовлення
     } на {$goods} на {$station} вичерпалося.
-wg-trade-freight-supplied = {$ship} доставив {$goods} на {$station}.
-wg-trade-freight-lost = {$run} {$station} так і не прибув. Товарів там бракує.
+wg-trade-freight-supplied = Вантажне судно {$ship} прибуло з товаром. Вантаж — {$goods}. Станція — {$station}.
+wg-trade-freight-lost = Рейс «{$run}» не прибув. Станція — {$station}. Товарів там бракує.
 
 ## Війна
 
@@ -128,18 +128,18 @@ wg-trade-tip-carrier-hot = Митниця простежила партію { $g
 
 ## Пріоритетні доставки
 
-wg-trade-consignment-start = Пріоритетна доставка: заберіть ящик на {$origin} і здайте на жолобі {$station} протягом {$minutes} хвилин за {$value}.
-wg-trade-consignment-taken = {$ship} забрав пріоритетну доставку для {$station}.
-wg-trade-consignment-delivered = {$ship} вчасно доставив пріоритетний вантаж на {$station}.
-wg-trade-consignment-examine = [color=#e8c46a]Пріоритетна доставка для {$station}.[/color] Здайте на жолобі {$station} протягом {$minutes} хв за {$value}, менше за запізнення. Будь-який інший жолоб платить {$elsewhere}.
-wg-trade-consignment-lapsed = Пріоритетна доставка для {$station} вичерпала час і була відкликана.
+wg-trade-consignment-start = Пріоритетна доставка. Заберіть ящик, станція відправлення — {$origin}. Жолоб приймання — {$station}. Час — {$minutes} хв, винагорода — {$value}.
+wg-trade-consignment-taken = Судно {$ship} забрало пріоритетний вантаж. Пункт доставки — {$station}.
+wg-trade-consignment-delivered = Судно {$ship} доставило пріоритетний вантаж вчасно. Пункт доставки — {$station}.
+wg-trade-consignment-examine = [color=#e8c46a]Пріоритетна доставка. Станція — {$station}.[/color] Жолоб приймання — {$station}. Здайте вантаж за {$minutes} хв і отримайте {$value}. За запізнення заплатять менше. Інший жолоб заплатить {$elsewhere}.
+wg-trade-consignment-lapsed = Пріоритетний вантаж відкликано. Станція — {$station}. Строк доставки минув.
 wg-trade-consignment-cancelled = Пункт призначення пріоритетної доставки зник; її відкликано.
 wg-trade-unknown-station = невідома станція
 wg-trade-rush-fill = {$seller} {$count}
 
 ## Вантаж
 
-wg-trade-seal-examine = Печатка маніфесту: {$run} вантажний рейс, призначений для {$station}. Законні жолоби платять {$percent}%; доставте на {$station} за бонус утилізації.
+wg-trade-seal-examine = Печатка маніфесту рейсу {$run}. Пункт призначення — {$station}. Легальні жолоби виплачують {$percent}%. За доставку в зазначене місце ({$station}) нарахують премію за врятований вантаж.
 wg-trade-thermal-examine = [color=#9aa7b1]Теплий: помітний на теплових сенсорах.[/color]
 
 ## Застосунок "Ринок"
@@ -197,22 +197,22 @@ wg-market-alert-rush = { $bulk ->
         [true] ВЕЛИКЕ ЗАМОВЛЕННЯ
        *[false] ТЕРМІНОВЕ ЗАМОВЛЕННЯ
     } {$station}: {$left} з {$count} ящиків {$goods} за {$factor}x
-wg-market-alert-consignment = Пріоритетна доставка: заберіть ящик на {$origin} і віднесіть на жолоб {$station}. Платить {$value} вчасно.
-wg-market-alert-consignment-carried = Пріоритетна доставка на {$station} на борту {$ship}. Платить {$value} вчасно.
-wg-market-alert-relief = {$station} платить за ставками допомоги ({$factor}x), поки блокаду оскаржують; кораблі, що її прорвали, ділять {$bounty}
-wg-market-alert-raid = Рейд на {$station}: компоненти кораблів і медичні припаси платять {$factor}x
-wg-market-alert-blockade = {$station} заблокована: essentials платять до {$factor}x
-wg-market-alert-shortage = {$station} бракує {$goods}: {$factor}x
-wg-market-alert-shortage-report = {$station} бракує {$goods}: {$factor}x ({$cause})
-wg-market-alert-waiting = {$station} чекає на {$goods}
+wg-market-alert-consignment = Пріоритетна доставка. Пункт відправлення — {$origin}, пункт приймання на жолобі — {$station}. За вчасну доставку — {$value}.
+wg-market-alert-consignment-carried = Пріоритетний вантаж. Пункт призначення — {$station}, перевізник — {$ship}. За вчасну доставку — {$value}.
+wg-market-alert-relief = Станція {$station} пропонує підвищену ставку (×{$factor}), доки тривають спроби прориву блокади. Кораблі, що її прорвуть, розділять {$bounty}.
+wg-market-alert-raid = Рейд. Станція — {$station}. Виплата за компоненти кораблів і медичні припаси — ×{$factor}.
+wg-market-alert-blockade = Станція {$station} під блокадою. Виплата за товари першої потреби — до ×{$factor}.
+wg-market-alert-shortage = Дефіцит. Станція — {$station}, товар — {$goods}. Виплата ×{$factor}.
+wg-market-alert-shortage-report = Дефіцит. Станція — {$station}, товар — {$goods}. Виплата ×{$factor} ({$cause}).
+wg-market-alert-waiting = Станція {$station} чекає на вантаж. Товари — {$goods}.
 wg-market-alert-patrols = Патрулі на {$percent}% сили: сектору бракує боєприпасів
 wg-market-alert-service = {$service} на {$station} коштує {$factor}x: бракує {$goods}
 wg-market-alert-boom = {CAPITALIZE($goods)} бум: +{$percent}% скрізь
 wg-market-alert-war = Військовий попит: флоти платять {$factor}x за боєприпаси і ліки
-wg-market-alert-freight = Вантажівка {$ship} прямує на {$station} з {$goods}
+wg-market-alert-freight = Вантажне судно {$ship} у дорозі. Наступна зупинка — {$station}. Вантаж — {$goods}.
 wg-market-alert-merchant = Торговець {$ship} купує біля {$cell}, поки не рушить далі
 wg-market-alert-drop = Контрабандний скид на {$station}: контрабандні ящики продаються там і більше ніде, поки скид не рухається
-wg-market-alert-shunned = {$station} не торгуватиме з вами: ви зашкодили її людям
+wg-market-alert-shunned = Станція {$station} відмовилася торгувати з вами, бо ви зашкодили її людям.
 wg-market-alert-war-effort = Військові зусилля: {$navy} платить вам {$credits} фракційних кредитів за ящик за боєприпаси і компоненти кораблів
 wg-market-alert-defector = {$navy} платить вам {$factor}x за військові товари
 wg-market-alert-defector-warrant = {$navy} платить вам {$factor}x за військові товари, але {$own} видає {$warrant} ордер на того, хто продає
@@ -232,7 +232,7 @@ cmd-wg_trade-status-sector = увесь сектор
 cmd-wg_trade-status-shortage = Дефіцит: {$goods} на {$station}, {$factor}x, {$seconds} с залишилося.
 cmd-wg_trade-status-rush = Термінове: {$left}/{$count} {$goods} на {$station}, {$factor}x, {$seconds} с залишилося.
 cmd-wg_trade-status-consignment = Консигнація для {$station}, перевізник {$ship}, {$seconds} с до дедлайну.
-cmd-wg_trade-status-supply = Постачання на {$station}: {$goods} товарів, {$soldOut} розпродано, найнижчий запас {$lowest}, {$stops} зупинок вантажівок, заблоковано {$blockaded}, дефіцит {$short}.
+cmd-wg_trade-status-supply = Постачання. Станція — {$station}, товарних позицій — {$goods}, розпродано — {$soldOut}, найнижчий запас — {$lowest}, зупинок вантажних суден — {$stops}. Блокада — {$blockaded}, дефіцит — {$short}.
 cmd-wg_trade-bad-shortage = {$arg} не є прототипом дефіциту.
 cmd-wg_trade-bad-rush = {$arg} не є прототипом термінового замовлення.
 cmd-wg_trade-shortage = Запущено дефіцит {$goods} на {$station}.
