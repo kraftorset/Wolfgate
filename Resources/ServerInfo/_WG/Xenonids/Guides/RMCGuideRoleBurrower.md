@@ -1,23 +1,23 @@
-  #Burrower, Tier 2
+  # Риєць, рівень 2
 
   <GuideEntityEmbed Entity="CMXenoBurrower"/>
 
-  ##Playing as a Burrower
+  ## Гра за рийця
 
-  Use your resin holes to fill them with a special type of acid that stuns any hosts that enter a tile around it, this can be paired with stomp and multiple traps to easily capture hosts on the frontline and backline. Burrowers can also make tunnels that allow easy transportation of hosts from the frontline to nests, however, they suffer from a low plasma limit. It is suggested to work around recovery pheromones.
+  Наповнюйте смоляні пастки особливою кислотою, що приголомшує носіїв на сусідніх клітинках. Поєднуйте кілька пасток із тупанням, щоб захоплювати носіїв на передовій і в тилу. Тунелями можна швидко переносити полонених до гнізд. Запас плазми в рийця невеликий, тож тримайтеся поблизу феромонів відновлення.
 
-  You can also use your burrow to burrow atop any host behind barricades which will stun them, allowing you to melt their gun before using tremor and burrow to get away.
+  Можна виринути просто під носієм за барикадами й приголомшити його. Це дасть час розчинити його зброю, а потім викликати поштовх і піти під землю.
 
-  ##How to capture
+  ## Захоплення носіїв
 
-  To capture on the backlines, attempt to place your resin holes underneath any debris to hide them and fill them with acid. Once your traps are in place, stand behind a wall near them and lure a host close enough so that you can tremor and drag them into the trap while tackling them.
+  У тилу ховайте смоляні пастки під уламками й наповнюйте кислотою. Станьте за стіною поблизу й підманіть носія. Коли він підійде, викличте підземний поштовх і затягніть його в пастку, збиваючи з ніг.
 
-  ##Abilities:
-  - **Plant Weeds**: Places a resin node which spreads weeds across a large area.
+  ## Здібності
+  - **Посадити бур’яни** розміщує смоляний вузол. Від нього бур’яни поширюються на велику ділянку.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPlantWeeds"/>
-  - **Plant Resin Hole**: Places a hole on weeds which can then be filled by burrowers special acid by clicking on it with a empty hand, it can also be hidden under debris such as wooden planks or metal sheets.
+  - **Сформувати смоляну пастку** ставить пастку на бур’янах. Порожньою рукою клацніть по ній, щоб наповнити особливою кислотою. Пастку можна прикрити дерев’яною дошкою, металевим листом або іншими уламками.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPlantResinHole"/>
-  - **Tremor**: Causes targets in a large area around you to fall to the ground, works through walls and useful for escaping or capturing hosts.
-  - **Dig Tunnel**: Dig a tunnel which can act as a fast travel point, you can also rename tunnels.
+  - **Підземний поштовх** збиває з ніг цілі на великій ділянці навколо вас. Діє крізь стіни й допомагає втекти або захопити носія.
+  - **Прорити тунель** створює шлях для швидкого пересування. Тунелі можна перейменовувати.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoDigTunnel"/>
-  - **Burrow**: Burrow underground and wait for a short time, after which you can emerge by clicking on any tile around you to start unburrowing, if you unburrow on top of a host it will stun them for a long amount of time allowing you to capture them if alone and behind cades, this ability works through walls and the unburrow time is dependent on how far you click away.
+  - **Заритися** дозволяє піти під землю. Трохи зачекайте й клацніть навколишню клітинку, щоб почати вибиратися. Якщо виринете під носієм, його надовго приголомшить. Так можна захопити самотнього носія за барикадами. Здібність діє крізь стіни, а час виходу залежить від відстані.

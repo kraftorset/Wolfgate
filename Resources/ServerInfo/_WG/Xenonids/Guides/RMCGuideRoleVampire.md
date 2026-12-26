@@ -1,16 +1,16 @@
-  #Vampire, Tier 2
+  # Вампір, рівень 2
   <GuideEntityEmbed Entity="RMCXenoLurkerVampire"/>
-  ##Playing as a Vampire
-  You lose all of your abilities, and you forfeit a chunk of your health and damage in exchange for a large amount of armor, a little bit of movement speed, increased attack and brand new abilities that make you an assassin in the backlines, or a frontline demon if you are good enough.
+  ## Гра за вампіра
+  Ви втрачаєте попередні здібності, частину здоров’я й шкоди. Отримуєте значно більше броні, трохи швидкості пересування, швидші атаки та нові здібності для засідок у тилу й боїв на передовій.
 
-  Rush on your opponent to disorient them and Flurry to unleash a forward cleave that can hit and slow three hosts and heal you for every host you hit. Use your special Tail Jab to knock hosts away. You also deal more damage and a stun if they impact a wall. Finally, execute unconscious hosts with a headbite that bypasses armor and heals you for a grand amount of health.
+  Почніть із ривка, що дезорієнтує носія. «Шквал» зачіпає й сповільнює до трьох носіїв перед вами та лікує вас за кожного. Уколом хвоста відкидайте носіїв. Зіткнення зі стіною завдає їм додаткової шкоди й приголомшує. Непритомного носія можна добити укусом за голову, який ігнорує броню та значно відновлює здоров’я.
 
-  ##Abilities:
-  - **Rush**: A four-tile pounce that causes your targets screen to shake. This ability does not stun them.
+  ## Здібності
+  - **Ривок** переносить вас на відстань до чотирьох клітинок і струшує екран цілі. Оглушення не спричиняє.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPounce"/>
-  - **Flurry**: An attack that has a range of 1x3 tiles, dealing moderate damage per target and healing you. A short slow is also applied to you upon landing it.
+  - **Шквал** вражає цілі на ділянці 1×3 клітинки, завдає помірної шкоди й відновлює вам здоров’я. Після влучання вас ненадовго сповільнює.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoFlurry"/>
-  - **Tail Jab**: An attack dealing high damage to the target, alongside pushing the target back. If they impact an obstacle such as a wall, window, door or barricade, they will take more damage and will temporarily be stunned.
-  - For utility, this can instantly break windows.
-  - **Headbite**: A high-damage attack that bypasses all armor, instantly killing your target and healing you greatly. Requires your target to be unconscious and adjacent to you, and has a windup before it will hit them.
+  - **Укол хвостом** завдає великої шкоди й відкидає ціль. Зіткнення зі стіною, вікном, дверима або барикадою завдає додаткової шкоди й ненадовго приголомшує.
+  - Уколом також можна миттєво розбити вікно.
+  - **Укус за голову** ігнорує броню, миттєво вбиває ціль і значно відновлює ваше здоров’я. Ціль має бути непритомною й лежати поруч. Перед ударом є коротка затримка.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoHeadbite"/>

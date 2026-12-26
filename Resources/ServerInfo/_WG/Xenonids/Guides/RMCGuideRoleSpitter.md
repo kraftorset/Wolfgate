@@ -1,20 +1,20 @@
-  #Spitter, Tier 2
+  # Плювач, рівень 2
   <GuideEntityEmbed Entity="CMXenoSpitter"/>
-  ##Playing as a Spitter
-  The Spitter turns from a harasser to now being able to go on the offensive. Its slower speed is now counteracted by better health and damaging spits along with stronger Corrosive Acid.
+  ## Гра за плювача
+  Плювач добре діє в наступі. Він рухається повільніше, зате має більше здоров’я, потужніші плювки й сильнішу їдку кислоту.
 
-  Its new acid based abilities allow it to deal consistent damage at the frontline at range.
+  Нові кислотні здібності дозволяють стабільно завдавати шкоди здалеку на передовій.
 
-  Its unique combo is Charged Spit, Acid Spit and then Acid Spray, if used on the same host it will stun them to the ground and upgrade the Charged Spit on them, this can let you walk up and tailstab.
+  Поєднуйте «Посилений плювок», «Кислотний плювок» і «Кислотний струмінь». Якщо всі три влучать в одного носія, він упаде, а ефект посиленого плювка посилиться. Тоді можна наблизитися й уколоти його хвостом.
 
-  Stay at the frontline spitting hosts from afar, and in your downtime use your acid to melt weapons and equipment.
+  На передовій обстрілюйте носіїв здалеку. У перервах розчиняйте їхню зброю й спорядження кислотою.
 
-  Reminder that charge spits extra movement can be used for escaping, as it lasts a while or until your next spit!
+  Прискорення від «Посиленого плювка» допомагає втекти. Воно діє певний час або до наступного плювка.
 
-  ##Abilities:
-  - **Acid Spit**: Glob acid to deal damage to any targets.
-  - **Charge Spit**: Grants you extra movement speed and armor and empowers your next spit, which will do extra damage but will be shorter in range. It also spatters the target in acid.
-  - **Spray Acid**: Sprays acid along the ground in a line, covering any barricades and dealing damage to hosts.
-  - Will also extinguish any sisters if they are on fire.
-  - If used on a host affected by Charged Spit, will upgrade the spit and stun them.
-  - **Corrosive Acid**: Secretes a glob of acid on items to be dissolved.
+  ## Здібності
+  - **Кислотний плювок** випускає згусток кислоти, що завдає шкоди.
+  - **Посилений плювок** прискорює рух, підсилює броню й наступний плювок. Той завдасть більше шкоди й обіллє ціль кислотою, проте матиме меншу дальність.
+  - **Кислотний струмінь** розпилює кислоту по лінії на підлозі. Вона вкриває барикади й завдає шкоди носіям.
+  - Струмінь також гасить сестер, які горять.
+  - На носієві під дією «Посиленого плювка» струмінь підсилює цей ефект і приголомшує носія.
+  - **Їдка кислота** вкриває предмет згустком кислоти, що його розчиняє.

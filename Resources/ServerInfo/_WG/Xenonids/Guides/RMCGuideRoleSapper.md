@@ -1,18 +1,18 @@
-  #Sapper, Tier 3
+  # Сапер, рівень 3
   <GuideEntityEmbed Entity="RMCXenoBoilerSapper"/>
-  ##Playing as a Sapper
-  Become a supportive damage-dealer, trading greater area damage potential for shorter cooldowns and tools for setting up and executing ambushes. Catch hosts that venture too far from safety with your Deploy Traps, blast any who get too close with your Acid Shotgun or Acid Tail Stab, and quickly chip away at the durability of the host frontline with your Acid Mine.
+  ## Гра за сапера
+  Це відгалуження жертвує частиною шкоди по площі заради швидшого відновлення здібностей і пасток для засідок. Розставляйте пастки на шляху носіїв. Тих, хто підійде близько, вражайте дробовим плювком або кислотним уколом хвоста. Кислотні міни допоможуть руйнувати укріплення на передовій.
 
-  You inherit the weaknesses of the Boiler, so stay behind your sisters.
+  У сапера ті самі слабкі місця, що й у бойлера. Тримайтеся за сестрами.
 
-  Due to high acid reserves, the Sapper glows in the dark making it seen by any host easily.
+  Через великі запаси кислоти сапер світиться в темряві. Носіям легко його помітити.
 
-  ##Abilities:
-  - **[color=#E61919]PASSIVE[/color]**: Glows in the dark.
-  - **[color=#E61919]PASSIVE[/color]**: You gain Insight when you hit mobs with your Acid Shotgun. These will empower your next Deploy Traps if you gain 10. Hitting a mob stuck in your traps will instantly grant you 10 stacks.
-  - **Strong Corrosive Acid**: Secretes a glob of acid on items to be dissolved.
-  - **Toggle Long Range Sight**: See further in all directions.
-  - **Acid Shotgun**: A short ranged blast of nine acid pellets that can deal significant damage to mobs and grants a stack of Insight per pellet that hits. Deals more damage to trapped mobs and maxes stacks of Insight.
-  - **Deploy Traps**: Deploy a line of traps that will snare any mobs that step on them and increase the damage your abilities do while they are snared. If it is cast while empowered, it snares for longer and also empowers your next Acid Mine.
-  - **Acid Mine**: Trigger a remote detonation that will explode after a moment of delay, dealing damage to mobs, structures and emplacements. If it is empowered, it deals more damage and applies a lingering acid to mobs.
+  ## Здібності
+  - **[color=#E61919]ПАСИВНА[/color]**. Світиться в темряві.
+  - **[color=#E61919]ПАСИВНА[/color]**. Влучання дробовим плювком дають заряди спостережливості. На 10 зарядах наступне розміщення пасток посилюється. Влучання в ціль у пастці одразу дає 10 зарядів.
+  - **Сильна їдка кислота** вкриває предмет згустком кислоти, що його розчиняє.
+  - **Далекозорість** збільшує дальність зору в усіх напрямках.
+  - **Дробовий плювок** випускає віяло з дев’яти крапель кислоти на коротку відстань. Кожне влучання дає заряд спостережливості. По цілях у пастках завдає більше шкоди й заповнює всі заряди.
+  - **Розставити пастки** створює ряд пасток, що утримують цілі на місці. Ваші здібності завдають цим цілям більше шкоди. Посилені пастки тримають довше й підсилюють наступну кислотну міну.
+  - **Кислотна міна** підривається здалеку після короткої затримки. Вибух завдає шкоди істотам, спорудам і вогневим позиціям. Посилена міна завдає більше шкоди й залишає кислоту на цілях.
 
