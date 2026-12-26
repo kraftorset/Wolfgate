@@ -200,7 +200,7 @@ wg-contract-callin-licence-granted = До кінця зміни ви может�
 wg-contract-callin-warrants-no-world = Дані про розшук доступні для планети, з якої ви їх запитуєте.
 wg-contract-callin-warrants-none = На цій планеті немає чинних ордерів.
 wg-contract-callin-warrants-found = {$count ->
-    [one] На цій планеті один чинний ордер. Його позначено на радарі.
+    [1] На цій планеті один чинний ордер. Його позначено на радарі.
    *[other] Чинних ордерів на планеті — {$count}. Їх позначено на радарі.
 }
 wg-contract-callin-warrants-line = {$name}, поблизу координат {$x}, {$y}.
