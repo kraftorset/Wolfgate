@@ -1,20 +1,20 @@
-wg-expedition-window-site = Site:
-wg-expedition-window-site-value = { $site } on { $world }
+wg-expedition-window-site = Місце:
+wg-expedition-window-site-value = { $site } на планеті «{ $world }»
 
-wg-expedition-window-no-sites = No free sites. Checking again in { $time }.
+wg-expedition-window-no-sites = Вільних місць немає. Повторна перевірка через { $time }.
 
-wg-expedition-site-taken = Another crew has already claimed that site.
-wg-expedition-site-unusable = That site can't be worked. Fresh offers are coming.
-wg-expedition-claimed = Expedition claimed: { $site } on { $world }. Reach it within { $travel } minutes; the { $minutes }-minute clock starts when you get there. It is marked on your radar.
-wg-expedition-arrived = Expedition site reached. { $minutes } minutes to clear it.
-wg-expedition-travel-warning = { $minutes } minutes left to reach the expedition site.
-wg-expedition-never-arrived = Expedition failed: nobody reached the site.
-wg-expedition-warrant-ping = Site cleared. Judges on { $world } want { $target }, last seen { $area }.
-wg-expedition-completed = Expedition completed. The site is cleared.
-wg-expedition-failed = Expedition failed.
-wg-expedition-out-of-time = Expedition failed: out of time.
-wg-expedition-abandoned = Expedition abandoned.
+wg-expedition-site-taken = Інший екіпаж уже зайняв це місце.
+wg-expedition-site-unusable = На цьому місці не можна працювати. Незабаром з’являться нові пропозиції.
+wg-expedition-claimed = Місце експедиції закріплено за вами: { $site } на планеті «{ $world }». Дістаньтеся туди за { $travel } хв. Після прибуття матимете { $minutes } хв на виконання. Місце позначено на радарі.
+wg-expedition-arrived = Ви на місці експедиції. На зачистку є { $minutes } хв.
+wg-expedition-travel-warning = До завершення часу на прибуття лишилося { $minutes } хв.
+wg-expedition-never-arrived = Експедиція провалилася. Ніхто не дістався до місця.
+wg-expedition-warrant-ping = Місце зачищено. Судді на планеті «{ $world }» розшукують ціль «{ $target }». За останніми відомостями, вона { $area }.
+wg-expedition-completed = Експедицію завершено. Місце зачищено.
+wg-expedition-failed = Експедиція провалилася.
+wg-expedition-out-of-time = Експедиція провалилася. Час вичерпано.
+wg-expedition-abandoned = Від експедиції відмовилися.
 
-wg-expedition-leave-planet = The ship can't jump from here. Fly up into orbit first.
+wg-expedition-leave-planet = Звідси судно не може здійснити стрибок. Спершу підійміться на орбіту.
 
-wg-expedition-standing-cleared = Cleared an expedition site
+wg-expedition-standing-cleared = Зачищено місце експедиції
