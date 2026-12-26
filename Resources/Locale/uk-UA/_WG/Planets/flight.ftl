@@ -1,115 +1,121 @@
 ## Shuttle console: entering the atmosphere
-wg-shuttle-console-enter-atmosphere = Enter atmosphere: { $planet }
-wg-shuttle-console-atmosphere-mode-tooltip = In atmosphere:
-    Ordinary thrusters give half thrust.
-    Landing thrusters give full thrust.
-    Lift must reach 100% to take off or hover.
+wg-shuttle-console-enter-atmosphere = Увійти в атмосферу: { $planet }
+wg-shuttle-console-atmosphere-mode-tooltip = В атмосфері:
+    Звичайні рушії дають половину тяги.
+    Посадкові рушії дають повну тягу.
+    Для зльоту або зависання підйомна сила має сягнути 100%.
 
 ## Shuttle console: flight status and checklist
-wg-flight-phase-orbit = In orbit: { $planet }
-wg-flight-phase-landed = Landed: { $planet }
-wg-flight-phase-lifting = Lifting off
-wg-flight-phase-spooling = Engines spooling: { $countdown } s
-wg-flight-phase-climbing = Climbing
-wg-flight-phase-descending = Descending
-wg-flight-phase-hovering = Hovering
-wg-flight-phase-lift-lost = LIFT LOST: falling
-wg-flight-phase-lift-lost-power = LIFT LOST: engines power-limited
-wg-flight-ready = READY FOR LIFTOFF
-wg-flight-not-ready = NOT READY
-wg-flight-check-lift = Lift
+wg-flight-phase-orbit = На орбіті: { $planet }
+wg-flight-phase-landed = На поверхні: { $planet }
+wg-flight-phase-lifting = Злітаємо
+wg-flight-phase-spooling = Розгін двигунів: { $countdown } с
+wg-flight-phase-climbing = Набір висоти
+wg-flight-phase-descending = Зниження
+wg-flight-phase-hovering = Зависання
+wg-flight-phase-lift-lost = ВТРАТА ПІДЙОМНОЇ СИЛИ: падіння
+wg-flight-phase-lift-lost-power = ВТРАТА ПІДЙОМНОЇ СИЛИ: рушіям бракує потужності
+wg-flight-ready = ГОТОВНІСТЬ ДО ЗЛЬОТУ
+wg-flight-not-ready = НЕ ГОТОВІ ДО ЗЛЬОТУ
+wg-flight-check-lift = Підйомна сила
 wg-flight-check-lift-value = { $percent }% / 100%
-wg-flight-check-lift-value-power-limited = { $percent }%, power-limited
-wg-flight-check-power = Power
-wg-flight-check-power-ok = OK, { $power } kW
-wg-flight-check-power-short = Short { $short } kW
-wg-flight-check-hold = Held: { $reason }
-wg-flight-check-cargo = Cargo
-wg-flight-check-cargo-value = { $tonnes } t
-wg-flight-fix-convert = Fix: convert { $count } { $count ->
-        [one] thruster
-       *[other] thrusters
-    } to landing thrusters.
-wg-flight-fix-add = Fix: add { $count } more landing { $count ->
-        [one] thruster
-       *[other] thrusters
+wg-flight-check-lift-value-power-limited = { $percent }%, бракує потужності
+wg-flight-check-power = Потужність
+wg-flight-check-power-ok = Достатньо: { $power } кВт
+wg-flight-check-power-short = Бракує { $short } кВт
+wg-flight-check-hold = Зліт заблоковано: { $reason }
+wg-flight-check-cargo = Вантаж
+wg-flight-check-cargo-value = { $tonnes } т
+wg-flight-fix-convert = Що зробити: переобладнайте { $count } { $count ->
+        [one] звичайний рушій
+        [few] звичайні рушії
+        [many] звичайних рушіїв
+       *[other] звичайного рушія
+    } на посадкові.
+wg-flight-fix-add = Що зробити: додайте ще { $count } { $count ->
+        [one] посадковий рушій
+        [few] посадкові рушії
+        [many] посадкових рушіїв
+       *[other] посадкового рушія
     }.
-wg-flight-fix-convert-add = Fix: convert all { $convert } ordinary thrusters and add { $add } landing { $add ->
-        [one] thruster
-       *[other] thrusters
+wg-flight-fix-convert-add = Що зробити: переобладнайте всі звичайні рушії ({ $convert } шт.) і додайте ще { $add } { $add ->
+        [one] посадковий рушій
+        [few] посадкові рушії
+        [many] посадкових рушіїв
+       *[other] посадкового рушія
     }.
-wg-flight-fix-power = Fix: add { $short } kW of power, or switch off thrusters you don't need on the Engines page.
-wg-flight-hint-grounded = Hold ascend or press Liftoff to take off.
-wg-flight-hint-air = Ascend and descend change altitude.
-wg-flight-hint-orbit = Hold descend to enter the atmosphere.
+wg-flight-fix-power = Що зробити: додайте { $short } кВт потужності або вимкніть зайві рушії на вкладці «Двигуни».
+wg-flight-hint-grounded = Щоб злетіти, утримуйте клавішу набору висоти або натисніть «Зліт».
+wg-flight-hint-air = Клавіші набору висоти й зниження змінюють висоту польоту.
+wg-flight-hint-orbit = Щоб увійти в атмосферу, утримуйте клавішу зниження.
 
 ## Descent gates
-wg-flight-landing-blocked = Can't set down here. There's something solid under the hull.
-wg-flight-descent-floor-blocked = Can't descend here. A building's upper floor is under the hull.
-wg-flight-hover-helm = The ship is holding above the ground. It hasn't landed. Hold descend at the helm to set it down.
-wg-flight-hover-door = The ship is still in the air. If you step out, you can't climb back in.
-wg-flight-busy = This hull is already under way.
-wg-flight-descent-refused = Atmospheric entry refused.
-wg-flight-lift-warning = Lift is only { $percent }%. Use Enter atmosphere on the console to descend anyway.
+wg-flight-landing-blocked = Тут не можна сісти. Під корпусом є тверда перешкода.
+wg-flight-descent-floor-blocked = Тут не можна знижуватися. Під корпусом верхній поверх будівлі.
+wg-flight-hover-helm = Судно зависло над землею. Щоб сісти, утримуйте клавішу зниження за штурвалом.
+wg-flight-hover-door = Судно ще в повітрі. Якщо вийдете, назад на борт не підніметеся.
+wg-flight-busy = Судно вже в русі.
+wg-flight-descent-refused = Вхід в атмосферу відхилено.
+wg-flight-lift-warning = Підйомна сила лише { $percent }%. Щоб усе ж почати зниження, натисніть «Увійти в атмосферу» на консолі.
 
 ## Confirm dialog
-wg-flight-confirm-title = Atmospheric entry
-wg-flight-confirm-descend = Descend
-wg-flight-confirm-abort = Stay in orbit
-wg-flight-confirm-text = { $planet }: lift [color={ $colour }]{ $percent }%[/color] of the 100% needed to hover.
-    Hover power: { $power } kW.
-wg-flight-confirm-low-lift = Not enough lift: the hull will sink and can't climb back out.
-wg-flight-confirm-falling = Far too little lift: the hull will fall and crash.
+wg-flight-confirm-title = Вхід в атмосферу
+wg-flight-confirm-descend = Почати зниження
+wg-flight-confirm-abort = Лишитися на орбіті
+wg-flight-confirm-text = { $planet }: підйомна сила [color={ $colour }]{ $percent }%[/color] із 100%, потрібних для зависання.
+    Потужність для зависання: { $power } кВт.
+wg-flight-confirm-low-lift = Бракує підйомної сили. Судно втрачатиме висоту й не зможе піднятися назад.
+wg-flight-confirm-falling = Підйомної сили критично мало. Судно впаде й розіб’ється.
 
 ## Thruster examination
-wg-thruster-atmosphere-mode = Atmosphere mode: half thrust. A landing conversion restores full thrust.
-wg-thruster-landing-converted = Landing conversion: full thrust in atmosphere.
+wg-thruster-atmosphere-mode = Атмосферний режим: половина тяги. Переобладнання на посадковий рушій відновлює повну тягу.
+wg-thruster-landing-converted = Посадковий рушій: повна тяга в атмосфері.
 
 ## Landing thruster conversion kit
-wg-landing-kit-wrong-target = Use the kit on a linear thruster, not a gyroscope.
-wg-landing-kit-not-anchored = Anchor the thruster before converting it.
-wg-landing-kit-converted = Landing conversion installed: full thrust in atmosphere.
+wg-landing-kit-wrong-target = Комплект підходить лише для лінійного рушія.
+wg-landing-kit-not-anchored = Закріпіть рушій перед переобладнанням.
+wg-landing-kit-converted = Рушій переобладнано на посадковий. Тяга в атмосфері повна.
 
 ## Flight alarm situation codes
-wg-alert-lift-lost = Lift Lost
-wg-alert-lift-lost-desc = The hull no longer has the lift to hold itself up.
-wg-alert-lift-lost-announcement = Caution: lift lost. Hull is descending.
+wg-alert-lift-lost = Втрата підйомної сили
+wg-alert-lift-lost-desc = Судну вже не вистачає підйомної сили, щоб утриматися в повітрі.
+wg-alert-lift-lost-announcement = Увага: втрачено підйомну силу. Судно знижується.
 
-wg-alert-dont-sink = Don't Sink
-wg-alert-dont-sink-desc = Out of orbit and sinking into the atmosphere.
-wg-alert-dont-sink-announcement = Don't sink. { $ship } is out of orbit and going down.
+wg-alert-dont-sink = Припиніть зниження
+wg-alert-dont-sink-desc = Судно зійшло з орбіти й знижується в атмосфері.
+wg-alert-dont-sink-announcement = Припиніть зниження. { $ship } зійшов з орбіти й втрачає висоту.
 
-wg-alert-sink-rate = Sink Rate
-wg-alert-sink-rate-desc = Descending faster than the hull can arrest.
-wg-alert-sink-rate-announcement = Sink rate. Sink rate.
+wg-alert-sink-rate = Швидкість зниження
+wg-alert-sink-rate-desc = Судно знижується надто швидко, щоб зупинити падіння.
+wg-alert-sink-rate-announcement = Завелика швидкість зниження. Завелика швидкість зниження.
 
-wg-alert-terrain = Terrain
-wg-alert-terrain-desc = The ground is coming up.
-wg-alert-terrain-announcement = Terrain. Terrain ahead.
+wg-alert-terrain = Поверхня
+wg-alert-terrain-desc = Поверхня наближається.
+wg-alert-terrain-announcement = Поверхня. Попереду поверхня.
 
-wg-alert-too-low-terrain = Too Low - Terrain
-wg-alert-too-low-terrain-desc = Below the last safe layer with no lift.
-wg-alert-too-low-terrain-announcement = Too low. Terrain.
+wg-alert-too-low-terrain = Надто низько: поверхня
+wg-alert-too-low-terrain-desc = Судно нижче останнього безпечного рівня й не має підйомної сили.
+wg-alert-too-low-terrain-announcement = Надто низько. Поверхня.
 
-wg-alert-pull-up = Pull Up
-wg-alert-pull-up-desc = Seconds from impact.
-wg-alert-pull-up-announcement = Pull up. Pull up.
+wg-alert-pull-up = Наберіть висоту
+wg-alert-pull-up-desc = До зіткнення лічені секунди.
+wg-alert-pull-up-announcement = Наберіть висоту. Наберіть висоту.
 
 ## Orbit decay
-wg-shuttle-console-orbit-stable = Orbit: stable
-wg-shuttle-console-orbit-decaying = Orbit decaying: { $seconds } s
+wg-shuttle-console-orbit-stable = Орбіта стабільна
+wg-shuttle-console-orbit-decaying = Сходження з орбіти: { $seconds } с
 
-wg-alert-orbit-decay = Orbit Decay
-wg-alert-orbit-decay-desc = Station-keeping is lost; the hull is falling out of orbit.
-wg-alert-orbit-decay-announcement = Orbit decaying: station-keeping lost. { $ship } is falling out of orbit.
-wg-alert-orbit-decay-countdown = Orbit decaying: station-keeping lost, { $seconds } seconds to atmospheric entry.
+wg-alert-orbit-decay = Сходження з орбіти
+wg-alert-orbit-decay-desc = Судно втратило здатність утримувати орбіту й сходить із неї.
+wg-alert-orbit-decay-announcement = Орбіта нестабільна. Судно «{ $ship }» не може втриматися на ній і сходить з орбіти.
+wg-alert-orbit-decay-countdown = Орбіта нестабільна. Утримання позиції втрачено. До входу в атмосферу: { $seconds } с.
 
-wg-landing-kit-already-converted = This thruster already has a landing conversion.
-wg-landing-kit-out-of-reach = Move closer to install the landing conversion.
+wg-landing-kit-already-converted = Цей рушій уже переобладнано на посадковий.
+wg-landing-kit-out-of-reach = Підійдіть ближче, щоб установити комплект переобладнання.
 
-wg-crash-apc-fault-examine = The power regulator is damaged and intermittently cuts out. Recalibrate it with a multitool.
-wg-crash-apc-fault-repaired = You recalibrate the damaged APC regulator. Its output is stable again.
+wg-crash-apc-fault-examine = Регулятор живлення пошкоджено, він час від часу вимикається. Перекалібруйте його мультитулом.
+wg-crash-apc-fault-repaired = Ви перекалібрували пошкоджений регулятор живлення. Тепер він працює стабільно.
 
-wg-orbit-flight-refused = There is no air to fly in up here.
-wg-orbit-flight-stopped = There is no air up here and you stop flying.
-wg-orbit-flight-ceiling = The air thins out above you. You can't fly any higher.
+wg-orbit-flight-refused = Тут немає повітря для польоту.
+wg-orbit-flight-stopped = Тут немає повітря. Ви припиняєте політ.
+wg-orbit-flight-ceiling = Вище повітря надто розріджене. Піднятися вище не вдасться.

@@ -1,5 +1,5 @@
-wg-planet-scan-tag = ПІД ЮРИСДИКЦІЄЮ
-wg-planet-scan-tag-unsanctioned = ПОЗА ЮРИСДИКЦІЄЮ
+wg-planet-scan-tag = ВХІД ДОЗВОЛЕНО
+wg-planet-scan-tag-unsanctioned = ВХІД ЗАБОРОНЕНО
 wg-planet-scan-tag-body = БЕЗ ПОВЕРХНІ
 wg-planet-scan-range = Відстань
 wg-planet-scan-metres = {$metres} м
@@ -39,7 +39,7 @@ wg-planet-scan-landing-none = розчищеної ділянки немає
 wg-planet-scan-contacts = Контакти
 wg-planet-scan-contacts-value = Суден: {$vessels}, людей: {$people}
 
-wg-planet-scan-hazard-unsanctioned = Поза юрисдикцією: немає правоохоронців
+wg-planet-scan-hazard-unsanctioned = Вхід заборонено. Правоохоронців немає
 wg-planet-scan-hazard-air = Повітря непридатне для дихання
 wg-planet-scan-hazard-toxic = Токсичне повітря
 wg-planet-scan-hazard-cold = Смертельний холод

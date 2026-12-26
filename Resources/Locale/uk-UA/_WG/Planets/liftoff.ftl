@@ -1,14 +1,14 @@
 ## Shuttle console: planet liftoff
-wg-shuttle-console-liftoff = Liftoff
-wg-shuttle-console-cancel-liftoff = Cancel liftoff
+wg-shuttle-console-liftoff = Зліт
+wg-shuttle-console-cancel-liftoff = Скасувати зліт
 
 ## Liftoff gates
-wg-liftoff-no-hull = This console is not aboard a flyable hull.
-wg-liftoff-refused-ground = This console is on the planet's ground, not on a ship. It can't fly.
-wg-liftoff-not-grounded = Liftoff can only engage while the hull is landed on a planet.
-wg-liftoff-not-planet = This hull is not flying over a planet.
-wg-liftoff-pilot-lost = Take control of this shuttle console before engaging liftoff.
-wg-liftoff-force-anchored = The hull is force-anchored and cannot lift off.
-wg-liftoff-insufficient-lift = Not enough lift: { $percent }% of the 100% needed.
-wg-liftoff-blocked = Something is holding the hull down.
-wg-liftoff-settled = This hull is wrecked into the ground. It will never fly again.
+wg-liftoff-no-hull = Ця консоль не на борту судна, здатного літати.
+wg-liftoff-refused-ground = Консоль стоїть на поверхні планети поза судном. Злетіти звідси не можна.
+wg-liftoff-not-grounded = Почати зліт можна лише тоді, коли судно стоїть на поверхні планети.
+wg-liftoff-not-planet = Це судно не перебуває над планетою.
+wg-liftoff-pilot-lost = Перш ніж злітати, переберіть керування цією консоллю шатла.
+wg-liftoff-force-anchored = Судно примусово закріплено. Зліт неможливий.
+wg-liftoff-insufficient-lift = Бракує підйомної сили: { $percent }% із потрібних 100%.
+wg-liftoff-blocked = Щось утримує судно на поверхні.
+wg-liftoff-settled = Судно розбилося об землю. Воно більше не злетить.
