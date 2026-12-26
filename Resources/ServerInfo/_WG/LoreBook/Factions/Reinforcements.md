@@ -1,25 +1,25 @@
-  # The Reinforcements
+  # Підкріплення
 
-  *Report from the envoy at Lantern Post to the council of the Astraeus Star Federation, held until it can be sent. A copy was filed with the Bench.*
+  *Звіт посланця поста «Ліхтар» для Ради Зоряної Федерації Астрея. Зберігається до появи можливості його надіслати. Копію передано Суду.*
 
-  To the council:
+  Раді.
 
-  You asked me to confirm what we suspected. I cannot, and I am no longer sure anyone can.
+  Ви просили підтвердити наші припущення. Я не можу, і вже не певен, що це взагалі можливо.
 
-  Our records hold no [color=cyan]United Nations[/color] after the Colony Wars. They say the last government to carry its name dissolved into this Federation, and that Earth itself is kept as a memorial. They do record the *Halcyon* expedition. They list it as a fleet lost with all hands, long before any of us were born.
+  У наших записах після Колоніальних війн [color=cyan]Організації Об’єднаних Націй[/color] немає. Останній уряд із такою назвою розчинився в нашій Федерації, а саму Землю зберігають як меморіал. Експедицію *«Гальсіона»* наші записи згадують. Флот зник разом з усіма на борту задовго до нашого народження.
 
-  If our records are right, humanity did not need this fleet. The evacuation succeeded without it, and there are now hundreds of human worlds. Nobody was ever waiting for the home these marines came so far to take.
+  Якщо наші записи правдиві, людству не був потрібен цей флот. Евакуація вдалася без нього, й тепер існують сотні людських світів. Ніхто не чекав на дім, по який ці піхотинці зайшли так далеко.
 
-  And yet the *Halcyon* flies, and her marines are fed, armed, and paid. Every few weeks more ships come in from the edge of the sector to dock with her, troopships and cryo barges, carrying fresh crews and sealed orders from UN Command. The orders are always the same.
+  І все ж *«Гальсіон»* літає, а його піхота має їжу, зброю й платню. Кожні кілька тижнів із краю сектора прибувають нові кораблі й стикуються з ним. Військові транспорти й кріобаржі привозять нові екіпажі та запечатані накази командування ООН. Накази щоразу однакові.
 
-  We have not been able to find where these ships come from. They emerge from [the Unmooring](WGLoreUnmooring) on bearings that lead nowhere, and their logs give departure dates that are spread across half a century and agree with nothing, including each other. One draft of marines had never seen a Mothic vessel. The next had served beside them for years.
+  Ми досі не з’ясували, звідки ці кораблі. Вони виходять із [Роз’єднання](WGLoreUnmooring) курсами, які ведуть у нікуди. Дати відправлення в їхніх журналах розкидані на пів століття й суперечать усьому, навіть одна одній. Одна партія піхоти ніколи не бачила кораблів молей. Наступна служила поруч із ними роками.
 
-  The orders trouble me most. Their seals are checked aboard the *Halcyon* against codes we cannot read, and they pass every time. Someone, somewhere, is still signing them.
+  Найбільше мене турбують накази. На *«Гальсіоні»* звіряють їхні печатки з кодами, яких нам не прочитати. Підтвердження проходить щоразу. Хтось десь досі їх підписує.
 
-  I raised this with the Colonel once. The Colonel heard me out, thanked me, and called it enemy disinformation. I have not raised it since. Relations remain cordial.
+  Одного разу я порушив це питання перед полковником. Він вислухав мене, подякував і назвав це ворожою дезінформацією. Більше я цього не порушував. Відносини залишаються привітними.
 
-  Some of our researchers believe the Unmooring caught more than the UN fleet at the edge. Time does not run in a straight line out there. They think these are ships of the old evacuation, which went missing in their own age and are only now arriving. If they are right, the ships will stop coming when the past runs out. Nobody can say when that will be.
+  Деякі наші дослідники вважають, що на краю Роз’єднання зачепило ще когось, окрім флоту ООН. Час там не йде по прямій. На їхню думку, це кораблі давньої евакуації. Вони зникли у свої часи й лише тепер добираються сюди. Якщо дослідники праві, кораблі перестануть приходити, коли минуле вичерпається. Коли це станеться, ніхто не скаже.
 
-  Others are less certain. Our calendar agrees with no other in this sector, and we have had no word from home since we arrived. They ask how we know that we are not the ones who came out of the dark in the wrong year.
+  Інші сумніваються. Наш календар не збігається з жодним у секторі. Від часу прибуття ми не чули звістки з дому. Вони питають, звідки ми знаємо, що це не ми вийшли з темряви в чужому році.
 
-  I have stopped telling the new arrivals what our records say. They are about to spend the rest of their lives here. Let them believe someone sent them. For all I can prove, someone did.
+  Я перестав розповідати новоприбулим, що сказано в наших записах. Вони проведуть тут решту життя. Нехай вірять, що хтось їх послав. З усього, що я можу довести, так і є.
