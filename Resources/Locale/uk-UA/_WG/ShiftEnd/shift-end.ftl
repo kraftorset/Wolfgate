@@ -1,90 +1,90 @@
 ## Admin command
 
-cmd-wg_shiftend-desc = Calls an emergency shift end: starts the round-end countdown and gives every player a panel to cash out from anywhere.
-cmd-wg_shiftend-help = Usage: wg_shiftend <minutes 1-59> | cancel | status
+cmd-wg_shiftend-desc = Оголошує дострокове завершення зміни. Запускає відлік і відкриває кожному гравцеві панель для розрахунку з будь-якого місця.
+cmd-wg_shiftend-help = Використання: wg_shiftend <minutes 1-59> | cancel | status
 cmd-wg_shiftend-hint = <minutes> | cancel | status
 
-wg-shift-end-started = Shift end called. The round ends in { $minutes } minutes.
-wg-shift-end-cancelled = Shift end called off.
-wg-shift-end-status-off = No shift end is called.
-wg-shift-end-status-on = A shift end is called. The round ends in about { $minutes } minutes.
-wg-shift-end-status-no-countdown = A shift end is called, but the round-end countdown was recalled.
-wg-shift-end-error-not-in-round = A shift end can only be called during a round.
-wg-shift-end-error-active = A shift end is already called.
-wg-shift-end-error-not-active = No shift end is called.
-wg-shift-end-error-minutes = Give the countdown in whole minutes, from 1 to 59.
+wg-shift-end-started = Оголошено завершення зміни. До кінця раунду: { $minutes } хв.
+wg-shift-end-cancelled = Завершення зміни скасовано.
+wg-shift-end-status-off = Завершення зміни не оголошено.
+wg-shift-end-status-on = Оголошено завершення зміни. До кінця раунду приблизно { $minutes } хв.
+wg-shift-end-status-no-countdown = Завершення зміни оголошено, а відлік до кінця раунду скасовано.
+wg-shift-end-error-not-in-round = Завершення зміни можна оголосити лише під час раунду.
+wg-shift-end-error-active = Завершення зміни вже оголошено.
+wg-shift-end-error-not-active = Завершення зміни не оголошено.
+wg-shift-end-error-minutes = Укажіть тривалість відліку цілим числом від 1 до 59 хвилин.
 
 ## Admin window
 
-wg-shift-end-admin-button = Shift End
-wg-shift-end-admin-title = Emergency shift end
-wg-shift-end-admin-help = Starts the round-end countdown and gives every player a panel to sell their ship, bank their cash, store their boxes and go to cryo. Station wages are paid up and live contracts are called off with their deposits back. Let the countdown run out rather than restarting the round, so round-end saves happen.
-wg-shift-end-admin-minutes = Minutes until the round ends
-wg-shift-end-admin-start = Call shift end
-wg-shift-end-admin-cancel = Call it off
+wg-shift-end-admin-button = Завершення зміни
+wg-shift-end-admin-title = Дострокове завершення зміни
+wg-shift-end-admin-help = Запускає відлік до кінця раунду. Кожен гравець отримує панель, через яку може продати корабель, покласти готівку в банк, здати сейфові скриньки на зберігання та піти в кріосон. Працівникам станцій виплачують зарплату, а чинні контракти скасовують із поверненням застави. Дочекайтеся кінця відліку: тоді дані раунду збережуться.
+wg-shift-end-admin-minutes = Хвилини до кінця раунду
+wg-shift-end-admin-start = Оголосити завершення
+wg-shift-end-admin-cancel = Скасувати завершення
 
 ## Announcements
 
-wg-shift-end-announcement = The shift is ending early. The round ends in { $time } { $units }. Use the shift-end panel to sell your ship, bank your cash and store your boxes.
-wg-shift-end-announcement-sender = Sector Command
-wg-shift-end-cancelled-announcement = The early shift end has been called off.
-wg-shift-end-contract-reason = the shift is ending early.
+wg-shift-end-announcement = Зміна завершується достроково. Раунд закінчиться через { $time } { $units }. Через панель завершення зміни можна продати корабель, покласти готівку в банк і здати скриньки на зберігання.
+wg-shift-end-announcement-sender = Командування сектора
+wg-shift-end-cancelled-announcement = Дострокове завершення зміни скасовано.
+wg-shift-end-contract-reason = зміна завершується достроково.
 
 ## Player panel
 
-ent-WGActionShiftEndPanel = Shift-end panel
-    .desc = The shift is ending early. Sell your ship, bank your cash and store your boxes from anywhere.
+ent-WGActionShiftEndPanel = панель завершення зміни
+    .desc = Зміна завершується достроково. Продайте корабель, покладіть готівку в банк і здайте скриньки на зберігання з будь-якого місця.
 
-wg-shift-end-title = Shift end
-wg-shift-end-intro-early = The shift is ending early.
-wg-shift-end-intro-lost = Anything you don't sell, bank or store is lost when the round ends.
-wg-shift-end-countdown = The round ends in { $time }
-wg-shift-end-countdown-off = The round-end countdown was recalled.
+wg-shift-end-title = Завершення зміни
+wg-shift-end-intro-early = Зміна завершується достроково.
+wg-shift-end-intro-lost = Усе, чого ви не продасте, не покладете в банк і не здасте на зберігання, зникне наприкінці раунду.
+wg-shift-end-countdown = До кінця раунду: { $time }
+wg-shift-end-countdown-off = Відлік до кінця раунду скасовано.
 
-wg-shift-end-section-ship = Ship and vehicles
-wg-shift-end-no-ship = No ship deed on your ID.
-wg-shift-end-ship-quote = { $ship }: the shipyard pays { $amount } into your bank.
-wg-shift-end-ship-quote-cash = { $ship }: the shipyard pays { $amount } in cash.
-wg-shift-end-ship-voucher = { $ship }: given on a voucher, so it goes back for nothing.
-wg-shift-end-sell-ship = Sell ship (everyone aboard goes to the station)
-wg-shift-end-sell-ship-ai = Sell ship (ends your round as its AI)
+wg-shift-end-section-ship = Корабель і транспорт
+wg-shift-end-no-ship = На вашій ID-картці немає запису про право власності на корабель.
+wg-shift-end-ship-quote = { $ship }: верф перерахує { $amount } на ваш рахунок.
+wg-shift-end-ship-quote-cash = { $ship }: верф виплатить { $amount } готівкою.
+wg-shift-end-ship-voucher = { $ship }: видано за ваучером. Верф прийме корабель без виплати.
+wg-shift-end-sell-ship = Продати корабель (усіх на борту перемістять на станцію)
+wg-shift-end-sell-ship-ai = Продати корабель (ви завершите раунд як його ШІ)
 wg-shift-end-vehicle-line = { $vehicle }: { $amount }
-wg-shift-end-sell-vehicle = Sell
+wg-shift-end-sell-vehicle = Продати
 
-wg-shift-end-section-bank = Bank
-wg-shift-end-balance = Bank: { $bank }    Savings: { $savings }
-wg-shift-end-no-bank = No bank account.
-wg-shift-end-ironman = Ironman: your account is frozen. Sales pay you in cash.
-wg-shift-end-cash-held = Thalers in your hands and pockets: { $amount }
-wg-shift-end-deposit = Deposit the thalers you carry
-wg-shift-end-amount = Amount
-wg-shift-end-withdraw = Withdraw
-wg-shift-end-to-savings = To savings
-wg-shift-end-to-bank = To bank
-wg-shift-end-cash-tickets = Cash winning scratch tickets ({ $amount })
-wg-shift-end-collect-contracts = Collect contract pay ({ $amount })
+wg-shift-end-section-bank = Банк
+wg-shift-end-balance = Поточний рахунок: { $bank }    Заощадження: { $savings }
+wg-shift-end-no-bank = Банківського рахунку немає.
+wg-shift-end-ironman = Режим Ironman: рахунок заморожено. Гроші за продаж ви отримаєте готівкою.
+wg-shift-end-cash-held = Талерів у руках і кишенях: { $amount }
+wg-shift-end-deposit = Покласти в банк усі талери при собі
+wg-shift-end-amount = Сума
+wg-shift-end-withdraw = Зняти
+wg-shift-end-to-savings = На ощадний рахунок
+wg-shift-end-to-bank = На поточний рахунок
+wg-shift-end-cash-tickets = Отримати виграш за скретч-квитками ({ $amount })
+wg-shift-end-collect-contracts = Отримати оплату за контрактами ({ $amount })
 
-wg-shift-end-section-boxes = Safety deposit boxes
-wg-shift-end-store-box = Store the box you hold ({ $id })
-wg-shift-end-store-box-none = Hold one of your boxes to store it
-wg-shift-end-buy-box-small = Buy small ({ $amount })
-wg-shift-end-buy-box-medium = Buy medium ({ $amount })
-wg-shift-end-buy-box-large = Buy large ({ $amount })
-wg-shift-end-boxes-loading = Reading your boxes...
+wg-shift-end-section-boxes = Сейфові скриньки
+wg-shift-end-store-box = Здати скриньку в руках ({ $id }) на зберігання
+wg-shift-end-store-box-none = Візьміть свою скриньку в руки, щоб здати її
+wg-shift-end-buy-box-small = Купити малу ({ $amount })
+wg-shift-end-buy-box-medium = Купити середню ({ $amount })
+wg-shift-end-buy-box-large = Купити велику ({ $amount })
+wg-shift-end-boxes-loading = Завантажуємо список ваших скриньок…
 
-wg-shift-end-section-leave = Leave
-wg-shift-end-cryo-note = Cryo saves your augments and counts you as surviving the shift. Whatever you carry stays behind, so bank and store first.
-wg-shift-end-cryo = Go to cryo now
+wg-shift-end-section-leave = Завершити гру
+wg-shift-end-cryo-note = Кріосон зберігає імпланти й зараховує зміну як пережиту. Речі, які ви маєте при собі, залишаться в раунді. Спершу покладіть гроші в банк і здайте речі на зберігання.
+wg-shift-end-cryo = Піти в кріосон
 
 ## Results
 
-wg-shift-end-no-shipyard = The station's shipyard can't take ships right now.
-wg-shift-end-ship-refused = The shipyard turned the sale down.
-wg-shift-end-ship-sold = Ship sold. Everyone aboard was moved to the station.
-wg-shift-end-no-cash = You aren't carrying any thalers.
-wg-shift-end-tickets-paid = Tickets cashed for { $amount }.
-wg-shift-end-no-tickets = You aren't carrying a winning ticket.
-wg-shift-end-no-contract-pay = There's no contract pay to collect.
-wg-shift-end-cryo-not-alive = Only the living can go to cryo.
-wg-shift-end-cryo-passenger = Put { $name } down first.
-wg-shift-end-cryo-no-pod = No cryo pod is free.
+wg-shift-end-no-shipyard = Верф станції зараз не може приймати кораблі.
+wg-shift-end-ship-refused = Верф відмовилася купувати корабель.
+wg-shift-end-ship-sold = Корабель продано. Усіх, хто був на борту, перемістили на станцію.
+wg-shift-end-no-cash = У вас немає талерів при собі.
+wg-shift-end-tickets-paid = Отримано виграш за квитками: { $amount }.
+wg-shift-end-no-tickets = У вас немає виграшних квитків при собі.
+wg-shift-end-no-contract-pay = Немає невиплаченої винагороди за контрактами.
+wg-shift-end-cryo-not-alive = У кріосон можуть піти лише живі персонажі.
+wg-shift-end-cryo-passenger = Спершу опустіть «{ $name }» на підлогу.
+wg-shift-end-cryo-no-pod = Вільних кріокапсул немає.

@@ -43,7 +43,7 @@ hail-contacts-heading = Судна в радіусі
 hail-no-contacts = У радіусі немає суден.
 hail-contact-hail = Викликати
 hail-contact-busy = Зайнято
-hail-contact-distance = { $distance } m
+hail-contact-distance = { $distance } м
 
 hail-screen-no-signal = НЕМАЄ СИГНАЛУ
 hail-screen-calling = ВИКЛИК
@@ -82,14 +82,16 @@ hail-test-option-b = Варіант Б
 hail-test-option-c = Варіант В
 hail-test-picked = Ви обрали «{ $choice }». Тепер напишіть щось.
 
-cmd-hailtest-desc = Brings in a test ship near the one you are on and has its pilot hail you. It also answers your hails, echoes what you send and removes itself after a few idle minutes. With "options" the pilot offers three answers to pick from before it echoes.
+cmd-hailtest-desc = Створює тестове судно поблизу вашого. Його пілот викликає вас, відповідає на ваші виклики й повторює надіслані повідомлення. Судно зникає за кілька хвилин бездіяльності. З аргументом «options» пілот спершу пропонує три варіанти відповіді.
 cmd-hailtest-help = Використання: hailtest [options|clear]
 cmd-hailtest-no-grid = Станьте на судні, яке хочете викликати.
-cmd-hailtest-no-console = This ship has no powered shuttle console free to ring.
+cmd-hailtest-no-console = На цьому судні немає вільної увімкненої консолі шатла для виклику.
 cmd-hailtest-started = Тестове судно викликає «{ $ship }». Ви можете відповісти йому зі списку ВИКЛИК.
 cmd-hailtest-started-options = Тестове судно викликає «{ $ship }» і запропонує три відповіді. Ви можете відповісти йому зі списку ВИКЛИК.
-cmd-hailtest-cleared = Removed { $count } test { $count ->
-    [one] ship
-   *[other] ships
+cmd-hailtest-cleared = Видалено { $count } { $count ->
+    [one] тестове судно
+    [few] тестові судна
+    [many] тестових суден
+   *[other] тестового судна
 }.
 hail-offer-service = Запропонувати абоненту: { $service }
