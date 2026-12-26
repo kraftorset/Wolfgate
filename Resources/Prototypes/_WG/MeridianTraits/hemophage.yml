@@ -1,6 +1,6 @@
 # Hemophagia, ported from Meridian Rift's quirk. It is an organ picked in the character studio (WGHemophageTumor in
 # _WG/InnateOrgans/options.yml): the tumor takes the heart's place, makes the body a hemophage and corrupts its liver,
-# lungs and stomach. Only species with ordinary red blood can host it.
+# lungs and stomach. It supports ordinary red blood and Shadekin dark blood.
 
 - type: entity
   id: WGOrganHemophageTumor

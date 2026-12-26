@@ -106,6 +106,10 @@ public sealed partial class WGOrganOptionPrototype : IPrototype
     [DataField]
     public ProtoId<WGBloodChemistryPrototype>? NativeBlood;
 
+    /// <summary>Other native blood chemistries compatible with this organ.</summary>
+    [DataField]
+    public HashSet<ProtoId<WGBloodChemistryPrototype>> AlternateNativeBlood = new();
+
     [DataField]
     public HashSet<WGBiotype> Biotypes = new() { WGBiotype.Organic };
 

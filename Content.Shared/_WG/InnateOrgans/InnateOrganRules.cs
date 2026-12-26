@@ -135,7 +135,8 @@ public static class InnateOrganRules
         if (option.Adult && !body.Adult)
             return "wg-organ-reason-adult";
 
-        if (option.NativeBlood != null && (option.NativeBlood != body.NativeBlood || option.SpeciesBlacklist.Contains(body.Species)))
+        if (option.NativeBlood != null && option.NativeBlood != body.NativeBlood &&
+            (body.NativeBlood is not { } blood || !option.AlternateNativeBlood.Contains(blood)))
             return "wg-organ-reason-blood";
 
         if (option.SpeciesBlacklist.Contains(body.Species))

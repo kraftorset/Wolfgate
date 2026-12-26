@@ -214,7 +214,9 @@ public sealed class InnateOrganRulesTest
                 Assert.That(Load("IPC", WGBiotype.Default, "WGRadFiend", "NaniteRepairDrones"), Is.EquivalentTo(new[] { "WGRadShielding", "WGRepairNanites" }));
                 Assert.That(Load("Human", WGBiotype.Default, "WGHemophagia"), Is.EqualTo(new[] { "WGHemophageTumor" }));
                 Assert.That(Load("Human", WGBiotype.Default, "PlateletFactories", "WGHemophagia"), Is.EqualTo(new[] { "WGHemophageTumor" }), "It has no marrow of its own.");
-                Assert.That(Load("Vox", WGBiotype.Default, "WGHemophagia"), Is.Empty, "It only grows in red blood.");
+                Assert.That(Load("Shadekin", WGBiotype.Default, "WGHemophagia"), Is.EqualTo(new[] { "WGHemophageTumor" }));
+                Assert.That(Load("Shadekin", WGBiotype.Default, "WGHemophagiaMasquerade"), Is.EqualTo(new[] { "WGHemophageTumor" }));
+                Assert.That(Load("Vox", WGBiotype.Default, "WGHemophagia"), Is.Empty);
 
                 var masked = HumanoidCharacterProfile.DefaultWithSpecies("Human").WithInnateOrgans(new[] { Pick("WGMovedHeart", WGAugmentSlot.LeftArm) });
                 ((HashSet<ProtoId<TraitPrototype>>) masked.TraitPreferences).Add("WGHemophagiaMasquerade");

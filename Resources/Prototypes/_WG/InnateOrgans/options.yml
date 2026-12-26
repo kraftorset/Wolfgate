@@ -244,7 +244,8 @@
   group: Blood
   order: 9
   vital: true
-  nativeBlood: WGBloodChemistryHaemoglobin # the tumor only grows in ordinary Blood
+  nativeBlood: WGBloodChemistryHaemoglobin
+  alternateNativeBlood: [ WGBloodChemistryArgentaglobin ]
   speciesBlacklist: [ Asakim, Skeleton ]
   excludes: [ WGMendingMarrow, WGThinBlood ]
   settings:
