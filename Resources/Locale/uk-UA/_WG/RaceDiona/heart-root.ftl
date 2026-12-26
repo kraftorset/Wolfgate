@@ -1,37 +1,37 @@
 # The ship takes root (WGHeartRootSystem).
-wg-diona-heart-floor-tile = living wood
-ent-WGHeartRoot = heart root
-    .desc = A stump that grips the deck. Its roots run off under the floor. It wants water, light and the odd scrap.
-ent-WGRootMat = living wood
-    .desc = Roots, woven tight under the floor. A welder or weed killer clears them.
-ent-WGRootWall = root wall
-    .desc = Living wood, grown where a wall used to be. It burns. A welder or weed killer clears it.
+wg-diona-heart-floor-tile = живе дерево
+ent-WGHeartRoot = серцевий корінь
+    .desc = Пень, який учепився в палубу. Його коріння йде під підлогою. Потребує води, світла й час від часу трохи брухту.
+ent-WGRootMat = живе дерево
+    .desc = Щільно сплетене коріння під підлогою. Його можна прибрати зварювальним апаратом або гербіцидом.
+ent-WGRootWall = стіна з коріння
+    .desc = Живе дерево, що виросло на місці стіни. Воно горить. Його можна прибрати зварювальним апаратом або гербіцидом.
 
-wg-diona-heart-ask-alert-name = Root a heart in your ship?
-wg-diona-heart-ask-alert-desc = A Diona wants to plant a heart root here. It closes holes in the hull and freshens the air, and it burns. If it dies, all it grew withers in 5 minutes. Click to agree, or leave it to refuse.
-wg-diona-heart-ask = { CAPITALIZE(THE($user)) } asks to plant a heart root in your ship. Click the alert to agree.
-wg-diona-heart-ask-self = You ask the owner, and wait.
+wg-diona-heart-ask-alert-name = Дозволити серцевий корінь на кораблі?
+wg-diona-heart-ask-alert-desc = Діона хоче посадити тут серцевий корінь. Він зарощує пробоїни в корпусі й освіжає повітря. Корінь може загорітися. Якщо він загине, усе вирощене ним зів'яне за 5 хвилин. Натисніть, щоб погодитися, або залиште сповіщення без відповіді.
+wg-diona-heart-ask = { CAPITALIZE(THE($user)) } просить дозволу посадити серцевий корінь на вашому кораблі. Натисніть сповіщення, щоб погодитися.
+wg-diona-heart-ask-self = Ви просите дозволу у власника й чекаєте на відповідь.
 
-wg-diona-heart-verb-plant = Plant a Heart Root
-wg-diona-heart-verb-plant-message = Roots a piece of you in the deck where you stand. The ship's owner has to agree. You can have one.
-wg-diona-heart-verb-lead = Lead Your Roots Here
-wg-diona-heart-verb-lead-message = Your heart root grows toward where you stand.
-wg-diona-heart-verb-wither = Let Your Heart Root Die
-wg-diona-heart-verb-wither-message = All of its wood withers within 5 minutes, and the floors and walls it grew go too.
-wg-diona-heart-verb-cut = Pull It Up
-wg-diona-heart-verb-cut-message = Your roots stay off this tile until you lead them here. A floor or wall they grew here withers in 5 minutes.
+wg-diona-heart-verb-plant = Посадити серцевий корінь
+wg-diona-heart-verb-plant-message = Частина вас укорінюється в палубі під вами. Потрібна згода власника корабля. Корінь може бути лише один.
+wg-diona-heart-verb-lead = Спрямувати коріння сюди
+wg-diona-heart-verb-lead-message = Ваш серцевий корінь росте в напрямку місця, де ви стоїте.
+wg-diona-heart-verb-wither = Дати серцевому кореню зів'янути
+wg-diona-heart-verb-wither-message = Дерево зів'яне за 5 хвилин разом із вирощеними підлогами й стінами.
+wg-diona-heart-verb-cut = Висмикнути коріння
+wg-diona-heart-verb-cut-message = Коріння залишатиме цю клітину вільною, доки ви не спрямуєте його сюди знову. Вирощена тут підлога або стіна зів'яне за 5 хвилин.
 
-wg-diona-heart-refuse-ship = A heart root needs the deck of someone's ship.
-wg-diona-heart-refuse-one = You have a heart root already.
-wg-diona-heart-refuse-spot = There is no room for it here.
-wg-diona-heart-refuse-owner = The ship's owner has to agree, and isn't aboard.
-wg-diona-heart-refuse-asked = Give them a moment.
+wg-diona-heart-refuse-ship = Серцевому кореню потрібна палуба корабля.
+wg-diona-heart-refuse-one = У вас уже є серцевий корінь.
+wg-diona-heart-refuse-spot = Тут бракує місця для кореня.
+wg-diona-heart-refuse-owner = Потрібна згода власника корабля. Його зараз немає на борту.
+wg-diona-heart-refuse-asked = Дайте трохи часу на відповідь.
 
-wg-diona-heart-planted = A piece of you takes hold in the deck.
-wg-diona-heart-led = Your roots turn this way.
-wg-diona-heart-torn = You feel your wood tear, { $tiles } tiles to the { $direction }.
-wg-diona-heart-fed = It takes the scrap in and mends a little.
+wg-diona-heart-planted = Частина вас укорінюється в палубі.
+wg-diona-heart-led = Ваше коріння повертає сюди.
+wg-diona-heart-torn = Ви відчуваєте, як рветься ваше дерево. Відстань: { $tiles } кл., напрямок: { $direction }.
+wg-diona-heart-fed = Корінь поглинає брухт і трохи відновлюється.
 
-wg-diona-heart-examine = It covers { $tiles } of { $max } tiles, { $light }% of them in the light. It holds { $water } units of water.
-wg-diona-heart-examine-still = It has stopped growing. It needs water, light on a third of its tiles and a whole ship.
-wg-diona-heart-examine-dying = It is dying back. It needs water, light on a third of its tiles and a whole ship.
+wg-diona-heart-examine = Коріння займає { $tiles } із { $max } клітин. Освітлено { $light } %. Запас води: { $water } од.
+wg-diona-heart-examine-still = Корінь перестав рости. Йому потрібні вода, неушкоджений корабель і світло принаймні на третині зайнятих клітин.
+wg-diona-heart-examine-dying = Корінь усихає. Йому потрібні вода, неушкоджений корабель і світло принаймні на третині зайнятих клітин.
