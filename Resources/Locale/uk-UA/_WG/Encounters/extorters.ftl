@@ -1,70 +1,80 @@
-wg-encounter-name-extorter-light = Reaver toll boat {$designation}
-wg-encounter-name-extorter-medium = Reaver toll cutter {$designation}
-wg-encounter-name-extorter-heavy = Reaver toll gunship {$designation}
+wg-encounter-name-extorter-light = Катер рейверів-вимагачів {$designation}
+wg-encounter-name-extorter-medium = Озброєний катер рейверів-вимагачів {$designation}
+wg-encounter-name-extorter-heavy = Канонерський корабель рейверів-вимагачів {$designation}
 
-wg-bounty-title-extorter-light = Toll boat
-wg-bounty-title-extorter-medium = Toll cutter
-wg-bounty-title-extorter-heavy = Toll gunship
+wg-bounty-title-extorter-light = Катер вимагачів
+wg-bounty-title-extorter-medium = Озброєний катер вимагачів
+wg-bounty-title-extorter-heavy = Канонерський корабель вимагачів
 
-wg-bounty-desc-extorter-light = {$ship} is a small Reaver boat with a green crew. It stops ships for a toll and boards those that don't pay. Every toll paid is added here. Paid when its crew is dead or the ship is gone.
-wg-bounty-desc-extorter-medium = {$ship} is an armed Reaver cutter with a steady crew. It stops ships for a toll and boards those that don't pay. Every toll paid is added here. Paid when its crew is dead or the ship is gone.
-wg-bounty-desc-extorter-heavy = {$ship} is a Reaver gunship with a veteran crew. It stops ships for a toll and boards those that don't pay. Every toll paid is added here. Paid when its crew is dead or the ship is gone.
+wg-bounty-desc-extorter-light = {$ship} — малий катер рейверів із недосвідченим екіпажем. Зупиняє судна й вимагає плату за прохід. Тих, хто не платить, бере на абордаж. Кожна сплачена сума додається до винагороди. Виплата після загибелі екіпажу або зникнення судна.
+wg-bounty-desc-extorter-medium = {$ship} — озброєний катер рейверів зі злагодженим екіпажем. Зупиняє судна й вимагає плату за прохід. Тих, хто не платить, бере на абордаж. Кожна сплачена сума додається до винагороди. Виплата після загибелі екіпажу або зникнення судна.
+wg-bounty-desc-extorter-heavy = {$ship} — канонерський корабель рейверів з екіпажем ветеранів. Зупиняє судна й вимагає плату за прохід. Тих, хто не платить, бере на абордаж. Кожна сплачена сума додається до винагороди. Виплата після загибелі екіпажу або зникнення судна.
 
 # Said down the hail channel once the ship answers. $ship is the ship being stopped.
-wg-encounter-extort-demand-1 = {$ship}, this is a Reaver toll. {$toll} { $toll ->
-        [one] thaler
-       *[other] thalers
-    } and you fly on.
-wg-encounter-extort-demand-2 = {$ship}. You are in our space. Pay {$toll} { $toll ->
-        [one] thaler
-       *[other] thalers
-    } or we board you.
-wg-encounter-extort-demand-3 = Heave to, {$ship}. The toll is {$toll} { $toll ->
-        [one] thaler
-       *[other] thalers
-    }. Pay it or we come aboard.
-wg-encounter-extort-option-pay = Pay {$toll} { $toll ->
-        [one] thaler
-       *[other] thalers
+wg-encounter-extort-demand-1 = {$ship}, рейвери беруть плату за прохід. Заплатіть {$toll} { $toll ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    } і летіть собі далі.
+wg-encounter-extort-demand-2 = {$ship}, ви в нашому просторі. Платіть {$toll} { $toll ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }, або підемо на абордаж.
+wg-encounter-extort-demand-3 = {$ship}, стоп машини. За прохід — {$toll} { $toll ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }. Платіть, або ми піднімемося на борт.
+wg-encounter-extort-option-pay = Сплатити {$toll} { $toll ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
     }
-wg-encounter-extort-option-refuse = Refuse
+wg-encounter-extort-option-refuse = Відмовитись
 
-wg-encounter-extort-paid-1 = Got it. You're clear to go.
-wg-encounter-extort-paid-2 = That's the lot. On your way.
-wg-encounter-extort-paid-3 = Much obliged. We'll let you through.
+wg-encounter-extort-paid-1 = Отримали. Можете летіти.
+wg-encounter-extort-paid-2 = Усе зійшлося. Рушайте.
+wg-encounter-extort-paid-3 = Красно дякуємо. Пропускаємо.
 
-wg-encounter-extort-short-1 = You don't have {$toll} { $toll ->
-        [one] thaler
-       *[other] thalers
-    }. Then we take it out of your hold.
-wg-encounter-extort-short-2 = You're short. We'll come aboard for the rest.
-wg-encounter-extort-short-3 = No money, no pass. Stand by to be boarded.
+wg-encounter-extort-short-1 = У вас немає {$toll} { $toll ->
+        [one] талера
+        [few] талерів
+        [many] талерів
+       *[other] талера
+    }. Тоді заберемо з вашого трюму.
+wg-encounter-extort-short-2 = Не вистачає. По решту зайдемо на борт.
+wg-encounter-extort-short-3 = Нема грошей — нема проходу. Готуйтеся до абордажу.
 
-wg-encounter-extort-refused-1 = Have it your way. We're boarding.
-wg-encounter-extort-refused-2 = Then we take it ourselves. We are coming aboard.
-wg-encounter-extort-refused-3 = All right, we'll come aboard.
+wg-encounter-extort-refused-1 = Як хочете. Ідемо на абордаж.
+wg-encounter-extort-refused-2 = Тоді візьмемо самі. Піднімаємося на борт.
+wg-encounter-extort-refused-3 = Гаразд, зайдемо до вас на борт.
 
-wg-encounter-extort-timeout-1 = Out of time. We are coming aboard.
-wg-encounter-extort-timeout-2 = Too slow. Stand by to be boarded.
-wg-encounter-extort-timeout-3 = Can't wait all day for an answer. We're boarding.
+wg-encounter-extort-timeout-1 = Час вийшов. Ідемо на борт.
+wg-encounter-extort-timeout-2 = Запізно. Готуйтеся до абордажу.
+wg-encounter-extort-timeout-3 = Не будемо цілий день чекати на відповідь. Ідемо на абордаж.
 
 # Said on the common radio channel when a hail cannot ring aboard a ship it is alongside: no powered console, running
 # dark, or its line is busy.
-wg-encounter-extort-dead-1 = {$ship}, your line is dead. Answer our hail or we board you.
-wg-encounter-extort-dead-2 = {$ship}, we can't raise you. Pick up or be boarded.
-wg-encounter-extort-dead-3 = {$ship}, hiding from a hail won't save you. Answer it.
+wg-encounter-extort-dead-1 = {$ship}, ваша лінія мертва. Відповідайте на виклик, або візьмемо вас на абордаж.
+wg-encounter-extort-dead-2 = {$ship}, не можемо до вас додзвонитися. Вийдіть на зв’язок, або піднімемося на борт.
+wg-encounter-extort-dead-3 = {$ship}, мовчання вас не врятує. Відповідайте.
 
 # Said on the common radio channel after the last hail goes unanswered, as there is no channel open.
-wg-encounter-extort-silent-1 = {$ship}, three hails and no answer. We are coming aboard.
-wg-encounter-extort-silent-2 = {$ship}, you had your chance to talk. Stand by to be boarded.
-wg-encounter-extort-silent-3 = Nobody home on {$ship}? We will see for ourselves. Boarding.
+wg-encounter-extort-silent-1 = {$ship}, три виклики й жодної відповіді. Ми піднімаємося на борт.
+wg-encounter-extort-silent-2 = {$ship}, ви мали нагоду домовитися. Готуйтеся до абордажу.
+wg-encounter-extort-silent-3 = {$ship}, нікого вдома? Самі перевіримо. Ідемо на борт.
 
 # The admin's encounter window and wg_encounter list.
-wg-encounter-extort-status-roam = roaming
-wg-encounter-extort-status-close = closing on {$ship}
-wg-encounter-extort-status-hail = hailing {$ship} (attempt {$attempt})
-wg-encounter-extort-status-demand = waiting for an answer from {$ship}
-wg-encounter-extort-status-board = boarding {$ship}
-wg-encounter-extort-status-nobody = no ship
+wg-encounter-extort-status-roam = патрулювання
+wg-encounter-extort-status-close = зближення із судном {$ship}
+wg-encounter-extort-status-hail = виклик судна {$ship} (спроба {$attempt})
+wg-encounter-extort-status-demand = очікує відповіді від судна {$ship}
+wg-encounter-extort-status-board = абордаж судна {$ship}
+wg-encounter-extort-status-nobody = судна немає
 wg-encounter-admin-state-detail = {$state}, {$detail}
-wg-encounter-admin-state-pool = {$state}, pool {$pool}
+wg-encounter-admin-state-pool = {$state}, зібрано {$pool}
