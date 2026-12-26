@@ -1,21 +1,21 @@
-  #Carrier, Tier 2
+  # Носій, рівень 2
 
   <GuideEntityEmbed Entity="CMXenoCarrier"/>
 
-  ##Playing as a Carrier
+  ## Гра за носія
 
-  Your ability to store 16 parasites and 8 eggs makes you adept at managing the hive and its captures, you can also stay around the frontline with your pheromones and directly infect any hosts getting dragged in by other sisters, or stay on the backline by placing resin traps hidden under items and filled with parasites to catch unsuspecting victims.
+  Носій може зберігати 16 паразитів та 8 яєць, тому добре працює з полоненими. На передовій він підтримує Вулик феромонами й заражає носіїв, яких тягнуть сестри. У тилу можна ховати смоляні пастки під предметами й наповнювати їх паразитами.
 
-  Carriers also have the best tackle out of any Xenonid caste which makes them good at keeping down hosts to then infect them with a parasite.
+  Носій збиває носіїв із ніг краще за всі інші касти. Це дає час заразити їх паразитом.
 
-  Remember, to boost your parasite production, plot down Egg Morphers on hive weeds and collect parasites from them. Don't forget to ask the Queen since they are limited!
+  Щоб отримувати більше паразитів, зводьте інкубатори яєць на бур’янах Вулика й забирайте звідти паразитів. Спершу порадьтеся з Королевою: кількість інкубаторів обмежена.
 
   <GuideEntityEmbed Entity="HiveEggMorpherXeno"/>
   <GuideEntityEmbed Entity="XenoHiveWeeds"/>
 
-  ##Parasites
+  ## Паразити
 
-  Parasites will die if not inside an egg or carried a carrier. If a parasite is on the floor or held by another non carrier sister, it will die after some time unless sentient. Parasites will climb into opened eggs or resin holes automatically if standing above one.
+  Некерований паразит згодом помирає поза яйцем чи сховком носія. Це станеться, якщо лишити його на підлозі або в руках сестри іншої касти. Керовані гравцями паразити виживають. Якщо паразит опиниться над відкритим яйцем або смоляною пасткою, він сам залізе всередину.
 
   <Box>
     <GuideEntityEmbed Entity="XenoEgg"/>
@@ -23,14 +23,12 @@
     <GuideEntityEmbed Entity="XenoResinHole"/>
   </Box>
 
-
-
-  ##Abilities:
-  - **Emit Pheromones**: Emits one of the three pheromones, strength of said pheromone is dependent on caste and does not stack with pheromones of the same type.
-  - **Plant Weeds**: Places a resin node which spreads weeds across a large area.
+  ## Здібності
+  - **Виділяти феромони** дає один із трьох типів феромонів. Їхня сила залежить від касти. Феромони одного типу не підсумовуються.
+  - **Посадити бур’яни** розміщує смоляний вузол. Від нього бур’яни поширюються на велику ділянку.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPlantWeeds"/>
-  - **Plant Resin Hole**: Places a hole on weeds which can then be filled by clicking on it with a parasite, it can also be hidden under debris such as wooden planks or metal sheets.
+  - **Сформувати смоляну пастку** ставить пастку на бур’янах. Клацніть по ній із паразитом у руці, щоб наповнити її. Пастку можна прикрити дерев’яною дошкою, металевим листом або іншими уламками.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPlantResinHole"/>
-  - **Throw Parasite**: If your hand is empty this will retrieve a parasite from your storage which is the main use, if you already have a parasite then it will throw one.
-  - **Retrieve Egg**: Retrieves a egg once the ability is used.
-  - **Set Parasite Reserve**: Sets a reserve on how many parasites you do not want to become controlled by other players. This helps when you are low on parasites, and don't want those last few to jump out of your storage when you need them.
+  - **Кинути паразита** дістає паразита зі сховку, якщо рука порожня. Якщо паразит уже в руці, здібність кидає його.
+  - **Дістати яйце** виймає одне яйце зі сховку.
+  - **Резервувати паразитів** задає кількість паразитів, яких не можуть зайняти інші гравці. Це допомагає зберегти останніх паразитів у сховку до потрібного моменту.

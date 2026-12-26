@@ -1,14 +1,14 @@
-  #Sentinel, Tier 1
+  # Вартовий, рівень 1
   <GuideEntityEmbed Entity="CMXenoSentinel"/>
-  ##Playing as a Sentinel
-  You are relatively fragile and ranged. Use your spits to disrupt hosts on the frontline and transport hosts.
+  ## Гра за вартового
+  Вартовий порівняно вразливий і добре діє здалеку. Заважайте носіям на передовій плювками й допомагайте переносити полонених.
 
-  Peek around corners and stack scattered spit and slowing spit in the same volley, this lets you spit while minimizing risk to yourself, if any host gets too close then you can paralyzing slash them.
+  Виглядайте з-за рогу й поєднуйте розсіяний та сповільнювальний плювки в одному залпі. Так ви менше підставляєтеся під удар. Якщо носій підійде надто близько, застосуйте паралізувальний удар.
 
-  You can also capture hosts that are alone by scatter spitting them and slashing them with paralyzing slash, wait for them to drop and then tackle them.
+  Щоб захопити самотнього носія, влучте розсіяним плювком і паралізувальним ударом. Дочекайтеся, поки він упаде, і схопіть його.
 
-  ##Abilities:
-  - **Slowing Spit**: Glob a spit that slows hosts and drains their chemicals, if they have no armor it will stun them down.
-  - **Scattered Spit**: Glob spits in a shotgun like fashion that briefly knocks down hosts, very useful for any hosts that are pushing.
-  - **Paralyzing Slash**: Empowers your next attack or tailstab to inject neurotoxin which will make them fall over after a brief period of time.
+  ## Здібності
+  - **Сповільнювальний плювок** уповільнює носія й виводить хімікати з його організму. Носія без броні він приголомшує й збиває з ніг.
+  - **Розсіяний плювок** вражає цілі віялом і ненадовго збиває носіїв із ніг. Добре зупиняє наступ.
+  - **Паралізувальний удар** додає нейротоксин до наступного удару кігтями або уколу хвостом. Носій упаде за короткий час.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoCripplingStrike"/>

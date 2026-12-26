@@ -1,19 +1,19 @@
-  #Warrior, Tier 2
+  # Воїн, рівень 2
   <GuideEntityEmbed Entity="CMXenoWarrior"/>
-  ##Playing as a Warrior
-  Being very different from Defender, you now act as a primary attacker by staying on the frontline. Singling hosts out, use your Lunge to grab hosts and Fling them towards the hive. After this, you can tackle them to capture.
+  ## Гра за воїна
+  Воїн атакує на передовій. Відокремлюйте носіїв від групи: схопіть носія «Випадом», а потім відкиньте в бік Вулика. Там його можна повалити й захопити.
 
-  Beware that you have a smaller armor pool than Defender and will be easy to kill if dragging a target after lunging.
+  У вас менше броні, ніж у захисника. Поки тягнете носія після випаду, вас легко вбити.
 
-  Using your environment is the key to kill hosts in groups, you can fling and punch them into walls to deal even more damage. If you want to fight a duo, then lunge one and fling the other. This lets you weaken them down slowly.
+  Використовуйте місцевість у бою з групами. Відкидайте носіїв або бийте їх у бік стін, щоб завдати більше шкоди. Проти пари зручно схопити одного випадом і відкинути другого. Так ви поступово їх ослабите.
 
-  Reminder that the stun from lunge is as long as you keep a hold of them, if you let go of your drag it will cancel their stun prematurely. In other cases this stun is long enough to tackle them down after a lunge.
+  Оглушення від випаду триває, доки ви тримаєте носія. Якщо відпустите, ефект закінчиться раніше. Зазвичай часу після випаду вистачає, щоб повалити носія.
 
-  ##Abilities:
-  - **[color=green]PASSIVE[/color]**: Your slashes and abilities have lifesteal, granting you health upon hit.
-  - **Fling**: Fling a target backwards 3 tiles and damage them, will also stun for a bit.
+  ## Здібності
+  - **[color=green]ПАСИВНА[/color]**. Удари кігтями й здібності відновлюють вам здоров’я при влучанні.
+  - **Відкинути** жбурляє ціль назад на 3 клітинки, завдає їй шкоди й ненадовго приголомшує.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoFling"/>
-  - **Lunge**: Lunge towards a target and grab them, dragging will leave you VERY vulnerable and slow you down so be sure to know when to stop dragging.
+  - **Випад** кидає вас до цілі й захоплює її. Перетягування сповільнює вас і залишає вразливим. Відпускайте ціль вчасно.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoLunge"/>
-  - **Punch**: Punches the target, dealing a hefty amount of damage as well as knocking them back a tile.
+  - **Удар кулаком** завдає значної шкоди й відкидає ціль на одну клітинку.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPunch"/>

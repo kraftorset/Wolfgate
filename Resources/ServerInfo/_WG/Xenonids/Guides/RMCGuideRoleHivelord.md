@@ -1,20 +1,20 @@
-  #Hivelord, Tier 2
+  # Вулієвладика, рівень 2
   <GuideEntityEmbed Entity="CMXenoHivelord"/>
-  ##Playing as a Hivelord
-  Being a superior drone, you are able to construct thick resin structures at a faster speed, beware of working on the frontlines as you are prone to dying to explosions so it may be a better idea to work on the backlines as Hivelords are also fast on resin by using their resin walker ability.
+  ## Гра за вулієвладику
+  Вулієвладика — розвинена форма трутня, яка швидше зводить товсті смоляні споруди. На передовій легко загинути від вибухів, тому безпечніше працювати в тилу. «Хода по смолі» прискорює ваш рух по смолі.
 
-  Hivelords are also great at tackling which makes them decent on the frontlines if any host enters their weeds.
+  Вулієвладики добре збивають носіїв із ніг і можуть стримати тих, хто зайде на їхні бур’яни.
 
-  ##Abilities:
-  - **Plant Weeds**: Places a resin node which spreads weeds across a large area.
+  ## Здібності
+  - **Посадити бур’яни** розміщує смоляний вузол. Від нього бур’яни поширюються на велику ділянку.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPlantWeeds"/>
-  - **Choose Resin Structure**: Chooses what resin structure to make, to then be used by Secrete Resin.
+  - **Вибрати смоляну споруду** задає споруду, яку утворить дія «Виділити смолу».
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoChooseResinStructure"/>
-  - **Secrete Resin**: Secretes the chosen resin structure on any tile you click.
+  - **Виділити смолу** формує вибрану споруду на клітинці під курсором.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoSecreteResin"/>
-  - **Order Construction**: Orders the construction of a hive structure.
+  - **Звести споруду** позначає будівництво споруди Вулика.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoOrderConstruction"/>
-  - **Transfer Plasma**: Transfers plasma from yourself to a sister, upgraded.
-  - **Corrosive Acid**: Secretes a glob of acid on items to be dissolved.
-  - **Emit Pheromones**: Emits one of the three pheromones, strength of said pheromone is dependent on caste and does not stack with pheromones of the same type.
-  - **Resin Walker**: Grants you increased speed when on resin, however will quickly drain your plasma.
+  - **Передати плазму** передає ваш запас плазми сестрі. У вулієвладики ця здібність посилена.
+  - **Їдка кислота** вкриває предмет згустком кислоти, що його розчиняє.
+  - **Виділяти феромони** дає один із трьох типів феромонів. Їхня сила залежить від касти. Феромони одного типу не підсумовуються.
+  - **Хода по смолі** прискорює вас на смолі й швидко витрачає плазму.
