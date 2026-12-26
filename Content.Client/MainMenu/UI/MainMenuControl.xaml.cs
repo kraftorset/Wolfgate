@@ -17,11 +17,6 @@ public sealed partial class MainMenuControl : Control
 
         LayoutContainer.SetAnchorPreset(this, LayoutContainer.LayoutPreset.Wide);
 
-        LayoutContainer.SetAnchorPreset(VBox, LayoutContainer.LayoutPreset.TopRight);
-        LayoutContainer.SetMarginRight(VBox, -25);
-        LayoutContainer.SetMarginTop(VBox, 30);
-        LayoutContainer.SetGrowHorizontal(VBox, LayoutContainer.GrowDirection.Begin);
-
         var logoTexture = resCache.GetResource<TextureResource>("/Textures/_WG/Branding/Logo/logo.png"); // WOLFGATE(Branding): Wolfgate logo
         Logo.Texture = logoTexture;
 

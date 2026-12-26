@@ -20,6 +20,7 @@
     <!-- Background -->
     <TextureRect Access="Public" VerticalExpand="True" HorizontalExpand="True" Name="Background"
                  Stretch="KeepAspectCovered" />
+    <titleScreen:WGWinterWindow Name="WinterWindow" Access="Public" Visible="False" />
     <!-- WOLFGATE(Symphony): an animated background the SSymphony panel made from a GIF, shown over the still one -->
     <lobbyUi:SymphonyAnimatedBackground Access="Public" Name="AnimatedBackground" VerticalExpand="True" HorizontalExpand="True" />
     <!-- WOLFGATE(Stylesheets) START: upstream lobby layout, replaced by the game-menu rebuild below -->

@@ -4,6 +4,9 @@ using System.Linq;
 using System.Numerics;
 using Content.Client._WG.TitleScreen;
 using Content.Client.Lobby.UI;
+using Content.Client.MainMenu.UI;
+using Content.Shared.CCVar;
+using Robust.Client.ResourceManagement;
 using Content.Shared._WG.TitleScreen;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
@@ -17,6 +20,62 @@ namespace Content.IntegrationTests.Tests._WG.TitleScreen;
 [TestFixture]
 public sealed class WGTitleScreenTest
 {
+    /// <summary>Check the two entry screens on a narrow desktop and a wide one, with motion off.</summary>
+    [Test]
+    public async Task EntryScreensFit()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { InLobby = true });
+        var client = pair.Client;
+        await client.WaitAssertion(() =>
+        {
+            var ui = client.ResolveDependency<IUserInterfaceManager>();
+            var screen = (LobbyGui) ui.ActiveScreen!;
+            screen.SwitchState(LobbyGui.LobbyGuiState.Default);
+            var menu = new MainMenuControl(client.ResolveDependency<IResourceCache>(), client.CfgMan);
+            var original = screen.TitleWordmark.Title;
+            var motion = client.CfgMan.GetCVar(CCVars.ReducedMotion);
+            try
+            {
+                screen.SetTitle("[UA] Wolfgate");
+                client.CfgMan.SetCVar(CCVars.ReducedMotion, true);
+                foreach (var size in new[] { new Vector2(800, 600), new Vector2(1280, 720), new Vector2(1920, 1080) })
+                {
+                    menu.Measure(size);
+                    menu.Arrange(UIBox2.FromDimensions(Vector2.Zero, size));
+                    foreach (var item in new Control[] { menu.UsernameBox, menu.AddressBox, menu.DirectConnectButton,
+                                 menu.LobbyButton, menu.OptionsButton, menu.QuitButton, menu.ChangelogButton })
+                    {
+                        Assert.That(item.Visible, Is.True);
+                        Assert.That(item.Width, Is.GreaterThan(0));
+                        Assert.That(item.GlobalPosition.X + item.Width, Is.LessThanOrEqualTo(size.X + 1));
+                    }
+
+                    Layout(screen, size);
+                    var mark = screen.TitleWordmark;
+                    Assert.That(mark.Title, Is.EqualTo("STNP"));
+                    Assert.That(screen.ReadyButton.Visible, Is.True);
+                    if (!mark.Showing)
+                        continue;
+
+                    Assert.That(mark.Width, Is.LessThanOrEqualTo(screen.TitleRule.Width + 1));
+                    Assert.That(mark.Width, Is.GreaterThan(0));
+                    Assert.That(mark.LetterAt(mark.Size / 2), Is.InRange(1, 2));
+                    mark.Show(WGLetterReaction.Hop);
+                    mark.PressFromPanel(WGLetterReaction.Relay, 0);
+                    mark.Advance(0.1f);
+                    Assert.That(mark.Playing, Is.Null);
+                    Assert.That(mark.Lifted, Is.False);
+                }
+            }
+            finally
+            {
+                screen.SetTitle(original);
+                client.CfgMan.SetCVar(CCVars.ReducedMotion, motion);
+            }
+        });
+        await pair.CleanReturnAsync();
+    }
+
     /// <summary>A client that connects hears the round, player count and DEFCON, and an unstamped build has no test merges.</summary>
     [Test]
     public async Task ClientGetsStatus()
@@ -186,9 +245,13 @@ public sealed class WGTitleScreenTest
 
             // The wordmark stands in for Wolfgate's own name on a skin with the art, and only one title shows at once.
             var shownTitle = screen.TitleWordmark.Title;
-            screen.SetTitle("Wolfgate");
-            Assert.That(screen.TitleWordmark.Showing, Is.EqualTo(screen.TitleWordmark.HasArt));
-            Assert.That(screen.ServerName.Visible, Is.EqualTo(!screen.TitleWordmark.HasArt));
+            foreach (var host in new[] { "Wolfgate", "[UA][MRP] Wolfgate", "STNP", "[UA] stnp" })
+            {
+                screen.SetTitle(host);
+                Assert.That(screen.TitleWordmark.Title, Is.EqualTo("STNP"));
+                Assert.That(screen.TitleWordmark.Showing, Is.EqualTo(screen.TitleWordmark.HasArt));
+                Assert.That(screen.ServerName.Visible, Is.EqualTo(!screen.TitleWordmark.HasArt));
+            }
             screen.SetTitle("Wolfgate [Test]");
             Assert.That(screen.TitleWordmark.Showing, Is.False, "another name keeps the text title");
             Assert.That(screen.ServerName.Visible, Is.True);
@@ -218,8 +281,10 @@ public sealed class WGTitleScreenTest
             if (screen.TitleWordmark.HasArt)
             {
                 screen.SetTitle("Wolfgate");
-                screen.TitleWordmark.PressFromPanel(WGLetterReaction.DeadTube, 3);
                 screen.TitleWordmark.PressFromPanel(WGLetterReaction.DeadTube, 4);
+                Assert.That(screen.TitleWordmark.Playing, Is.Null, "ignore stale indices from an eight-letter panel");
+                screen.TitleWordmark.PressFromPanel(WGLetterReaction.DeadTube, 2);
+                screen.TitleWordmark.PressFromPanel(WGLetterReaction.DeadTube, 3);
                 screen.TitleWordmark.Advance(2f);
                 Assert.That(screen.TitleWordmark.Playing, Is.EqualTo(WGLetterReaction.DeadTube), "it stays a while after the last click");
                 screen.TitleWordmark.Press(0);

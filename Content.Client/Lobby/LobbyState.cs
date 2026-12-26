@@ -254,6 +254,9 @@ namespace Content.Client.Lobby
 
         private void UpdateLobbyBackground()
         {
+            // Uploaded event art takes precedence over the local STNP scene.
+            Lobby!.WinterWindow.Visible = WGServerName.IsWolfgate(Lobby.TitleWordmark.Title)
+                                          && _gameTicker.LobbyBackground?.StartsWith("/Uploaded/") != true;
             // WOLFGATE(Symphony) START: a background the panel uploaded can arrive just after the status naming it
             if (_gameTicker.LobbyBackground != null && _gameTicker.LobbyBackground.StartsWith("/Uploaded/"))
             {
@@ -262,7 +265,7 @@ namespace Content.Client.Lobby
             }
             Lobby!.AnimatedBackground.Play(null, null);
             // WOLFGATE END
-            if (_gameTicker.LobbyBackground != null)
+            if (!Lobby.WinterWindow.Visible && _gameTicker.LobbyBackground != null)
             {
                 Lobby!.Background.Texture = _resourceCache.GetResource<TextureResource>(_gameTicker.LobbyBackground );
             }

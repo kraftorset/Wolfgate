@@ -18,6 +18,7 @@ public sealed partial class LobbyGui
         TitleWordmark.Fallback = ServerName;
         TitleWordmark.Rule = TitleRule;
         WordmarkOverlay.Wordmark = TitleWordmark;
+        SetAnchorPreset(WinterWindow, LayoutPreset.Wide);
         SetAnchorPreset(WordmarkOverlay, LayoutPreset.Wide);
         MenuGlow.Follow(LobbyHousing);
         ReadyButton.OnPressed += _ =>

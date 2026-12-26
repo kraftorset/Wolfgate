@@ -3,27 +3,29 @@
 The lobby's title screen and the game window's title.
 
 - **Window title**: the server's name without its hub tags (`[EN][MRP]...`), then the shift:
-  `Wolfgate — Shift #510 · 1h 19m · 75 Players · DEFCON 4`. Before the shift starts it reads `Lobby` in place of
+  `STNP — Shift #510 · 1h 19m · 75 Players · DEFCON 4`. Before the shift starts it reads `Lobby` in place of
   the shift number and clock. DEFCON shows only while it's turned on. `WGTitleScreenSystem` (server) sends the round
   ID, player count (without the join queue) and DEFCON level to each player on joining and to everyone when they
   change. The client `WGTitleScreenSystem` passes the details to `TitleWindowManager.SetDetails`.
-- **Lobby title**: the same name without its hub tags (`WGServerName.Clean`). On a skin with the neon rule (Retro),
-  Wolfgate's own name shows as a pixel wordmark instead (`WGTitleWordmark`): the splash logo's lettering on a 12 px
-  grid, each letter one colour of the logo's spectrum under a near and far bloom, drawn at whole-pixel scales (3× at
-  100% UI). Any other name, such as a test server's, and the Futurist skin keep the text title. `WGWordmarkLetters` has
-  the letters' pixels, which are drawn one by one; `Tools/_WG/TitleScreen/wordmark.py` draws their bloom,
-  `Resources/Textures/_WG/TitleScreen/wordmark_bloom.png`, in white so each letter tints its own.
+- **Lobby title**: `WGServerName.Display` strips hub tags and displays both Wolfgate and STNP as STNP.
+  Other hostnames keep their own title. Retro uses `WGTitleWordmark` with a 12-pixel cap height, individual
+  letter halos and a double stamp border. The four glyphs in `WGWordmarkLetters` also drive
+  `Tools/_WG/TitleScreen/wordmark.py`, which draws the bloom, splash stamp and clean window lettering.
+  The scale is 4× at 100% UI and drops in whole pixels to fit a narrow menu. Futurist keeps the text title.
+- **Winter window**: `WGWinterWindow` draws three depths of snow between the two planes of `winter.png`
+  in the main menu and STNP lobby. Reduced Motion freezes the snow. Uploaded event backgrounds take precedence.
+  Run `python Tools/_WG/TitleScreen/winter.py` to rebuild both planes with Pillow.
 - **Letter reactions**: every letter of the wordmark is a button, and there are ten things a click can do
-  (`WGLetterReaction`): Hop, Dead Tube, Colour Swap, Knocked Loose, Sparks, Eight Keys, Relay, Split-Flap, One Gag Each
+  (`WGLetterReaction`): Hop, Dead Tube, Colour Swap, Knocked Loose, Sparks, Four Keys, Relay, Split-Flap, One Gag Each
   and Pixel Scatter. Each visit to the lobby picks one at random from the pool, unless the panel has chosen one for
   everyone. `WGLetterPlay` and the classes in `WGLetterPlays.cs` work out where each letter is, without drawing it, so
   they can be tested; `WGTitleWordmark` draws it, and `WGWordmarkOverlay` takes over while letters move so the menu's
-  edges don't cut them off. Letters fall onto, and send light along, the neon rule. Eight Keys plays
+  edges don't cut them off. Letters fall onto, and send light along, the neon rule. Four Keys (panel ID `eightkeys`) plays
   `letter_note.wav` (made by `Tools/_WG/TitleScreen/letter_note.py`) at the interface volume. Under Reduced Motion the
   letters only brighten.
 - **Letter controls**: `WGLetterSystem` serves `/symphony/lobby/letters` for the SSymphony panel's Lobby card, behind the
   admin API token. GET returns the settings and the reactions with their names. POST `{"trigger": "<id>"}` plays one on
-  every title now, without sound; POST `{"press": {"letter": 0 to 7, "reaction": "<id>"}}` clicks one letter on every
+  every title now, without sound; POST `{"press": {"letter": 0 to 3, "reaction": "<id>"}}` clicks one letter on every
   title, which is how the panel's live preview passes staff clicks on (10 a second at most, then 429); POST
   `{"settings": {"click": "random" or an id, "idle_rate", "reactions": {"<id>": bool}}}` changes only the fields sent.
   Clicks from the panel build on each other and clear 8 seconds after the last, or when the player clicks a letter.
@@ -105,6 +107,7 @@ the Character Creator. Their strings follow the rules in
 - [`Content.Client/_WG/TitleScreen/WGTestMergeWindow.cs`](../../../Content.Client/_WG/TitleScreen/WGTestMergeWindow.cs)
 - [`Content.Client/_WG/TitleScreen/WGTitleScreenSystem.cs`](../../../Content.Client/_WG/TitleScreen/WGTitleScreenSystem.cs)
 - [`Content.Client/_WG/TitleScreen/WGTitleWordmark.cs`](../../../Content.Client/_WG/TitleScreen/WGTitleWordmark.cs)
+- [`Content.Client/_WG/TitleScreen/WGWinterWindow.cs`](../../../Content.Client/_WG/TitleScreen/WGWinterWindow.cs)
 - [`Content.Client/_WG/TitleScreen/WGWordmarkLetters.cs`](../../../Content.Client/_WG/TitleScreen/WGWordmarkLetters.cs)
 - [`Content.Client/_WG/TitleScreen/WGWordmarkOverlay.cs`](../../../Content.Client/_WG/TitleScreen/WGWordmarkOverlay.cs)
 
@@ -131,6 +134,8 @@ the Character Creator. Their strings follow the rules in
 ### Textures
 
 - [`Resources/Textures/_WG/TitleScreen/attributions.yml`](../../../Resources/Textures/_WG/TitleScreen/attributions.yml)
+- [`Resources/Textures/_WG/TitleScreen/winter.png`](../../../Resources/Textures/_WG/TitleScreen/winter.png)
+- [`Resources/Textures/_WG/TitleScreen/winter.png.yml`](../../../Resources/Textures/_WG/TitleScreen/winter.png.yml)
 - [`Resources/Textures/_WG/TitleScreen/wordmark_bloom.png`](../../../Resources/Textures/_WG/TitleScreen/wordmark_bloom.png)
 - [`Resources/Textures/_WG/TitleScreen/wordmark_bloom.png.yml`](../../../Resources/Textures/_WG/TitleScreen/wordmark_bloom.png.yml)
 
@@ -142,6 +147,7 @@ the Character Creator. Their strings follow the rules in
 ### Tools
 
 - [`Tools/_WG/TitleScreen/letter_note.py`](../../../Tools/_WG/TitleScreen/letter_note.py)
+- [`Tools/_WG/TitleScreen/winter.py`](../../../Tools/_WG/TitleScreen/winter.py)
 - [`Tools/_WG/TitleScreen/wordmark.py`](../../../Tools/_WG/TitleScreen/wordmark.py)
 
 ## Non-modular edits
