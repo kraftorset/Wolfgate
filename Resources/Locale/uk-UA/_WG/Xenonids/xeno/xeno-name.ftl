@@ -50,6 +50,7 @@ ent-CMXenoLesserDrone = Менший трутень
 ent-RMCXenoLurkerBase = Скрадач
     .desc = Кремезний і прудкий чужинець із гострими кігтями.
 ent-CMXenoParasiteBase = Дитя
+    .desc = Молодий паразит ксенонідів.
     .suffix = Паразит
 ent-WGXenoParasiteHardy =
     .desc = Паразит, що не в’яне поза бур’янами й може кусатися.

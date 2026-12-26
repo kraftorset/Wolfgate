@@ -50,6 +50,7 @@ ent-CMXenoLesserDrone = Lesser Drone
 ent-RMCXenoLurkerBase = Lurker
     .desc = A beefy, fast alien with sharp claws.
 ent-CMXenoParasiteBase = Child
+    .desc = A young xenonid parasite.
     .suffix = Parasite
 ent-WGXenoParasiteHardy =
     .desc = A facehugger that does not wither away off weeds and can bite.
