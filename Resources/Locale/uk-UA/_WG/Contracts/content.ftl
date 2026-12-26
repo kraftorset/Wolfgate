@@ -536,154 +536,154 @@ wg-contract-halcyon-lane-survey-brief = Корпус морської піхот
 
 ## PDV board: Dynasty raiding, plunder and smuggling.
 
-wg-contract-pdv-faction-convoy-raid = Raid a UN convoy
-wg-contract-pdv-faction-convoy-raid-brief = A UN transport and its escort are running cargo about {$km} km from Helios. Destroy them both. Crew work, for Dynasty crews only. Paid in thalers and data chits. The UN will not forget it.
-wg-contract-pdv-faction-patrol-hunt = Break a UN patrol
-wg-contract-pdv-faction-patrol-hunt-brief = A UN patrol pair is working the lanes about {$km} km from Helios. Send them home in pieces. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-warship-hunt = Sink a UN warship
-wg-contract-pdv-faction-warship-hunt-brief = A UN warship and two gunboats are holding station about {$km} km from Helios. The Quartermaster wants it gone, and will pay a full crew to see to it. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-hunter-killer = Hunt the hunter
-wg-contract-pdv-faction-hunter-killer-brief = A mercenary bounty hunter has been taking Dynasty heads for the Bench. The hunter was last seen about {$km} km from Helios. Return the favour. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-hostage = Take UN hostages
-wg-contract-pdv-faction-hostage-brief = A UN patrol is flying about {$km} km from Helios. Disable it, and the Quartermaster will find out what its crew are worth to the Halcyon. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-ransom = Collect the ransom
-wg-contract-pdv-faction-ransom-brief = The Halcyon has agreed to pay for its people. Collect the strongbox at {$origin} and bring it to Helios, {$km} km away, before anyone changes their mind. Held for your crew alone. Paid in thalers and data chits.
-wg-contract-pdv-faction-plunder-tow = Plunder haul
-wg-contract-pdv-faction-plunder-tow-brief = A crippled hauler is drifting about {$km} km from Helios with its hold still full. Tow the whole thing in. You must carry a coil of rope and a tether installer to sign this contract. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-contraband = Contraband run from Camelot
-wg-contract-pdv-faction-contraband-brief = A Camelot fence has {$count} crates waiting at {$origin} with the wrong labels on them. Haul them {$km} km to Helios without the Commissariat looking inside. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-strongbox = Strongbox from Central
-wg-contract-pdv-faction-strongbox-brief = A sealed strongbox is waiting at {$origin} for whoever knows to ask for it. Bring it to Helios, {$km} km away, and don't let the Bench see you carry it. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-black-market = Black market stock
-wg-contract-pdv-faction-black-market-brief = The Helios market is running low. The Quartermaster wants {$goods}. Fill the manifest parcel and carry it aboard Helios. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-picket = Picket the approaches
-wg-contract-pdv-faction-picket-brief = Fly the picket: pass within range of {$count} points around Helios, so the Quartermaster knows the approaches are clear. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-wreck-strip = Strip a UN wreck
-wg-contract-pdv-faction-wreck-strip-brief = A UN wreck about {$km} km from Helios still holds its nav data. Stand by its terminal while you copy it. Expect hostiles aboard. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-fleet-plunder = Fleet plunder
-wg-contract-pdv-faction-fleet-plunder-brief = A battle wreck about {$km} km from Helios hasn't been stripped yet. Scan its {$count} anomalies for the Quartermaster's buyers, bring its cargo manifest to Helios and tow the hull home. You must carry a coil of rope and a tether installer to sign this contract. A full crew's work. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-levy = Dynasty levy
-wg-contract-pdv-faction-levy-brief = The Helios forges are owed their levy of {$goods}. Fill the manifest parcel and carry it aboard Helios. Crew work, for Dynasty crews only. Paid in thalers and data chits.
+wg-contract-pdv-faction-convoy-raid = Рейд на конвой ООН
+wg-contract-pdv-faction-convoy-raid-brief = Транспорт ООН з ескортом везе вантаж приблизно за {$km} км від «Геліоса». Знищте обидва кораблі. Робота для цілого екіпажу, лише для Династії. Оплата талерами й купонами даних. В ООН цього не забудуть.
+wg-contract-pdv-faction-patrol-hunt = Розбити патруль ООН
+wg-contract-pdv-faction-patrol-hunt-brief = Два патрульні судна ООН ходять маршрутами приблизно за {$km} км від «Геліоса». Хай повернуться додому по шматках. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-warship-hunt = Знищити бойовий корабель ООН
+wg-contract-pdv-faction-warship-hunt-brief = Бойовий корабель ООН і дві канонерки тримають позицію приблизно за {$km} км від «Геліоса». Інтендант заплатить цілому екіпажу, щоб позбутися корабля. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-hunter-killer = Полювання на мисливця
+wg-contract-pdv-faction-hunter-killer-brief = Найманий мисливець за головами полює на людей Династії за дорученням Суду. Востаннє його бачили приблизно за {$km} км від «Геліоса». Відплатіть йому тим самим. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-hostage = Взяти заручників ООН
+wg-contract-pdv-faction-hostage-brief = Патруль ООН літає приблизно за {$km} км від «Геліоса». Виведіть його з ладу, а інтендант дізнається, скільки на «Гальсіоні» дадуть за екіпаж. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-ransom = Забрати викуп
+wg-contract-pdv-faction-ransom-brief = «Гальсіон» погодився заплатити за своїх людей. Заберіть скриню з пункту «{$origin}» і доставте на «Геліос» за {$km} км, поки ніхто не передумав. Завдання закріплено за вашим екіпажем. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-plunder-tow = Буксирування здобичі
+wg-contract-pdv-faction-plunder-tow-brief = Пошкоджений вантажник із повним трюмом дрейфує приблизно за {$km} км від «Геліоса». Візьміть його на буксир. Щоб підписати контракт, майте на борту бухту троса й пристрій для його кріплення. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-contraband = Контрабанда з «Камелота»
+wg-contract-pdv-faction-contraband-brief = Скупник із «Камелота» лишив {$count} ящиків із підробленими етикетками в пункті «{$origin}». Везіть їх на «Геліос» за {$km} км і стежте, щоб Комісаріат не зазирнув усередину. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-strongbox = Скриня з Центральної
+wg-contract-pdv-faction-strongbox-brief = У пункті «{$origin}» є запечатана скриня для того, хто знає, що попросити. Доставте її на «Геліос» за {$km} км так, щоб Суд не побачив. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-black-market = Товар для чорного ринку
+wg-contract-pdv-faction-black-market-brief = На ринку «Геліоса» малі запаси. Інтендант замовив товар: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт «Геліоса». Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-picket = Патрулювання підступів
+wg-contract-pdv-faction-picket-brief = Патрульний маршрут: пролетіть у межах дальності від {$count} точок навколо «Геліоса», щоб інтендант знав, що підступи чисті. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-wreck-strip = Навігаційні дані з уламків ООН
+wg-contract-pdv-faction-wreck-strip-brief = В уламках корабля ООН приблизно за {$km} км від «Геліоса» ще є навігаційні дані. Не відходьте від термінала, поки дані копіюються. На борту можуть бути вороги. Лише для екіпажів Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-fleet-plunder = Флотська здобич
+wg-contract-pdv-faction-fleet-plunder-brief = До уламків бойового корабля приблизно за {$km} км від «Геліоса» ще ніхто не дістався. Клієнтам інтенданта потрібні покази з усіх аномалій ({$count}). Проскануйте їх, доставте вантажний маніфест на «Геліос» і відбуксируйте туди корпус. Щоб підписати контракт, майте на борту бухту троса й пристрій для його кріплення. Робота для цілого екіпажу, лише для Династії. Оплата талерами й купонами даних.
+wg-contract-pdv-faction-levy = Данина Династії
+wg-contract-pdv-faction-levy-brief = Кузні «Геліоса» чекають на данину: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт «Геліоса». Робота для цілого екіпажу, лише для Династії. Оплата талерами й купонами даних.
 
 ## TSF board: counter-piracy, lane security and fleet logistics.
 
-wg-contract-tsf-faction-convoy-escort = UN convoy escort
-wg-contract-tsf-faction-convoy-escort-brief = A UN transport is leaving the Halcyon for {$destination}, {$km} km away, and Naval Intelligence says Dynasty gunboats are waiting for it. Meet it at the rendezvous and bring it through. Crew work, for UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-dynasty-hunt = Hunt a Dynasty patrol
-wg-contract-tsf-faction-dynasty-hunt-brief = A Dynasty patrol pair is working the lanes about {$km} km from the Halcyon. Take them down. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-warship-hunt = Sink a Dynasty warship
-wg-contract-tsf-faction-warship-hunt-brief = A Dynasty warship and its two gunboats are holding station about {$km} km from the Halcyon. Naval Requisitions will pay a full crew to sink it. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-rescue = Rescue the captured crew
-wg-contract-tsf-faction-rescue-brief = A Dynasty patrol about {$km} km from the Halcyon took one of our crews. Stop that patrol and recover what it knows about where our people are held. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-rescue-beacon = Recover the crew's locator
-wg-contract-tsf-faction-rescue-beacon-brief = The patrol's logs point to a hulk about {$km} km out, where the Dynasty dumped our crew's locator. Recover it and bring it to the Halcyon. Expect guards. Held for your crew alone. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-confiscate = Confiscate a Dynasty prize
-wg-contract-tsf-faction-confiscate-brief = A Dynasty prize hull has been abandoned about {$km} km from the Halcyon. Tow it in to be impounded. You must carry a coil of rope and a tether installer to sign this contract. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-blockade = Customs blockade
-wg-contract-tsf-faction-blockade-brief = A ship flagged for running contraband past UN customs to the freeport has stopped dead about {$km} km from the Halcyon. Board it and inspect the suspect crate. Its crew will resist. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-beacons = Lane beacon repair
-wg-contract-tsf-faction-beacons-brief = A UN lane beacon on a derelict about {$km} km from the Halcyon is down. Weld it back together and fit a power cell. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-signal-sweep = Signal sweep
-wg-contract-tsf-faction-signal-sweep-brief = Someone has been jamming the patrol lanes. Fly within range of {$count} points out from the Halcyon and log what is broadcasting there. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-classified = Recover classified data
-wg-contract-tsf-faction-classified-brief = A downed UN craft about {$km} km out still holds classified data. Hold its terminal until the download completes. Others are after it too. Crew work, for UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-prisoner = Prisoner transfer
-wg-contract-tsf-faction-prisoner-brief = The Bench is handing a Dynasty prisoner over to the UN. Collect the custody papers at {$origin} and bring them to the Halcyon, {$km} km away. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-gunnery = Gunnery stores
-wg-contract-tsf-faction-gunnery-brief = The Halcyon's gun decks want {$goods} for armour and shells. Fill the manifest parcel and carry it aboard the Halcyon. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-fleet-recovery = Fleet recovery operation
-wg-contract-tsf-faction-fleet-recovery-brief = A UN battle wreck about {$km} km from the Halcyon has to come home. Scan its {$count} anomalies, bring its flight recorder to the Halcyon and tow the hull in. You must carry a coil of rope and a tether installer to sign this contract. A full crew's work. UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-tsf-faction-marine-survey = Marine Corps anomaly survey
-wg-contract-tsf-faction-marine-survey-brief = The Marine Corps wants readings from {$count ->
-        [one] an anomaly
-       *[other] {$count} anomalies
-    } aboard a derelict about {$km} km from the Halcyon before it is cleared. Scan {$count ->
-        [one] it
-       *[other] every one
-    } with an anomaly scanner. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-convoy-escort = Супровід конвою ООН
+wg-contract-tsf-faction-convoy-escort-brief = Транспорт ООН вирушає з «Гальсіона» до пункту «{$destination}» за {$km} км. За даними флотської розвідки, на маршруті його чекають канонерки Династії. Зустріньте транспорт у точці збору й проведіть до місця призначення. Робота для цілого екіпажу. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-dynasty-hunt = Полювання на патруль Династії
+wg-contract-tsf-faction-dynasty-hunt-brief = Два патрульні судна Династії ходять маршрутами приблизно за {$km} км від «Гальсіона». Знищте їх. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-warship-hunt = Знищити бойовий корабель Династії
+wg-contract-tsf-faction-warship-hunt-brief = Бойовий корабель Династії та дві його канонерки тримають позицію приблизно за {$km} км від «Гальсіона». Служба постачання флоту заплатить цілому екіпажу за знищення корабля. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-rescue = Визволення полоненого екіпажу
+wg-contract-tsf-faction-rescue-brief = Патруль Династії приблизно за {$km} км від «Гальсіона» захопив один із наших екіпажів. Зупиніть патруль і дістаньте відомості про те, де тримають наших людей. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-rescue-beacon = Пошук маяка екіпажу
+wg-contract-tsf-faction-rescue-beacon-brief = Записи патруля вказують на покинутий корпус приблизно за {$km} км. Там Династія залишила маяк нашого екіпажу. Заберіть його й доставте на «Гальсіон». Будьте готові зустріти охорону. Завдання закріплено за вашим екіпажем. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-confiscate = Конфіскація трофея Династії
+wg-contract-tsf-faction-confiscate-brief = Династія покинула трофейне судно приблизно за {$km} км від «Гальсіона». Відбуксируйте його для конфіскації. Щоб підписати контракт, майте на борту бухту троса й пристрій для його кріплення. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-blockade = Митна блокада
+wg-contract-tsf-faction-blockade-brief = Судно, яке підозрюють у перевезенні контрабанди до Вільного порту в обхід митниці ООН, зупинилося приблизно за {$km} км від «Гальсіона». Підніміться на борт і огляньте підозрілий ящик. Екіпаж чинитиме опір. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-beacons = Ремонт навігаційного маяка
+wg-contract-tsf-faction-beacons-brief = Навігаційний маяк ООН на покинутому судні приблизно за {$km} км від «Гальсіона» вийшов із ладу. Полагодьте його зварюванням і вставте елемент живлення. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-signal-sweep = Пошук джерел перешкод
+wg-contract-tsf-faction-signal-sweep-brief = Хтось глушить зв’язок на патрульних маршрутах. Пролетіть у межах дальності від {$count} точок поблизу «Гальсіона» й зафіксуйте джерела сигналів. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-classified = Вилучення секретних даних
+wg-contract-tsf-faction-classified-brief = На збитому судні ООН приблизно за {$km} км лишилися секретні дані. Утримуйте термінал, доки не завершиться завантаження. За даними полюють й інші. Робота для цілого екіпажу. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-prisoner = Передача полоненого
+wg-contract-tsf-faction-prisoner-brief = Суд передає полоненого Династії представникам ООН. Заберіть документи про передачу з пункту «{$origin}» і доставте на «Гальсіон» за {$km} км. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-gunnery = Постачання артилерійських палуб
+wg-contract-tsf-faction-gunnery-brief = Артилерійським палубам «Гальсіона» потрібні матеріали для броні й снарядів: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт «Гальсіона». Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-fleet-recovery = Повернення бойового корабля ООН
+wg-contract-tsf-faction-fleet-recovery-brief = Уламки бойового корабля ООН приблизно за {$km} км від «Гальсіона» треба повернути на базу. Проскануйте всі аномалії на борту ({$count}), доставте бортовий самописець на «Гальсіон» і відбуксируйте туди корпус. Щоб підписати контракт, майте на борту бухту троса й пристрій для його кріплення. Робота для цілого екіпажу. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-marine-survey = Обстеження аномалій для морської піхоти
+wg-contract-tsf-faction-marine-survey-brief = Морській піхоті потрібні покази з {$count ->
+        [1] однієї аномалії
+       *[other] усіх аномалій ({$count})
+    } на покинутому судні приблизно за {$km} км від «Гальсіона», перш ніж його зачистять. Проскануйте {$count ->
+        [1] її
+       *[other] кожну з них
+    } сканером аномалій. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
-wg-contract-target-tsf-patrol = UN patrol {$designation}
-wg-contract-target-tsf-convoy = UN convoy {$designation}
-wg-contract-target-tsf-heavy = UN warship {$designation}
-wg-contract-target-pdv-patrol = Dynasty patrol {$designation}
-wg-contract-target-pdv-heavy = Dynasty warship {$designation}
-wg-contract-target-tsf-gunboat = UN gunboat {$designation}
-wg-contract-target-pdv-gunboat = Dynasty gunboat {$designation}
-wg-contract-target-merc-hunter = Bounty hunter {$designation}
-wg-contract-escort-federation = UN transport {$designation}
+wg-contract-target-tsf-patrol = Патруль ООН {$designation}
+wg-contract-target-tsf-convoy = Конвой ООН {$designation}
+wg-contract-target-tsf-heavy = Бойовий корабель ООН {$designation}
+wg-contract-target-pdv-patrol = Патруль Династії {$designation}
+wg-contract-target-pdv-heavy = Бойовий корабель Династії {$designation}
+wg-contract-target-tsf-gunboat = Канонерка ООН {$designation}
+wg-contract-target-pdv-gunboat = Канонерка Династії {$designation}
+wg-contract-target-merc-hunter = Мисливець за головами {$designation}
+wg-contract-escort-federation = Транспорт ООН {$designation}
 
 ## Stellar Blessing Settlers' Council: the colony's own board.
 
-wg-contractor-colony-council = Stellar Blessing Settlers' Council
-wg-contractor-colony-council-desc = The settlers' council hires crews to resupply and expand the colony.
-wg-contractor-colony-council-employer = the Stellar Blessing's settlers (UN civilians only)
+wg-contractor-colony-council = Рада поселенців «Зоряного благословення»
+wg-contractor-colony-council-desc = Рада наймає екіпажі для постачання й розбудови колонії.
+wg-contractor-colony-council-employer = поселенці «Зоряного благословення» (лише для цивільних ООН)
 
-wg-contract-colony-seed-drive = Seed drive for the colony farms
-wg-contract-colony-seed-drive-brief = The farm decks need variety before the next planting: {$goods}. Fill the manifest parcel and carry it aboard the Stellar Blessing. For UN civilians only.
-wg-contract-colony-rations = Water and rations for new arrivals
-wg-contract-colony-rations-brief = A new group of settlers arrives this shift, and the stores are thin. Bring {$goods} in the manifest parcel and carry it aboard the Stellar Blessing. For UN civilians only.
-wg-contract-colony-medical = Colony clinic stock
-wg-contract-colony-medical-brief = The colony clinic is short of {$goods}. Fill the manifest parcel and carry it aboard the Stellar Blessing. For UN civilians only.
-wg-contract-colony-greenhouse = Greenhouse build
-wg-contract-colony-greenhouse-brief = The council is raising a new greenhouse and needs {$goods}. Fill the manifest parcel and carry it aboard the Stellar Blessing. For UN civilians only.
-wg-contract-colony-prefabs = Prefab housing from Central
-wg-contract-colony-prefabs-brief = {$count} crates of prefab housing are waiting at {$origin} for the colony. Haul them {$km} km to the Stellar Blessing. You'll need a hold. For UN civilians only.
-wg-contract-colony-letters = Letters home
-wg-contract-colony-letters-brief = Deliver the settlers' mail to {$count} stations. Carry each letter aboard the station on its envelope. The route covers about {$km} km. The council can't pay much, but it will owe you a favour. For UN civilians only.
-wg-contract-colony-settler-escort = Settler shuttle escort to {$destination}
-wg-contract-colony-settler-escort-brief = A shuttle of settlers is leaving for {$destination}, {$km} km away, and a raider has been seen on the lane. Meet {$target} near the colony and escort it there. For UN civilians only.
-wg-contract-colony-carp-nests = Clear the colony's approaches
-wg-contract-colony-carp-nests-brief = Carp keep coming at the colony's shuttles from a wreck about {$km} km out. Destroy every nest aboard it. For UN civilians only.
-wg-contract-colony-raiders = Raiders off the colony
-wg-contract-colony-raiders-brief = Two Reaver raiders are picking off colony traffic about {$km} km from the Stellar Blessing. The council has pooled what it can to have them destroyed. For UN civilians only.
-wg-contract-colony-scrap-tow = Scrap hull for the recyclers
-wg-contract-colony-scrap-tow-brief = The colony's recyclers want a hull to break down. Tow the derelict about {$km} km from the Stellar Blessing back to the colony. You must carry a coil of rope and a tether installer to sign this contract. For UN civilians only.
-wg-contract-colony-habitat-survey = Survey a new habitat site
-wg-contract-colony-habitat-survey-brief = The council is choosing where to anchor the next habitat module. Fly within range of {$count} candidate points out from the colony to log them. The council can't pay much, but it will owe you a favour. For UN civilians only.
-wg-contract-colony-beacon = Colony beacon repair
-wg-contract-colony-beacon-brief = The beacon that guides settler shuttles home has failed, on a derelict about {$km} km out. Weld it back together and fit a power cell. For UN civilians only.
+wg-contract-colony-seed-drive = Насіння для господарств колонії
+wg-contract-colony-seed-drive-brief = Перед наступною сівбою фермерським палубам потрібне різне насіння: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт «Зоряного благословення». Лише для цивільних ООН.
+wg-contract-colony-rations = Вода й харчі для новоприбулих
+wg-contract-colony-rations-brief = Цієї зміни прибувають нові поселенці, а запасів обмаль. Потрібні припаси: {$goods}. Покладіть їх у пакунок із маніфестом і занесіть на борт «Зоряного благословення». Лише для цивільних ООН.
+wg-contract-colony-medical = Запаси для клініки колонії
+wg-contract-colony-medical-brief = Клініці колонії бракує припасів: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт «Зоряного благословення». Лише для цивільних ООН.
+wg-contract-colony-greenhouse = Будівництво теплиці
+wg-contract-colony-greenhouse-brief = Рада зводить нову теплицю. Потрібні матеріали: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт «Зоряного благословення». Лише для цивільних ООН.
+wg-contract-colony-prefabs = Збірні будинки з Центральної
+wg-contract-colony-prefabs-brief = На колонію чекають ящики зі збірними будинками ({$count}) у пункті «{$origin}». Доставте їх на «Зоряне благословення» за {$km} км. Знадобиться вантажний трюм. Лише для цивільних ООН.
+wg-contract-colony-letters = Листи додому
+wg-contract-colony-letters-brief = Розвезіть пошту поселенців на {$count} станцій. Занесіть кожен лист на станцію, зазначену на конверті. Довжина маршруту — близько {$km} км. Рада небагато заплатить, зате буде вам винна послугу. Лише для цивільних ООН.
+wg-contract-colony-settler-escort = Супровід шатла поселенців до пункту «{$destination}»
+wg-contract-colony-settler-escort-brief = Шатл із поселенцями вирушає до пункту «{$destination}» за {$km} км. На маршруті бачили рейдера. Зустріньте «{$target}» біля колонії й супроводьте до місця призначення. Лише для цивільних ООН.
+wg-contract-colony-carp-nests = Зачистити підступи до колонії
+wg-contract-colony-carp-nests-brief = Коропи раз по раз нападають на шатли колонії з уламків судна приблизно за {$km} км. Знищте всі гнізда на борту. Лише для цивільних ООН.
+wg-contract-colony-raiders = Рейвери біля колонії
+wg-contract-colony-raiders-brief = Два судна рейверів нападають на транспорт колонії приблизно за {$km} км від «Зоряного благословення». Рада зібрала скільки змогла, щоб заплатити за їх знищення. Лише для цивільних ООН.
+wg-contract-colony-scrap-tow = Корпус на брухт для колонії
+wg-contract-colony-scrap-tow-brief = Переробникам колонії потрібен корпус на розбирання. Відбуксируйте до колонії покинуте судно, що дрейфує приблизно за {$km} км від «Зоряного благословення». Щоб підписати контракт, майте на борту бухту троса й пристрій для його кріплення. Лише для цивільних ООН.
+wg-contract-colony-habitat-survey = Огляд ділянок для житлового модуля
+wg-contract-colony-habitat-survey-brief = Рада обирає, де закріпити наступний житловий модуль. Пролетіть у межах дальності від {$count} можливих точок поблизу колонії й зафіксуйте дані. Рада небагато заплатить, зате буде вам винна послугу. Лише для цивільних ООН.
+wg-contract-colony-beacon = Ремонт маяка колонії
+wg-contract-colony-beacon-brief = Маяк, за яким шатли поселенців орієнтуються дорогою додому, вийшов із ладу. Він стоїть на покинутому судні приблизно за {$km} км. Полагодьте його зварюванням і вставте елемент живлення. Лише для цивільних ООН.
 
 ## ASF field research: the Lantern Post's board.
 
-wg-contractor-asf-research = ASF Field Research Office
-wg-contractor-asf-research-desc = The Lantern Post's researchers, who pay in thalers and reward grants for anything worth studying.
-wg-contractor-asf-research-employer = the Astraeus Star Federation (ASF members only)
+wg-contractor-asf-research = Бюро польових досліджень АСФ
+wg-contractor-asf-research-desc = Дослідники поста «Ліхтар» платять талерами й преміальними грантами за все, що варте вивчення.
+wg-contractor-asf-research-employer = Зоряна Федерація Астрея (лише для членів АСФ)
 
-wg-contract-asf-anomaly-survey = Field anomaly survey
-wg-contract-asf-anomaly-survey-brief = The Lantern Post's sensors flagged {$count ->
-        [one] an anomaly
-       *[other] {$count} anomalies
-    } aboard a derelict about {$km} km out. Scan {$count ->
-        [one] it
-       *[other] every one
-    } with an anomaly scanner before {$count ->
-        [one] it collapses
-       *[other] any of them collapse
-    }. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-gravimetry = Gravimetric readings
-wg-contract-asf-gravimetry-brief = The Field Research Office is mapping the sector's gravity. Fly within range of {$count} points out from the Lantern Post to log them. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-lenses = Lens stock for the labs
-wg-contract-asf-lenses-brief = The Lantern's labs are grinding new laser optics and need {$goods}. Fill the manifest parcel and carry it aboard the Lantern Post. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-artifact = Live artifact for study
-wg-contract-asf-artifact-brief = A derelict about {$km} km from the Lantern Post holds a live xenoarchaeology artifact. Recover it and bring it aboard the Lantern. Every node you unlock on it first adds to the pay. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-infested-hulk = Infested hulk study
-wg-contract-asf-infested-hulk-brief = A hulk about {$km} km out is overgrown with flesh around {$count} anomalies. The researchers want every one scanned before one goes critical. Crew work, for ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-probe-data = Recover a lost probe's data
-wg-contract-asf-probe-data-brief = An ASF probe stopped transmitting from a derelict about {$km} km away. Stay by the terminal until its data finishes copying. Expect carp. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-research-beacon = Research beacon repair
-wg-contract-asf-research-beacon-brief = A research beacon on a derelict about {$km} km from the Lantern Post is down. Weld it back together and fit a power cell. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-exotic-samples = Exotic ore samples
-wg-contract-asf-exotic-samples-brief = The labs want {$goods} for materials research. Mine it, fill the manifest parcel and carry it aboard the Lantern Post. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-vessel-escort = Research vessel escort to {$destination}
-wg-contract-asf-vessel-escort-brief = An ASF research vessel is carrying samples to {$destination}, {$km} km away, and a raider is on the lane. Meet {$target} near the Lantern Post and escort it there. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-cores = Anomaly cores for study
-wg-contract-asf-cores-brief = The Field Research Office wants {$goods}, of any kind, as long as they are intact. Fill the manifest parcel and carry it aboard the Lantern Post. For ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-twin-survey = Twin derelict study
-wg-contract-asf-twin-survey-brief = Two derelicts drifting side by side about {$km} km out share {$count} anomalies between them. Scan every one before any of them collapse. Crew work, for ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-field-station = Recover a lost field station
-wg-contract-asf-field-station-brief = An ASF field station was lost about {$km} km from the Lantern Post. Scan its {$count} anomalies, bring its data core to the Lantern Post and tow the hull home. You must carry a coil of rope and a tether installer to sign this contract. Crew work, for ASF members only. Paid in thalers and reward grants.
-wg-contract-asf-xeno-study = Xeno nest study
-wg-contract-asf-xeno-study-brief = A xeno nest has grown around {$count} anomalies about {$km} km out. The researchers want readings from every one, so expect the nest to fight back. Bring an armed crew of three or more. For ASF members only. Paid in thalers and reward grants.
+wg-contract-asf-anomaly-survey = Польове обстеження аномалій
+wg-contract-asf-anomaly-survey-brief = Датчики поста «Ліхтар» виявили {$count ->
+        [1] одну аномалію
+       *[other] кілька аномалій ({$count})
+    } на покинутому судні приблизно за {$km} км. Проскануйте {$count ->
+        [1] її
+       *[other] кожну з них
+    } сканером аномалій, поки {$count ->
+        [1] вона не сколапсувала
+       *[other] жодна з них не сколапсувала
+    }. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-gravimetry = Вимірювання гравітації
+wg-contract-asf-gravimetry-brief = Бюро польових досліджень складає карту гравітаційного поля сектора. Пролетіть у межах дальності від {$count} точок поблизу поста «Ліхтар» й зафіксуйте покази. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-lenses = Лінзи для лабораторій
+wg-contract-asf-lenses-brief = Лабораторії «Ліхтаря» шліфують нову лазерну оптику. Потрібні матеріали: {$goods}. Заповніть пакунок із маніфестом і занесіть на борт поста «Ліхтар». Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-artifact = Активний артефакт для дослідження
+wg-contract-asf-artifact-brief = На покинутому судні приблизно за {$km} км від поста «Ліхтар» є активний ксеноархеологічний артефакт. Заберіть його й доставте на пост. За кожен вузол, який відкриєте до здачі, доплатять. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-infested-hulk = Дослідження зараженого корпусу
+wg-contract-asf-infested-hulk-brief = Покинутий корпус приблизно за {$km} км поріс плоттю навколо аномалій ({$count}). Дослідники просять просканувати кожну, перш ніж котрась досягне критичного стану. Робота для цілого екіпажу. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-probe-data = Вилучення даних утраченого зонда
+wg-contract-asf-probe-data-brief = Зонд АСФ перестав передавати дані з покинутого судна приблизно за {$km} км. Лишайтеся біля термінала до завершення копіювання. Можуть бути коропи. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-research-beacon = Ремонт дослідницького маяка
+wg-contract-asf-research-beacon-brief = Дослідницький маяк на покинутому судні приблизно за {$km} км від поста «Ліхтар» вийшов із ладу. Полагодьте його зварюванням і вставте елемент живлення. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-exotic-samples = Зразки рідкісної руди
+wg-contract-asf-exotic-samples-brief = Лабораторіям потрібні зразки для дослідження матеріалів: {$goods}. Видобудьте їх, заповніть пакунок із маніфестом і занесіть на борт поста «Ліхтар». Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-vessel-escort = Супровід дослідницького судна до пункту «{$destination}»
+wg-contract-asf-vessel-escort-brief = Дослідницьке судно АСФ везе зразки до пункту «{$destination}» за {$km} км, а на маршруті бачили рейдера. Зустріньте «{$target}» біля поста «Ліхтар» і супроводьте до місця призначення. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-cores = Ядра аномалій для дослідження
+wg-contract-asf-cores-brief = Бюро польових досліджень замовляє: {$goods}. Тип ядер неважливий, головне, щоб вони були цілі. Заповніть пакунок із маніфестом і занесіть на борт поста «Ліхтар». Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-twin-survey = Дослідження двох покинутих суден
+wg-contract-asf-twin-survey-brief = Два покинуті судна дрейфують поруч приблизно за {$km} км. На обох разом виявлено {$count} аномалій. Проскануйте кожну, перш ніж котрась сколапсує. Робота для цілого екіпажу. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-field-station = Повернення втраченої польової станції
+wg-contract-asf-field-station-brief = Польову станцію АСФ втрачено приблизно за {$km} км від поста «Ліхтар». Проскануйте всі її аномалії ({$count}), доставте ядро даних на пост «Ліхтар» і відбуксируйте туди корпус. Щоб підписати контракт, майте на борту бухту троса й пристрій для його кріплення. Робота для цілого екіпажу. Лише для членів АСФ. Оплата талерами й преміальними грантами.
+wg-contract-asf-xeno-study = Дослідження гнізда ксеноморфів
+wg-contract-asf-xeno-study-brief = Гніздо ксеноморфів розрослося навколо аномалій ({$count}) приблизно за {$km} км. Дослідникам потрібні покази з кожної аномалії, а мешканці гнізда чинитимуть опір. Візьміть озброєний екіпаж із трьох або більше осіб. Лише для членів АСФ. Оплата талерами й преміальними грантами.
 
 ## Batch 6: buoy runs and pickets.
 
