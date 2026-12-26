@@ -1,7 +1,7 @@
-job-name-wg-pdv-artificer = PDV Artificer
-job-description-wg-pdv-artificer = You are an engineer of the Vanguard. Keep the Dynasty's ships flying, fortify its holdings and break open whatever stands in the way.
-job-supervisors-wg-pdv-artificer = the PDV Denasvar, Asvaran and Grand Vizier
-ent-WGPdvArtificerIDCard = PDV artificer ID card
-    .desc = An identification card of one of the Vanguard's engineers.
-ent-WGPdvArtificerPDA = PDV artificer PDA
-    .desc = A basic personal computer for access restriction and organization, manufactured in the Phaethon Dynasty.
+job-name-wg-pdv-artificer = Інженер ПДВ
+job-description-wg-pdv-artificer = Ти інженер Авангарду. Підтримуй кораблі Династії в готовності до польоту, укріплюй її володіння й усувай перешкоди на шляху.
+job-supervisors-wg-pdv-artificer = денасвар, асваран і Великий візир ПДВ
+ent-WGPdvArtificerIDCard = ID-картка інженера ПДВ
+    .desc = Посвідчення інженера Авангарду.
+ent-WGPdvArtificerPDA = КПК інженера ПДВ
+    .desc = Базовий особистий комп’ютер для контролю доступу й організації роботи. Виготовлений у Династії Фаетон.
