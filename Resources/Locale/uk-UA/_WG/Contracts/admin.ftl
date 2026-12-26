@@ -1,139 +1,141 @@
 ## The admin contracts window (Admin > Wolfgate > Contracts) and its console commands.
 
-wg-contract-admin-title = Contracts
-wg-contract-admin-tab-characters = Characters
-wg-contract-admin-tab-board = Board
-wg-contract-admin-tab-sector = Sector events
-wg-contract-admin-search-characters = Search characters or players
-wg-contract-admin-search-templates = Search by name, contractor, kind or id
-wg-contract-admin-no-characters = No characters in the round.
+wg-contract-admin-title = Контракти
+wg-contract-admin-tab-characters = Персонажі
+wg-contract-admin-tab-board = Дошка
+wg-contract-admin-tab-sector = Події сектора
+wg-contract-admin-search-characters = Пошук персонажів або гравців
+wg-contract-admin-search-templates = Пошук за назвою, замовником, типом або ідентифікатором
+wg-contract-admin-no-characters = У раунді немає персонажів.
 wg-contract-admin-character-entry = {$character} ({$player})
-wg-contract-admin-character-entry-away = {$character} ({$player}, away)
-wg-contract-admin-pick = Pick a character on the left.
-wg-contract-admin-pick-character = Pick a character first.
-wg-contract-admin-bad-number = Type a whole number first.
-wg-contract-admin-header = {$character}, played by {$player}. Owed {$owed} thalers.
-wg-contract-admin-header-loading = {$character}, played by {$player}. Their stored standing is still loading.
-wg-contract-admin-live = Live: {$contracts}
-wg-contract-admin-live-none = No live contracts.
-wg-contract-admin-contractor = Contractor
-wg-contract-admin-favours = Favours
-wg-contract-admin-story = Story
-wg-contract-admin-set = Set
-wg-contract-admin-add = Add
-wg-contract-admin-set-favours = Set favours
-wg-contract-admin-set-chapters = Set chapters done
-wg-contract-admin-story-hint = Chapters done: 0 starts a story over, or grants an admin's story. The story's length finishes it.
-wg-contract-admin-story-admin = {$name} (admin)
-wg-contract-admin-standing = Standing
-wg-contract-admin-stories = Stories
-wg-contract-admin-col-contractor = Contractor
-wg-contract-admin-col-points = Points
-wg-contract-admin-col-rank = Rank
-wg-contract-admin-col-favours = Favours
-wg-contract-admin-col-streak = In a row
-wg-contract-admin-standing-none = Neutral with everyone.
-wg-contract-admin-stories-none = No stories started.
-wg-contract-admin-story-entry = {$name}: {$done} of {$count} chapters
-wg-contract-admin-templates = Templates
-wg-contract-admin-reserve = Keep it for the character picked on the Characters tab
-wg-contract-admin-custom = Your own offer
-wg-contract-admin-custom-help = Write your own title, briefing, pay or time, then press Post on the template whose work it runs. Leave a field blank to keep the template's.
-wg-contract-admin-custom-title = Title
-wg-contract-admin-custom-briefing = Briefing
-wg-contract-admin-custom-pay = Pay
-wg-contract-admin-custom-minutes = Minutes
-wg-contract-admin-custom-copies = Copies
-wg-contract-admin-custom-clear = Clear
-wg-contract-admin-posted = Posted {$count ->
-    [one] #{$id}
-   *[other] {$count} copies from #{$id}
-}: "{$title}", {$reward} thalers.
-wg-contract-admin-lookup = Look up someone not in the round
-wg-contract-admin-lookup-player = Player
-wg-contract-admin-lookup-character = Character name
-wg-contract-admin-lookup-button = Look up
-wg-contract-admin-lookup-needs = Give a player and a character name to look up.
-wg-contract-admin-lookup-done = {$character} is on the list, read from the database.
-wg-contract-admin-lookup-failed = Could not read {$character} from the database. See the server log.
-wg-contract-admin-forget = Take off the list
-wg-contract-admin-header-away = {$character}, played by {$player}, not in the round. Changes are stored at once.
-wg-contract-admin-template-entry = T{$tier} {$title} ({$kind})
-wg-contract-admin-more-templates = More match. Narrow the search to see them.
-wg-contract-admin-post = Post
-wg-contract-admin-on-board = On the board
-wg-contract-admin-board-empty = Nothing on the board.
-wg-contract-admin-offer-entry = #{$id} {$status}: {$title}, {$reward} th
-wg-contract-admin-offer-entry-held = #{$id} {$status}: {$title}, {$reward} th, {$holder}
-wg-contract-admin-withdraw = Take down
-wg-contract-admin-shift = This shift
-wg-contract-admin-shift-now = Short of hands: {$short}. Sale day: {$sale}.
-wg-contract-admin-none = nobody
-wg-contract-admin-short-handed = Make short of hands
-wg-contract-admin-sale-day = Give them the sale day
-wg-contract-admin-sector-help = A sector event posts each chapter on every board, open to anyone, and moves on once enough of it is done. Start one at any chapter, move it on by hand, or stop it. Stopping pays nothing; a shift that ends mid-event pays each participant a share.
-wg-contract-admin-start-at = Start at chapter
-wg-contract-admin-sector-none = No sector events are written yet. A wgContractStory with sector: true appears here.
-wg-contract-admin-sector-idle = Not running. {$count} chapters, for {$contractor}.
-wg-contract-admin-sector-running = Chapter {$chapter} of {$count}: {$done} of {$needed} done, {$people} taking part.
-wg-contract-admin-start = Start
-wg-contract-admin-advance = Move on
-wg-contract-admin-stop = Stop
-wg-contract-admin-done = Done.
-wg-contract-admin-loading = {$character}'s stored standing is still loading. Try again in a moment.
-wg-contract-admin-unknown-contractor = There is no contractor {$id}.
-wg-contract-admin-unknown-story = There is no personal story {$id}.
-wg-contract-admin-not-offer = #{$id} is not an offer waiting on the board.
-wg-contract-admin-not-running = The sector event {$id} is not running.
+wg-contract-admin-character-entry-away = {$character} ({$player}, поза раундом)
+wg-contract-admin-pick = Виберіть персонажа в списку ліворуч.
+wg-contract-admin-pick-character = Спершу виберіть персонажа.
+wg-contract-admin-bad-number = Спершу введіть ціле число.
+wg-contract-admin-header = Персонаж: {$character}. Гравець: {$player}. До виплати: {$owed} тал.
+wg-contract-admin-header-loading = Персонаж: {$character}. Гравець: {$player}. Збережені дані про репутацію ще завантажуються.
+wg-contract-admin-live = Активні контракти: {$contracts}
+wg-contract-admin-live-none = Активних контрактів немає.
+wg-contract-admin-contractor = Замовник
+wg-contract-admin-favours = Послуги
+wg-contract-admin-story = Історія
+wg-contract-admin-set = Установити
+wg-contract-admin-add = Додати
+wg-contract-admin-set-favours = Установити кількість послуг
+wg-contract-admin-set-chapters = Установити кількість пройдених розділів
+wg-contract-admin-story-hint = Укажіть 0, щоб почати історію заново або відкрити адміністраторську історію. Щоб завершити історію, укажіть повну кількість її розділів.
+wg-contract-admin-story-admin = {$name} (адміністраторська)
+wg-contract-admin-standing = Репутація
+wg-contract-admin-stories = Історії
+wg-contract-admin-col-contractor = Замовник
+wg-contract-admin-col-points = Очки
+wg-contract-admin-col-rank = Ранг
+wg-contract-admin-col-favours = Послуги
+wg-contract-admin-col-streak = Поспіль
+wg-contract-admin-standing-none = Нейтральна в усіх замовників.
+wg-contract-admin-stories-none = Жодної історії не розпочато.
+wg-contract-admin-story-entry = {$name}. Розділів пройдено: {$done} із {$count}
+wg-contract-admin-templates = Шаблони
+wg-contract-admin-reserve = Закріпити за персонажем, вибраним на вкладці «Персонажі»
+wg-contract-admin-custom = Власна пропозиція
+wg-contract-admin-custom-help = Уведіть власну назву, інструктаж, оплату або час, тоді натисніть «Опублікувати» біля шаблону потрібного завдання. Якщо лишити поле порожнім, буде використано значення із шаблону.
+wg-contract-admin-custom-title = Назва
+wg-contract-admin-custom-briefing = Інструктаж
+wg-contract-admin-custom-pay = Оплата
+wg-contract-admin-custom-minutes = Хвилини
+wg-contract-admin-custom-copies = Кількість копій
+wg-contract-admin-custom-clear = Очистити
+wg-contract-admin-posted = Опубліковано {$count ->
+    [1] пропозицію №{$id}
+   *[other] копії ({$count} шт.), починаючи з №{$id}
+}: «{$title}», {$reward} тал.
+wg-contract-admin-lookup = Знайти персонажа поза раундом
+wg-contract-admin-lookup-player = Гравець
+wg-contract-admin-lookup-character = Ім’я персонажа
+wg-contract-admin-lookup-button = Знайти
+wg-contract-admin-lookup-needs = Укажіть гравця та ім’я персонажа для пошуку.
+wg-contract-admin-lookup-done = Персонажа «{$character}» завантажено з бази даних і додано до списку.
+wg-contract-admin-lookup-failed = Не вдалося завантажити персонажа «{$character}» з бази даних. Див. журнал сервера.
+wg-contract-admin-forget = Вилучити зі списку
+wg-contract-admin-header-away = Персонаж: {$character}. Гравець: {$player}. Персонаж поза раундом. Зміни зберігаються відразу.
+wg-contract-admin-template-entry = Рівень {$tier}: {$title} ({$kind})
+wg-contract-admin-more-templates = Є й інші збіги. Звузьте пошук, щоб їх побачити.
+wg-contract-admin-post = Опублікувати
+wg-contract-admin-on-board = На дошці
+wg-contract-admin-board-empty = Дошка порожня.
+wg-contract-admin-offer-entry = №{$id} {$status}: «{$title}», {$reward} тал.
+wg-contract-admin-offer-entry-held = №{$id} {$status}: «{$title}», {$reward} тал., {$holder}
+wg-contract-admin-withdraw = Зняти з дошки
+wg-contract-admin-shift = Поточна зміна
+wg-contract-admin-shift-now = Бракує виконавців: {$short}. День знижок: {$sale}.
+wg-contract-admin-none = ніхто
+wg-contract-admin-short-handed = Установити брак виконавців
+wg-contract-admin-sale-day = Установити день знижок
+wg-contract-admin-sector-help = Під час події сектора кожен розділ публікується на всіх дошках і доступний усім. Подія переходить до наступного розділу, коли виконано достатньо завдань. Можна почати з будь-якого розділу, перейти далі вручну або зупинити подію. За примусову зупинку виплати немає. Якщо під час події завершиться зміна, кожен учасник отримає свою частку.
+wg-contract-admin-start-at = Початковий розділ
+wg-contract-admin-sector-none = Подій сектора ще немає. Тут відображаються wgContractStory із параметром sector: true.
+wg-contract-admin-sector-idle = Подію не запущено. Розділів: {$count}. Замовник: {$contractor}.
+wg-contract-admin-sector-running = Розділ {$chapter} із {$count}. Виконано: {$done} із {$needed}. Учасників: {$people}.
+wg-contract-admin-start = Запустити
+wg-contract-admin-advance = Наступний розділ
+wg-contract-admin-stop = Зупинити
+wg-contract-admin-done = Готово.
+wg-contract-admin-loading = Дані про репутацію персонажа «{$character}» ще завантажуються. Спробуйте за мить.
+wg-contract-admin-unknown-contractor = Замовника «{$id}» не знайдено.
+wg-contract-admin-unknown-story = Особисту історію «{$id}» не знайдено.
+wg-contract-admin-not-offer = На дошці немає доступної пропозиції №{$id}.
+wg-contract-admin-not-running = Подію сектора «{$id}» не запущено.
 
 ## Console commands.
 
-cmd-wg_contracts-desc = Opens the admin contracts window.
-cmd-wg_contracts-help = Usage: wg_contracts. From the server console, use contractstanding, contractfavours, contractstory, contractpost, contractsector and contractshift instead.
-cmd-wg_contracts-no-character = {$player} is not playing a character now. Name one instead of "-".
-cmd-wg_contracts-offline-needs-name = {$player} is not connected. Name the character instead of "-".
-cmd-wg_contracts-no-player = No player named {$player}.
-cmd-wg_contracts-hint-player = <player>
-cmd-wg_contracts-hint-character = <character name, or - for the one they play now>
-cmd-wg_contracts-hint-contractor = <contractor>
+cmd-wg_contracts-desc = Відкриває адмінпанель контрактів.
+cmd-wg_contracts-help = Використання: wg_contracts. У серверній консолі доступні contractstanding, contractfavours, contractstory, contractpost, contractsector і contractshift.
+cmd-wg_contracts-no-character = Гравець {$player} зараз без персонажа. Укажіть ім’я персонажа замість «-».
+cmd-wg_contracts-offline-needs-name = Гравець {$player} не під’єднаний. Укажіть ім’я персонажа замість «-».
+cmd-wg_contracts-no-player = Гравця з іменем «{$player}» не знайдено.
+cmd-wg_contracts-hint-player = <гравець>
+cmd-wg_contracts-hint-character = <ім’я персонажа або - для поточного персонажа гравця>
+cmd-wg_contracts-hint-contractor = <замовник>
 
-cmd-contractstanding-desc = Shows, sets or moves a character's standing with a contractor. Works for characters not in the round.
-cmd-contractstanding-help = Usage: contractstanding <player> <character|-> [<contractor> <set|add> <points>]
+cmd-contractstanding-desc = Показує, встановлює або змінює репутацію персонажа в замовника. Працює й для персонажів поза раундом.
+cmd-contractstanding-help = Використання: contractstanding <player> <character|-> [<contractor> <set|add> <points>]
 cmd-contractstanding-header = {$character}{$loaded ->
     [true] {""}:
-   *[other] {""} (stored standing not read yet):
+   *[other] {""} (збережені дані про репутацію ще не завантажено):
 }
-cmd-contractstanding-entry = {"  "}{$contractor}: {$points} ({$rank}), {$favours} favours
-cmd-contractstanding-none = {"  "}Neutral with everyone.
+cmd-contractstanding-entry = {"  "}{$contractor}: {$points} ({$rank}), послуг: {$favours}
+cmd-contractstanding-none = {"  "}Нейтральна репутація в усіх замовників.
 cmd-contractstanding-hint-mode = <set|add>
-cmd-contractstanding-hint-points = <points>
+cmd-contractstanding-hint-points = <очки>
 
-cmd-contractfavours-desc = Sets how many favours a contractor owes a character.
-cmd-contractfavours-help = Usage: contractfavours <player> <character|-> <contractor> <count>
-cmd-contractfavours-done = {$contractor} now owes {$character} {$count ->
-    [one] {$count} favour
-   *[other] {$count} favours
+cmd-contractfavours-desc = Установлює кількість послуг, які замовник винен персонажу.
+cmd-contractfavours-help = Використання: contractfavours <player> <character|-> <contractor> <count>
+cmd-contractfavours-done = Замовник «{$contractor}» тепер винен персонажу «{$character}» {$count ->
+    [one] {$count} послугу
+    [few] {$count} послуги
+    [many] {$count} послуг
+   *[other] {$count} послуги
 }.
-cmd-contractfavours-hint-count = <count>
+cmd-contractfavours-hint-count = <кількість>
 
-cmd-contractsector-desc = Runs a sector event: a story posted on every board for anyone, which moves on once enough of each chapter is done.
-cmd-contractsector-help = Usage: contractsector list | start <story> [chapter] | advance <story> | stop <story> (stop pays nothing)
-cmd-contractsector-running = {$id}: chapter {$chapter} of {$count}, {$done} done, {$people} taking part.
-cmd-contractsector-idle = {$id}: not running, {$count} chapters.
-cmd-contractsector-failed = That sector event doesn't exist, isn't running or has no such chapter.
+cmd-contractsector-desc = Керує подією сектора. Її історія публікується на всіх дошках і доступна всім. Наступний розділ відкривається, коли виконано достатньо завдань поточного розділу.
+cmd-contractsector-help = Використання: contractsector list | start <story> [chapter] | advance <story> | stop <story> (зупинка без виплати)
+cmd-contractsector-running = {$id}: розділ {$chapter} із {$count}. Виконано: {$done}. Учасників: {$people}.
+cmd-contractsector-idle = {$id}: подію не запущено. Розділів: {$count}.
+cmd-contractsector-failed = Події сектора немає, її не запущено або в ній немає такого розділу.
 cmd-contractsector-hint-action = <list|start|advance|stop>
-cmd-contractsector-hint-story = <sector story>
-cmd-contractsector-hint-chapter = <chapter to start at, from 1>
+cmd-contractsector-hint-story = <історія сектора>
+cmd-contractsector-hint-chapter = <початковий розділ, починаючи з 1>
 
-cmd-contractshift-desc = Shows or picks this shift's short-handed contractor and sale day.
-cmd-contractshift-help = Usage: contractshift [<shorthanded|saleday> <contractor>]
-cmd-contractshift-now = Short of hands: {$short}. Sale day: {$sale}.
+cmd-contractshift-desc = Показує або встановлює, якому замовнику цієї зміни бракує виконавців і в якого діють знижки.
+cmd-contractshift-help = Використання: contractshift [<shorthanded|saleday> <contractor>]
+cmd-contractshift-now = Бракує виконавців: {$short}. День знижок: {$sale}.
 cmd-contractshift-hint-event = <shorthanded|saleday>
 
-cmd-contractcustom-desc = Posts offers from a template with your own title, briefing, pay and time, for an event run live.
-cmd-contractcustom-help = Usage: contractcustom <template> <pay, 0 for the template's> <minutes, 0 for the template's> <copies> "<title>" "<briefing>" [<player> <character|->]
-cmd-contractcustom-hint-pay = <pay, 0 for the template's>
-cmd-contractcustom-hint-minutes = <minutes, 0 for the template's>
-cmd-contractcustom-hint-copies = <copies>
-cmd-contractcustom-hint-title = <"title", or "" for the template's>
-cmd-contractcustom-hint-briefing = <"briefing", or "" for the template's>
+cmd-contractcustom-desc = Публікує для події в поточному раунді пропозиції за шаблоном із власною назвою, інструктажем, оплатою й часом.
+cmd-contractcustom-help = Використання: contractcustom <template> <pay, 0 — із шаблону> <minutes, 0 — із шаблону> <copies> "<title>" "<briefing>" [<player> <character|->]
+cmd-contractcustom-hint-pay = <оплата, 0 — із шаблону>
+cmd-contractcustom-hint-minutes = <хвилини, 0 — із шаблону>
+cmd-contractcustom-hint-copies = <кількість копій>
+cmd-contractcustom-hint-title = <"назва" або "" для назви із шаблону>
+cmd-contractcustom-hint-briefing = <"інструктаж" або "" для інструктажу із шаблону>
