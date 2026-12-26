@@ -1,9 +1,13 @@
 #nullable enable
+using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
 using Content.Server._WG.TradeGoods.Systems;
 using Content.Shared._Mono.Company;
+using Content.Shared._WG.Shuttles;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 using Robust.Shared.Map;
 
 namespace Content.IntegrationTests.Tests._WG.TradeGoods;
@@ -28,7 +32,13 @@ public sealed class MarketUndergroundTest
         {
             TradeTestWorld.MarketChute(entMan, map);
             var (fence, _) = TradeTestWorld.Station(entMan, map, new Vector2(0f, 60f), "WG test fence", TradeTestWorld.Fence);
-            var fenceName = TradeTestWorld.Name(entMan, fence);
+            const string fenceKey = "wg-shuttle-poi-underground";
+            var label = entMan.EnsureComponent<WGNavigationNameComponent>(fence);
+            label.Key = fenceKey;
+            label.OriginalName = TradeTestWorld.Name(entMan, fence);
+            var fenceName = Loc.GetString(fenceKey);
+            entMan.System<WGTradeShortageSystem>().StartLocal(fence, new HashSet<string> { TradeTestWorld.Fabric },
+                1.5f, TimeSpan.FromMinutes(5), "test shortage");
 
             // A loader carried by someone of a given company; the app reads the holder's company.
             EntityUid Loader(string company)
@@ -41,6 +51,8 @@ public sealed class MarketUndergroundTest
             var lawful = cartridge.BuildState(Loader("TSFCivilian"));
             Assert.That(lawful.Stations.Any(station => station.Underground || station.Name == fenceName), Is.False,
                 "A lawful holder should not see hidden markets.");
+            Assert.That(lawful.Alerts.Any(alert => alert.Text.Contains(fenceName)), Is.False,
+                "The translated name does not reveal private market alerts.");
 
             var open = lawful.Stations.Single(station => station.Name == TradeTestWorld.Name(entMan, map.Grid.Owner));
             Assert.That(open.Faction, Is.EqualTo("Caelestinus"), "The trade mall chute should group under Caelestinus.");
@@ -52,6 +64,7 @@ public sealed class MarketUndergroundTest
                 var hidden = criminal.Stations.SingleOrDefault(station => station.Name == fenceName);
                 Assert.That(hidden, Is.Not.Null, $"A {company} holder should see the fence.");
                 Assert.That(hidden!.Underground, Is.True);
+                Assert.That(criminal.Alerts.Any(alert => alert.Text.Contains(fenceName)), Is.True);
                 Assert.That(hidden.Faction, Is.EqualTo("The Filthy Grail"));
             }
         });

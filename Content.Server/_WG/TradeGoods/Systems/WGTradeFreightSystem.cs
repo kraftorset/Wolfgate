@@ -188,7 +188,7 @@ public sealed partial class WGTradeFreightSystem : EntitySystem
         if (supplied.Count > 0)
         {
             _market.Announce(Loc.GetString("wg-trade-freight-supplied",
-                ("ship", Name(args.Grid)), ("goods", string.Join(", ", supplied.Take(3))), ("station", Name(args.Station))), args.Station);
+                ("ship", Name(args.Grid)), ("goods", string.Join(", ", supplied.Take(3))), ("station", _market.StationGridName(args.Station))), args.Station);
         }
     }
 
@@ -246,14 +246,14 @@ public sealed partial class WGTradeFreightSystem : EntitySystem
                 continue;
 
             _shortages.StartLocal(stop, goods, LostFactor, LostDuration, Loc.GetString(manifest.Name));
-            _market.Announce(Loc.GetString("wg-trade-freight-lost", ("station", Name(stop)), ("run", Loc.GetString(manifest.Name))), stop);
+            _market.Announce(Loc.GetString("wg-trade-freight-lost", ("station", _market.StationGridName(stop)), ("run", Loc.GetString(manifest.Name))), stop);
         }
     }
 
     /// <summary>Freight runs under way whose radio call has gone out: the ship, its next stop and its cargo.</summary>
-    public List<(string Ship, string Station, string Goods)> Inbound()
+    public List<(string Ship, EntityUid Station, string Goods)> Inbound()
     {
-        var inbound = new List<(string, string, string)>();
+        var inbound = new List<(string, EntityUid, string)>();
         var query = EntityQueryEnumerator<WGEncounterComponent>();
         while (query.MoveNext(out var uid, out var encounter))
         {
@@ -267,7 +267,7 @@ public sealed partial class WGTradeFreightSystem : EntitySystem
             if (!next.IsValid() || ship == null || TerminatingOrDeleted(ship.Grid))
                 continue;
 
-            inbound.Add((Name(ship.Grid), Name(next), Loc.GetString(manifest.Name)));
+            inbound.Add((Name(ship.Grid), next, Loc.GetString(manifest.Name)));
         }
 
         return inbound;
@@ -341,7 +341,7 @@ public sealed partial class WGTradeFreightSystem : EntitySystem
 
         if (ent.Comp.Run is { } run)
         {
-            var destination = ent.Comp.Destination is { } dest && !TerminatingOrDeleted(dest) ? Name(dest) : Loc.GetString("wg-trade-unknown-station");
+            var destination = _market.StationGridName(ent.Comp.Destination);
             var profile = _market.Profile(null);
             args.PushMarkup(Loc.GetString("wg-trade-seal-examine",
                 ("run", run), ("station", destination), ("percent", (int) MathF.Round(profile.HotCargoLawful * 100f))));
