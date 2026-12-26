@@ -1,68 +1,79 @@
-  # The Common Writ
-  The sector's law, upheld by the Bench: the judges of Caelestinus Central. It binds everyone within the anchors and beyond them, and not knowing it is no defence.
+  # Загальний статут
 
-  ## Penalties
-  - **Citation**: a fine.
-  - **Impound**: a fine, and the vessel is held at Central until the Bench releases it.
-  - **Banishment**: a fine, and the offender is barred from Caelestinus Central.
-  - **Outlawry**: no fine. The offender is Wanted, with a bounty on the board, and anyone may bring them before the Bench.
+  Закон сектора, за дотриманням якого стежить Суд Центрального Целестінуса. Він обов’язковий для всіх, у межах якорів і за ними. Незнання Статуту не звільняє від відповідальності.
 
-  ## Article I: Crimes Against Reality
-  - **Breach of the Anchors** (Outlawry): Raising a hand, weapon or tool against an anchor, its shield or its wardens, or cutting the power to a sanctioned relay.
-  - **Trespass beyond the Anchors** (Citation, 10,000; a judge may set 5,000 to 20,000): Entering Dissonance or Feedback space without a Coda Writ.
-  - **Trespass in the Coda** (Impound, 60,000; a judge may set 50,000 to 100,000): Entering the Coda without a Bench-sanctioned expedition.
-  - **Unsanctioned Landing** (Impound, 50,000; a judge may set 30,000 to 80,000): Entering orbit around, or landing on, a world the Bench has not sanctioned.
-  - **Quarantine Breach** (Banishment, 100,000; a judge may set 75,000 to 150,000): Landing on a quarantine world, or carrying anything off one.
-  - **Possession of Unlawful Material** (Citation, 15,000; a judge may set 10,000 to 25,000): Holding unlawful material for personal use: a shard, a charm, a token.
-  - **Trafficking in Unlawful Material** (Impound, 75,000; a judge may set 50,000 to 120,000): Mining, refining, selling, carrying in bulk or fitting unlawful material to a vessel.
-  - **Harbouring an Artifact** (Outlawry): Keeping, powering or wiring into a vessel any unregistered object recovered beyond the anchors.
-  - **Sedition against the Anchors** (Outlawry): Preaching the unmooring of the sector, or belonging to any congregation that does.
+  ## Покарання
 
-  **Unlawful material** is exotic matter, raw or refined, and anything built from it; any object recovered beyond the anchors that bears no registry mark, or that is warm, hums or gives power without a source; and remains recovered beyond the anchors that were not returned through the Bench. Surrendering it to the Bench is never a crime.
+  - **Штраф** — грошове стягнення.
+  - **Затримання судна** — штраф і затримання судна на Центральній, доки Суд не дозволить йому піти.
+  - **Вигнання** — штраф і заборона відвідувати Центральний Целестінус.
+  - **Поза законом** — без штрафу. Порушника оголошують у розшук і призначають винагороду на дошці контрактів. Доставити його до Суду може будь-хто.
 
-  ## Schedule of Unlawful Material
-  What the Bench seizes under Article I. Each is marked as unlawful when examined.
-  - **Exotic matter**: exotic matter in any form; the Drift stabiliser and its flatpack; the anchor charm; the relay anchor and its flatpack, unless built under a Bench licence.
-  - **Black stones**: a monolith scion, a monolith shard, a monolith splinter, and any monolith tap or other console wired to one.
-  - **Remains**: the bodies and severed parts of the Remade, and anything taken off a quarantine world.
-  - **Records**: any chart, log, letter or slate that names a world no ship can reach.
+  ## Стаття I. Злочини проти реальності
 
-  ## Article II: Crimes Against Persons and Vessels
-  - **Murder** (Banishment, 100,000; a judge may set 75,000 to 150,000): Unlawfully killing a person.
-  - **Assault** (Citation, 10,000; a judge may set 5,000 to 25,000): Unlawfully harming a person.
-  - **Piracy** (Impound, 75,000; a judge may set 50,000 to 120,000): Harpooning, pinning, boarding or stripping a vessel without its crew's consent.
-  - **Hull Theft** (Impound, 75,000; a judge may set 50,000 to 120,000): Flying, selling or breaking a vessel without its deed, or dealing in its parts. A hull brought home out of a rift is its salvager's, and the title written there is its deed.
-  - **Narcotics Possession** (Citation, 5,000; a judge may set 2,500 to 10,000): Holding a controlled narcotic or neuroware build for personal use.
-  - **Narcotics Trafficking** (Impound, 50,000; a judge may set 30,000 to 90,000): Growing, cooking, selling or carrying in bulk any controlled narcotic or neuroware build.
-  - **Unlawful Loading** (Citation, 20,000; a judge may set 10,000 to 40,000): Loading neuroware into a synthetic without its consent. Charged together with Assault where it harms them.
-  - **Theft** (Citation, 7,500; a judge may set 2,500 to 15,000): Taking a person's belongings, credits or cargo without their consent.
-  - **Threats** (Citation, 5,000; a judge may set 2,000 to 10,000): Threatening to kill or harm a person, or to wreck their vessel.
+  - **Посягання на якорі** (поза законом). Напад на якір, його щит або вартових із застосуванням сили, зброї чи знаряддя, а також знеструмлення дозволеного ретранслятора.
+  - **Незаконний вихід за якорі** (штраф 10 000, суддя може встановити від 5 000 до 20 000). Вхід у простір Дисонансу або Зворотного зв’язку без перепустки Коди.
+  - **Незаконний вхід до Коди** (затримання судна, штраф 60 000, суддя може встановити від 50 000 до 100 000). Вхід до Коди без експедиції, дозволеної Судом.
+  - **Посадка без дозволу** (затримання судна, штраф 50 000, суддя може встановити від 30 000 до 80 000). Вихід на орбіту планети, на яку Суд не дозволив вхід, або посадка на ній.
+  - **Порушення карантину** (вигнання, штраф 100 000, суддя може встановити від 75 000 до 150 000). Посадка на карантинній планеті або вивезення чогось із неї.
+  - **Зберігання заборонених матеріалів** (штраф 15 000, суддя може встановити від 10 000 до 25 000). Зберігання заборонених матеріалів для особистого використання, зокрема уламків, оберегів і жетонів.
+  - **Обіг заборонених матеріалів** (затримання судна, штраф 75 000, суддя може встановити від 50 000 до 120 000). Видобуток, переробка, продаж, перевезення значної кількості або встановлення на судно заборонених матеріалів.
+  - **Приховування артефакту** (поза законом). Зберігання, живлення або під’єднання до систем судна незареєстрованого предмета, знайденого за якорями.
+  - **Підбурювання проти якорів** (поза законом). Проповідь Роз’єднання сектора або належність до громади, яка його проповідує.
 
-  ## Article III: Crimes Against the Bench
-  - **Failing to Heave To** (Impound, 50,000; a judge may set 30,000 to 80,000): Ignoring or fleeing a judge's hail.
-  - **Contempt of the Bench** (Outlawry): Attacking or impersonating a judge, or escaping their custody.
-  - **False Distress** (Citation, 20,000; a judge may set 10,000 to 30,000): Sending a distress call where there is none.
-  - **Unsanctioned Warheads** (Outlawry): Arming a warhead without the authority of a faction's command in time of declared war.
+  До **заборонених матеріалів** належить сира й очищена екзотична матерія та все виготовлене з неї. Предмети, знайдені за якорями, також заборонені, якщо на них немає позначки реєстрації або якщо вони без джерела тепла чи живлення самі нагріваються, гудуть або виробляють енергію. Заборонені й останки, знайдені за якорями та повернуті в обхід Суду. Здача заборонених матеріалів Суду не є злочином.
 
-  ## Article IV: Ordinances of Caelestinus Central
-  - **Brandishing** (Citation, 5,000; a judge may set 2,000 to 10,000): Carrying a weapon drawn, unholstered or unbagged aboard Central.
-  - **Discharge** (Banishment, 100,000; a judge may set 75,000 to 150,000): Firing a weapon aboard Central.
-  - **Breach of Neutral Ground** (Banishment, 100,000; a judge may set 75,000 to 150,000): Waging faction war aboard Central, or within its sanctuary.
-  - **Docking Order** (Citation, 10,000; a judge may set 5,000 to 20,000): Docking against the dockmaster's word, or keeping ship weapons hot within the sanctuary.
-  - **Undeclared Material** (Citation, 25,000; a judge may set 15,000 to 40,000): Failing to declare unlawful material on docking. Charged together with Article I.
-  - **Concealment** (Citation, 5,000; a judge may set 2,000 to 10,000): Refusing to show identification to a judge.
+  ## Перелік заборонених матеріалів
 
-  ## General Clauses
-  - **Drift is no defence.** A judge may weigh it in setting the penalty, never in deciding guilt.
-  - **Declared war.** While war is declared, Murder, Assault, Piracy, Theft and Threats do not apply between combatants of the warring factions. Never for neutrals or Vagrants, and never aboard Central.
-  - **Salvage right.** A vessel is derelict only when no holder of its deed is aboard or nearby and it has gone unclaimed for twenty minutes.
-  - **Custom charges.** The Bench may post ordinances for the round, or bring a charge not written here.
-  - **Pardon.** Only the Bench may pardon a ticket. A pardon returns everything that was taken.
+  Суд вилучає ці матеріали за статтею I. Під час огляду вони позначені як заборонені.
 
-  ## Tickets
-  Judges ticket from the Bench app on their PDA, or a Bench terminal. The offender must be standing close by. The fine comes out of their account straight away and the judge hands them the stamped ticket.
-  - Whatever they can't pay is Bench debt. Half of everything they earn goes to it until it is cleared.
-  - Debt can be paid early at the Bench terminal by the security office at Central, from an account or with thalers in hand.
-- Debt still owed after 30 minutes, or over 50,000, marks them Wanted until it is paid.
-  - An Outlawry ticket marks them Wanted at once and puts a bounty on them.
-  - The Bench's limits: a law counts once per ticket, one ticket fines at most 200,000, and nobody is fined more than 400,000 in a round. Past that, the ticket still stands but the fine stops.
+  - **Екзотична матерія** — екзотична матерія в будь-якій формі, стабілізатор дрейфу й комплект для його розгортання, оберіг якоря, якір-ретранслятор і комплект для його розгортання. Виняток — обладнання, виготовлене за ліцензією Суду.
+  - **Чорне каміння** — відростки, уламки й скалки моноліту, а також відвід моноліту чи будь-яка інша консоль, під’єднана до них.
+  - **Останки** — тіла й відокремлені частини Перероблених, а також усе, що винесли з карантинної планети.
+  - **Записи** — будь-які карти, журнали, листи чи планшети, де названо планету, до якої не може дістатися жодне судно.
+
+  ## Стаття II. Злочини проти осіб і суден
+
+  - **Вбивство** (вигнання, штраф 100 000, суддя може встановити від 75 000 до 150 000). Протиправне позбавлення життя.
+  - **Напад** (штраф 10 000, суддя може встановити від 5 000 до 25 000). Протиправне заподіяння шкоди особі.
+  - **Піратство** (затримання судна, штраф 75 000, суддя може встановити від 50 000 до 120 000). Захоплення судна гарпуном, його блокування, взяття на абордаж або розбирання без згоди екіпажу.
+  - **Викрадення судна** (затримання судна, штраф 75 000, суддя може встановити від 50 000 до 120 000). Керування, продаж або розбирання судна без документа про право власності, а також торгівля його частинами. Судно, виведене з розлому, належить тому, хто його врятував. Запис про право власності в розломі є документом на це судно.
+  - **Зберігання наркотиків** (штраф 5 000, суддя може встановити від 2 500 до 10 000). Зберігання контрольованого наркотику або нейропрограми для особистого використання.
+  - **Обіг наркотиків** (затримання судна, штраф 50 000, суддя може встановити від 30 000 до 90 000). Вирощування, виготовлення, продаж або перевезення значної кількості контрольованих наркотиків чи нейропрограм.
+  - **Незаконне завантаження нейропрограми** (штраф 20 000, суддя може встановити від 10 000 до 40 000). Завантаження нейропрограми в синтетика без його згоди. Якщо це заподіяло шкоду, також висувають обвинувачення в нападі.
+  - **Крадіжка** (штраф 7 500, суддя може встановити від 2 500 до 15 000). Привласнення чужих речей, кредитів або вантажу без згоди власника.
+  - **Погрози** (штраф 5 000, суддя може встановити від 2 000 до 10 000). Погрози вбити особу, завдати їй шкоди або розбити її судно.
+
+  ## Стаття III. Злочини проти Суду
+
+  - **Невиконання наказу зупинитися** (затримання судна, штраф 50 000, суддя може встановити від 30 000 до 80 000). Ігнорування виклику судді або втеча після його виклику.
+  - **Неповага до Суду** (поза законом). Напад на суддю, видавання себе за суддю або втеча з-під його варти.
+  - **Хибний сигнал лиха** (штраф 20 000, суддя може встановити від 10 000 до 30 000). Подання сигналу лиха за відсутності лиха.
+  - **Незаконне приведення боєголовки в бойову готовність** (поза законом). Приведення боєголовки в бойову готовність під час оголошеної війни без дозволу командування фракції.
+
+  ## Стаття IV. Розпорядження Центрального Целестінуса
+
+  - **Відкрите носіння зброї** (штраф 5 000, суддя може встановити від 2 000 до 10 000). Носіння зброї напоготові, поза кобурою чи сумкою на борту Центральної.
+  - **Стрільба** (вигнання, штраф 100 000, суддя може встановити від 75 000 до 150 000). Стрільба зі зброї на борту Центральної.
+  - **Порушення нейтралітету** (вигнання, штраф 100 000, суддя може встановити від 75 000 до 150 000). Ведення війни між фракціями на борту Центральної або в межах її захищеної зони.
+  - **Порушення порядку стикування** (штраф 10 000, суддя може встановити від 5 000 до 20 000). Стикування всупереч наказу начальника доку або утримання корабельної зброї напоготові в межах захищеної зони.
+  - **Незадекларовані матеріали** (штраф 25 000, суддя може встановити від 15 000 до 40 000). Неподання декларації про заборонені матеріали під час стикування. Застосовується разом зі статтею I.
+  - **Приховування особи** (штраф 5 000, суддя може встановити від 2 000 до 10 000). Відмова пред’явити документ судді.
+
+  ## Загальні положення
+
+  - **Дрейф не звільняє від відповідальності.** Суддя може врахувати його, визначаючи покарання. На встановлення вини він не впливає.
+  - **Оголошена війна.** Поки триває оголошена війна, статті про вбивство, напад, піратство, крадіжку й погрози не застосовуються між учасниками бойових дій із ворогуючих фракцій. Виняток не поширюється на нейтральних осіб, волоцюг і дії на борту Центральної.
+  - **Право на порятунок судна.** Судно вважається покинутим лише коли нікого з його власників немає на борту чи поблизу і протягом двадцяти хвилин ніхто не заявив на нього права.
+  - **Додаткові обвинувачення.** Суд може оприлюднювати розпорядження на поточний раунд або висувати обвинувачення, якого немає в Статуті.
+  - **Помилування.** Лише Суд може оголосити помилування за постановою. Після помилування все стягнуте повертають.
+
+  ## Постанови
+
+  Суддя видає постанову через застосунок «Суд» на КПК або через термінал Суду. Порушник має стояти поруч. Штраф одразу стягують із його рахунку, після чого суддя вручає постанову з печаткою.
+
+  - Несплачена сума стає боргом перед Судом. До погашення боргу на його сплату йде половина кожного заробітку.
+  - Борг можна сплатити достроково через термінал Суду біля відділу безпеки на Центральній, із рахунку або талерами в руці.
+  - Якщо за 30 хвилин борг не погашено або він перевищує 50 000, порушника оголошують у розшук до сплати.
+  - Постанова про оголошення поза законом одразу відкриває розшук і призначає винагороду за порушника.
+  - Одне порушення враховується в постанові один раз. За однією постановою стягують щонайбільше 200 000, а з однієї особи за раунд — 400 000. Після досягнення межі постанова лишається чинною, але штраф більше не нараховують.

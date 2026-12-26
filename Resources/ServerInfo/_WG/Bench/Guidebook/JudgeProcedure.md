@@ -1,45 +1,45 @@
-# Bench Procedure
+# Порядок дій судді
 
-How a judge brings someone in. The steps go in order: warn, disable, board, and lethal force last.
+Як суддя проводить затримання. Спершу попередження, потім зупинка, вихід на борт і лише в крайньому разі застосування смертоносної сили.
 
-[color=#d93c3c]OOC Note: This procedure is In Character only and will not be punished by admins short of breaking the actual OOC rules. You may face IC punishments from the Overseer.[/color]
+[color=#d93c3c]Поза роллю. Цей порядок діє лише в межах ролі. За його порушення можуть покарати в грі за рішенням Наглядача. Адміністратори втручаються, якщо порушено позаігрові правила.[/color]
 
-## 1. Warn
+## 1. Попередження
 
-1. Hail first. Say that you are a judge, what they are charged with, and what you want them to do.
+1. Спершу вийдіть на зв’язок. Назвіться суддею, повідомте обвинувачення й поясніть, чого вимагаєте.
 
-2. Give a ship at least [color=#b8860b]30 seconds[/color] to answer, and longer if it isn't moving. The crew may be hurt or asleep. Give a person at least [color=#b8860b]10 seconds[/color].
+2. Дайте судну щонайменше [color=#b8860b]30 секунд[/color] на відповідь. Якщо судно нерухоме, зачекайте довше. Екіпаж може бути поранений або спати. Людині дайте щонайменше [color=#b8860b]10 секунд[/color].
 
-3. If they comply, write the ticket and let them go. Most cases end here.
+3. Якщо вимоги виконано, випишіть постанову й відпустіть порушників. На цьому завершується більшість справ.
 
-## 2. Disable
+## 2. Зупинка
 
-1. Running from a hail is Failing to Heave To. It costs a fine and an impound. It is not a reason to destroy a ship.
+1. Втеча після виклику — це невиконання наказу зупинитися. За це призначають штраф і затримують судно. Знищувати судно через це заборонено.
 
-2. Stop the ship with the Lightning's ion disruptor or the EMP cannons of a Hornet or an Arbiter. On foot, use the Lawbringer's detain or sleep setting.
+2. Для зупинки судна використайте іонний переривник «Лайтнінга» або ЕМІ-гармати «Горнета» чи «Арбітра». Пішки використовуйте режим затримання або присипляння «Лобрінґера».
 
-3. If they get away, let them. Record the charge and ticket them when you next meet.
+3. Якщо порушники втекли, припиніть переслідування. Зафіксуйте обвинувачення й видайте постанову при наступній зустрічі.
 
-## 3. Board
+## 3. Вихід на борт
 
-1. Board once the ship has stopped. Tell the crew you are coming aboard.
+1. Піднімайтеся на борт після зупинки судна. Попередьте екіпаж, що заходите.
 
-2. Write the ticket before you arrest anyone. Arrest only the people charged.
+2. Спершу випишіть постанову, потім проводьте арешт. Заарештовуйте лише обвинувачених.
 
-3. Treat the wounded, prisoners included. Hand prisoners to the Bench, never to a faction.
+3. Надайте допомогу всім пораненим, включно із затриманими. Передавайте затриманих Суду. Фракціям їх передавати заборонено.
 
-## 4. Lethal force
+## 4. Смертоносна сила
 
-1. Use it only if they are using lethal weapons on you or someone else, or if a life is in danger right now.
+1. Застосовуйте її лише якщо проти вас чи когось іншого вже використовують смертоносну зброю або життю безпосередньо загрожує небезпека.
 
-2. The same goes for ship guns. The Petra is for ships that are shooting back.
+2. Те саме стосується корабельних гармат. «Петра» призначена для суден, що ведуть вогонь у відповідь.
 
-3. Stop when they surrender, stop shooting or lose their guns. Do not destroy a disabled ship.
+3. Припиніть вогонь, якщо противник здається, припиняє стріляти або втрачає зброю. Заборонено знищувати знерухомлене судно.
 
-4. Attacking a judge is Contempt of the Bench. Outlaw them, and bring them in alive if you can.
+4. Напад на суддю — це неповага до Суду. Оголосіть нападників поза законом і за можливості доставте живими.
 
-5. Report every use of lethal force to the Overseer.
+5. Доповідайте Наглядачеві про кожен випадок застосування смертоносної сили.
 
-## Who gets no warning
+## Коли попередження не дають
 
-Reavers, known pirates, the ADS, the Chimera and xenonids get no warning. Neither does anyone who is already shooting.
+Рейверів, відомих піратів, ADS, Химеру й ксенонідів не попереджають. Попередження також не дають тому, хто вже стріляє.
