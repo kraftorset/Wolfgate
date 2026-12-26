@@ -1,53 +1,53 @@
-ent-WGMobLaserRaptorFervidus = ashen laser raptor
-    .desc = A raptor whose hide has gone the grey of the ashfields. It shoots anything that comes near.
+ent-WGMobLaserRaptorFervidus = попелястий лазерний раптор
+    .desc = Шкіра раптора посіріла й нагадує попільні поля. Він стріляє в усе, що наближається.
 
-ent-WGMobAshGolem = ash golem
-    .desc = A lumbering figure of packed soot and coal. It is slow, but it hits hard.
+ent-WGMobAshGolem = попільний голем
+    .desc = Важка незграбна фігура зі спресованої сажі й вугілля. Рухається повільно, зате б’є сильно.
 
-ent-WGMobCinderSlime = cinder slime
-    .desc = A slime the colour of a live coal. It glows, and whatever it touches catches fire.
+ent-WGMobCinderSlime = жаровий слайм
+    .desc = Слайм кольору розжареної вуглини. Світиться й підпалює все, чого торкнеться.
 
-ent-WGMobHellspawnFervidus = lava hellspawn
-    .desc = Something that crawled out of the lava crust. Keep your distance.
+ent-WGMobHellspawnFervidus = лавове пекельне поріддя
+    .desc = Щось, що виповзло з-під лавової кірки. Тримайтеся на відстані.
 
-ent-WGFireBlossomBloom = fire-blossom bloom
-    .desc = A warm, glowing flower head. It is far too spicy to eat raw. Two of them with water and sugar make a fizzy drink.
+ent-WGFireBlossomBloom = квітка вогнецвіту
+    .desc = Тепла світна квітка. Сирою вона надто пекуча для їжі. З двох квіток, води й цукру можна зробити газований напій.
 
-ent-WGAshShroom = ash mushroom
-    .desc = A grey mushroom from the ashfields. Eaten raw it will make you sick. Cook it in a soup first.
+ent-WGAshShroom = попільний гриб
+    .desc = Сірий гриб із попільних полів. Від сирого гриба стане зле. Спершу зваріть його в супі.
 
-ent-WGCactusWaterPod = cool cactus pod
-    .desc = A fat pad that is cold to the touch and full of clean water. Eat it to drink.
+ent-WGCactusWaterPod = подушечка холодного кактуса
+    .desc = Товста, холодна на дотик подушечка, повна чистої води. Її можна з’їсти, щоб втамувати спрагу.
 
-ent-WGFoodSoupAshcap = ash mushroom soup
-    .desc = A thick grey soup. The poison cooked out of the ash mushrooms.
+ent-WGFoodSoupAshcap = суп із попільних грибів
+    .desc = Густий сірий суп. Під час варіння отрута з попільних грибів розклалася.
 
-ent-WGDrinkBlossomFizz = blossom fizz can
-    .desc = A fizzy energy drink brewed from fire-blossoms. It's warm and it kicks.
+ent-WGDrinkBlossomFizz = бляшанка шипучого вогнецвіту
+    .desc = Газований енергетичний напій із вогнецвіту. Теплий і добряче бадьорить.
 
-ent-WGEmberSpit = ember
+ent-WGEmberSpit = жарина
 
-ent-WGFloraFireBlossom = fire-blossom
-    .desc = A flower that glows and gives off real heat. Walk into it and you will be burned, but the blooms can be picked from a step away.
+ent-WGFloraFireBlossom = вогнецвіт
+    .desc = Квітка світиться й випромінює тепло. Якщо наступити на неї, обпечетеся. Квітки можна зривати на відстані кроку.
 
-ent-WGFloraAshCapShroom = ash cap
-    .desc = A grey mushroom furred with soot. It can be picked, but eaten raw it is poison. Cook it.
+ent-WGFloraAshCapShroom = попільна шапинка
+    .desc = Сірий гриб, укритий сажею. Його можна зірвати. Сирим він отруйний, тому спершу приготуйте його.
 
-ent-WGFloraAshLeafShroom = ash leaf
-    .desc = A flat grey mushroom furred with soot. It can be picked, but eaten raw it is poison. Cook it.
+ent-WGFloraAshLeafShroom = попільний листок
+    .desc = Плаский сірий гриб, укритий сажею. Його можна зірвати. Сирим він отруйний, тому спершу приготуйте його.
 
-ent-WGFloraCoolCactus = cool cactus
-    .desc = A cactus that stays cold in the heat. Its pads are full of clean water and can be picked.
+ent-WGFloraCoolCactus = холодний кактус
+    .desc = Кактус, який лишається холодним навіть у спеку. Його подушечки повні чистої води, їх можна зрізати.
 
-ent-WGFloraPlasmaSpitter = ember flower
-    .desc = A glowing flower that spits burning embers at anything that comes near. Stay out of its reach, or stay out of sight.
+ent-WGFloraPlasmaSpitter = жароцвіт
+    .desc = Світна квітка, що випльовує палаючі жарини в усе, що наближається. Тримайтеся поза досяжністю або сховайтеся з виду.
 
-ent-WGFloraAshLung = ash lung
-    .desc = A grey puffball that breathes out a cloud of smoke when something walks past. Don't breathe it in.
+ent-WGFloraAshLung = попільна легеня
+    .desc = Сірий гриб-дощовик, який видихає хмару диму, коли щось проходить повз. Не вдихайте дим.
 
-wg-flora-fireblossom-singe = The fire-blossom singes you!
-wg-flora-spitter-spit = The ember flower spits a burning ember at you!
-wg-flora-ashlung-puff = The ash lung puffs out a cloud of smoke!
+wg-flora-fireblossom-singe = Вогнецвіт обпікає вас!
+wg-flora-spitter-spit = Жароцвіт випльовує у вас палаючу жарину!
+wg-flora-ashlung-puff = Попільна легеня випускає хмару диму!
 
-wg-recipe-ash-shroom-soup = ash mushroom soup recipe
-wg-recipe-blossom-fizz = blossom fizz recipe
+wg-recipe-ash-shroom-soup = рецепт супу з попільних грибів
+wg-recipe-blossom-fizz = рецепт шипучого вогнецвіту

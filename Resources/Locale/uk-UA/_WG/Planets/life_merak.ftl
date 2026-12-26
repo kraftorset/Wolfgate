@@ -1,44 +1,44 @@
-ent-WGFaunaMerakDunes = merak dune wildlife spawner
-ent-WGFaunaMerakBadlands = merak badlands wildlife spawner
-ent-WGFaunaMerakCactus = merak cactus field wildlife spawner
-ent-WGFaunaMerakFlats = merak gravel flat wildlife spawner
-ent-WGFaunaMerakOasis = merak oasis wildlife spawner
-ent-WGFaunaMerakMimic = merak mimic spawner
+ent-WGFaunaMerakDunes = генератор фауни дюн Мерака
+ent-WGFaunaMerakBadlands = генератор фауни пусток Мерака
+ent-WGFaunaMerakCactus = генератор фауни кактусових полів Мерака
+ent-WGFaunaMerakFlats = генератор фауни гравійних рівнин Мерака
+ent-WGFaunaMerakOasis = генератор фауни оаз Мерака
+ent-WGFaunaMerakMimic = генератор міміка Мерака
 
-ent-WGMobDesertTarantula = desert tarantula
-    .desc = A sand-coloured spider the size of a dog. It sits still on the dunes and strikes hard when you walk past.
+ent-WGMobDesertTarantula = пустельний тарантул
+    .desc = Павук пісочного кольору завбільшки із собаку. Нерухомо сидить у дюнах і сильно б’є, коли хтось проходить повз.
 
-ent-WGMobCrateMimic = crate
-    .desc = A weathered cargo crate, half buried in the sand. The lid looks a little too eager.
+ent-WGMobCrateMimic = ящик
+    .desc = Пошарпаний вантажний ящик, наполовину присипаний піском. Його кришка ніби аж проситься відкритися.
 
-ent-WGMerakBarrelCactus = barrel cactus
-    .desc = A fat, round cactus. The flesh under the spines is full of water; cut the top off and drink.
+ent-WGMerakBarrelCactus = бочкоподібний кактус
+    .desc = Товстий круглий кактус. У м’якоті під колючками повно води. Зріжте верхівку, щоб напитися.
 
-ent-WGCactusWater = cactus water
-    .desc = Cloudy, slightly bitter water from a barrel cactus. Safe to drink.
+ent-WGCactusWater = кактусова вода
+    .desc = Каламутна, ледь гірка вода з бочкоподібного кактуса. Її можна пити.
 
-ent-WGMerakAgave = agave
-    .desc = A rosette of thick, spiked leaves. The cut leaves leak a sweet sap.
+ent-WGMerakAgave = агава
+    .desc = Розетка товстих колючих листків. Із зрізаного листя витікає солодкий сік.
 
-ent-WGAgaveSap = agave sap
-    .desc = A cut agave leaf dripping with thick, sweet sap. Fine for a still, if you have one.
+ent-WGAgaveSap = сік агави
+    .desc = Зрізаний листок агави, з якого крапає густий солодкий сік. Його можна перегнати, якщо є перегінний апарат.
 
-ent-WGMerakStingNettle = sting-nettle
-    .desc = Pale, hairy stalks that pass for dry grass until you brush them. They sting, and your legs go numb for a moment.
+ent-WGMerakStingNettle = жалка кропива
+    .desc = Бліді волохаті стебла схожі на суху траву, доки їх не зачепиш. Вони жалять і на мить позбавляють ноги чутливості.
 
-ent-WGMerakDatePalm = date palm
-    .desc = A shade palm heavy with dates. You can pick them from the lower fronds.
+ent-WGMerakDatePalm = фінікова пальма
+    .desc = Фінікова пальма дає тінь і рясно родить. З нижніх гілок можна зібрати фініки.
 
-ent-WGMerakDates = dates
-    .desc = Sticky, sweet, wrinkled fruit.
+ent-WGMerakDates = фініки
+    .desc = Липкі, солодкі, зморшкуваті плоди.
 
-ent-WGMerakTumbleweed = tumbleweed
-    .desc = A ball of dry stalks, snagged in the sand. It rustles when the wind picks up.
+ent-WGMerakTumbleweed = перекотиполе
+    .desc = Куля сухих стебел, що застрягла в піску. Шелестить, коли здіймається вітер.
 
-ent-WGMerakSpittingCactus = spitting cactus
-    .desc = A red-spined cactus with a swollen crown. It flicks needles at anything it can see, so stay out of its line.
+ent-WGMerakSpittingCactus = кактус, що стріляє голками
+    .desc = Кактус із червоними колючками й роздутою верхівкою. Стріляє голками в усе, що бачить, тож не потрапляйте йому на очі.
 
-ent-WGMerakCactusSpine = cactus spine
-    .desc = A long, sharp needle.
+ent-WGMerakCactusSpine = голка кактуса
+    .desc = Довга гостра голка.
 
-wg-flora-nettle-lash = {CAPITALIZE(THE($plant))} stings your legs!
+wg-flora-nettle-lash = {CAPITALIZE(THE($plant))} жалить вас за ноги!
