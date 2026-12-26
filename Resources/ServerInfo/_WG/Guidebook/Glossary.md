@@ -1,117 +1,119 @@
 <!--
-Glossary format, read by the guidebook to show definitions when you hover a term on other pages:
-- One term per line: - **Term / Other name**: Definition in one or two plain sentences.
-- The first name is the term's title. Other names after a slash are matched too.
-- Names written in capitals (FTL, CC) only match in capitals; other names match in any case.
-- Keep names free of quotes and square brackets, and keep each definition on its line.
-- Headings, comments and every other line are left out of the hover definitions.
+Формат глосарія, який довідник використовує для підказок при наведенні:
+- Один термін на рядок: - **Термін / Інша назва**: Визначення одним або двома реченнями.
+- Перша назва стає заголовком терміна. Назви після скісної риски теж розпізнаються.
+- Скорочення великими літерами (FTL, CC) розпізнаються лише в такому регістрі. Для решти термінів регістр неважливий.
+- У назвах не використовуй лапок і квадратних дужок. Визначення має вміщатися в одному рядку.
+- Заголовки, коментарі та інші рядки не потрапляють до підказок.
 -->
 
-# Glossary
+# Глосарій
 
-Words and short forms you will meet on this server. On other pages, the first time one of these terms appears it is drawn in a softer colour; hover it to read its definition here.
+Слова й скорочення, які трапляються в грі. На інших сторінках першу згадку терміна виділено приглушеним кольором. Наведіть курсор, щоб побачити визначення.
 
-## A
-- **ADS / Automated Defense System**: Derelict machine ships, shown purple on the map. They query ships entering their space, disable rather than kill, and guard their asteroids.
-- **AHelp / Admin Help**: The in-game channel for reporting rule breaks and problems to admins, or asking how something works. Abusing it, threatening to ahelp someone, and leaving or ignoring an ahelp are against the rules.
-- **Arterial bleed**: A deep cut or puncture into an artery. It bleeds several times faster than an ordinary wound and never clots on its own; a tourniquet on the limb stops it.
-- **Ashfall Reavers**: Raiders who hold strongholds in the sector. Both navies shoot them on sight.
-- **ASF / Astraeus Star Federation**: A non-combat faction of envoys and researchers based at Lantern Post.
-- **ATM**: A Galactic Bank terminal that deposits and withdraws cash, unless it is marked withdraw-only. Deposit your thalers before you leave the round.
-- **Autodoc**: A one-tile surgical pod that performs real surgeries. Its PLAN button queues the treatments a patient needs in order.
+## А
+- **Автоматизована система оборони / ADS / Automated Defense System**: Покинуті кораблі під керуванням машин. На мапі їх позначено фіолетовим. Вони охороняють свої астероїди, викликають чужі судна на зв’язок і намагаються вивести їх з ладу без загибелі екіпажу.
+- **Автодок / Автодока / Autodoc**: Хірургічна капсула на одну клітинку, яка виконує операції. Кнопка «План» ставить потрібні пацієнтові процедури в чергу.
+- **Артеріальна кровотеча / Артеріальної кровотечі / Arterial bleed**: Виникає, якщо глибокий поріз чи прокол пошкодив артерію. Кров іде в кілька разів швидше, ніж зі звичайної рани, і сама не зупиниться. На ушкоджену кінцівку накладають джгут.
+- **АСФ / ASF / Зоряна Федерація Астрея / Astraeus Star Federation**: Небойова фракція посланців і дослідників. Її база — пост «Ліхтар».
+- **Авангард Династії Фаетон / ПДВ / PDV / Phaethon Dynasty Vanguard**: Військо місцевої Династії, підпорядковане Великому візирові. Дошка контрактів розміщена на «Геліосі».
 
-## B
-- **Bank account**: Every character keeps a bank account between rounds, with a regular pool and a savings pool. New characters start with 75k in the regular pool.
-- **The Bench / Judges**: The judges of Caelestinus, who uphold the Common Writ. They hail, ticket, fine and outlaw, and seize unlawful material.
-- **Borg / Cyborg**: A player-controlled robot bound by laws. A borg breaking its laws counts as breaking character.
-- **Broadband**: The long-range radio channel, reaching about 6000 m.
+## Б
+- **Банківський рахунок / Bank account**: Зберігається між змінами. Має основний і ощадний залишки. Новий персонаж починає з 75 тис. на основному рахунку.
+- **Банкомат / Банкомата / ATM**: Термінал Галактичного банку. Приймає і видає готівку, якщо його не позначено як термінал лише для видачі. Внесіть талери на рахунок перед виходом зі зміни.
+- **Безпечна зона / Безпечній зоні / Safe zone**: Центральна станція Целестінуса, Медична диспетчерська й по 256 м довкола них. У цих зонах заборонено нападати на кораблі, які не брали участі в бою останні 2 хвилини.
 
-## C
-- **Caelestinus**: The neutral group that runs Caelestinus Central, made up of the Bench and Medical Dispatch.
-- **Caelestinus Accord**: The treaty that hands the anchors and Central to the Bench and sets the war between the UN and the Dynasty aside. Every round starts with it in force.
-- **Caelestinus Central / CC**: The neutral station at the centre of the sector. It holds the contract boards and a safe zone.
-- **Coda**: The outermost band, past 66 km from the centre and the only source of exotic matter. Entering it without a Bench-sanctioned expedition is trespass.
-- **Colossus**: The sector the server is set in, around the black hole that was once the star Kyphrus.
-- **Common Writ**: The sector's law. Its penalties are citation, impound, banishment and outlawry, and fines left unpaid become debt to the Bench.
-- **Contract**: A paid job taken from a contract board or the PDA Contracts app. Contracts belong to your crew and are graded in risk tiers from 1 to 5.
+## В
+- **Вогонь без попередження / KOS / Kill on sight**: Дозволено відкривати вогонь одразу по відомих піратах і тих, хто зламує або вибиває замкнені двері екіпажу.
+- **Вантажний ящик / Вантажні ящики / Trade crate**: Ящик із зазначеною станцією призначення. На ній за вантаж заплатять більше. Терміновий вантаж дає доплату за вчасне доставлення.
+- **Випадковий напад / RDM / Random deathmatch**: Напад без рольової причини й попередньої ескалації. Заборонений правилом конфліктів № 1.
+- **Власність на корабель / Купча / Купчу / Ship deed**: Документ, що підтверджує право власності. За Загальним статутом пілотувати, продавати чи розбирати корабель без купчої — крадіжка корпусу.
+- **Волоцюга / Vagrant**: Цивільна посада без фракції. Її отримує персонаж, якщо бажана посада недоступна.
 
-## D
-- **Dead drop**: A Dynasty note that, once taken, sends a drop pod of supply crates into the sector. The TSF scans for and intercepts them.
-- **Downed**: Awake but unable to stand. Knocked out, incapacitated and dying are the deeper states after it.
-- **Drift**: A build-up on you or your ship out in the outer bands that causes hallucinations. A Drift stabiliser or an anchor charm protects against it.
-- **Dying**: The last health state, shown as a purple flatline. There is still time to save someone who is dying.
+## Г
+- **Гіперпросторовий двигун / FTL / FTL-двигун / FTL-двигуни**: Двигун для стрибків корабля. Від поясу Зворотного зв’язку й далі він не працює.
+- **Група Вайпер / Viper Group**: Найманці з офісом на «Камелоті». Вони зобов’язані дотримуватися правил ескалації як підрядники.
 
-## E
-- **Emag**: A hacking device that overrides locks and safeties on machines. An emagged autodoc locks its lid and starts amputating.
-- **Emergency Responder**: A medic of Medical Dispatch, led by the Director of Care.
-- **Exotic matter**: A material mined only in the Coda. It builds Drift stabilisers, anchor charms and relay anchors, and pays the way through a rift.
-- **Expedition**: A timed salvage mission to a planet, started from a salvage console. The ship jumps back when time runs out, whether you are aboard or not.
+## Д
+- **Датчики костюма / Датчиків костюма / Suit sensors**: Передають ваш стан на монітори екіпажу. Є режими «вимкнено», «живий чи мертвий», «життєві показники» та «координати».
+- **Дрейф / Дрейфу / Drift**: Накопичується на кораблі чи в самому персонажі в зовнішніх поясах і викликає галюцинації. Від нього захищає стабілізатор Дрейфу або амулет якоря.
+- **Допомога адміністратора / AHelp / Admin Help**: Канал, де можна повідомити адміністраторам про порушення чи проблеми та спитати про гру. Зловживати каналом, погрожувати зверненням або ігнорувати відкрите звернення й виходити з гри заборонено.
 
-## F
-- **Faction lock**: Once a character is locked to a faction, it can only spawn in that faction's jobs, its allies' jobs, or civilian jobs. Only an admin can lift the lock.
-- **FTL**: A ship's jump drive. It stops working in the Feedback band and beyond.
+## Е
+- **Екзотична матерія / Екзотичної матерії / Exotic matter**: Її видобувають лише в Коді. Потрібна для стабілізатора Дрейфу, амулета якоря, ретрансляційних якорів і проходу крізь розлом.
+- **Експедиція / Експедиції / Expedition**: Обмежене за часом завдання з пошуку здобичі на планеті. Запускається з консолі експедицій. Як час спливе, корабель стрибне назад, навіть якщо вас немає на борту.
+- **Емаг / Емагом / Emag**: Пристрій для зламу замків і захисних систем обладнання. Зламаний емагом автодок замикає кришку й починає ампутацію.
 
-## I
-- **IC / In character**: What your character knows and does in the story. Using out-of-character information for an in-character advantage is metagaming.
-- **IFF**: Identify friend or foe, set from an IFF console. It decides how your ship shows on other ships' radar.
-- **Insuls / Insulated gloves**: The yellow gloves that protect you from electric shocks. Engineering lockers, toolboxes and crates carry them.
+## З
+- **Загальний статут / Загального статуту / Common Writ**: Закон сектора. Передбачає постанови, конфіскацію, вигнання й оголошення поза законом. Несплачені штрафи стають боргом перед Судом.
+- **Замок фракції / Faction lock**: Після прив’язки до фракції персонаж може почати гру лише на її посадах, посадах її союзників або цивільних посадах. Знімає прив’язку лише адміністратор.
 
-## K
-- **KOS / Kill on sight**: Allowed against known pirates, and against anyone who hacks or breaks into a crew's locked doors.
-- **Kyphrus**: The sector's star, now collapsed into a black hole with an accretion disk.
+## І
+- **Ізоляційні рукавиці / Insuls / Insulated gloves**: Жовті рукавиці, які захищають від удару струмом. Їх можна знайти в інженерних шафах, ящиках та наборах інструментів.
 
-## L
-- **Lattice / Anchors**: Six reality anchors around Central that hold back the Unmooring. Destroying an anchor core shrinks the anchored space.
-- **LOOC**: Local out-of-character chat, heard only by players near you.
+## К
+- **Кіборг / Кіборга / Borg / Cyborg**: Робот під керуванням гравця, підлеглий набору законів. Порушувати закони кіборга означає виходити з ролі.
+- **Кіфрус / Кіфруса / Kyphrus**: Зоря сектора, що сколапсувала в чорну діру з акреційним диском.
+- **Кода / Коди / Коді / Coda**: Найдальший пояс, за 66 км від центру, і єдине джерело екзотичної матерії. Вхід без дозволу Суду на експедицію є порушенням.
+- **Колосс / Колосса / Colossus**: Сектор довкола чорної діри, що колись була зорею Кіфрус. Тут відбувається гра.
+- **Консоль верфі / Консолі верфі / Shipyard console**: Купує і продає кораблі, коли в неї вставлено ID-картку. За продаж порожнього й пристикованого корабля повертають приблизно 75% його вартості.
+- **Консоль шатла / Консолі шатла / Shuttle console**: Пульт керування кораблем. Розблоковується ID-карткою, показує радар і керує стикуванням.
+- **Контракт / Контракти / Контрактів**: Оплачуване завдання з дошки чи застосунку «Контракти» в КПК. Контракти належать екіпажу й мають рівні ризику від 1 до 5.
+- **Короткохвильовий канал / Короткохвильовий / Shortband**: Канал керування рухом. Є в кожній гарнітурі й сягає приблизно 1500 м.
 
-## M
-- **Mats / Materials**: Materials such as steel, glass and plastic. Deliveries to a faction station go into its material silo.
-- **MMC / Mieyo Manufacturing Concern**: A neutral manufacturer based on Hokkaido that sells to everyone.
-- **Monolith stone / Scion**: A black stone that gives free power. Drawing on it raises its resonance and brings corruption and the Remade.
-- **MRP / Medium roleplay**: The roleplay level this server runs at. You are expected to stay in character and keep to the setting.
+## М
+- **Матеріали / Матеріалів / Mats / Materials**: Сталь, скло, пластик та інша сировина. Доставлені на станцію фракції матеріали потрапляють до її сховища.
+- **Медик екстреної допомоги / Emergency Responder**: Медик Медичної диспетчерської служби, підпорядкований директору медичної допомоги.
+- **ММК / MMC / Mieyo Manufacturing Concern**: Нейтральний виробник на «Хоккайдо», який торгує з усіма.
+- **Моноліт / Моноліту / Сціон / Сціона / Monolith stone / Scion**: Чорний камінь, що дає енергію. Споживання енергії підвищує резонанс, через що з’являються скверна й Перероблені.
 
-## N
-- **New life rule**: After a respawn you forget the 30 minutes before your death and may not attack your killer for an hour. After a revival you keep your memory, but the details of your death stay vague.
-- **Newbie tag**: A learner plate over a new player's head, and (L) after their ship's name, for their first hours. Conflict rule 6 protects them.
+## Н
+- **Наглядач / Наглядача / Overseer**: Очолює Суд, відкриває й закриває світи для посадки, видає дозволи на експедиції в Коду та оголошує помилування.
+- **Новачок / Позначка новачка / Newbie tag**: У перші години над гравцем видно позначку учня, а після назви його корабля стоїть (L). Новачків захищає правило конфліктів № 6.
 
-## O
-- **OOC / Out of character**: Talk between players rather than characters, such as the global OOC chat.
-- **Outlawry / Wanted**: The Common Writ's heaviest penalty. There is no fine; you are marked Wanted with a bounty, and anyone may bring you before the Bench.
-- **Overseer**: The head of the Bench. The Overseer opens and closes worlds to landing and issues Coda Writs and pardons.
+## О
+- **Оголошення поза законом / Поза законом / Outlawry / Wanted**: Найсуворіше покарання за Загальним статутом. Замість штрафу персонажа оголошують у розшук і призначають винагороду. Доставити його до Суду може будь-хто.
 
-## P
-- **PDV / Phaethon Dynasty Vanguard**: The soldiers of the sector's native Dynasty, who answer to the Grand Vizier. Their contract board is on Helios.
+## П
+- **Правило нового життя / Відродження / New life rule**: Після відродження персонаж забуває 30 хвилин перед смертю й годину не може нападати на свого вбивцю. Після реанімації пам’ять зберігається, але подробиці смерті лишаються нечіткими.
+- **Перероблені / Перероблених / Перероблений / Remade**: Мертві тіла, підняті Монолітом, скверною чи Кодою. Полюють на живих.
+- **Повалення / Повалений / Downed**: Персонаж у свідомості, але не може встати. Далі можливі втрата свідомості, недієздатність і вмирання.
+- **Позначення свій-чужий / IFF**: Налаштовується на консолі розпізнавання. Визначає, як ваш корабель бачать на радарі інші судна.
+- **Поза роллю / OOC / Out of character**: Спілкування між гравцями, наприклад у загальному позарольовому чаті.
+- **Позарольовий чат поблизу / LOOC**: Позарольовий чат, який чують лише гравці поруч.
 
-## R
-- **RDM / Random deathmatch**: Attacking someone without a roleplay reason and escalation first. Conflict rule 1 forbids it.
-- **Remade**: Dead bodies raised by a Monolith, by corruption or by the Coda. They hunt the living.
-- **Rift**: The centre of a still pocket in the Coda, 82 to 118 km out. One exotic matter takes your ship through to a pocket star system.
+## Р
+- **Рана / Рани / Wound**: Тривале ушкодження частини тіла після сильного удару. Буває від легкої до критичної. Самого відновлення здоров’я для закриття рани замало.
+- **Рейвери Ешфол / Рейвери / Рейверів / Ashfall Reavers**: Нападники, що утримують фортеці в секторі. Обидва флоти відкривають по них вогонь, щойно помітять.
+- **Решітка / Решітки / Якорі реальності / Lattice / Anchors**: Шість якорів реальності довкола Центрального Целестінуса стримують Роз’єднання. Знищення ядра якоря стискає закріплений простір.
+- **Рівень війни / War level**: Позначено в КПК. «Холодна» означає перемир’я. «Гаряча» означає, що і полковник, і Великий візир оголосили війну.
+- **Розлом / Розлому / Розломи / Rift**: Центр притулку в Коді за 82–118 км. Один шматок екзотичної матерії дає кораблю пройти крізь розлом до ізольованої зоряної системи.
 
-## S
-- **Safe zone**: Caelestinus Central, Medical Dispatch and 256 m around each. Inside, do not attack ships that were not in combat in the last 2 minutes.
-- **Safety deposit box**: Storage that keeps its contents between rounds, bought at consoles on Camelot, Zvezda and Central.
-- **Sepsis**: Infection spread through the whole body. Septic shock knocks the patient unconscious; spaceacillin treats it.
-- **Shipyard console**: The console that buys and sells ships with your ID card inserted. Selling a docked, empty ship returns roughly 75% of its value.
-- **Ship deed**: Proof that you own a ship. Flying, selling or breaking a ship without its deed is hull theft under the Common Writ.
-- **Shortband**: The short-range traffic radio channel, built into every headset and reaching about 1500 m.
-- **Shuttle console**: A ship's helm. Swipe your ID to unlock it; it shows the radar and handles docking.
-- **SSD**: A player who has disconnected and left their character asleep. Drag them into a cryopod so they are not robbed and can come back later.
-- **Suit sensors**: Report your condition to crew monitors, set to off, binary, vitals or coordinates.
+## С
+- **Сейфова скринька / Сейфові скриньки / Safety deposit box**: Сховище, що зберігає вміст між змінами. Можна придбати в консолях на «Камелоті», «Звезді» та Центральному Целестінусі.
+- **Сепсис / Сепсису / Sepsis**: Інфекція, яка поширилася на весь організм. Септичний шок призводить до втрати свідомості. Лікують спейсациліном.
+- **Союз Радянських Соціалістичних Планет / Спілка / ССП / СРСП / USSP**: Робітнича держава, що збудувала вільні порти. Комісаріат публікує завдання на «Камелоті».
+- **Суд / Суду / Судді / The Bench / Judges**: Судді Целестінуса стежать за виконанням Загального статуту. Виходять на зв’язок, виписують постанови, штрафують, оголошують поза законом і вилучають заборонені матеріали.
 
-## T
-- **TC / Telecrystal**: The currency of the Underground black market, spent at its vending machines.
-- **Thaler**: The sector's money: one thaler, two thalers. A forged note is a thaller.
-- **Trade crate**: A crate addressed to a station. It pays more when sold there, and express crates pay a bonus for arriving on time.
-- **Trinary**: The machines' own radio channel, built into IPCs, Synths, Protogens, anyone else with the Synthetic biotype, cyborgs and ship AIs, hostile ones included.
-- **TSF / Trans-Solar Federation**: The United Nations Trans-Solar Federation, the last of Earth's fleet, made up of the Marine Corps and the Navy. Its outpost is the Halcyon and its leader is the Colonel.
+## Т
+- **Тайник / Мертва закладка / Dead drop**: Записка Династії. Коли її забирають, у сектор запускається капсула з вантажними ящиками. ТСФ шукає ці капсули й перехоплює їх.
+- **Талер / Талери / Талерів / Thaler**: Гроші сектора. Правильно — один талер, два талери. Підроблену банкноту називають «таллером».
+- **Телекристал / Телекристали / TC / Telecrystal**: Валюта чорного ринку Підпілля, якою розраховуються в його торгових автоматах.
+- **ТСФ / TSF / Транссонячна Федерація / Trans-Solar Federation**: Транссонячна Федерація ООН, останній флот Землі. Складається з флоту й Корпусу морської піхоти. Підпорядкована полковникові та діє з «Гальсіона».
+- **Трійковий канал / Трійковий / Trinary**: Канал машин. Доступний кіборгам, ШІ кораблів, ПЛК, синтам, протогенам та іншим із синтетичним біотипом, зокрема ворожим.
 
-## U
-- **USSP**: The Union of Soviet Socialist Planets, the workers' state that built the Freeports. Its Commissariat posts work on Camelot.
+## У
+- **У ролі / IC / In character**: Те, що персонаж знає і робить у сюжеті. Використання позарольової інформації для переваги в ролі є метагеймінгом.
+- **Умирання / При смерті / Dying**: Останній стан перед смертю. На моніторі показано рівну фіолетову лінію. Персонажа ще можна врятувати.
 
-## V
-- **Vagrant**: The civilian job with no faction, and the job you get when your preferred one is unavailable.
-- **Viper Group**: Mercenaries with an office on Camelot. As contractors rather than pirates, they need to escalate like anyone else.
+## Ц
+- **Целестінус / Целестінуса / Caelestinus**: Нейтральна організація, яка керує Центральним Целестінусом. До неї входять Суд і Медична диспетчерська служба.
+- **Целестінуська угода / Целестінуської угоди / Caelestinus Accord**: Передає якорі й Центральний Целестінус під нагляд Суду та призупиняє війну між ООН і Династією. На початку кожної зміни діє.
+- **Центральний Целестінус / Центрального Целестінуса / Центральна станція Целестінуса / Caelestinus Central / CC**: Нейтральна станція в центрі сектора. На ній є дошки контрактів і безпечна зона.
 
-## W
-- **War level**: Shown on your PDA. COLD is the ceasefire; HOT means both the Colonel and the Grand Vizier have declared war.
-- **Wound**: Lasting harm to one body part from a strong hit, from minor to critical. Healing damage does not close a wound.
+## Ш
+- **Широкосмуговий канал / Широкосмуговий / Broadband**: Далекобійний радіоканал із дальністю приблизно 6000 м.
+
+## Латинські скорочення
+- **MRP / Medium roleplay**: Середній рівень рольової гри. Від гравців очікують, що вони лишатимуться в ролі й дотримуватимуться умов світу.
+- **SSD**: Так позначено персонажа, чий гравець від’єднався й лишив його спати. Перетягніть персонажа до кріокапсули, щоб його не пограбували й гравець міг повернутися згодом.

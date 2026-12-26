@@ -8,6 +8,7 @@ using Content.Server.Administration.Logs;
 using Content.Server.Cargo.Systems;
 using Content.Server.Chat.Managers;
 using Content.Server.Popups;
+using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Events;
 using Content.Server.Station.Systems;
 using Content.Shared._Mono.Company;
@@ -45,6 +46,7 @@ public sealed partial class WGContractSystem : EntitySystem
     [Dependency] private BankSystem _bank = default!;
     [Dependency] private WGBankLedgerSystem _bankLedger = default!;
     [Dependency] private StationSystem _station = default!;
+    [Dependency] private ShuttleSystem _shuttle = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private MetaDataSystem _meta = default!;

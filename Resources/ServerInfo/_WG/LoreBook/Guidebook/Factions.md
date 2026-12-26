@@ -1,20 +1,20 @@
-  # Factions
+  # Фракції
 
-  Every job belongs to a faction. The factions do not all like each other, but every one of them needs the Lattice to stand. Their histories, ranks, culture and standing orders are in the lore book. This page lists where to find them.
+  Кожна посада належить до певної фракції. Фракції не завжди ладнають, проте кожній потрібна ціла Решітка. Їхню історію, звання, звичаї та чинні накази описано в книзі лору. Тут зібрані посилання на ці сторінки.
 
-  ## Who You Can Play
+  ## За кого можна грати
 
-  - [UN-TSF](lore:TSFMC_Entry): the marines of Earth's last fleet, and the [reinforcements](lore:WGLoreReinforcements) that keep arriving. Their [S.O.P.](lore:TSFMC_SOP) says how marines are expected to act.
-  - [PDV](lore:PDV_Entry): the Phaethon Dynasty Vanguard. Read their [standing orders](lore:WGPdvStandingOrders) for how the Vanguard keeps the peace, and about [the Sultan](lore:WGLoreSultan) who gave them.
-  - [Caelestinus](lore:Caelestinus): the neutral station staff, the [judges](lore:WGLoreJudges) who guard it and their [procedure](lore:WGJudgeProcedure), and [the Accord](lore:WGLoreAccord) they keep.
-  - [USSP](lore:USSP_Entry): the Union, the sector's first traders, and what the Requisition left of them.
-  - [Viper Group](lore:Viper_Group) and [Mieyo Manufacturing](lore:MMC): hired guns and the company that sells to everyone.
-  - [Astraeus Star Federation](lore:WGAsf): the envoys at Lantern Post.
-  - [Civilians](lore:WGLoreCivilians): everyone who flies no flag, which is most people.
+  - [ТСФ ООН](lore:TSFMC_Entry) — морська піхота останнього флоту Землі та [підкріплення](lore:WGLoreReinforcements), які досі прибувають. [Стандартні процедури](lore:TSFMC_SOP) визначають, як має діяти піхота.
+  - [ПДВ](lore:PDV_Entry) — Авангард Династії Фаетон. Його [чинні накази](lore:WGPdvStandingOrders) пояснюють, як він підтримує мир. Прочитайте також про [Султана](lore:WGLoreSultan), яка видала ці накази.
+  - [Целестінус](lore:Caelestinus) — персонал нейтральної станції, [судді](lore:WGLoreJudges), які її охороняють, їхній [порядок дій](lore:WGJudgeProcedure) і [Угода](lore:WGLoreAccord), якої вони дотримуються.
+  - [ССП](lore:USSP_Entry) — Союз, перші торговці сектора й те, що від них лишилося після Реквізиції.
+  - [Група «Вайпер»](lore:Viper_Group) і [Mieyo Manufacturing](lore:MMC) — найманці й компанія, яка продає всім.
+  - [Зоряна Федерація Астрея](lore:WGAsf) — посланці на посту «Ліхтар».
+  - [Цивільні](lore:WGLoreCivilians) — усі, хто літає без прапора. Таких у секторі більшість.
 
-  ## Who Will Shoot at You
+  ## Хто відкриє по вас вогонь
 
-  - [The Ashfall Reavers](lore:WGLoreReavers): raiders with strongholds.
-  - [The ADS](lore:WGLoreAds): the machines. How to handle them is under [ADS](WGAds) below.
+  - [Рейвери «Ешфол»](lore:WGLoreReavers) — нападники зі своїми фортецями.
+  - [Автоматизована система оборони](lore:WGLoreAds) — машини. Як із ними поводитися, описано в розділі [ADS](WGAds).
 
-  The rules for breaking the Accord are in the server rules, not the lore book. Breaking an in-character order gets you trouble from your officers. Breaking a rule gets you trouble from the admins.
+  Наслідки порушення Угоди визначають правила сервера. За порушення наказу в межах ролі відповідаєте перед офіцерами. За порушення правил гри відповідаєте перед адміністрацією.

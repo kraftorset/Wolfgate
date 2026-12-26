@@ -1,15 +1,15 @@
-wg-poi-arrival-sender = Sector Traffic Control
+wg-poi-arrival-sender = Диспетчерська служба сектора
 
 # $station is the station's name; $range (km) and $bearing are from the sector core
-wg-poi-arrival-anomalous-lab = The {$station} has dropped out of FTL {$range} km bearing {$bearing} from the sector core. Its directorate is taking contracts.
-wg-poi-arrival-sevastopol = The {$station} has dropped out of FTL {$range} km bearing {$bearing} from the sector core. Its archive is open to couriers.
+wg-poi-arrival-anomalous-lab = Вихід із надсвітлового стрибка: {$station}, за {$range} км від центру сектора, пеленг {$bearing}. Дирекція приймає заявки на контракти.
+wg-poi-arrival-sevastopol = Вихід із надсвітлового стрибка: {$station}, за {$range} км від центру сектора, пеленг {$bearing}. Архів відкрито для кур’єрів.
 
-cmd-wg_poiarrivals-desc = Lists the stations still to arrive this shift, or jumps one or all of them in now.
-cmd-wg_poiarrivals-help = Usage: {$command} [poi id | all]
-cmd-wg_poiarrivals-hint = POI to jump in now
-cmd-wg_poiarrivals-none = No stations are waiting to arrive.
-cmd-wg_poiarrivals-entry = {$id}: due {$due} into the shift ({$left} from now)
-cmd-wg_poiarrivals-not-pending = {$id} isn't waiting to arrive.
-cmd-wg_poiarrivals-forced = {$id} is jumping in now.
-cmd-wg_poiarrivals-failed = {$id} failed to load; see the server log.
-cmd-wg_poiarrivals-round-over = The shift is over; nothing more arrives.
+cmd-wg_poiarrivals-desc = Показує, які станції ще мають прибути цієї зміни, або негайно запускає прибуття однієї чи всіх.
+cmd-wg_poiarrivals-help = Використання: {$command} [poi id | all]
+cmd-wg_poiarrivals-hint = Ідентифікатор пункту для негайного прибуття
+cmd-wg_poiarrivals-none = Запланованих прибуттів більше немає.
+cmd-wg_poiarrivals-entry = {$id}: прибуття через {$due} від початку зміни (залишилося {$left})
+cmd-wg_poiarrivals-not-pending = Прибуття «{$id}» не заплановано.
+cmd-wg_poiarrivals-forced = «{$id}» починає стрибок.
+cmd-wg_poiarrivals-failed = Не вдалося завантажити «{$id}». Перевірте журнал сервера.
+cmd-wg_poiarrivals-round-over = Зміна скінчилася. Більше ніхто не прибуде.

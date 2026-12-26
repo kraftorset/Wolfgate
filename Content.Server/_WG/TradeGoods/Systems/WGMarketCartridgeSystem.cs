@@ -285,7 +285,7 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
                 var faction = index >= 0 ? profile.MarketFactions[index] : null;
                 stations[grid] = station = new WGMarketStation
                 {
-                    Name = Name(grid),
+                    Name = _market.StationGridName(grid),
                     Faction = Loc.GetString(faction?.Name ?? profile.DefaultMarketFaction),
                     FactionColor = faction?.Color ?? profile.DefaultMarketFactionColor,
                 };
@@ -337,7 +337,7 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
             {
                 stations[grid] = station = new WGMarketStation
                 {
-                    Name = Name(grid),
+                    Name = _market.StationGridName(grid),
                     Faction = Loc.GetString(profile.DefaultMarketFaction),
                     FactionColor = profile.DefaultMarketFactionColor,
                 };
@@ -355,58 +355,63 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
         }
 
         // An alert naming a hidden market is off the books too.
-        var hiddenNames = stations.Values.Where(station => station.Underground).Select(station => station.Name).ToHashSet();
         var alerts = new List<(WGMarketAlert, bool)>();
-        void Add(WGMarketAlert alert, string? station = null) =>
-            alerts.Add((alert, station != null && hiddenNames.Contains(station)));
+        void Add(WGMarketAlert alert, EntityUid? grid = null) =>
+            alerts.Add((alert, grid is { } uid && stations.TryGetValue(uid, out var station) && station.Underground));
 
         // The contraband drop is an open station, but only the Underground is told of it.
         if (_contraband.DropActive && _contraband.DropPoint is { } drop)
-            alerts.Add((new WGMarketAlert(Loc.GetString("wg-market-alert-drop", ("station", Name(drop))), _contraband.DropEnds, true), true));
+            alerts.Add((new WGMarketAlert(Loc.GetString("wg-market-alert-drop", ("station", _market.StationGridName(drop))), _contraband.DropEnds, true), true));
 
         foreach (var rush in _rush.Active)
         {
-            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-rush", ("bulk", rush.Bulk), ("station", Name(rush.Grid)),
-                ("left", rush.Remaining), ("count", rush.Total), ("goods", Loc.GetString(rush.Goods)), ("factor", WGTradeMarketSystem.Shown(rush.Factor))), rush.Ends, true), Name(rush.Grid));
+            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-rush", ("bulk", rush.Bulk), ("station", _market.StationGridName(rush.Grid)),
+                ("left", rush.Remaining), ("count", rush.Total), ("goods", Loc.GetString(rush.Goods)), ("factor", WGTradeMarketSystem.Shown(rush.Factor))), rush.Ends, true), rush.Grid);
         }
 
         foreach (var (destination, origin, carrier, deadline, value) in _special.Consignments())
         {
-            var name = Name(destination);
+            var name = _market.StationGridName(destination);
             Add(new WGMarketAlert(carrier == null
                 ? Loc.GetString("wg-market-alert-consignment", ("station", name), ("origin", origin), ("value", value))
                 : Loc.GetString("wg-market-alert-consignment-carried", ("station", name), ("ship", carrier), ("value", value)),
-                deadline, true), name);
+                deadline, true), destination);
         }
 
         foreach (var (station, deadline) in _sector.Attempts())
         {
-            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-relief", ("station", Name(station)), ("factor", WGTradeMarketSystem.Shown(profile.ReliefFactor)),
-                ("bounty", _market.Profile(station).ReliefBounty)), deadline, true), Name(station));
+            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-relief", ("station", _market.StationGridName(station)), ("factor", WGTradeMarketSystem.Shown(profile.ReliefFactor)),
+                ("bounty", _market.Profile(station).ReliefBounty)), deadline, true), station);
         }
 
         foreach (var station in _sector.Blockaded())
         {
-            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-blockade", ("station", Name(station)), ("factor", WGTradeMarketSystem.Shown(profile.BlockadeFactor))), null, false, WGMarketAlertKind.Warning), Name(station));
+            var text = Loc.GetString("wg-market-alert-blockade",
+                ("station", _market.StationGridName(station)), ("factor", WGTradeMarketSystem.Shown(profile.BlockadeFactor)));
+            Add(new WGMarketAlert(text, null, false, WGMarketAlertKind.Warning), station);
         }
 
         foreach (var (station, ends) in _sector.Raided())
         {
-            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-raid", ("station", Name(station)), ("factor", WGTradeMarketSystem.Shown(_market.Profile(station).RaidFactor))), ends, false), Name(station));
+            var text = Loc.GetString("wg-market-alert-raid",
+                ("station", _market.StationGridName(station)), ("factor", WGTradeMarketSystem.Shown(_market.Profile(station).RaidFactor)));
+            Add(new WGMarketAlert(text, ends, false), station);
         }
 
         foreach (var shortage in _shortages.Active)
         {
             Add(new WGMarketAlert(shortage.Grid is { } grid
                 ? Loc.GetString(shortage.Report ? "wg-market-alert-shortage-report" : "wg-market-alert-shortage",
-                    ("station", Name(grid)), ("goods", shortage.Name), ("factor", WGTradeMarketSystem.Shown(shortage.Factor)), ("cause", shortage.Cause ?? string.Empty))
+                    ("station", _market.StationGridName(grid)), ("goods", shortage.Name), ("factor", WGTradeMarketSystem.Shown(shortage.Factor)), ("cause", shortage.Cause ?? string.Empty))
                 : Loc.GetString("wg-market-alert-boom", ("goods", shortage.Name), ("percent", (int) MathF.Round((shortage.Factor - 1f) * 100f))),
-                shortage.Report ? null : shortage.Ends, false), shortage.Grid is { } shortageGrid ? Name(shortageGrid) : null);
+                shortage.Report ? null : shortage.Ends, false), shortage.Grid);
         }
 
         foreach (var (ship, station, goods) in _freight.Inbound())
         {
-            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-freight", ("ship", ship), ("station", station), ("goods", goods)), null, false, WGMarketAlertKind.Traffic), station);
+            var text = Loc.GetString("wg-market-alert-freight",
+                ("ship", ship), ("station", _market.StationGridName(station)), ("goods", goods));
+            Add(new WGMarketAlert(text, null, false, WGMarketAlertKind.Traffic), station);
         }
 
         foreach (var (grid, _) in _economy.Stations())
@@ -419,7 +424,11 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
                 .ToList();
 
             if (waiting.Count > 0)
-                Add(new WGMarketAlert(Loc.GetString("wg-market-alert-waiting", ("station", Name(grid)), ("goods", string.Join(", ", waiting))), null, false, WGMarketAlertKind.Traffic), Name(grid));
+            {
+                var text = Loc.GetString("wg-market-alert-waiting",
+                    ("station", _market.StationGridName(grid)), ("goods", string.Join(", ", waiting)));
+                Add(new WGMarketAlert(text, null, false, WGMarketAlertKind.Traffic), grid);
+            }
         }
 
         // Upkeep: what a shelf running low has done to the services it keeps going.
@@ -436,8 +445,8 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
                     continue;
 
                 var service = _proto.Index(id);
-                Add(new WGMarketAlert(Loc.GetString("wg-market-alert-service", ("station", Name(grid)), ("service", Loc.GetString(service.Name)),
-                    ("factor", WGTradeMarketSystem.Shown(price)), ("goods", Loc.GetString(service.GoodsName))), null, false, WGMarketAlertKind.Warning), Name(grid));
+                Add(new WGMarketAlert(Loc.GetString("wg-market-alert-service", ("station", _market.StationGridName(grid)), ("service", Loc.GetString(service.Name)),
+                    ("factor", WGTradeMarketSystem.Shown(price)), ("goods", Loc.GetString(service.GoodsName))), null, false, WGMarketAlertKind.Warning), grid);
             }
         }
 
@@ -445,7 +454,7 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
         foreach (var grid in chutes.Select(chute => chute.Grid).Distinct().Where(HasComp<WGEncounterGridComponent>))
         {
             var cell = WGSectorHex.Callsign(_territory.CellOf(_transform.GetMapCoordinates(grid)));
-            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-merchant", ("ship", Name(grid)), ("cell", cell)), null, false), Name(grid));
+            Add(new WGMarketAlert(Loc.GetString("wg-market-alert-merchant", ("ship", Name(grid)), ("cell", cell)), null, false), grid);
         }
 
         if (_war.GetWarLevel(EntityUid.Invalid))
@@ -481,7 +490,7 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
         var minutes = Math.Max(1, (int) Math.Ceiling((_contraband.DropEnds - _timing.CurTime).TotalMinutes));
         return new WGMarketStation
         {
-            Name = Name(drop),
+            Name = _market.StationGridName(drop),
             Underground = true,
             Faction = Loc.GetString("wg-market-faction-drop", ("minutes", minutes)),
             FactionColor = profile.ContrabandDropColor,
@@ -559,7 +568,7 @@ public sealed partial class WGMarketCartridgeSystem : EntitySystem
 
         foreach (var grid in shunned)
         {
-            yield return new WGMarketAlert(Loc.GetString("wg-market-alert-shunned", ("station", Name(grid))), null, false, WGMarketAlertKind.Warning);
+            yield return new WGMarketAlert(Loc.GetString("wg-market-alert-shunned", ("station", _market.StationGridName(grid))), null, false, WGMarketAlertKind.Warning);
         }
 
         if (company is not { } own || !_war.GetWarLevel(EntityUid.Invalid))

@@ -1,36 +1,36 @@
 # A machine person puts someone through on its radio.
-wg-ipc-patch-verb-category = Offer a Line
-wg-ipc-patch-verb-desc = Offer them a line on this channel. If they accept, what they say aloud goes out on it for a minute.
-wg-ipc-patch-alert-name = A Line on the Radio
-wg-ipc-patch-alert-desc = Someone beside you offers to put you through on their radio. Click to accept. What you say aloud then goes out on their channel for a minute. Whispers stay between you.
+wg-ipc-patch-verb-category = Запропонувати радіозв'язок
+wg-ipc-patch-verb-desc = Запропонуйте співрозмовнику підключитися до цього каналу. Якщо він погодиться, його слова вголос ітимуть в ефір протягом хвилини.
+wg-ipc-patch-alert-name = Підключення до радіо
+wg-ipc-patch-alert-desc = Хтось поруч пропонує підключити вас до свого радіо. Натисніть, щоб погодитися. Протягом хвилини сказане вголос ітиме в ефір. Шепіт у канал не передається.
 
-wg-ipc-patch-offer-self = You offer { THE($guest) } a line on { $channel }.
-wg-ipc-patch-offer-guest = { CAPITALIZE(THE($host)) } offers you a line on { $channel }. Click the icon to accept.
-wg-ipc-patch-asked = { CAPITALIZE(THE($guest)) } has been asked already.
-wg-ipc-patch-failed = { CAPITALIZE(THE($host)) } can't open the line now.
+wg-ipc-patch-offer-self = Пропозицію підключення надіслано: { THE($guest) }, канал «{ $channel }».
+wg-ipc-patch-offer-guest = { CAPITALIZE(THE($host)) } пропонує підключити вас до каналу «{ $channel }». Натисніть значок, щоб погодитися.
+wg-ipc-patch-asked = Таку пропозицію вже надіслано: { CAPITALIZE(THE($guest)) }.
+wg-ipc-patch-failed = { CAPITALIZE(THE($host)) } зараз не може відкрити лінію.
 
-wg-ipc-patch-busy = Your line is open already.
-wg-ipc-patch-soon = Your line needs { $seconds } more seconds before it can open again.
-wg-ipc-patch-no-channel = Your radio doesn't have that channel.
-wg-ipc-patch-no-charge = Your cell doesn't have enough charge for a line.
-wg-ipc-patch-hungry = You're too hungry to power a line. Eat something first.
-wg-ipc-patch-taken = { CAPITALIZE(THE($guest)) } is on another line.
-wg-ipc-patch-guest-soon = { CAPITALIZE(THE($guest)) } was on a line just now, and can take another in { $seconds } seconds.
-wg-ipc-patch-far = { CAPITALIZE(THE($guest)) } is too far away.
+wg-ipc-patch-busy = Ваша лінія вже відкрита.
+wg-ipc-patch-soon = До повторного відкриття лінії ще { $seconds } с.
+wg-ipc-patch-no-channel = У вашому радіо немає цього каналу.
+wg-ipc-patch-no-charge = Батареї бракує заряду для відкриття лінії.
+wg-ipc-patch-hungry = Ви надто голодні, щоб відкрити лінію. Спочатку поїжте.
+wg-ipc-patch-taken = { CAPITALIZE(THE($guest)) } уже на іншій лінії.
+wg-ipc-patch-guest-soon = Недавнє підключення: { CAPITALIZE(THE($guest)) }. Наступне можливе через { $seconds } с.
+wg-ipc-patch-far = { CAPITALIZE(THE($guest)) } надто далеко.
 
-wg-ipc-patch-open-guest = You're on the line for { $seconds } seconds. Stand still and speak up.
-wg-ipc-patch-dropped = The line drops those words. Nobody on the channel hears them.
-wg-ipc-patch-on-air = ON AIR: { $channel }
-wg-ipc-patch-examine = [color=#ff5a5a]ON AIR on { $channel }, with someone on the line.[/color]
-wg-ipc-patch-examine-guest = [color=#ff5a5a]ON AIR on { $channel }.[/color]
+wg-ipc-patch-open-guest = Ви на лінії ще { $seconds } с. Стійте на місці й говоріть вголос.
+wg-ipc-patch-dropped = Ці слова не пройшли. На каналі їх ніхто не чує.
+wg-ipc-patch-on-air = В ЕФІРІ: { $channel }
+wg-ipc-patch-examine = [color=#ff5a5a]В ЕФІРІ на каналі «{ $channel }». На лінії є співрозмовник.[/color]
+wg-ipc-patch-examine-guest = [color=#ff5a5a]В ЕФІРІ на каналі «{ $channel }».[/color]
 
 # Said on the channel itself, and the name on each line that goes out.
-wg-ipc-patch-notice-open = Line open. I'm putting someone through, and your replies are played aloud here.
-wg-ipc-patch-notice-close = Line closed.
-wg-ipc-patch-name = { $guest } (through { $host })
+wg-ipc-patch-notice-open = Лінію відкрито. Підключаю співрозмовника. Ваші відповіді лунатимуть тут уголос.
+wg-ipc-patch-notice-close = Лінію закрито.
+wg-ipc-patch-name = { $guest } (через { $host })
 
-wg-ipc-patch-end-time = The line closes. The minute is up.
-wg-ipc-patch-end-moved = The line drops. One of you moved.
-wg-ipc-patch-end-power = The line drops. It ran out of power.
-wg-ipc-patch-end-channel = The line drops. The channel is gone.
-wg-ipc-patch-end-out = The line drops.
+wg-ipc-patch-end-time = Лінію закрито. Хвилина минула.
+wg-ipc-patch-end-moved = Лінія обірвалася через рух одного зі співрозмовників.
+wg-ipc-patch-end-power = Лінія обірвалася через брак живлення.
+wg-ipc-patch-end-channel = Лінія обірвалася. Канал зник.
+wg-ipc-patch-end-out = Лінія обірвалася.

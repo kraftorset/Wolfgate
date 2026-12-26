@@ -1,59 +1,59 @@
-wg-ghost-orbit-title = Ghost Warp
-wg-ghost-orbit-search = Search names, jobs, ships...
-wg-ghost-orbit-refresh = Refresh
-wg-ghost-orbit-auto-refresh = Live
-wg-ghost-orbit-summary = {$players} playing · {$ssd} SSD · {$dead} dead · {$ghosts} ghosts · {$npcs} NPCs
+wg-ghost-orbit-title = Переміщення привида
+wg-ghost-orbit-search = Імена, посади, кораблі…
+wg-ghost-orbit-refresh = Оновити
+wg-ghost-orbit-auto-refresh = Автооновлення
+wg-ghost-orbit-summary = У грі: {$players} · Від’єднані: {$ssd} · Мертві: {$dead} · Привиди: {$ghosts} · НІП: {$npcs}
 
-wg-ghost-orbit-view-faction = By faction
-wg-ghost-orbit-view-place = By place
-wg-ghost-orbit-view-status = By status
+wg-ghost-orbit-view-faction = За фракцією
+wg-ghost-orbit-view-place = За місцем
+wg-ghost-orbit-view-status = За станом
 
-wg-ghost-orbit-section-places = Stations & Sites
-wg-ghost-orbit-faction-independent = Independent
-wg-ghost-orbit-faction-tsf = United Nations Trans-Solar Federation
-wg-ghost-orbit-faction-pdv = Phaethon Dynasty
-wg-ghost-orbit-place-sector = Sector
-wg-ghost-orbit-place-transit = In transit
-wg-ghost-orbit-place-unknown = Elsewhere
+wg-ghost-orbit-section-places = Станції та об’єкти
+wg-ghost-orbit-faction-independent = Незалежні
+wg-ghost-orbit-faction-tsf = Транссонячна федерація ООН
+wg-ghost-orbit-faction-pdv = Династія Фаетон
+wg-ghost-orbit-place-sector = Сектор
+wg-ghost-orbit-place-transit = У дорозі
+wg-ghost-orbit-place-unknown = Десь іще
 
-wg-ghost-orbit-category-interest = Live Events
-wg-ghost-orbit-category-antagonist = Antagonists
-wg-ghost-orbit-category-critical = Critical
-wg-ghost-orbit-category-alive = Alive
-wg-ghost-orbit-category-disconnected = SSD / Catatonic
-wg-ghost-orbit-category-dead = Dead
-wg-ghost-orbit-category-ghost = Ghosts
-wg-ghost-orbit-category-location = Locations
-wg-ghost-orbit-category-planetpoi = Planetary POIs
-wg-ghost-orbit-category-ship = Ships
-wg-ghost-orbit-category-npc = NPCs
+wg-ghost-orbit-category-interest = Поточні події
+wg-ghost-orbit-category-antagonist = Антагоністи
+wg-ghost-orbit-category-critical = Критичний стан
+wg-ghost-orbit-category-alive = Живі
+wg-ghost-orbit-category-disconnected = Від’єднані або в кататонії
+wg-ghost-orbit-category-dead = Мертві
+wg-ghost-orbit-category-ghost = Привиди
+wg-ghost-orbit-category-location = Місця
+wg-ghost-orbit-category-planetpoi = Планетарні об’єкти
+wg-ghost-orbit-category-ship = Кораблі
+wg-ghost-orbit-category-npc = Неігрові персонажі
 
 wg-ghost-orbit-followers-badge = ({$count})
-wg-ghost-orbit-tooltip-health = Health: {$percent}%
+wg-ghost-orbit-tooltip-health = Здоров’я: {$percent}%
 wg-ghost-orbit-tooltip-followers = {$count ->
-    [one] 1 ghost orbiting
-   *[other] {$count} ghosts orbiting
+    [1] Спостерігає 1 привид
+   *[other] Привидів-спостерігачів: {$count}
 }
 wg-ghost-orbit-tag-ssd = SSD
-wg-ghost-orbit-tag-admin = admin only
-wg-ghost-orbit-admin-ghost = Admin ghost
-wg-ghost-orbit-ship-owner = Owner: {$owner}
-wg-ghost-orbit-chat-link = (F)
-wg-ghost-orbit-chat-link-tooltip = Orbit the speaker
+wg-ghost-orbit-tag-admin = лише для адміністрації
+wg-ghost-orbit-admin-ghost = Привид адміністратора
+wg-ghost-orbit-ship-owner = Власник: {$owner}
+wg-ghost-orbit-chat-link = (Стежити)
+wg-ghost-orbit-chat-link-tooltip = Стежити за мовцем
 
-wg-ghost-orbit-interest-singularity = Singularity
-wg-ghost-orbit-interest-tesla = Tesla ball
-wg-ghost-orbit-interest-nuke = Nuclear device
-wg-ghost-orbit-interest-disk = Nuke disk
-wg-ghost-orbit-interest-rift = Dragon rift
+wg-ghost-orbit-interest-singularity = Сингулярність
+wg-ghost-orbit-interest-tesla = Куля Тесли
+wg-ghost-orbit-interest-nuke = Ядерний пристрій
+wg-ghost-orbit-interest-disk = Диск ядерного пристрою
+wg-ghost-orbit-interest-rift = Розлом дракона
 wg-ghost-orbit-interest-anomaly = Anomaly
 
-wg-ghost-orbit-interest-warhead = Warhead
-wg-ghost-orbit-interest-warhead-safe = Warhead, safe
-wg-ghost-orbit-interest-warhead-armed = Warhead, armed
-wg-ghost-orbit-interest-warhead-countdown = Warhead, counting down
-wg-ghost-orbit-interest-warhead-final = Warhead, final seconds
-wg-ghost-orbit-interest-beacon = Nuclear drop beacon
-wg-ghost-orbit-interest-scion = Monolith Scion
-wg-ghost-orbit-interest-scion-stage = Monolith Scion, {$stage}
-wg-ghost-orbit-interest-flesh-ship = Flesh ship
+wg-ghost-orbit-interest-warhead = Боєголовка
+wg-ghost-orbit-interest-warhead-safe = Боєголовка, деактивована
+wg-ghost-orbit-interest-warhead-armed = Боєголовка, активована
+wg-ghost-orbit-interest-warhead-countdown = Боєголовка, триває відлік
+wg-ghost-orbit-interest-warhead-final = Боєголовка, останні секунди
+wg-ghost-orbit-interest-beacon = Маяк скидання ядерного заряду
+wg-ghost-orbit-interest-scion = Сціон Моноліту
+wg-ghost-orbit-interest-scion-stage = Сціон Моноліту, {$stage}
+wg-ghost-orbit-interest-flesh-ship = Корабель плоті

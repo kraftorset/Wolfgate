@@ -1,35 +1,35 @@
-  # Civilians
+  # Цивільні
 
-  *"Everybody claims you. Nobody owns you."*
+  *«Кожен каже, що ти його. Нікому ти не належиш».*
 
-  *Dockside saying, Caelestinus Central.*
+  *Приказка докерів Центральної станції Целестінуса.*
 
-  Most people in Colossus fly no flag. They are haulers, salvagers, miners, doctors, mechanics, and crews for hire. They came for the reasons given in [Welcome to Colossus](BasicLore), and like everyone else they cannot leave.
+  Більшість людей у Колоссі літає без прапора. Вони возять вантажі, збирають уламки, видобувають руду, лікують, лагодять і наймаються в екіпажі. Вони прибули з причин, описаних у вступі [«Ласкаво просимо до сектора Колосс»](BasicLore). Як і всі, вони не можуть вийти із сектора.
 
-  ## Who Claims You
+  ## Хто вважає вас своїми
 
-  Every power in the sector has a name for the people in between.
+  Кожна сила в секторі по-своєму називає тих, хто опинився між сторонами.
 
-  - The [United Nations](TSFMC_Entry) calls you a loyal civilian. Its first act here was to declare every human ship and worker its own.
-  - The [Dynasty](PDV_Entry) calls you a guest, and counts you among the Sultan's subjects whether you know it or not.
-  - The [Union](USSP_Entry) calls you a comrade it has not met yet, and will sell you supper either way.
-  - [Caelestinus](Caelestinus) calls you one of the people it is sworn to protect.
-  - The [Reavers](WGLoreReavers) call you cargo.
+  - [ООН](TSFMC_Entry) називає вас лояльними цивільними. Насамперед вона оголосила своїм кожен людський корабель і кожного людського працівника.
+  - [Династія](PDV_Entry) називає вас гостями й зараховує до підданих Султана, навіть якщо ви про це не знаєте.
+  - [Союз](USSP_Entry) називає вас товаришами, з якими ще не познайомився. Вечерю продасть у будь-якому разі.
+  - [Целестінус](Caelestinus) зараховує вас до тих, кого присягнув захищати.
+  - [Рейвери](WGLoreReavers) називають вас вантажем.
 
-  ## What You Owe
+  ## Перед ким ви відповідаєте
 
-  You owe the [Common Writ](WGCommonWrit), because the Bench enforces it on everyone. Past that, you owe your crew, your ship, and yourself, in that order.
+  Дотримуйтеся [Загального статуту](WGCommonWrit), бо Суд застосовує його до всіх. Далі ви відповідаєте перед екіпажем, кораблем і собою. У такому порядку.
 
-  Nobody can draft you, though some will try. Both navies hire civilian crews, pay them, and send them where their own ships are too few to go. The work is real, and so is the danger.
+  Ніхто не має права мобілізувати вас. Дехто все одно спробує. Обидва флоти наймають цивільні екіпажі, платять їм і посилають туди, куди не вистачає власних кораблів. Робота справжня. Небезпека теж.
 
-  ## What You Are Worth
+  ## Чого ви варті
 
-  The sector runs on its civilians. They carry the ore that feeds the *Halcyon*'s foundries and the food that feeds Helios. They pull the wrecks apart, crew the freighters, and staff the clinics. When an anchor is attacked, civilian ships are often the first to answer, because they are the nearest.
+  Сектор тримається на цивільних. Вони везуть руду для ливарень *«Гальсіона»* й їжу для Геліоса. Розбирають уламки, працюють на вантажних суднах і в клініках. Коли атакують якір, цивільні кораблі часто відповідають першими, бо саме вони найближче.
 
-  The navies hold the line. The civilians are most of what stands behind it.
+  Флоти тримають лінію. За нею майже все тримається на цивільних.
 
-  ## From the Record
+  ## З архіву
 
-  *Painted on a cargo door at Caelestinus Central, and repainted each time it is scrubbed off.*
+  *Напис на вантажних дверях Центральної станції Целестінуса. Його поновлюють, щоразу коли змивають.*
 
-  "We were here before your war. We will be here after it. Pay on delivery."
+  «Ми були тут до вашої війни. Будемо й після. Оплата при доставці».

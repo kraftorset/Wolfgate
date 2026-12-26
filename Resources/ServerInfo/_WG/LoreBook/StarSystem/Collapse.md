@@ -1,18 +1,18 @@
-  # The Collapse
+  # Колапс
 
-  Kyphrus was a stable A-class star. Every survey said it would burn for a billion years. Then it fell in on itself.
+  Кіфрус був стабільною зорею класу A. За всіма спостереженнями, він мав горіти ще мільярд років. А потім обвалився всередину себе.
 
-  Nobody saw it happen. The debris ring around the star had always blinded long-range sensors. When the light came back, it came from an accretion disk spinning around a black hole. Ships that were near the star at the time were never heard from again.
+  Цього ніхто не бачив. Кільце уламків навколо зорі завжди засліплювало далекі датчики. Коли світло повернулося, воно вже йшло від акреційного диска навколо чорної діри. Кораблі, які тоді були поблизу зорі, більше не виходили на зв’язок.
 
-  ## What Changed
+  ## Що змінилося
 
-  - The communications-killing debris ring was swallowed into the disk. Close orbit is now merely deadly instead of impossible.
-  - The worlds kept their orbits, but not their weather. [Thrascias](Thrascias) lost its upper storms, [Aerumna](Aerumna) lost its biomass, and the quakes on [Merak](Merak) eased enough to land.
-  - A fifth world, [Carcinoma](WGLoreCarcinoma), came out from behind the glare.
-  - Ships now rush into and out of hyperspace along the disk, and the lensed light of the hole hangs over every viewport in the sector.
-  - Reality itself began to come loose far from the sector's heart: [the Unmooring](WGLoreUnmooring). Six old pillars nobody had understood woke up and held it back. They are [the Lattice](WGLoreLattice).
-  - The Unmooring came in from the edge before the Lattice was whole. It caught the UN fleet strung out along that edge. Only the *Halcyon* and a handful of patrols came home. The fleet was not alone out there. The Dynasty lost its outer worlds and the Vanguard squadrons at the edge, and the Union lost the convoys on its outer lanes.
+  - Диск поглинув кільце уламків, яке глушило зв’язок. Вийти на близьку орбіту тепер можливо, хоч і смертельно небезпечно.
+  - Світи лишилися на своїх орбітах, але їхня погода змінилася. На [Траскіасі](Thrascias) стихли шторми у верхніх шарах атмосфери, [Аерумна](Aerumna) втратила біомасу, а землетруси на [Мераку](Merak) ослабли настільки, що стало можливо сісти.
+  - З-за сліпучого сяйва виринув п’ятий світ — [Карцинома](WGLoreCarcinoma).
+  - Кораблі тепер входять у гіперпростір і виходять із нього вздовж диска. Світло, спотворене тяжінням діри, видно з кожного ілюмінатора сектора.
+  - Далеко від серця сектора почала розхитуватися сама реальність. Це [Роз’єднання](WGLoreUnmooring). Шість старих стовпів, яких ніхто досі не розумів, прокинулися й стримали його. Їх називають [Решіткою](WGLoreLattice).
+  - Роз’єднання рушило від краю, перш ніж Решітка стала цілою. Край саме прикривав розтягнутий флот ООН. Додому повернулися лише *«Гальсіон»* і кілька патрулів. Там був не лише флот ООН. Династія втратила зовнішні світи й ескадрильї Авангарду на межі сектора. Союз втратив конвої на зовнішніх маршрутах.
 
-  ## Why
+  ## Чому
 
-  The scientists have theories. The Vanguard's priests have answers. Most spacers point at [the Monolith](WGLoreMonolith) and say nothing more.
+  У науковців є теорії. У жерців Авангарду є відповіді. Більшість космольотчиків показує на [Моноліт](WGLoreMonolith) і замовкає.

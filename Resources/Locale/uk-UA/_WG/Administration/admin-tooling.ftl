@@ -46,10 +46,10 @@ shipyard-console-class-Mercenary = Найманець
 
 ## spawnvessel command
 cmd-spawnvessel-desc = Спавнить сітку прототипу судна на твоїй позиції з його слотами пізнього приєднання, за бажанням реєструє її гравцю (його акаунту й ID-картці, яку він носить, як купчу) і дає назву.
-cmd-spawnvessel-help = Використання: {$command} <vessel ID> [owner username, or - for none] [ship name] [preset:<name>, a commanded ship's preset to apply]
+cmd-spawnvessel-help = Використання: {$command} <ID судна> [ім’я користувача власника або - без власника] [назва судна] [preset:<назва профілю судна>]
 cmd-spawnvessel-hint = <ID судна>
-cmd-spawnvessel-owner-hint = [owner username, or - for none]
-cmd-spawnvessel-name-hint = [ship name]
+cmd-spawnvessel-owner-hint = [ім’я користувача власника або - без власника]
+cmd-spawnvessel-name-hint = [назва судна]
 cmd-spawnvessel-name-too-long = Назви кораблів можуть мати щонайбільше {$max} символів.
 cmd-spawnvessel-invalid-args = Очікується один або два аргументи.
 cmd-spawnvessel-no-entity = Тобі потрібна сутність у світі, щоб заспавнити судно.

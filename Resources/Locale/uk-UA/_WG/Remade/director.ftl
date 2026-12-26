@@ -1,18 +1,18 @@
-ent-WGRemadeScrawl = bloody scrawl
-    .desc = Someone wrote this in blood. The blood is still wet.
-ent-WGRemadeRune = rune
-    .desc = A mark cut into the floor. It wasn't there a minute ago.
+ent-WGRemadeScrawl = кривавий напис
+    .desc = Хтось написав це кров’ю. Вона ще не висохла.
+ent-WGRemadeRune = руна
+    .desc = Знак, вирізаний у підлозі. Хвилину тому його тут не було.
 
-wg-remade-scrawl-read = It reads: "{$text}"
-wg-remade-scrawl-1 = JOIN THE SONG
-wg-remade-scrawl-2 = IT HUMS WHEN YOU SLEEP
-wg-remade-scrawl-3 = THE STONE KNOWS WHERE YOU ARE
-wg-remade-scrawl-4 = LISTEN
-wg-remade-scrawl-5 = WE HEARD IT TOO LATE
-wg-remade-scrawl-6 = DON'T GO BACK TO THE DECK
-wg-remade-scrawl-7 = IT WANTS MORE
-wg-remade-scrawl-8 = THEY ARE NOT DEAD
-wg-remade-scrawl-9 = THE VENTS ARE FULL
-wg-remade-scrawl-10 = SLEEP AND IT SINGS
+wg-remade-scrawl-read = Тут написано: «{$text}»
+wg-remade-scrawl-1 = ПІДХОПІТЬ ПІСНЮ
+wg-remade-scrawl-2 = ВОНО ГУДЕ, КОЛИ ВИ СПИТЕ
+wg-remade-scrawl-3 = КАМІНЬ ЗНАЄ, ДЕ ВИ
+wg-remade-scrawl-4 = СЛУХАЙТЕ
+wg-remade-scrawl-5 = МИ ПОЧУЛИ ЗАПІЗНО
+wg-remade-scrawl-6 = НЕ ПОВЕРТАЙТЕСЯ НА ПАЛУБУ
+wg-remade-scrawl-7 = ВОНО ХОЧЕ БІЛЬШЕ
+wg-remade-scrawl-8 = ВОНИ ЖИВІ
+wg-remade-scrawl-9 = ВЕНТИЛЯЦІЯ ПОВНА
+wg-remade-scrawl-10 = ЗАСНІТЬ, І ВОНО ЗАСПІВАЄ
 
-wg-remade-lockdown = The doors seal. Something has set off the lockdown.
+wg-remade-lockdown = Двері замикаються. Щось увімкнуло блокування.

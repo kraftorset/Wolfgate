@@ -4,6 +4,7 @@ using Content.Server._WG.CargoLoad;
 using Content.Server._WG.TradeGoods.Components;
 using Content.Server.GameTicking;
 using Content.Server.Popups;
+using Content.Server.Shuttles.Systems;
 using Content.Server.Stack;
 using Content.Shared._Crescent.Dispenser;
 using Content.Shared._WG.TradeGoods;
@@ -39,6 +40,7 @@ public sealed partial class WGTradeMarketSystem : EntitySystem
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private GameTicker _ticker = default!;
+    [Dependency] private ShuttleSystem _shuttle = default!;
     [Dependency] private WGCargoLoadSystem _cargo = default!;
 
     public static readonly ProtoId<WGTradeMarketPrototype> DefaultProfile = "WGTradeMarketDefault";
@@ -369,10 +371,18 @@ public sealed partial class WGTradeMarketSystem : EntitySystem
         return _proto.TryIndex<EntityPrototype>(good, out var proto) ? proto.Name : good;
     }
 
-    /// <summary>The name players know a chute's station by: its grid's name.</summary>
+    /// <summary>The display name of a chute's station.</summary>
     public string StationName(EntityUid chute)
     {
-        return Transform(chute).GridUid is { } grid ? Name(grid) : Name(chute);
+        return Transform(chute).GridUid is { } grid ? StationGridName(grid) : Name(chute);
+    }
+
+    /// <summary>The station label used by navigation, or a placeholder once the grid is gone.</summary>
+    public string StationGridName(EntityUid? grid)
+    {
+        return grid is { } uid && !TerminatingOrDeleted(uid)
+            ? _shuttle.GetNavigationName(uid)
+            : Loc.GetString("wg-trade-unknown-station");
     }
 
     /// <summary>Every chute on a market map, with its grid.</summary>

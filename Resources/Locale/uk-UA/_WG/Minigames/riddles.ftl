@@ -1,146 +1,146 @@
 ## Riddles for the Riddles game: question, the answer and three wrong answers each. MinigameRules.RiddleCount is the
 ## number of riddles here.
 
-wg-minigame-riddle-1-question = The more of me you take, the more you leave behind. What am I?
-wg-minigame-riddle-1-answer = Footsteps
-wg-minigame-riddle-1-wrong-1 = Breaths
-wg-minigame-riddle-1-wrong-2 = Credits
-wg-minigame-riddle-1-wrong-3 = Memories
+wg-minigame-riddle-1-question = Що більше їх робиш, то більше слідів лишаєш позаду. Що це?
+wg-minigame-riddle-1-answer = Кроки
+wg-minigame-riddle-1-wrong-1 = Вдихи
+wg-minigame-riddle-1-wrong-2 = Кредити
+wg-minigame-riddle-1-wrong-3 = Спогади
 
-wg-minigame-riddle-2-question = I have a hull but no ship, a pit but no mine, and I grow on a tree. What am I?
-wg-minigame-riddle-2-answer = A peach
-wg-minigame-riddle-2-wrong-1 = A coconut
-wg-minigame-riddle-2-wrong-2 = An asteroid
-wg-minigame-riddle-2-wrong-3 = A shuttle
+wg-minigame-riddle-2-question = Маю шкірку, але не шкуру, кісточку, але не скелет. Росту на дереві. Що я?
+wg-minigame-riddle-2-answer = Персик
+wg-minigame-riddle-2-wrong-1 = Кокос
+wg-minigame-riddle-2-wrong-2 = Астероїд
+wg-minigame-riddle-2-wrong-3 = Шатл
 
-wg-minigame-riddle-3-question = What has a face and two hands but no arms or legs?
-wg-minigame-riddle-3-answer = A clock
-wg-minigame-riddle-3-wrong-1 = A borg
-wg-minigame-riddle-3-wrong-2 = A mask
-wg-minigame-riddle-3-wrong-3 = A playing card
+wg-minigame-riddle-3-question = Має лице й дві стрілки, але не говорить і не стріляє. Що це?
+wg-minigame-riddle-3-answer = Годинник
+wg-minigame-riddle-3-wrong-1 = Кіборг
+wg-minigame-riddle-3-wrong-2 = Маска
+wg-minigame-riddle-3-wrong-3 = Гральна карта
 
-wg-minigame-riddle-4-question = I am taken from a mine and shut in a wooden case, never released, yet used by almost everyone. What am I?
-wg-minigame-riddle-4-answer = Pencil lead
-wg-minigame-riddle-4-wrong-1 = Coal
-wg-minigame-riddle-4-wrong-2 = Gold
-wg-minigame-riddle-4-wrong-3 = Plasma
+wg-minigame-riddle-4-question = Мене дістають із шахти й ховають у дерево. На волю не випускають, але користуються мною ледь не всі. Що я?
+wg-minigame-riddle-4-answer = Грифель олівця
+wg-minigame-riddle-4-wrong-1 = Вугілля
+wg-minigame-riddle-4-wrong-2 = Золото
+wg-minigame-riddle-4-wrong-3 = Плазма
 
-wg-minigame-riddle-5-question = What gets wetter the more it dries?
-wg-minigame-riddle-5-answer = A towel
-wg-minigame-riddle-5-wrong-1 = A sponge
-wg-minigame-riddle-5-wrong-2 = A mop
-wg-minigame-riddle-5-wrong-3 = The sea
+wg-minigame-riddle-5-question = Що більше воно сушить, то мокрішим стає. Що це?
+wg-minigame-riddle-5-answer = Рушник
+wg-minigame-riddle-5-wrong-1 = Губка
+wg-minigame-riddle-5-wrong-2 = Швабра
+wg-minigame-riddle-5-wrong-3 = Море
 
-wg-minigame-riddle-6-question = The one who makes it sells it. The one who buys it never uses it. The one who uses it never knows. What is it?
-wg-minigame-riddle-6-answer = A coffin
-wg-minigame-riddle-6-wrong-1 = A gift
-wg-minigame-riddle-6-wrong-2 = An insurance policy
-wg-minigame-riddle-6-wrong-3 = A cryo pod
+wg-minigame-riddle-6-question = Хто це робить, той продає. Хто купує, тому воно не потрібне для себе. А хто ним скористається, той цього не знатиме. Що це?
+wg-minigame-riddle-6-answer = Труна
+wg-minigame-riddle-6-wrong-1 = Подарунок
+wg-minigame-riddle-6-wrong-2 = Страховий поліс
+wg-minigame-riddle-6-wrong-3 = Кріокапсула
 
-wg-minigame-riddle-7-question = What can travel around the sector while staying in one corner?
-wg-minigame-riddle-7-answer = A stamp
-wg-minigame-riddle-7-wrong-1 = A beacon
-wg-minigame-riddle-7-wrong-2 = A radio signal
-wg-minigame-riddle-7-wrong-3 = A shadow
+wg-minigame-riddle-7-question = Що може облетіти весь сектор і весь час лишатися в одному кутку?
+wg-minigame-riddle-7-answer = Поштова марка
+wg-minigame-riddle-7-wrong-1 = Маяк
+wg-minigame-riddle-7-wrong-2 = Радіосигнал
+wg-minigame-riddle-7-wrong-3 = Тінь
 
-wg-minigame-riddle-8-question = I have keys but open no locks, space but no room, and you can enter but not go inside. What am I?
-wg-minigame-riddle-8-answer = A keyboard
-wg-minigame-riddle-8-wrong-1 = A piano
-wg-minigame-riddle-8-wrong-2 = An airlock
-wg-minigame-riddle-8-wrong-3 = A map
+wg-minigame-riddle-8-question = У мене є клавіші, та я не граю. Є пробіл, та ніде сісти. Можна натиснути «Ввід», та всередину не зайти. Що я?
+wg-minigame-riddle-8-answer = Клавіатура
+wg-minigame-riddle-8-wrong-1 = Піаніно
+wg-minigame-riddle-8-wrong-2 = Шлюз
+wg-minigame-riddle-8-wrong-3 = Мапа
 
-wg-minigame-riddle-9-question = What breaks when you say its name?
-wg-minigame-riddle-9-answer = Silence
-wg-minigame-riddle-9-wrong-1 = A promise
-wg-minigame-riddle-9-wrong-2 = Glass
-wg-minigame-riddle-9-wrong-3 = A secret
+wg-minigame-riddle-9-question = Що порушиш, щойно назвеш уголос?
+wg-minigame-riddle-9-answer = Тиша
+wg-minigame-riddle-9-wrong-1 = Обіцянка
+wg-minigame-riddle-9-wrong-2 = Скло
+wg-minigame-riddle-9-wrong-3 = Таємниця
 
-wg-minigame-riddle-10-question = The more there is of me, the less you see. What am I?
-wg-minigame-riddle-10-answer = Darkness
-wg-minigame-riddle-10-wrong-1 = Smoke
-wg-minigame-riddle-10-wrong-2 = Fog
-wg-minigame-riddle-10-wrong-3 = Distance
+wg-minigame-riddle-10-question = Що більше його навкруги, то менше ти бачиш. Що це?
+wg-minigame-riddle-10-answer = Темрява
+wg-minigame-riddle-10-wrong-1 = Дим
+wg-minigame-riddle-10-wrong-2 = Туман
+wg-minigame-riddle-10-wrong-3 = Відстань
 
-wg-minigame-riddle-11-question = What has one eye but cannot see?
-wg-minigame-riddle-11-answer = A needle
-wg-minigame-riddle-11-wrong-1 = A cyclops
-wg-minigame-riddle-11-wrong-2 = A camera
-wg-minigame-riddle-11-wrong-3 = A storm
+wg-minigame-riddle-11-question = Має вушко, але не чує. Крізь тканину проходить і тягне за собою нитку. Що це?
+wg-minigame-riddle-11-answer = Голка
+wg-minigame-riddle-11-wrong-1 = Циклоп
+wg-minigame-riddle-11-wrong-2 = Камера
+wg-minigame-riddle-11-wrong-3 = Буря
 
-wg-minigame-riddle-12-question = What goes up but never comes down?
-wg-minigame-riddle-12-answer = Your age
-wg-minigame-riddle-12-wrong-1 = A rocket
-wg-minigame-riddle-12-wrong-2 = Smoke
-wg-minigame-riddle-12-wrong-3 = Prices
+wg-minigame-riddle-12-question = Що тільки росте й ніколи не меншає?
+wg-minigame-riddle-12-answer = Твій вік
+wg-minigame-riddle-12-wrong-1 = Ракета
+wg-minigame-riddle-12-wrong-2 = Дим
+wg-minigame-riddle-12-wrong-3 = Ціни
 
-wg-minigame-riddle-13-question = I am always in front of you but can never be seen. What am I?
-wg-minigame-riddle-13-answer = The future
-wg-minigame-riddle-13-wrong-1 = The air
-wg-minigame-riddle-13-wrong-2 = Your nose
-wg-minigame-riddle-13-wrong-3 = The void
+wg-minigame-riddle-13-question = Завжди перед тобою, та ніколи мене не побачиш. Що я?
+wg-minigame-riddle-13-answer = Майбутнє
+wg-minigame-riddle-13-wrong-1 = Повітря
+wg-minigame-riddle-13-wrong-2 = Твій ніс
+wg-minigame-riddle-13-wrong-3 = Порожнеча
 
-wg-minigame-riddle-14-question = What can you catch but not throw?
-wg-minigame-riddle-14-answer = A cold
-wg-minigame-riddle-14-wrong-1 = A fish
-wg-minigame-riddle-14-wrong-2 = A ball
-wg-minigame-riddle-14-wrong-3 = A shuttle
+wg-minigame-riddle-14-question = Що можна підхопити, але ніколи не кинеш назад?
+wg-minigame-riddle-14-answer = Застуда
+wg-minigame-riddle-14-wrong-1 = Риба
+wg-minigame-riddle-14-wrong-2 = М’яч
+wg-minigame-riddle-14-wrong-3 = Шатл
 
-wg-minigame-riddle-15-question = What has many teeth but cannot bite?
-wg-minigame-riddle-15-answer = A comb
-wg-minigame-riddle-15-wrong-1 = A gear
-wg-minigame-riddle-15-wrong-2 = A saw
-wg-minigame-riddle-15-wrong-3 = A zipper
+wg-minigame-riddle-15-question = Зубців багато, та нікого не вкусить. Що це?
+wg-minigame-riddle-15-answer = Гребінець
+wg-minigame-riddle-15-wrong-1 = Шестерня
+wg-minigame-riddle-15-wrong-2 = Пилка
+wg-minigame-riddle-15-wrong-3 = Застібка-блискавка
 
-wg-minigame-riddle-16-question = What runs but never walks, has a mouth but never talks, and a bed but never sleeps?
-wg-minigame-riddle-16-answer = A river
-wg-minigame-riddle-16-wrong-1 = A conveyor belt
-wg-minigame-riddle-16-wrong-2 = An engine
-wg-minigame-riddle-16-wrong-3 = A clock
+wg-minigame-riddle-16-question = Що біжить без ніг, має гирло й мовчить, лягає в русло й ніколи не спить?
+wg-minigame-riddle-16-answer = Річка
+wg-minigame-riddle-16-wrong-1 = Конвеєр
+wg-minigame-riddle-16-wrong-2 = Двигун
+wg-minigame-riddle-16-wrong-3 = Годинник
 
-wg-minigame-riddle-17-question = I shave every day, yet my beard stays the same. What am I?
-wg-minigame-riddle-17-answer = A barber
-wg-minigame-riddle-17-wrong-1 = A mirror
-wg-minigame-riddle-17-wrong-2 = A dwarf
-wg-minigame-riddle-17-wrong-3 = A borg
+wg-minigame-riddle-17-question = Я щодня голю, а моя борода не змінюється. Хто я?
+wg-minigame-riddle-17-answer = Цирульник
+wg-minigame-riddle-17-wrong-1 = Дзеркало
+wg-minigame-riddle-17-wrong-2 = Дворф
+wg-minigame-riddle-17-wrong-3 = Кіборг
 
-wg-minigame-riddle-18-question = What belongs to you, but others use it more than you do?
-wg-minigame-riddle-18-answer = Your name
-wg-minigame-riddle-18-wrong-1 = Your ship
-wg-minigame-riddle-18-wrong-2 = Your bank account
-wg-minigame-riddle-18-wrong-3 = Your bed
+wg-minigame-riddle-18-question = Що належить тобі, хоча інші користуються цим частіше за тебе?
+wg-minigame-riddle-18-answer = Твоє ім’я
+wg-minigame-riddle-18-wrong-1 = Твій корабель
+wg-minigame-riddle-18-wrong-2 = Твій банківський рахунок
+wg-minigame-riddle-18-wrong-3 = Твоє ліжко
 
-wg-minigame-riddle-19-question = What has a neck but no head?
-wg-minigame-riddle-19-answer = A bottle
-wg-minigame-riddle-19-wrong-1 = A coat
-wg-minigame-riddle-19-wrong-2 = A guitar case
-wg-minigame-riddle-19-wrong-3 = A borer
+wg-minigame-riddle-19-question = Що має шийку без голови?
+wg-minigame-riddle-19-answer = Пляшка
+wg-minigame-riddle-19-wrong-1 = Пальто
+wg-minigame-riddle-19-wrong-2 = Футляр для гітари
+wg-minigame-riddle-19-wrong-3 = Паразит
 
-wg-minigame-riddle-20-question = Feed me and I live. Give me a drink and I die. What am I?
-wg-minigame-riddle-20-answer = Fire
-wg-minigame-riddle-20-wrong-1 = A plant
-wg-minigame-riddle-20-wrong-2 = A slime
-wg-minigame-riddle-20-wrong-3 = A generator
+wg-minigame-riddle-20-question = Годуй мене — і я живу. Дай напитися — і я гину. Що я?
+wg-minigame-riddle-20-answer = Вогонь
+wg-minigame-riddle-20-wrong-1 = Рослина
+wg-minigame-riddle-20-wrong-2 = Слайм
+wg-minigame-riddle-20-wrong-3 = Генератор
 
-wg-minigame-riddle-21-question = What can fill a room but takes up no space?
-wg-minigame-riddle-21-answer = Light
-wg-minigame-riddle-21-wrong-1 = Air
-wg-minigame-riddle-21-wrong-2 = Plasma
-wg-minigame-riddle-21-wrong-3 = Water
+wg-minigame-riddle-21-question = Що заповнить цілу кімнату, хоча не займе в ній місця?
+wg-minigame-riddle-21-answer = Світло
+wg-minigame-riddle-21-wrong-1 = Повітря
+wg-minigame-riddle-21-wrong-2 = Плазма
+wg-minigame-riddle-21-wrong-3 = Вода
 
-wg-minigame-riddle-22-question = Forward I am heavy, backward I am not. What am I?
-wg-minigame-riddle-22-answer = Ton
-wg-minigame-riddle-22-wrong-1 = Ore
-wg-minigame-riddle-22-wrong-2 = Lead
-wg-minigame-riddle-22-wrong-3 = Rock
+wg-minigame-riddle-22-question = Прочитаєш прямо — зроблено з молока. Прочитаєш навпаки — виросло на полі. Яке це слово?
+wg-minigame-riddle-22-answer = Сир
+wg-minigame-riddle-22-wrong-1 = Мед
+wg-minigame-riddle-22-wrong-2 = Рис
+wg-minigame-riddle-22-wrong-3 = Лід
 
-wg-minigame-riddle-23-question = What has cities but no houses, oceans but no water, and roads but no traffic?
-wg-minigame-riddle-23-answer = A map
-wg-minigame-riddle-23-wrong-1 = A dead planet
-wg-minigame-riddle-23-wrong-2 = A dream
-wg-minigame-riddle-23-wrong-3 = A star chart
+wg-minigame-riddle-23-question = Є міста без будинків, океани без води й дороги без руху. Де це?
+wg-minigame-riddle-23-answer = На мапі
+wg-minigame-riddle-23-wrong-1 = На мертвій планеті
+wg-minigame-riddle-23-wrong-2 = Уві сні
+wg-minigame-riddle-23-wrong-3 = На зоряній мапі
 
-wg-minigame-riddle-24-question = The miner digs it, the smith melts it, the trader weighs it. Yet one in your pocket is worth only its number. What is it?
-wg-minigame-riddle-24-answer = A coin
-wg-minigame-riddle-24-wrong-1 = An ingot
-wg-minigame-riddle-24-wrong-2 = A gem
-wg-minigame-riddle-24-wrong-3 = A key
+wg-minigame-riddle-24-question = Гірник видобуває для неї метал, коваль його плавить, торговець зважує. А в кишені вона коштує рівно стільки, скільки на ній написано. Що це?
+wg-minigame-riddle-24-answer = Монета
+wg-minigame-riddle-24-wrong-1 = Зливок
+wg-minigame-riddle-24-wrong-2 = Самоцвіт
+wg-minigame-riddle-24-wrong-3 = Ключ

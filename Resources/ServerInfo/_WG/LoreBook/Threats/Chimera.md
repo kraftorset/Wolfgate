@@ -1,15 +1,15 @@
-  # Chimera
+  # Химера
 
-  Somebody wanted to terraform [Aerumna](Aerumna) fast. Nobody can say who, or when. The machinery left on the surface looks older than any landing on record, and nobody who knows more is admitting it. It was once stencilled with a programme's name. The stencils have been ground off every piece anyone has recovered. Their tool was a Letoferol-based biomass that would eat a hostile surface and leave something living behind. It was grown from a sample whose source nobody could name.
+  Хтось хотів швидко тераформувати [Аерумну](Aerumna). Хто саме й коли, ніхто не знає. Машини, залишені на поверхні, схожі на старіші за будь-яку задокументовану висадку. Ті, хто міг би знати більше, мовчать. Колись на машинах трафаретом нанесли назву програми. На кожній знайденій деталі цей напис зіскребли. Вони використали біомасу на основі летоферолу, яка мала поглинути ворожу поверхню й залишити після себе щось живе. Її виростили зі зразка невідомого походження.
 
-  It worked too well. The biomass smothered the whole surface, fouled the air, ran Letoferol through it like blood, and ate the survey team. What it left behind was [color=#c84040]Chimera[/color]: flesh that thinks, hunts, and makes more of itself out of whatever it catches.
+  Задум вдався надто добре. Біомаса задушила всю поверхню, отруїла повітря, пустила летоферол замість крові й поглинула розвідників. Після неї лишилася [color=#c84040]Химера[/color]: плоть, яка думає, полює й робить собі подібних з усього, що зловить.
 
-  ## Outbreaks
+  ## Спалахи
 
-  Chimera reach the wider sector on derelict ships and in sealed cargo. One clawed crewman is enough. The infected turn, the turned grow flesh across the decks, and the flesh plants pustules that burst into ticks.
+  Химера потрапляє до інших частин сектора на покинутих кораблях і в запечатаних вантажах. Досить одного подряпаного члена екіпажу. Заражені перетворюються, перетворені зарощують палуби плоттю, а плоть вирощує пустули, з яких вилуплюються кліщі.
 
-  Both navies keep standing orders for a Chimera outbreak: burn it, space it, and do not let it dock. During the war, the United Nations and the Dynasty each accused the other of breeding it on purpose. Neither says so now. Neither has taken it back.
+  Обидва флоти мають чинні накази на випадок спалаху. Спалити, викинути у вакуум і не давати стикуватися. Під час війни ООН і Династія звинувачували одна одну в навмисному вирощуванні Химери. Тепер про це мовчать. Жодна сторона своїх слів не відкликала.
 
-  ## Where It Is Now
+  ## Де вона зараз
 
-  After [the Collapse](WGLoreCollapse), the biomass on Aerumna died back, and the glare pulled away from [Carcinoma](WGLoreCarcinoma). That is where the sample came from. Carcinoma is the Chimera's home: one living world, and it was there long before anyone went looking.
+  Після [Колапсу](WGLoreCollapse) біомаса на Аерумні відступила, а сяйво спало з [Карциноми](WGLoreCarcinoma). Саме звідти привезли зразок. Карцинома — батьківщина Химери. Живий світ, що існував задовго до перших шукачів.

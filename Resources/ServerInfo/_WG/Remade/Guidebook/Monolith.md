@@ -1,40 +1,40 @@
-  # The Monolith and Its Gifts
+  # Моноліт і його дари
 
-  ## The Scion
+  ## Сціон
 
-  A **Scion** is a black stone about the size of a person. Wrench it down on an HV cable and it feeds power for nothing. Stand a **Tap** within 4 metres and set how hard you draw.
+  **Сціон** — чорний камінь завбільшки з людину. Прикрутіть його ключем на високовольтному кабелі, щоб живити мережу задарма. Установіть **пульт Моноліту** в межах 4 метрів і задайте силу відбору енергії.
 
-  The Tap comes as a flatpack from the autolathe. Unpack it, bolt it down, and open it.
+  Комплект пульта друкується на автотокарному верстаті. Розпакуйте його, прикрутіть і відкрийте панель.
 
-  ## Resonance
+  ## Резонанс
 
-  Drawing on the Scion raises its **resonance** from 0 to 100. The higher it is, the faster it climbs. Dead bodies near the stone speed it up too.
+  Відбір енергії зі Сціона піднімає **резонанс** від 0 до 100. Що він вищий, то швидше зростає. Мертві тіла поруч із каменем теж його пришвидшують.
 
-  - **Quiet**, under 15: nothing happens.
-  - **Hymn**, 15: whispers, and now and then something at the edge of your sight.
-  - **Growth**, 35: corruption starts to spread and the Remade come in waves.
-  - **Harvest**, 55: more corruption, bigger waves, tougher Remade.
-  - **Rapture**, 80: more again, and the worst of them.
-  - **Crescendo**, 100: the stone roots in place as the **Prime**. The whole sector is told, and everyone in it starts to hear the song.
+  - **Тиша**, нижче 15. Нічого не відбувається.
+  - **Гімн**, 15. Чути шепіт. Часом щось майне на краю поля зору.
+  - **Ріст**, 35. Починає поширюватися скверна, а Перероблені йдуть хвилями.
+  - **Жнива**, 55. Скверни стає більше, хвилі більшають, Перероблені міцнішають.
+  - **Екстаз**, 80. Загроза ще зростає, з’являються найгірші з Перероблених.
+  - **Крещендо**, 100. Камінь укорінюється як **Прайм**. У секторі оголошують тривогу, і всі починають чути пісню.
 
-  The only way down is to drag a dead body onto the Tap. Each one takes 5 off. Once the Prime has rooted nothing quiets it.
+  Знизити резонанс можна, лише перетягнувши мертве тіло на пульт. Кожне тіло знімає 5 одиниць. Коли Прайм укоріниться, його вже не втихомирити.
 
-  ## Gifts
+  ## Дари
 
-  Each Gift is a dial on the Tap. The dials add together and drive the climb.
+  Кожен дар має окремий регулятор на пульті. Значення регуляторів підсумовуються й визначають, як швидко зростає резонанс.
 
-  - **Power**: free electricity.
-  - **Matter**: fills a silo on the Scion's ship with steel, glass and plastic. You can't eject it as sheets, and anything a lathe makes from it sells for nothing.
-  - **Flesh**: heals the living nearby and slowly raises the dead. Anyone raised this way gets back up as one of the Remade the moment they die again.
-  - **Reach**: shorter jumps and longer sensors on the Scion's ship. Every jump adds resonance.
-  - **Ward**: a ship shield round the Scion's ship, far stronger than any generator and free to run. The dial and the resonance set how much it takes.
+  - **Енергія**. Безплатне живлення.
+  - **Матерія**. Наповнює сховище матеріалів корабля Сціона сталлю, склом і пластиком. Вийняти їх листами не можна. Речі, надруковані з них, нічого не коштують при продажу.
+  - **Плоть**. Лікує живих поруч і поволі піднімає мертвих. Той, кого підняли так, після наступної смерті відразу підводиться Переробленим.
+  - **Дальність**. Скорочує тривалість стрибків і збільшує дальність датчиків корабля Сціона. Кожен стрибок додає резонансу.
+  - **Захист**. Щит довкола корабля Сціона, значно потужніший за будь-який генератор. Діє задарма. Його міцність залежить від регулятора й резонансу.
 
-  A Prime holds Matter, Flesh, Reach and Ward at full and you can't turn them down. Its shield can't be broken and ship guns can't get through it. Other ships can't enter it either, so the only way aboard is on foot: in a suit or with a jetpack.
+  У Прайма Матерія, Плоть, Дальність і Захист постійно діють на повну. Убавити їх неможливо. Щит неможливо розбити, і корабельні гармати крізь нього не пробивають. Інші кораблі теж не можуть пройти. На борт доведеться діставатися самостійно, у скафандрі або з реактивним ранцем.
 
-  ## Shards
+  ## Уламки
 
-  A sharp tool or a welder on a bolted-down Scion chips off a **shard**. It is a power cell that never runs down. Chipping adds resonance. Once its Scion reaches Growth a shard that is set down starts to grow corruption in small patches, until you cut it free. A Scion that is still quiet can be sold, and so can its shards. Past that, nobody will buy.
+  Гострим інструментом або зварювальником можна відділити **уламок** від прикрученого Сціона. Він працює як батарея, що не розряджається. Відділення уламка додає резонансу. Після досягнення стадії Росту покладений уламок починає розрощувати невеликі ділянки скверни, доки його не виріжуть. Тихий Сціон та його уламки можна продати. Після цієї стадії покупців немає.
 
-  ## Corruption
+  ## Скверна
 
-  Corruption is living tissue that spreads across the deck from the stone. It slows the crew. A dead body that lies on it for 90 seconds turns into one of the Remade, unless it has no head. Fire kills it.
+  Скверна — жива тканина, що поширюється палубою від каменя й сповільнює екіпаж. Мертве тіло, яке пролежало на ній 90 секунд, стає Переробленим, якщо має голову. Вогонь убиває скверну.

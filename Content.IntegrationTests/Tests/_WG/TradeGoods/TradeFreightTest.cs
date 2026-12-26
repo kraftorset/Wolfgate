@@ -11,6 +11,7 @@ using Content.Server._WG.NpcCrew;
 using Content.Server._WG.TradeGoods.Systems;
 using Content.Server.Station.Systems;
 using Content.Shared._WG.Encounters;
+using Content.Shared._WG.Shuttles;
 using Content.Shared._WG.TradeGoods;
 using Content.Shared.Station.Components;
 using Robust.Shared.GameObjects;
@@ -544,6 +545,11 @@ public sealed class TradeFreightTest
             TradeTestWorld.MarketChute(entMan, map);
             var first = map.Grid.Owner;
             var (second, _) = TradeTestWorld.Station(entMan, map, new Vector2(0f, 60f), "WG test second stop");
+            const string depotKey = "wg-shuttle-poi-cargodepot";
+            var label = entMan.EnsureComponent<WGNavigationNameComponent>(second);
+            label.Key = depotKey;
+            label.OriginalName = TradeTestWorld.Name(entMan, second);
+            label.Suffix = " B";
             var ship = TradeTestWorld.Grid(entMan, map, new Vector2(0f, -60f), "WG test inbound freighter");
             var run = Run(entMan, MedicalManifest, first, second);
             Board(entMan, run, ship);
@@ -554,12 +560,16 @@ public sealed class TradeFreightTest
                 "A run that has not begun is not inbound yet.");
 
             comp.Begun = true;
-            Assert.That(freight.Inbound(), Does.Contain(("WG test inbound freighter", TradeTestWorld.Name(entMan, first), goods)));
+            Assert.That(freight.Inbound(), Does.Contain(("WG test inbound freighter", first, goods)));
 
             var dock = new WGCrewVirtualDockedEvent(ship, first);
             entMan.EventBus.RaiseEvent(EventSource.Local, ref dock);
-            Assert.That(freight.Inbound(), Does.Contain(("WG test inbound freighter", TradeTestWorld.Name(entMan, second), goods)),
+            Assert.That(freight.Inbound(), Does.Contain(("WG test inbound freighter", second, goods)),
                 "After its first stop a run is inbound to the next.");
+            var loader = entMan.SpawnAttachedTo(null, map.GridCoords);
+            var state = entMan.System<WGMarketCartridgeSystem>().BuildState(loader);
+            Assert.That(state.Alerts.Any(alert => alert.Text.Contains(loc.GetString(depotKey) + " B")), Is.True,
+                "The Market app publishes the inbound stop under its navigation name.");
 
             // Its radio call is still to come: players haven't heard of it yet.
             comp.Announcement = "wg-test-pending";

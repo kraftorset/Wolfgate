@@ -1,7 +1,7 @@
-wg-round-setup-ship-invalid = Select an available civilian ship before readying up.
-wg-round-setup-ship-no-sector = The sector has not loaded yet. Your account has not been charged.
-wg-round-setup-ship-load-failed = A safe ship spawn could not be prepared. Your account has not been charged.
-wg-round-setup-ship-gone = This crew no longer has a surviving ship to join.
-wg-round-setup-ship-bank-unavailable = This character cannot use their bank account for a ship purchase.
-wg-round-setup-ship-insufficient = Your selected character cannot afford this ship. Your account has not been charged.
-wg-round-setup-ship-failed = The ship launch failed. The purchase has been refunded to the paying character.
+wg-round-setup-ship-invalid = Виберіть доступний цивільний корабель, перш ніж підтвердити готовність.
+wg-round-setup-ship-no-sector = Сектор ще не завантажився. Гроші з рахунку не списано.
+wg-round-setup-ship-load-failed = Не вдалося підготувати безпечне місце появи корабля. Гроші з рахунку не списано.
+wg-round-setup-ship-gone = У цього екіпажу більше немає вцілілого корабля, на який можна приєднатися.
+wg-round-setup-ship-bank-unavailable = Цей персонаж не може купити корабель зі свого банківського рахунку.
+wg-round-setup-ship-insufficient = Вибраному персонажу бракує грошей на цей корабель. Гроші з рахунку не списано.
+wg-round-setup-ship-failed = Корабель не вдалося запустити. Гроші повернуто персонажу, який оплатив покупку.

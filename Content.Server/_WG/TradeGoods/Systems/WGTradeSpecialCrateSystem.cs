@@ -74,7 +74,7 @@ public sealed partial class WGTradeSpecialCrateSystem : EntitySystem
             return;
 
         var ship = args.Ship is { } shipUid && !TerminatingOrDeleted(shipUid) ? Name(shipUid) : Name(args.Seller);
-        _market.Announce(Loc.GetString("wg-trade-consignment-delivered", ("ship", ship), ("station", Name(args.Grid))), args.Grid);
+        _market.Announce(Loc.GetString("wg-trade-consignment-delivered", ("ship", ship), ("station", _market.StationGridName(args.Grid))), args.Grid);
     }
 
     public override void Update(float frameTime)
@@ -107,14 +107,14 @@ public sealed partial class WGTradeSpecialCrateSystem : EntitySystem
             if (xform.GridUid == consignment.Origin && now > consignment.Deadline
                 || now > consignment.Deadline + consignment.Window)
             {
-                Recall(uid, xform, consignment, Loc.GetString("wg-trade-consignment-lapsed", ("station", Name(destination))));
+                Recall(uid, xform, consignment, Loc.GetString("wg-trade-consignment-lapsed", ("station", _market.StationGridName(destination))));
                 continue;
             }
 
             if (origin.Carrier is { } carrier && carrier != consignment.Announced && xform.GridUid == carrier)
             {
                 consignment.Announced = carrier;
-                _market.Announce(Loc.GetString("wg-trade-consignment-taken", ("ship", Name(carrier)), ("station", Name(destination))),
+                _market.Announce(Loc.GetString("wg-trade-consignment-taken", ("ship", Name(carrier)), ("station", _market.StationGridName(destination))),
                     destination, consignment.Origin);
             }
         }
@@ -198,7 +198,7 @@ public sealed partial class WGTradeSpecialCrateSystem : EntitySystem
         consignment.Deadline = _timing.CurTime + consignment.Window;
 
         _market.Announce(Loc.GetString("wg-trade-consignment-start",
-            ("station", Name(destination)), ("origin", Name(originGrid)),
+            ("station", _market.StationGridName(destination)), ("origin", _market.StationGridName(originGrid)),
             ("value", consignment.Value + consignment.OnTimeBonus), ("minutes", (int) consignment.Window.TotalMinutes)),
             destination, originGrid);
 
@@ -209,16 +209,10 @@ public sealed partial class WGTradeSpecialCrateSystem : EntitySystem
     {
         var minutes = Math.Max(0, (int) Math.Ceiling((ent.Comp.Deadline - _timing.CurTime).TotalMinutes));
         args.PushMarkup(Loc.GetString("wg-trade-consignment-examine",
-            ("station", StationLabel(ent.Comp.Destination)),
+            ("station", _market.StationGridName(ent.Comp.Destination)),
             ("value", ent.Comp.Value + ent.Comp.OnTimeBonus),
             ("minutes", minutes),
             ("elsewhere", ent.Comp.Elsewhere)));
-    }
-
-    /// <summary>A station's name, or a placeholder once it is gone.</summary>
-    private string StationLabel(EntityUid? grid)
-    {
-        return grid is { } uid && !TerminatingOrDeleted(uid) ? Name(uid) : Loc.GetString("wg-trade-unknown-station");
     }
 
     /// <summary>Open consignments for the Market app: where they go, where they wait, who carries them and what they pay.</summary>
@@ -229,7 +223,7 @@ public sealed partial class WGTradeSpecialCrateSystem : EntitySystem
         {
             if (consignment.Destination is { } dest && !TerminatingOrDeleted(dest))
             {
-                yield return (dest, StationLabel(consignment.Origin),
+                yield return (dest, _market.StationGridName(consignment.Origin),
                     consignment.Announced is { } ship && !TerminatingOrDeleted(ship) ? Name(ship) : null,
                     consignment.Deadline, consignment.Value + consignment.OnTimeBonus);
             }

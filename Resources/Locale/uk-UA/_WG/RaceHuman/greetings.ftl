@@ -1,153 +1,153 @@
-wg-greeting-verb = Greet: { $greeting }
-wg-greeting-verb-category = Greet
-wg-greeting-verb-theirs = Their way: { $greeting }
-wg-greeting-verb-own = Your way: { $greeting }
-wg-greeting-too-soon = You and { THE($target) } greeted each other a moment ago.
-wg-greeting-far = { CAPITALIZE(THE($target)) } is too far away to greet.
-wg-greeting-alert-name = Return the greeting
-wg-greeting-alert-desc = Click to greet them back the same way. You can also leave it.
+wg-greeting-verb = Привітатися: { $greeting }
+wg-greeting-verb-category = Привітатися
+wg-greeting-verb-theirs = За їхнім звичаєм: { $greeting }
+wg-greeting-verb-own = За вашим звичаєм: { $greeting }
+wg-greeting-too-soon = Ви й { THE($target) } щойно привіталися.
+wg-greeting-far = { CAPITALIZE(THE($target)) } надто далеко для привітання.
+wg-greeting-alert-name = Відповісти на привітання
+wg-greeting-alert-desc = Натисніть, щоб привітатися у відповідь таким самим жестом. Можете й не відповідати.
 
-wg-greeting-human = shake hands
-wg-greeting-human-self = You shake hands with { THE($target) }.
-wg-greeting-human-target = { CAPITALIZE(THE($user)) } shakes your hand.
-wg-greeting-human-others = { CAPITALIZE(THE($user)) } shakes hands with { THE($target) }.
+wg-greeting-human = потиснути руку
+wg-greeting-human-self = Ви тиснете руку. Ваш співрозмовник — { THE($target) }.
+wg-greeting-human-target = { CAPITALIZE(THE($user)) } тисне вам руку.
+wg-greeting-human-others = { CAPITALIZE(THE($user)) } тисне руку персонажу «{ THE($target) }».
 
-wg-greeting-arachnid = tap a rhythm on the hand
-wg-greeting-arachnid-self = You tap a slow rhythm on the back of { POSS-ADJ($target) } hand, as if on a thread.
-wg-greeting-arachnid-target = { CAPITALIZE(THE($user)) } taps a slow rhythm on the back of your hand, as if on a thread.
-wg-greeting-arachnid-others = { CAPITALIZE(THE($user)) } taps a slow rhythm on the back of { POSS-ADJ($target) } hand.
+wg-greeting-arachnid = вистукати ритм на кисті
+wg-greeting-arachnid-self = Ви повільно вистукуєте ритм на тильному боці { POSS-ADJ($target) } кисті, немов на нитці.
+wg-greeting-arachnid-target = { CAPITALIZE(THE($user)) } повільно вистукує ритм на тильному боці вашої кисті, немов на нитці.
+wg-greeting-arachnid-others = { CAPITALIZE(THE($user)) } повільно вистукує ритм на тильному боці { POSS-ADJ($target) } кисті.
 
-wg-greeting-avali = dip the head and click
-wg-greeting-avali-self = You dip your head low to { THE($target) } and click your tongue twice.
-wg-greeting-avali-target = { CAPITALIZE(THE($user)) } dips { POSS-ADJ($user) } head low to you and clicks twice.
-wg-greeting-avali-others = { CAPITALIZE(THE($user)) } dips { POSS-ADJ($user) } head low to { THE($target) } and clicks twice.
+wg-greeting-avali = схилити голову й клацнути язиком
+wg-greeting-avali-self = Ви низько схиляєте голову й двічі клацаєте язиком. Ваш співрозмовник — { THE($target) }.
+wg-greeting-avali-target = { CAPITALIZE(THE($user)) } схиляється перед вами, і { POSS-ADJ($user) } голова опускається низько. Лунає два клацання.
+wg-greeting-avali-others = { CAPITALIZE(THE($user)) } вітає персонажа «{ THE($target) }»: { POSS-ADJ($user) } голова низько схиляється, лунає два клацання.
 
-wg-greeting-chitinid = knock on the shoulder
-wg-greeting-chitinid-self = You knock twice on { POSS-ADJ($target) } shoulder, as if on a shell.
-wg-greeting-chitinid-target = { CAPITALIZE(THE($user)) } knocks twice on your shoulder, as if on a shell.
-wg-greeting-chitinid-others = { CAPITALIZE(THE($user)) } knocks twice on { POSS-ADJ($target) } shoulder.
+wg-greeting-chitinid = постукати по плечу
+wg-greeting-chitinid-self = Ви двічі стукаєте по { POSS-ADJ($target) } плечу, немов по панциру.
+wg-greeting-chitinid-target = { CAPITALIZE(THE($user)) } двічі стукає по вашому плечу, немов по панциру.
+wg-greeting-chitinid-others = { CAPITALIZE(THE($user)) } двічі стукає по { POSS-ADJ($target) } плечу.
 
-wg-greeting-diona = sway together
-wg-greeting-diona-self = You rest a hand on { POSS-ADJ($target) } shoulder and sway once, slowly.
-wg-greeting-diona-target = { CAPITALIZE(THE($user)) } rests a hand on your shoulder and sways once, slowly.
-wg-greeting-diona-others = { CAPITALIZE(THE($user)) } rests a hand on { POSS-ADJ($target) } shoulder and sways once, slowly.
+wg-greeting-diona = погойдатися разом
+wg-greeting-diona-self = Ви кладете руку на { POSS-ADJ($target) } плече і раз повільно погойдуєтеся.
+wg-greeting-diona-target = { CAPITALIZE(THE($user)) } кладе руку на ваше плече і раз повільно погойдується.
+wg-greeting-diona-others = { CAPITALIZE(THE($user)) } кладе руку на { POSS-ADJ($target) } плече і раз повільно погойдується.
 
-wg-greeting-dwarf = bump forearms
-wg-greeting-dwarf-self = You bump forearms with { THE($target) }, hard enough to feel it.
-wg-greeting-dwarf-target = { CAPITALIZE(THE($user)) } bumps forearms with you, hard enough to feel it.
-wg-greeting-dwarf-others = { CAPITALIZE(THE($user)) } bumps forearms with { THE($target) }.
+wg-greeting-dwarf = стукнутися передпліччями
+wg-greeting-dwarf-self = Ви й { THE($target) } відчутно стукаєтеся передпліччями.
+wg-greeting-dwarf-target = { CAPITALIZE(THE($user)) } відчутно стукається з вами передпліччям.
+wg-greeting-dwarf-others = { CAPITALIZE(THE($user)) } і { THE($target) } стукаються передпліччями.
 
-wg-greeting-felinid = blink slowly
-wg-greeting-felinid-self = You look at { THE($target) } and blink slowly.
-wg-greeting-felinid-target = { CAPITALIZE(THE($user)) } looks at you and blinks slowly.
-wg-greeting-felinid-others = { CAPITALIZE(THE($user)) } looks at { THE($target) } and blinks slowly.
+wg-greeting-felinid = повільно кліпнути
+wg-greeting-felinid-self = Ви повертаєте погляд до персонажа «{ THE($target) }» і повільно кліпаєте.
+wg-greeting-felinid-target = { CAPITALIZE(THE($user)) } дивиться на вас і повільно кліпає.
+wg-greeting-felinid-others = { CAPITALIZE(THE($user)) } дивиться в бік персонажа «{ THE($target) }» і повільно кліпає.
 
-wg-greeting-felionoid = bump heads
-wg-greeting-felionoid-self = You lean in and bump heads with { THE($target) }.
-wg-greeting-felionoid-target = { CAPITALIZE(THE($user)) } leans in and bumps heads with you.
-wg-greeting-felionoid-others = { CAPITALIZE(THE($user)) } leans in and bumps heads with { THE($target) }.
+wg-greeting-felionoid = торкнутися головами
+wg-greeting-felionoid-self = Ви нахиляєтеся до персонажа «{ THE($target) }» й торкаєтеся головою.
+wg-greeting-felionoid-target = { CAPITALIZE(THE($user)) } нахиляється до вас і торкається головою.
+wg-greeting-felionoid-others = { CAPITALIZE(THE($user)) } нахиляється до персонажа «{ THE($target) }» й торкається головою.
 
-wg-greeting-feroxi = smile with closed lips
-wg-greeting-feroxi-self = You smile at { THE($target) } with your lips shut over your teeth.
-wg-greeting-feroxi-target = { CAPITALIZE(THE($user)) } smiles at you with { POSS-ADJ($user) } lips shut over { POSS-ADJ($user) } teeth.
-wg-greeting-feroxi-others = { CAPITALIZE(THE($user)) } smiles at { THE($target) } with { POSS-ADJ($user) } lips shut.
+wg-greeting-feroxi = усміхнутися зі стуленими губами
+wg-greeting-feroxi-self = Ви всміхаєтеся персонажу «{ THE($target) }» зі стуленими губами, ховаючи зуби.
+wg-greeting-feroxi-target = { CAPITALIZE(THE($user)) } усміхається вам. { CAPITALIZE(POSS-ADJ($user)) } губи стулені й ховають { POSS-ADJ($user) } зуби.
+wg-greeting-feroxi-others = { CAPITALIZE(THE($user)) } усміхається персонажу «{ THE($target) }». { CAPITALIZE(POSS-ADJ($user)) } губи стулені.
 
-wg-greeting-goblin = spit and slap palms
-wg-greeting-goblin-self = You spit in your palm and slap { POSS-ADJ($target) } hand with it.
-wg-greeting-goblin-target = { CAPITALIZE(THE($user)) } spits in { POSS-ADJ($user) } palm and slaps your hand with it.
-wg-greeting-goblin-others = { CAPITALIZE(THE($user)) } spits in { POSS-ADJ($user) } palm and slaps { POSS-ADJ($target) } hand with it.
+wg-greeting-goblin = плюнути в долоню й ляснути долонею
+wg-greeting-goblin-self = Ви плюєте у свою долоню й ляскаєте нею по { POSS-ADJ($target) } руці.
+wg-greeting-goblin-target = { CAPITALIZE(THE($user)) } плює у { POSS-ADJ($user) } долоню й ляскає нею по вашій руці.
+wg-greeting-goblin-others = { CAPITALIZE(THE($user)) } плює у { POSS-ADJ($user) } долоню й ляскає нею по { POSS-ADJ($target) } руці.
 
-wg-greeting-harpy = whistle three notes
-wg-greeting-harpy-self = You whistle three rising notes to { THE($target) }.
-wg-greeting-harpy-target = { CAPITALIZE(THE($user)) } whistles three rising notes to you.
-wg-greeting-harpy-others = { CAPITALIZE(THE($user)) } whistles three rising notes to { THE($target) }.
+wg-greeting-harpy = просвистіти три ноти
+wg-greeting-harpy-self = Ви вітаєте персонажа «{ THE($target) }» трьома висхідними нотами свисту.
+wg-greeting-harpy-target = { CAPITALIZE(THE($user)) } вітає вас трьома висхідними нотами свисту.
+wg-greeting-harpy-others = { CAPITALIZE(THE($user)) } вітає персонажа «{ THE($target) }» трьома висхідними нотами свисту.
 
-wg-greeting-ipc = tap out a code
-wg-greeting-ipc-self = You tap a short code on your chest and wait for { THE($target) } to answer.
-wg-greeting-ipc-target = { CAPITALIZE(THE($user)) } taps a short code on { POSS-ADJ($user) } chest and waits for you to answer.
-wg-greeting-ipc-others = { CAPITALIZE(THE($user)) } taps a short code on { POSS-ADJ($user) } chest and waits for { THE($target) }.
+wg-greeting-ipc = вистукати код
+wg-greeting-ipc-self = Ви вистукуєте короткий код на грудях і чекаєте відповіді від персонажа «{ THE($target) }».
+wg-greeting-ipc-target = { CAPITALIZE(THE($user)) } вистукує короткий код на { POSS-ADJ($user) } грудях і чекає вашої відповіді.
+wg-greeting-ipc-others = { CAPITALIZE(THE($user)) } вистукує короткий код на { POSS-ADJ($user) } грудях і чекає відповіді від персонажа «{ THE($target) }».
 
-wg-greeting-moth = brush raised fingers
-wg-greeting-moth-self = You raise two fingers like feelers and brush them against { POSS-ADJ($target) } hand.
-wg-greeting-moth-target = { CAPITALIZE(THE($user)) } raises two fingers like feelers and brushes them against your hand.
-wg-greeting-moth-others = { CAPITALIZE(THE($user)) } raises two fingers like feelers and brushes them against { POSS-ADJ($target) } hand.
+wg-greeting-moth = провести піднятими пальцями по руці
+wg-greeting-moth-self = Ви піднімаєте два пальці, наче вусики, й легенько торкаєтеся ними { POSS-ADJ($target) } руки.
+wg-greeting-moth-target = { CAPITALIZE(THE($user)) } піднімає два пальці, наче вусики, й легенько торкається ними вашої руки.
+wg-greeting-moth-others = { CAPITALIZE(THE($user)) } піднімає два пальці, наче вусики, й легенько торкається ними { POSS-ADJ($target) } руки.
 
-wg-greeting-oni = bow deeply
-wg-greeting-oni-self = You set your fists on your knees and bow deeply to { THE($target) }.
-wg-greeting-oni-target = { CAPITALIZE(THE($user)) } sets { POSS-ADJ($user) } fists on { POSS-ADJ($user) } knees and bows deeply to you.
-wg-greeting-oni-others = { CAPITALIZE(THE($user)) } sets { POSS-ADJ($user) } fists on { POSS-ADJ($user) } knees and bows deeply to { THE($target) }.
+wg-greeting-oni = глибоко вклонитися
+wg-greeting-oni-self = Ви спираєте кулаки на коліна й глибоко вклоняєтеся перед персонажем «{ THE($target) }».
+wg-greeting-oni-target = { CAPITALIZE(THE($user)) } глибоко вклоняється перед вами, спираючи { POSS-ADJ($user) } кулаки на { POSS-ADJ($user) } коліна.
+wg-greeting-oni-others = { CAPITALIZE(THE($user)) } глибоко вклоняється перед персонажем «{ THE($target) }», спираючи { POSS-ADJ($user) } кулаки на { POSS-ADJ($user) } коліна.
 
-wg-greeting-protogen = lower a palm from the face
-wg-greeting-protogen-self = You hold a flat palm before your face, then lower it to { THE($target) }.
-wg-greeting-protogen-target = { CAPITALIZE(THE($user)) } holds a flat palm before { POSS-ADJ($user) } face, then lowers it to you.
-wg-greeting-protogen-others = { CAPITALIZE(THE($user)) } holds a flat palm before { POSS-ADJ($user) } face, then lowers it to { THE($target) }.
+wg-greeting-protogen = опустити долоню від обличчя
+wg-greeting-protogen-self = Ви тримаєте розкриту долоню перед обличчям і опускаєте її в бік персонажа «{ THE($target) }».
+wg-greeting-protogen-target = { CAPITALIZE(THE($user)) } тримає розкриту долоню перед { POSS-ADJ($user) } обличчям і опускає її у ваш бік.
+wg-greeting-protogen-others = { CAPITALIZE(THE($user)) } тримає розкриту долоню перед { POSS-ADJ($user) } обличчям і опускає її в бік персонажа «{ THE($target) }».
 
-wg-greeting-reptilian = lower the head and stamp
-wg-greeting-reptilian-self = You lower your head to { THE($target) } and stamp once, slow and heavy.
-wg-greeting-reptilian-target = { CAPITALIZE(THE($user)) } lowers { POSS-ADJ($user) } head to you and stamps once, slow and heavy.
-wg-greeting-reptilian-others = { CAPITALIZE(THE($user)) } lowers { POSS-ADJ($user) } head to { THE($target) } and stamps once, slow and heavy.
+wg-greeting-reptilian = схилити голову й тупнути
+wg-greeting-reptilian-self = Ви схиляєте голову перед персонажем «{ THE($target) }» і раз повільно, важко тупаєте.
+wg-greeting-reptilian-target = { CAPITALIZE(THE($user)) } вітає вас. { CAPITALIZE(POSS-ADJ($user)) } голова схиляється, і лунає один повільний, важкий тупіт.
+wg-greeting-reptilian-others = { CAPITALIZE(THE($user)) } вітає персонажа «{ THE($target) }»: { POSS-ADJ($user) } голова схиляється, і лунає один повільний, важкий тупіт.
 
-wg-greeting-resomi = bob and chirp
-wg-greeting-resomi-self = You bob your head three quick times and chirp at { THE($target) }.
-wg-greeting-resomi-target = { CAPITALIZE(THE($user)) } bobs { POSS-ADJ($user) } head three quick times and chirps at you.
-wg-greeting-resomi-others = { CAPITALIZE(THE($user)) } bobs { POSS-ADJ($user) } head three quick times and chirps at { THE($target) }.
+wg-greeting-resomi = кивнути й цвірінькнути
+wg-greeting-resomi-self = Ви тричі швидко киваєте й цвірінькаєте в бік персонажа «{ THE($target) }».
+wg-greeting-resomi-target = { CAPITALIZE(THE($user)) } вітає вас. { CAPITALIZE(POSS-ADJ($user)) } голова тричі швидко киває, а тоді лунає цвірінькання.
+wg-greeting-resomi-others = { CAPITALIZE(THE($user)) } вітає персонажа «{ THE($target) }»: { POSS-ADJ($user) } голова тричі швидко киває, а тоді лунає цвірінькання.
 
-wg-greeting-rodentia = show empty hands
-wg-greeting-rodentia-self = You twitch your nose and show { THE($target) } that both your hands are empty.
-wg-greeting-rodentia-target = { CAPITALIZE(THE($user)) } twitches { POSS-ADJ($user) } nose and shows you two empty hands.
-wg-greeting-rodentia-others = { CAPITALIZE(THE($user)) } twitches { POSS-ADJ($user) } nose and shows { THE($target) } two empty hands.
+wg-greeting-rodentia = показати порожні долоні
+wg-greeting-rodentia-self = Ви смикаєте носом і показуєте персонажу «{ THE($target) }», що обидві руки порожні.
+wg-greeting-rodentia-target = { CAPITALIZE(THE($user)) } показує вам дві порожні долоні. { CAPITALIZE(POSS-ADJ($user)) } ніс при цьому сіпається.
+wg-greeting-rodentia-others = { CAPITALIZE(THE($user)) } показує персонажу «{ THE($target) }» дві порожні долоні. { CAPITALIZE(POSS-ADJ($user)) } ніс при цьому сіпається.
 
-wg-greeting-shadekin = shut the eyes
-wg-greeting-shadekin-self = You shut your eyes for one slow breath in front of { THE($target) }.
-wg-greeting-shadekin-target = { CAPITALIZE(THE($user)) } shuts { POSS-ADJ($user) } eyes for one slow breath in front of you.
-wg-greeting-shadekin-others = { CAPITALIZE(THE($user)) } shuts { POSS-ADJ($user) } eyes for one slow breath in front of { THE($target) }.
+wg-greeting-shadekin = заплющити очі
+wg-greeting-shadekin-self = Ви заплющуєте очі на один повільний вдих перед персонажем «{ THE($target) }».
+wg-greeting-shadekin-target = { CAPITALIZE(THE($user)) } стоїть перед вами. { CAPITALIZE(POSS-ADJ($user)) } очі заплющуються на один повільний вдих.
+wg-greeting-shadekin-others = { CAPITALIZE(THE($user)) } стоїть перед персонажем «{ THE($target) }». { CAPITALIZE(POSS-ADJ($user)) } очі заплющуються на один повільний вдих.
 
-wg-greeting-skrell = cross arms and hum
-wg-greeting-skrell-self = You cross your arms over your chest and hum a low note to { THE($target) }.
-wg-greeting-skrell-target = { CAPITALIZE(THE($user)) } crosses { POSS-ADJ($user) } arms over { POSS-ADJ($user) } chest and hums a low note to you.
-wg-greeting-skrell-others = { CAPITALIZE(THE($user)) } crosses { POSS-ADJ($user) } arms over { POSS-ADJ($user) } chest and hums a low note to { THE($target) }.
+wg-greeting-skrell = схрестити руки й загудіти
+wg-greeting-skrell-self = Ви схрещуєте руки на грудях і наспівуєте низьку ноту персонажу «{ THE($target) }».
+wg-greeting-skrell-target = { CAPITALIZE(THE($user)) } наспівує вам низьку ноту. { CAPITALIZE(POSS-ADJ($user)) } руки схрещені на { POSS-ADJ($user) } грудях.
+wg-greeting-skrell-others = { CAPITALIZE(THE($user)) } наспівує низьку ноту персонажу «{ THE($target) }». { CAPITALIZE(POSS-ADJ($user)) } руки схрещені на { POSS-ADJ($user) } грудях.
 
-wg-greeting-slimeperson = press palms
-wg-greeting-slimeperson-self = You press palms with { THE($target) } and hold it a moment.
-wg-greeting-slimeperson-target = { CAPITALIZE(THE($user)) } presses palms with you and holds it a moment.
-wg-greeting-slimeperson-others = { CAPITALIZE(THE($user)) } and { THE($target) } press their palms together for a moment.
+wg-greeting-slimeperson = притиснутися долонями
+wg-greeting-slimeperson-self = Ви й { THE($target) } на мить притискаєте долоні одне до одного.
+wg-greeting-slimeperson-target = { CAPITALIZE(THE($user)) } на мить притискає свої долоні до ваших.
+wg-greeting-slimeperson-others = { CAPITALIZE(THE($user)) } і { THE($target) } на мить притискають долоні одне до одного.
 
-wg-greeting-synth = tap the temple
-wg-greeting-synth-self = You tap two fingers to your temple and nod to { THE($target) }.
-wg-greeting-synth-target = { CAPITALIZE(THE($user)) } taps two fingers to { POSS-ADJ($user) } temple and nods to you.
-wg-greeting-synth-others = { CAPITALIZE(THE($user)) } taps two fingers to { POSS-ADJ($user) } temple and nods to { THE($target) }.
+wg-greeting-synth = стукнути по скроні
+wg-greeting-synth-self = Ви стукаєте двома пальцями по скроні й киваєте персонажу «{ THE($target) }».
+wg-greeting-synth-target = { CAPITALIZE(THE($user)) } стукає двома пальцями по { POSS-ADJ($user) } скроні й киває вам.
+wg-greeting-synth-others = { CAPITALIZE(THE($user)) } стукає двома пальцями по { POSS-ADJ($user) } скроні й киває персонажу «{ THE($target) }».
 
-wg-greeting-tajaran = welcome a guest
-wg-greeting-tajaran-self = You press a hand to your heart and open it to { THE($target) }, as to a guest.
-wg-greeting-tajaran-target = { CAPITALIZE(THE($user)) } presses a hand to { POSS-ADJ($user) } heart and opens it to you, as to a guest.
-wg-greeting-tajaran-others = { CAPITALIZE(THE($user)) } presses a hand to { POSS-ADJ($user) } heart and opens it to { THE($target) }, as to a guest.
+wg-greeting-tajaran = привітати як гостя
+wg-greeting-tajaran-self = Ви притискаєте долоню до серця, а тоді простягаєте її до персонажа «{ THE($target) }», наче вітаєте гостя.
+wg-greeting-tajaran-target = { CAPITALIZE(THE($user)) } притискає долоню до { POSS-ADJ($user) } серця, а тоді простягає її до вас, наче вітає гостя.
+wg-greeting-tajaran-others = { CAPITALIZE(THE($user)) } притискає долоню до { POSS-ADJ($user) } серця, а тоді простягає її до персонажа «{ THE($target) }», наче вітає гостя.
 
-wg-greeting-thaven = touch brow and chest
-wg-greeting-thaven-self = You touch your brow, then your chest, and hold still for { THE($target) }.
-wg-greeting-thaven-target = { CAPITALIZE(THE($user)) } touches { POSS-ADJ($user) } brow, then { POSS-ADJ($user) } chest, and holds still for you.
-wg-greeting-thaven-others = { CAPITALIZE(THE($user)) } touches { POSS-ADJ($user) } brow, then { POSS-ADJ($user) } chest, and holds still for { THE($target) }.
+wg-greeting-thaven = торкнутися чола й грудей
+wg-greeting-thaven-self = Ви торкаєтеся чола, тоді грудей і завмираєте перед персонажем «{ THE($target) }».
+wg-greeting-thaven-target = { CAPITALIZE(THE($user)) } торкається { POSS-ADJ($user) } чола, тоді { POSS-ADJ($user) } грудей і завмирає перед вами.
+wg-greeting-thaven-others = { CAPITALIZE(THE($user)) } торкається { POSS-ADJ($user) } чола, тоді { POSS-ADJ($user) } грудей і завмирає перед персонажем «{ THE($target) }».
 
-wg-greeting-vox = show open hands and click
-wg-greeting-vox-self = You show { THE($target) } your open hands and click twice.
-wg-greeting-vox-target = { CAPITALIZE(THE($user)) } shows you open hands and clicks twice.
-wg-greeting-vox-others = { CAPITALIZE(THE($user)) } shows { THE($target) } open hands and clicks twice.
+wg-greeting-vox = показати відкриті долоні й клацнути
+wg-greeting-vox-self = Ви показуєте персонажу «{ THE($target) }» відкриті долоні й двічі клацаєте.
+wg-greeting-vox-target = { CAPITALIZE(THE($user)) } показує вам відкриті долоні й двічі клацає.
+wg-greeting-vox-others = { CAPITALIZE(THE($user)) } показує персонажу «{ THE($target) }» відкриті долоні й двічі клацає.
 
-wg-greeting-vulpkanin = touch noses
-wg-greeting-vulpkanin-self = You lean in and touch noses with { THE($target) }.
-wg-greeting-vulpkanin-target = { CAPITALIZE(THE($user)) } leans in and touches noses with you.
-wg-greeting-vulpkanin-others = { CAPITALIZE(THE($user)) } leans in and touches noses with { THE($target) }.
+wg-greeting-vulpkanin = торкнутися носами
+wg-greeting-vulpkanin-self = Ви нахиляєтеся до персонажа «{ THE($target) }» й торкаєтеся носом.
+wg-greeting-vulpkanin-target = { CAPITALIZE(THE($user)) } нахиляється до вас, і ви торкаєтеся носами.
+wg-greeting-vulpkanin-others = { CAPITALIZE(THE($user)) } нахиляється до персонажа «{ THE($target) }», і вони торкаються носами.
 
-wg-greeting-canine = offer a hand to sniff
-wg-greeting-canine-self = You hold out the back of your hand for { THE($target) } to sniff.
-wg-greeting-canine-target = { CAPITALIZE(THE($user)) } holds out the back of { POSS-ADJ($user) } hand for you to sniff.
-wg-greeting-canine-others = { CAPITALIZE(THE($user)) } holds out the back of { POSS-ADJ($user) } hand for { THE($target) } to sniff.
+wg-greeting-canine = підставити руку для обнюхування
+wg-greeting-canine-self = Ви підставляєте тильний бік кисті. Тепер { THE($target) } може її обнюхати.
+wg-greeting-canine-target = { CAPITALIZE(THE($user)) } підставляє тильний бік { POSS-ADJ($user) } кисті, щоб ви могли її обнюхати.
+wg-greeting-canine-others = { CAPITALIZE(THE($user)) } підставляє тильний бік { POSS-ADJ($user) } кисті. { CAPITALIZE(THE($target)) } може її обнюхати.
 
-wg-greeting-moyo = pulse a hand like light
-wg-greeting-moyo-self = You open and close your hand at { THE($target) }, twice and slowly, like a light in deep water.
-wg-greeting-moyo-target = { CAPITALIZE(THE($user)) } opens and closes { POSS-ADJ($user) } hand at you, twice and slowly, like a light in deep water.
-wg-greeting-moyo-others = { CAPITALIZE(THE($user)) } opens and closes { POSS-ADJ($user) } hand at { THE($target) }, twice and slowly.
+wg-greeting-moyo = стиснути й розтиснути долоню, наче подати світловий сигнал
+wg-greeting-moyo-self = Ви двічі повільно стискаєте й розтискаєте долоню в бік персонажа «{ THE($target) }», наче подаєте світловий сигнал у глибокій воді.
+wg-greeting-moyo-target = { CAPITALIZE(THE($user)) } вітає вас. { CAPITALIZE(POSS-ADJ($user)) } долоня двічі повільно стискається й розтискається, наче блимає в глибокій воді.
+wg-greeting-moyo-others = { CAPITALIZE(THE($user)) } вітає персонажа «{ THE($target) }»: { POSS-ADJ($user) } долоня двічі повільно стискається й розтискається, наче блимає в глибокій воді.
 
-wg-greeting-wave = wave
-wg-greeting-wave-self = You wave to { THE($target) } from a step away.
-wg-greeting-wave-target = { CAPITALIZE(THE($user)) } waves to you from a step away.
-wg-greeting-wave-others = { CAPITALIZE(THE($user)) } waves to { THE($target) } from a step away.
+wg-greeting-wave = помахати рукою
+wg-greeting-wave-self = Ви з відстані одного кроку махаєте рукою персонажу «{ THE($target) }».
+wg-greeting-wave-target = { CAPITALIZE(THE($user)) } махає вам рукою з відстані одного кроку.
+wg-greeting-wave-others = { CAPITALIZE(THE($user)) } махає рукою персонажу «{ THE($target) }» з відстані одного кроку.

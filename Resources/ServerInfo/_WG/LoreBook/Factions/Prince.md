@@ -1,35 +1,35 @@
-  # The Prince
+  # Принц
 
-  *"She is well. She asks after the anchors."*
+  *«Вона почувається добре. Питає про якорі».*
 
-  *The Prince's answer, whenever he is asked about his mother.*
+  *Так Принц відповідає щоразу, коли його питають про матір.*
 
-  The Prince is the son of [the Sultan](WGLoreSultan). Since the Long Night, he has been the only person to enter her throne room. Everything the sector knows of her now, it knows from him.
+  Принц — син [Султана](WGLoreSultan). Від Довгої ночі лише він заходить до її тронної зали. Усе, що сектор тепер знає про неї, відомо з його слів.
 
-  ## A Title Before a Name
+  ## Титул перед іменем
 
-  He is not the first Prince. The Dynasty has had others, and each was called her son. Each spoke with her authority, and each grew old while she did not. Their tombs are kept aboard Helios, and the Vanguard tends them.
+  Він не перший Принц. У Династії були інші. Кожного називали її сином. Кожен говорив від її імені, і кожен старів, поки вона залишалася такою самою. Їхні гробниці зберігають на борту Геліоса, де за ними доглядає Авангард.
 
-  Nobody outside the Dynasty has been told how a Prince is chosen. Nobody has been told whether "son" has always meant what outsiders take it to mean. The Dynasty does not think the question polite.
+  Поза Династією нікому не казали, як обирають Принца. Нікому не казали й того, чи слово «син» завжди означало те, що в ньому чують сторонні. Династія вважає це питання нечемним.
 
-  ## What He Does
+  ## Що він робить
 
-  The Grand Vizier commands the [Vanguard](PDV_Entry), and the Sultan's edicts still come through the Vizier under her seal. The Prince commands nobody. He carries her word to places a sealed edict cannot go, and he brings back what he has seen.
+  Великий візир командує [Авангардом](PDV_Entry). Накази Султана досі надходять через нього під її печаткою. Принц ніким не командує. Він несе її слово туди, куди не доходить запечатаний указ, і повертається з тим, що побачив.
 
-  He travels with the Vanguard more often than the court would like. Soldiers who will never see the throne room have stood a watch beside him. Many of them hold the line a little longer for it.
+  Він частіше літає з Авангардом, ніж хотілося б двору. Солдати, які ніколи не побачать тронної зали, стояли з ним в одній варті. Багато хто з них завдяки цьому тримається трохи довше.
 
-  ## What People Say
+  ## Що кажуть люди
 
-  - Outsiders say the Sultan died in the Long Night, and that the Prince rules from behind a closed door.
-  - The Vanguard says he is the one person she will see, because he is the only one who can bear to.
-  - The Bench has noted that he has never once claimed anything for himself. It has not decided what that proves.
+  - Сторонні кажуть, що Султан померла під час Довгої ночі, а Принц править з-за зачинених дверей.
+  - Авангард каже, що вона бачиться лише з ним, бо лише він може витримати цю зустріч.
+  - Суд відзначив, що він жодного разу не заявляв права на щось для себе. Що саме це доводить, Суд ще не вирішив.
 
-  ## From the Record
+  ## З архіву
 
-  *Bench clerk's note, after a request to see the Sultan in person was refused.*
+  *Запис писаря Суду після відмови в проханні побачитися із Султаном особисто.*
 
-  "You may leave your message at the door. I will tell you what she says."
+  «Можете лишити повідомлення біля дверей. Я передам вам її відповідь».
 
-  "And if she says nothing?"
+  «А якщо вона нічого не скаже?»
 
-  "Then I will tell you that."
+  «Тоді я так і скажу».

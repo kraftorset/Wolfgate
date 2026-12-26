@@ -1,13 +1,13 @@
-  # Carcinoma
+  # Карцинома
 
-  The world nobody charted until [the Collapse](WGLoreCollapse) pulled the glare away from it. It is a planet that is alive.
+  Цього світу не було на жодній мапі, доки [Колапс](WGLoreCollapse) не прибрав сліпуче сяйво. Це жива планета.
 
-  Bone fields, meat marsh and scab shores cover the surface. Blood lakes pool in its low places, their banks clotted hard. Ventricles in the ground breathe out carbon dioxide, so the air is poison to anything that did not grow there. Bring your own.
+  Поверхню вкривають кістяні поля, м’ясні болота й береги зі струпів. У низинах розлилися озера крові, а їхні береги затверділи від згустків. Шлуночки в землі видихають вуглекислий газ. Це повітря отруйне для всього, що тут не виросло. Беріть із собою власний запас.
 
-  The natives are burrowers and meat spiders, immune to the air and hungry for anything that is not. Pimples on the ground swell and burst when you walk close.
+  Тут живуть рийці й м’ясні павуки. Повітря їм не шкодить, а всі інші для них здобич. Пухирі на землі набрякають і лускають, коли до них наближаються.
 
-  ## Home of the Chimera
+  ## Батьківщина Химери
 
-  This is where the [Chimera](WGLoreChimera) come from. The biomass that smothered Aerumna was grown from a sample of it, taken by someone who has never said how they reached a world nobody had charted.
+  Звідси походить [Химера](WGLoreChimera). Біомасу, яка задушила Аерумну, виростили зі зразка, взятого на Карциномі. Той, хто приніс його, ніколи не пояснював, як дістався до світу, якого не було на мапах.
 
-  Pilgrims tell of a [color=#c84040]fountain of life[/color] somewhere on its surface. Few who go looking come back to say whether it is real.
+  Паломники розповідають про [color=#c84040]джерело життя[/color] десь на поверхні. Мало хто з тих, хто його шукає, повертається, щоб сказати, чи воно справжнє.

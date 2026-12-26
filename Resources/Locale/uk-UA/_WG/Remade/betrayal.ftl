@@ -1,35 +1,35 @@
 # Remade betrayal: the dead's own voices, false announcements and the body giving way.
 
-wg-betrayal-area-door = by the {$door}
-wg-betrayal-area-grid = aboard the {$ship}
-wg-betrayal-area-unknown = somewhere in the dark
+wg-betrayal-area-door = біля дверей «{$door}»
+wg-betrayal-area-grid = на борту «{$ship}»
+wg-betrayal-area-unknown = десь у темряві
 
-wg-betrayal-lure-1 = ...help... I'm {$area}... please...
-wg-betrayal-lure-2 = ...is anyone there... {$area}... it hurts...
-wg-betrayal-lure-3 = ...please... I'm {$area}... don't leave me...
-wg-betrayal-lure-4 = ...I can't move... {$area}... somebody...
-wg-betrayal-lure-5 = ...they're gone now... I'm {$area}... come quickly...
-wg-betrayal-lure-6 = ...I'm {$area}... it's so cold... please...
+wg-betrayal-lure-1 = …допоможіть… я {$area}… будь ласка…
+wg-betrayal-lure-2 = …хтось тут є… {$area}… боляче…
+wg-betrayal-lure-3 = …будь ласка… я {$area}… не лишайте мене…
+wg-betrayal-lure-4 = …не можу рухатися… {$area}… хто-небудь…
+wg-betrayal-lure-5 = …вони пішли… я {$area}… швидше…
+wg-betrayal-lure-6 = …я {$area}… так холодно… будь ласка…
 
-wg-betrayal-announce-1 = Evacuation shuttle docking at the Frontier Outpost in 2 minutes. Proceed to the departure lounge.
-wg-betrayal-announce-2 = Hull breach detected on deck 3. Seal your suits and await rescue.
-wg-betrayal-announce-3 = All hands, the quarantine is lifted. Return to your stations.
-wg-betrayal-announce-4 = The Frontier Outpost is in lockdown. Do not approach the docking ring.
-wg-betrayal-announce-5 = Emergency shuttle arriving in 90 seconds. Boarding is first come, first served.
-wg-betrayal-announce-6 = Medical teams are on their way. Stay where you are.
-wg-betrayal-announce-7 = Power failure across the sector. Rescue is delayed.
-wg-betrayal-announce-8 = This is a recorded message. Nobody is coming.
+wg-betrayal-announce-1 = Евакуаційний шатл пристикується до форпосту «Фронтир» за 2 хвилини. Прямуйте до зали відправлення.
+wg-betrayal-announce-2 = Виявлено пробоїну в корпусі на палубі 3. Загерметизуйте скафандри й чекайте на рятувальників.
+wg-betrayal-announce-3 = Усім членам екіпажу: карантин знято. Повертайтеся на свої пости.
+wg-betrayal-announce-4 = Форпост «Фронтир» заблоковано. Не наближайтеся до стикувального кільця.
+wg-betrayal-announce-5 = Аварійний шатл прибуде за 90 секунд. Посадка в порядку черги.
+wg-betrayal-announce-6 = Медичні бригади вже в дорозі. Залишайтеся на місці.
+wg-betrayal-announce-7 = Збій живлення в усьому секторі. Рятувальники затримуються.
+wg-betrayal-announce-8 = Це записане повідомлення. Ніхто не прийде.
 
-wg-betrayal-pda-wrap = [color=#6a9fd6]\[PDA\] {$name}:[/color] {$message}
-wg-betrayal-pda-1 = Where did everyone go? I can't find anyone.
-wg-betrayal-pda-2 = It's cold in here. Come and get me.
-wg-betrayal-pda-3 = I'm behind the door. Open it.
-wg-betrayal-pda-4 = Did you see what they did to me?
-wg-betrayal-pda-5 = Don't trust the lights.
-wg-betrayal-pda-6 = I can hear you walking. Wait for me.
-wg-betrayal-pda-7 = They fixed me. Come and see.
-wg-betrayal-pda-8 = You left me there.
+wg-betrayal-pda-wrap = [color=#6a9fd6]\[КПК\] {$name}:[/color] {$message}
+wg-betrayal-pda-1 = Куди всі поділися? Нікого не можу знайти.
+wg-betrayal-pda-2 = Тут холодно. Прийди по мене.
+wg-betrayal-pda-3 = Я за дверима. Відчини.
+wg-betrayal-pda-4 = Ти бачив, що вони зі мною зробили?
+wg-betrayal-pda-5 = Не довіряй світлу.
+wg-betrayal-pda-6 = Я чую твої кроки. Зачекай мене.
+wg-betrayal-pda-7 = Вони мене полагодили. Іди подивись.
+wg-betrayal-pda-8 = Ти мене там покинув.
 
-wg-betrayal-drop = Your hand lets go of { THE($item) }.
-wg-betrayal-nosebleed = Your nose is bleeding.
-wg-betrayal-twitch = Your body jerks without you.
+wg-betrayal-drop = Ваша рука випускає предмет «{ THE($item) }».
+wg-betrayal-nosebleed = У вас із носа тече кров.
+wg-betrayal-twitch = Ваше тіло мимоволі здригається.

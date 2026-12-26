@@ -1,48 +1,52 @@
-bounty-contract-collection-name-warrants = Warrants
-wg-encounter-bounty-author = Sector Warrant Office
-wg-encounter-bounty-paid = Warrant on {$name} ({$title}) claimed. {$amount} { $amount ->
-        [one] thaler has
-       *[other] thalers have
-    } been paid into your account.
+bounty-contract-collection-name-warrants = Ордери
+wg-encounter-bounty-author = Бюро ордерів сектора
+wg-encounter-bounty-paid = Ордер виконано. Ціль — {$name} ({$title}). На ваш рахунок надійшло {$amount} { $amount ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }.
 
-wg-crew-navigation-fugitive = Fugitive
+wg-crew-navigation-fugitive = Утікач
 
-wg-encounter-name-fugitive-petty = Petty fugitive {$designation}
-wg-encounter-name-fugitive-wanted = Wanted fugitive {$designation}
-wg-encounter-name-fugitive-dangerous = Dangerous fugitive {$designation}
-wg-encounter-name-fugitive-most-wanted = Most wanted fugitive {$designation}
+wg-encounter-name-fugitive-petty = Утікач за дрібний злочин {$designation}
+wg-encounter-name-fugitive-wanted = Розшукуваний утікач {$designation}
+wg-encounter-name-fugitive-dangerous = Небезпечний утікач {$designation}
+wg-encounter-name-fugitive-most-wanted = Найрозшукуваніший утікач {$designation}
 
-wg-bounty-title-fugitive-petty = Petty fugitive
-wg-bounty-title-fugitive-wanted = Wanted fugitive
-wg-bounty-title-fugitive-dangerous = Dangerous fugitive
-wg-bounty-title-fugitive-most-wanted = Most wanted fugitive
+wg-bounty-title-fugitive-petty = Утікач за дрібний злочин
+wg-bounty-title-fugitive-wanted = Розшукуваний утікач
+wg-bounty-title-fugitive-dangerous = Небезпечний утікач
+wg-bounty-title-fugitive-most-wanted = Найрозшукуваніший утікач
 
-wg-bounty-desc-fugitive-petty = {$name} jumped bail and is running in {$ship}, a small unarmed hull with a pilot. Runs from player ships. Paid when {$name} is dead.
-wg-bounty-desc-fugitive-wanted = {$name} is wanted for armed robbery and is running in {$ship}, a light armed hull with guards. Runs from ships and shoots back. Paid when {$name} is dead.
-wg-bounty-desc-fugitive-dangerous = {$name} is wanted for murder and is running in {$ship}, a gunship with a hard crew. Runs from ships and hits back hard. Paid when {$name} is dead.
-wg-bounty-desc-fugitive-most-wanted = {$name} is the most wanted outlaw in the sector, flying {$ship}, a warship with a full crew. Runs until fired on, then fights. Paid when {$name} is dead.
+wg-bounty-desc-fugitive-petty = Після звільнення під заставу {$name} не з’явився на засідання суду. Переховується на невеликому неозброєному судні {$ship} з пілотом. Уникає кораблів гравців. Винагорода після загибелі цілі: {$name}.
+wg-bounty-desc-fugitive-wanted = {$name} у розшуку за збройний розбій. Переховується на легкому озброєному судні {$ship} з охороною. Тікає від кораблів і відстрілюється. Винагорода після загибелі цілі: {$name}.
+wg-bounty-desc-fugitive-dangerous = {$name} у розшуку за вбивство. Переховується на канонерському кораблі {$ship} з досвідченим екіпажем. Тікає від кораблів і веде щільний вогонь у відповідь. Винагорода після загибелі цілі: {$name}.
+wg-bounty-desc-fugitive-most-wanted = {$name} — найрозшукуваніший злочинець сектора. Літає на бойовому кораблі {$ship} з повним екіпажем. Тікає, доки по ньому не відкриють вогонь, тоді вступає в бій. Винагорода після загибелі цілі: {$name}.
 
-wg-bounty-broadcast-fugitive = All vessels: a warrant is out on {$name}, last seen aboard {$ship}. {$reward} { $reward ->
-        [one] thaler
-       *[other] thalers
-    }, dead. Details on the Warrants board.
+wg-bounty-broadcast-fugitive = Усім суднам. Видано ордер на {$name}. Останнє відоме місце — борт судна {$ship}. Винагорода за ліквідацію — {$reward} { $reward ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }. Подробиці на дошці ордерів.
 
 # Docking clamps
-wg-clamps-sender = Docking control
-wg-clamps-engaged = Docking clamps from {$ship} have hold of this ship. It cannot undock or jump until they are released at that ship's helm or it loses power.
-wg-clamps-released = The docking clamps have let go.
-wg-clamps-refuse = Docking clamps hold the ship. Release them at the other ship's helm or cut its power.
-wg-clamps-release-verb = Release docking clamps
-wg-clamps-release-done = Clamps released.
-wg-clamps-engaged-popup = CLUNK! Docking clamps lock onto the hull!
-wg-clamps-examine-held = [color=#ff6040]Docking clamps from {$ship} hold this ship. It cannot undock or jump until they are released at that ship's helm or it loses power.[/color]
-wg-clamps-examine-holding = [color=#ff6040]Its docking clamps hold {$ships}. Alt-click to release them.[/color]
-wg-clamps-examine-port = [color=#ff6040]Docking clamps are locked onto this port.[/color]
-wg-clamps-alert-name = Docking clamps engaged
-wg-clamps-alert-desc = Another ship's docking clamps hold this one. It cannot undock or jump until they are released at that ship's helm or it loses power.
-wg-clamps-screen-held = DOCKING CLAMPS ENGAGED
-wg-clamps-screen-held-by = Held by {$ships}. Release at its helm or cut its power.
-wg-clamps-screen-holding = CLAMPS HOLDING
-wg-clamps-screen-holding-ships = Our clamps hold {$ships}. Alt-click the helm to release.
-wg-clamps-screen-refused = UNDOCK REFUSED: the clamps will not let go.
-wg-clamps-screen-button = CLAMPED
+wg-clamps-sender = Служба стикування
+wg-clamps-engaged = Стикувальні затискачі судна {$ship} утримують цей корабель. Відстикування і стрибок заблоковано, доки їх не відпустять із консолі пілота того судна або воно не втратить живлення.
+wg-clamps-released = Стикувальні затискачі відпустили корабель.
+wg-clamps-refuse = Стикувальні затискачі утримують корабель. Відпустіть їх із консолі пілота іншого судна або знеструмте його.
+wg-clamps-release-verb = Відпустити стикувальні затискачі
+wg-clamps-release-done = Затискачі відпущено.
+wg-clamps-engaged-popup = КЛАЦ! Стикувальні затискачі вчепилися в корпус!
+wg-clamps-examine-held = [color=#ff6040]Стикувальні затискачі судна {$ship} утримують цей корабель. Відстикування і стрибок заблоковано, доки їх не відпустять із консолі пілота того судна або воно не втратить живлення.[/color]
+wg-clamps-examine-holding = [color=#ff6040]Його стикувальні затискачі утримують {$ships}. Натисніть із Alt, щоб їх відпустити.[/color]
+wg-clamps-examine-port = [color=#ff6040]Стикувальні затискачі заблокували цей порт.[/color]
+wg-clamps-alert-name = Стикувальні затискачі замкнені
+wg-clamps-alert-desc = Стикувальні затискачі іншого судна утримують цей корабель. Відстикування і стрибок заблоковано, доки їх не відпустять із консолі пілота того судна або воно не втратить живлення.
+wg-clamps-screen-held = СТИКУВАЛЬНІ ЗАТИСКАЧІ ЗАМКНЕНІ
+wg-clamps-screen-held-by = Утримує {$ships}. Відпустіть затискачі з його консолі пілота або знеструмте його.
+wg-clamps-screen-holding = ЗАТИСКАЧІ УТРИМУЮТЬ СУДНО
+wg-clamps-screen-holding-ships = Наші затискачі утримують {$ships}. Натисніть із Alt на консоль пілота, щоб відпустити їх.
+wg-clamps-screen-refused = ВІДСТИКУВАННЯ ЗАБЛОКОВАНО. Затискачі замкнені.
+wg-clamps-screen-button = ЗАФІКСОВАНО

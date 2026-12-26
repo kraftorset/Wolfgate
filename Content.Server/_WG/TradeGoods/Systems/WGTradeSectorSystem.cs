@@ -156,7 +156,7 @@ public sealed partial class WGTradeSectorSystem : EntitySystem
         foreach (var station in encounter.Stops)
         {
             if (!TerminatingOrDeleted(station))
-                _market.Announce(Loc.GetString(line, ("station", Name(station))), station);
+                _market.Announce(Loc.GetString(line, ("station", _market.StationGridName(station))), station);
         }
     }
 
@@ -211,7 +211,7 @@ public sealed partial class WGTradeSectorSystem : EntitySystem
             {
                 var profile = _market.Profile(station);
                 _market.Announce(Loc.GetString("wg-trade-blockade-landed",
-                    ("station", Name(station)), ("factor", WGTradeMarketSystem.Shown(profile.BlockadeFactor))), station);
+                    ("station", _market.StationGridName(station)), ("factor", WGTradeMarketSystem.Shown(profile.BlockadeFactor))), station);
             }
 
             return;
@@ -225,7 +225,7 @@ public sealed partial class WGTradeSectorSystem : EntitySystem
         var sourceAlive = attempt.Source is not { } source || !TerminatingOrDeleted(source);
         if (!sourceAlive && now < attempt.Deadline)
         {
-            _market.Announce(Loc.GetString("wg-trade-blockade-driven-off", ("station", Name(station))), station);
+            _market.Announce(Loc.GetString("wg-trade-blockade-driven-off", ("station", _market.StationGridName(station))), station);
             return;
         }
 
@@ -238,12 +238,12 @@ public sealed partial class WGTradeSectorSystem : EntitySystem
             return;
 
         var names = string.Join(", ", ships.Select(ship => Name(ship)));
-        _market.Announce(Loc.GetString("wg-trade-blockade-broken", ("station", Name(station)), ("ships", names)), station);
+        _market.Announce(Loc.GetString("wg-trade-blockade-broken", ("station", _market.StationGridName(station)), ("ships", names)), station);
 
         var bounty = _market.Profile(station).ReliefBounty;
         if (bounty > 0)
         {
-            _rewards.PayCrews(Loc.GetString("wg-trade-relief-name", ("station", Name(station))),
+            _rewards.PayCrews(Loc.GetString("wg-trade-relief-name", ("station", _market.StationGridName(station))),
                 $"blockade relief at {ToPrettyString(station)}", bounty, ships, "running the blockade of");
         }
     }
@@ -293,7 +293,7 @@ public sealed partial class WGTradeSectorSystem : EntitySystem
         // Off-the-books stations are only named to the underground companies.
         foreach (var hidden in new[] { false, true })
         {
-            var stations = grids.Where(grid => _market.IsHiddenMarket(grid) == hidden).Select(grid => Name(grid)).ToList();
+            var stations = grids.Where(grid => _market.IsHiddenMarket(grid) == hidden).Select(grid => _market.StationGridName(grid)).ToList();
             if (stations.Count == 0)
                 continue;
 

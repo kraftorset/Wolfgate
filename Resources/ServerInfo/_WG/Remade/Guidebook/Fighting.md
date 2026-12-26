@@ -1,76 +1,76 @@
-  # Fighting the Remade
+  # Бій із Переробленими
 
-  ## Limbs
+  ## Кінцівки
 
-  Every Remade is built of limbs. The torso takes only a fraction of a hit, so shooting the body barely works. Take the limbs off.
+  Тіло кожного Переробленого складається з окремих кінцівок. Тулуб отримує лише частину шкоди, тож постріли в корпус малоефективні. Відтинайте кінцівки.
 
-  - Slashing and piercing sever a limb easily. Blunt and heat sever it poorly.
-  - Aim at a limb with the target selector. Unaimed hits land on a random one.
-  - Legs give speed, arms give melee damage, the head gives sight and voice. A limb that comes off also costs the Remade a chunk of its health.
-  - A Remade with no legs crawls. With no arms it can barely hurt anyone.
+  - Різані й колоті удари легко відтинають кінцівку. Тупі удари й нагрів для цього менш придатні.
+  - Виберіть кінцівку в меню прицілювання. Без прицілювання удар припаде навмання.
+  - Ноги дають швидкість, руки визначають шкоду зблизька, а голова відповідає за зір і голос. Втрата кінцівки також забирає частину здоров’я Переробленого.
+  - Перероблений без ніг повзає. Без рук він майже не може завдати шкоди.
 
-  ## When One Has Hold of You
+  ## Якщо вас схопили
 
-  A slasher, leaper, twitcher or hunter drives a limb through you and holds you there, biting. You can't walk. You keep what is in your hands, and you can shoot and swing.
+  Різник, стрибун, смикун або мисливець пронизує вас кінцівкою й тримає, поки кусає. Ходити неможливо. Речі лишаються в руках, тож можна стріляти й замахуватися.
 
-  - It rears back first. Step out of reach and the stab misses.
-  - Tap your movement keys to tear yourself off it. It reels for a moment, and nothing can pin you again for a few seconds. Use them.
-  - Cut off the limb it holds you with, or hurt it enough, and it lets go.
-  - Anyone can shove it off you, or drag you clear.
-  - A hopper jumps on and clings instead. It slows you. Thrash about with your movement keys to throw it off.
+  - Істота спершу відхиляється назад. Вийдіть за межі її досяжності, і вона промахнеться.
+  - Натискайте клавіші руху, щоб зіскочити з кінцівки. Істота на мить відсахнеться, і протягом кількох секунд вас не можна пронизати знову. Скористайтеся цим часом.
+  - Відтніть кінцівку, якою істота вас тримає, або завдайте їй достатньо шкоди. Тоді вона відпустить.
+  - Будь-хто може відштовхнути її або відтягнути вас.
+  - Стрибунець натомість стрибає на вас і чіпляється. Він сповільнює рух. Натискайте клавіші руху, щоб скинути його.
 
-  While it bites, a slasher keeps stabbing with its other blade. Take that arm off and it stops.
+  Різник кусає й водночас коле іншим лезом. Якщо відтяти ту руку, удари припиняться.
 
-  ## When You Go Down
+  ## Якщо впали
 
-  The Remade don't leave you where you fall. A slasher, leaper or hopper takes hold and drags you off to wherever the most of them are, and it won't stop to fight anyone on the way. There they eat you. If you are in critical condition, two of them at it are enough to start taking limbs.
+  Перероблені не лишають вас там, де ви впали. Різник, стрибун або стрибунець схопить вас і потягне туди, де їх найбільше, не зупиняючись для бою дорогою. Там вони почнуть вас пожирати. Якщо ваш стан критичний, двох вистачить, щоб почати відривати кінцівки.
 
-  - Hurt the one dragging and it lets go. A couple of good hits is enough.
-  - Or take hold of your friend yourself and pull them back.
-  - With no others to take you to, it eats you where you lie.
-  - The big ones, brutes and the like, never drag anyone. They eat you where you fell, however many others are near.
+  - Завдайте шкоди істоті, яка вас тягне, і вона відпустить. Вистачить кількох влучних ударів.
+  - Можете самі схопити товариша й відтягнути його назад.
+  - Якщо решти зграї поблизу немає, істота їстиме вас там, де ви лежите.
+  - Великі істоти, як-от громили, нікого не тягнуть. Вони пожирають здобич там, де вона впала, хоч би скільки інших було поряд.
 
-  Being held by one is survivable. Being held with others around you is not: with three of them round you while you are pinned they start pulling your limbs off, and with two once you are in critical condition. Don't fight alone, and get whoever is pinned free first.
+  Захоплення однією істотою можна пережити. Коли вас утримують, троє Перероблених поруч уже починають відривати кінцівки. У критичному стані вистачить двох. Бийтеся разом і насамперед звільняйте захоплених.
 
-  ## How They Hunt
+  ## Як вони полюють
 
-  The Remade work together.
+  Перероблені діють разом.
 
-  - One that finds you with none of its own near stays out of your sight and follows you. It is calling the rest, and you won't hear it.
-  - If one shows itself, screams and runs, another is waiting where it is going. Don't follow it round a corner.
-  - Together they try to spread out round you and then all come at once, but they may rush before they are in place.
-  - One that has been following you, within about thirteen paces, rushes you if you keep your back to it for a couple of seconds.
-  - Hurting one, or walking up to it, starts the fight at once. That is often better than letting them gather.
-  - The big ones don't wait for anybody.
+  - Знайшовши вас наодинці, істота йде слідом поза полем зору. Вона кличе решту, але ви цього не почуєте.
+  - Якщо одна істота показується, кричить і тікає, інша чекає там, куди вона біжить. Не женіться за нею за ріг.
+  - Разом вони розходяться довкола вас, щоб напасти разом. Іноді кидаються вперед, перш ніж устигнуть оточити.
+  - Істота, яка йшла слідом у межах приблизно тринадцяти кроків, кинеться на вас, якщо ви на кілька секунд повернетеся до неї спиною.
+  - Удар або наближення починають бій одразу. Часто так краще, ніж чекати, поки збереться зграя.
+  - Великі істоти нікого не чекають.
 
-  ## Fire
+  ## Вогонь
 
-  Fire kills corruption. Set it alight with a flamethrower, a welder or an explosion.
+  Вогонь убиває скверну. Підпаліть її вогнеметом, зварювальником або вибухом.
 
-  - Corruption that burns away leaves the tile **scorched** for about 10 minutes. Nothing grows back on a scorched tile until that runs out.
-  - Remade take extra from heat.
-  - A hunter that was burned does not get back up.
+  - Згоріла скверна лишає клітинку **випаленою** приблизно на 10 хвилин. Доки цей час не мине, там нічого не відросте.
+  - Перероблені отримують додаткову шкоду від нагріву.
+  - Спалений мисливець більше не підводиться.
 
-  ## Stopping the Dead Getting Up
+  ## Як завадити мертвим підвестися
 
-  A dead body on corruption turns after 90 seconds. Move it off the corruption, burn it, or take the head. A body with no head never turns.
+  Тіло на скверні перетворюється за 90 секунд. Приберіть його зі скверни, спаліть або відтніть голову. Тіло без голови не перетворюється.
 
-  **Necrotoxin** works too. A body with at least one unit of it in the blood never turns. Inject a corpse with a necrotoxin pen and it stays down.
+  **Некротоксин** теж діє. Тіло зі щонайменше однією одиницею некротоксину в крові не перетвориться. Уколіть його ін’єктором некротоксину, щоб воно лишилося лежати.
 
-  ## Necrotoxin
+  ## Некротоксин
 
-  A thick brown poison. It is hard on the Remade and mild on the living.
+  Густа коричнева отрута, що сильно шкодить Переробленим і слабо діє на живих.
 
-  - Make it in a chemical reactor: one part mercury, one part sulfur and one part ammonia make three parts necrotoxin.
-  - A Remade with it in the blood takes poison damage every second, more with more in it, until it clears. A full pen is close to a dead slasher on its own.
-  - Splashed or sprayed on a Remade it burns where it lands.
-  - A living crewman only takes a little poison from it. It still hurts. Don't inject yourself.
+  - У хімічному реакторі з однієї частини ртуті, однієї частини сірки й однієї частини аміаку утворюються три частини некротоксину.
+  - Перероблений із некротоксином у крові щосекунди зазнає отруєння, доки речовина не виведеться. Що її більше, то сильніша шкода. Майже цілого різника можна вбити одним повним ін’єктором.
+  - Якщо бризнути або розпилити некротоксин на Переробленого, він обпече місце потрапляння.
+  - Живий член екіпажу теж зазнає легкого отруєння. Не вводьте некротоксин собі.
 
-  ## The Plasma Cutter
+  ## Плазмовий різак
 
-  A short arc of plasma, made for hull plating. It takes limbs off the Remade in two or three shots on a limb.
+  Інструмент для різання обшивки випускає коротку дугу плазми. Двох-трьох пострілів у кінцівку досить, щоб відтяти її.
 
-  - Print it in an autolathe: steel, glass, plasma and plastic.
-  - It reaches 7 tiles and holds about 40 shots. Recharge it in a wall charger.
-  - The arc also burns corruption away.
-  - It does nothing to the Prime. See [Ending an Outbreak](WGRemadeEnding).
+  - Надрукуйте різак на автотокарному верстаті зі сталі, скла, плазми й пластику.
+  - Дальність — 7 клітинок, заряду вистачає приблизно на 40 пострілів. Заряджається в настінному зарядному пристрої.
+  - Плазмова дуга також випалює скверну.
+  - На Прайм різак не діє. Див. [«Як зупинити спалах»](WGRemadeEnding).

@@ -1,8 +1,8 @@
-job-name-wg-pdv-jarrah = PDV Jarrah
-job-description-wg-pdv-jarrah = You are a field surgeon of the Vanguard. Keep your brothers in arms on their feet and patch them up between battles.
-job-supervisors-wg-pdv-jarrah = the PDV Denasvar, Asvaran and Grand Vizier
-highlights-pdv-jarrah = Jarrah, Medic, Corpsman, Doc, PDV
-ent-WGPdvJarrahIDCard = PDV jarrah ID card
-    .desc = An identification card of one of the Vanguard's field surgeons.
-ent-WGPdvJarrahPDA = PDV jarrah PDA
-    .desc = A basic personal computer for access restriction and organization, manufactured in the Phaethon Dynasty.
+job-name-wg-pdv-jarrah = Джаррах ПДВ
+job-description-wg-pdv-jarrah = Ти польовий хірург Авангарду. Допомагай побратимам триматися на ногах і лікуй їх між боями.
+job-supervisors-wg-pdv-jarrah = денасвар, асваран і Великий візир ПДВ
+highlights-pdv-jarrah = Jarrah, Medic, Corpsman, Doc, PDV, джаррах, медик, лікар, ПДВ
+ent-WGPdvJarrahIDCard = ID-картка джарраха ПДВ
+    .desc = Посвідчення польового хірурга Авангарду.
+ent-WGPdvJarrahPDA = КПК джарраха ПДВ
+    .desc = Базовий особистий комп’ютер для контролю доступу й організації роботи. Виготовлений у Династії Фаетон.

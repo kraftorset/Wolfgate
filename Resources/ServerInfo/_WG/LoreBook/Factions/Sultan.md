@@ -1,67 +1,67 @@
-  # The Sultan
+  # Султан
 
-  *"Hold."*
+  *«Тримайтеся».*
 
-  *The only thing the Sultan said to the Vanguard during the Long Night.*
+  *Єдине, що Султан сказала Авангарду під час Довгої ночі.*
 
-  The [Phaethon Dynasty](PDV_Entry) is ruled by one woman, and she is called the **Sultan**. Not Sultana: that is a consort's title, and she is no one's consort. She rules in her own right. The Dynasty says she has done so since its first year, and that there has only ever been one Sultan. Foreigners who correct the title are corrected in turn, and not always gently.
+  [Династією Фаетон](PDV_Entry) править одна жінка з титулом **Султан**. «Султана» — титул дружини правителя. Влада цієї жінки належить їй самій. Династія каже, що вона править із першого року й іншого Султана ніколи не було. Коли чужоземці виправляють титул, їх виправляють у відповідь. Іноді дуже різко.
 
-  Very few people outside the Dynasty have seen her, and fewer have spoken to her. Her name is not used. Her face is on no banner, only the insignia of her people, a [color=#a070e0]purple sun[/color]. Her edicts come through the Grand Vizier, sealed, and nobody has ever seen her sign one. Her son, [the Prince](WGLorePrince), sometimes travels with the Vanguard and speaks with her authority. He is not the first to hold that title, and she has buried every Prince before him.
+  Мало хто поза Династією її бачив і ще менше людей із нею говорили. Її ім’я не вживають. На прапорах є тільки знак її народу — [color=#a070e0]пурпурове сонце[/color]. Запечатані укази надходять через Великого візира. Ніхто не бачив, як вона їх підписує. Її син, [Принц](WGLorePrince), часом літає з Авангардом і говорить від її імені. Він не перший носій цього титулу. Усіх попередніх Принців вона поховала.
 
-  ## The Sun and the S
+  ## Сонце й літера S
 
-  The Dynasty's sun was purple in Kyphrus' atmosphere long before Kyphrus fell. When the pillars woke, their fields rose the same colour. The Vanguard does not think that is a coincidence.
+  Сонце Династії виглядало пурпуровим крізь атмосферу Кіфруса задовго до його падіння. Коли стовпи прокинулися, їхні поля піднялися того самого кольору. Авангард не вважає це збігом.
 
-  The blood-red S on Vanguard banners and calling cards is not hers. It is the Syndicate's mark, cut from the wrecks the Dynasty salvaged, and the Vanguard flies it as a trophy. Foreigners think it stands for the Sultan. The Vanguard has never corrected them.
+  Криваво-червона S на прапорах і візитках Авангарду належала Синдикатові. Династія вирізала цей знак із підібраних уламків. Авангард носить його як трофей. Сторонні думають, що це перша літера титулу Султана. Авангард їх ніколи не виправляв.
 
-  ## The Ship
+  ## Корабель
 
-  The Dynasty says she came on the *Phaethon* with the first of its people, and that she has lived through every year since. Nobody explains how this can be. Nobody in the Dynasty seems to feel it needs explaining.
+  Династія каже, що вона прибула на *«Фаетоні»* з першими зі свого народу й прожила кожен рік відтоді. Ніхто не пояснює, як це можливо. У Династії, схоже, ніхто й не бачить потреби це пояснювати.
 
-  Her throne room aboard Helios is said to be older than the station built around it. The few who have seen it describe a chair bolted to the deck, facing a wall of dead screens. It is said that she remembers a blue sky turning grey.
+  Кажуть, тронна зала на борту Геліоса старша за станцію, зведену довкола неї. Нечисленні свідки описують крісло, прикручене до палуби перед стіною мертвих екранів. Кажуть, вона пам’ятає, як блакитне небо стало сірим.
 
-  ## The Long Night
+  ## Довга ніч
 
-  When Kyphrus fell, [the Lattice](WGLoreLattice) was not yet whole. For forty days the pillars woke one by one, and the Unmooring came in through the gaps between them. Out at the sector's edge, the UN fleet was coming apart.
+  Коли Кіфрус упав, [Решітка](WGLoreLattice) ще не була цілою. Сорок днів стовпи прокидалися один за одним, а Роз’єднання просочувалося між ними. На краю сектора флот ООН розпадався.
 
-  The inner worlds did not. Clocks kept time. Instruments agreed with each other. People slept in their own beds and woke up as themselves.
+  Внутрішні світи встояли. Годинники не збивалися. Прилади вказували одне й те саме. Люди засинали у власних ліжках і прокидалися собою.
 
-  The Dynasty says the Sultan held them. They say she sat alone through all forty days and kept the inner sector in one piece by will alone, until the last pillar woke, and that it cost her more than anyone outside the palace will ever be told. She has not appeared in public since. Outsiders presume her dead. No one but her son, the Prince, has been allowed in the throne room since.
+  Династія каже, що їх утримала Султан. Усі сорок днів вона нібито просиділа сама й самою волею тримала внутрішній сектор цілим, аж поки не прокинувся останній стовп. Ціна була такою, що за межами палацу її нікому не назвуть. Відтоді Султан не з’являлася на людях. Сторонні вважають, що вона померла. Відтоді до тронної зали пускають лише її сина, Принца.
 
-  The UN fleet's scientists say the pillars that had already woken were enough to hold the inner sector. Their own figures say they were not. Petty arguments over what actually happened ring through to this day.
+  Науковці флоту ООН стверджують, що вже пробуджених стовпів вистачало для захисту внутрішнього сектора. Їхні ж розрахунки цьому суперечать. Дріб’язкові суперечки про те, що сталося насправді, тривають і досі.
 
-  ## Her Rival
+  ## Її суперник
 
-  The Vanguard says, quietly, that the Sultan is the one power in Colossus the song cannot move. Whatever [the Choir](WGLoreChoir) serves, they say, she has faced it, and held it back.
+  В Авангарді тихо говорять, що Султан — єдина сила в Колоссі, яку не зрушить пісня. Хоч би чому служив [Хор](WGLoreChoir), вона, за їхніми словами, зустріла це й стримала.
 
-  Outsiders call this propaganda. Some things are harder to explain:
+  Сторонні називають це пропагандою. Дещо пояснити важче.
 
-  - Choir members taken alive by the Vanguard stop humming within a day. Heretics sent to the Sultanate are never seen again.
-  - The Choir have a name for the Monolith in their song. They have one for her as well. They will not sing it for the outsiders.
-  - The oldest Dynasty hymns speak of a Sultan who held the world while the anchors were raised. Most scholars read it as a metaphor. The Vanguard does not. It reads as if this has happened before.
+  - Члени Хору, яких Авангард бере живими, перестають мугикати протягом доби. Єретиків, відправлених до Султанату, більше ніхто не бачить.
+  - У пісні Хору є ім’я для Моноліту. Для неї теж є. Стороннім його не співатимуть.
+  - Найдавніші гімни Династії згадують Султана, яка тримала світ, доки зводили якорі. Більшість учених читає це як метафору. Авангард читає як оповідь про те, що колись уже сталося.
 
-  Whether she truly rivals the Choir is a matter of faith. The Bench records it as unproven. The Vanguard does not need it proven. She is their will.
+  Чи справді вона протистоїть Хору, кожен вирішує за своєю вірою. Суд вважає це непідтвердженим. Авангард не потребує підтвердження. Вона — їхня воля.
 
-  ## Her Hymns
+  ## Її гімни
 
-  Her hymns are sung at her altars, and the oldest of them stands aboard Helios.
+  Її гімни співають біля її вівтарів. Найстаріший із них стоїть на борту Геліоса.
 
-  No two people describe one the same way. Some speak of a long night ending. Some speak of home, or of someone they lost. Old soldiers who swore they had nothing left come away from the altar standing taller, and cannot fathom why. Crews bound for the deep stop there before they launch, and swear that their journey is safer.
+  Двоє людей не опишуть гімн однаково. Одні говорять про кінець довгої ночі. Інші — про дім або про когось, кого втратили. Старі солдати, які присягалися, що нічого не лишилося, відходять від вівтаря з випростаними плечима й не розуміють чому. Екіпажі, що вирушають углиб, заходять туди перед вильотом. Присягаються, що з цього їхня подорож безпечніша.
 
-  Those far gone in Drift say that beside her altar, whatever they have been hearing out there cannot follow them. For a while, they are only themself again.
+  Ті, хто далеко зайшов у Дрейф, кажуть, що біля вівтаря те, що вони чули там, не може йти за ними. На якийсь час вони знову лише самі собою.
 
-  ## What She Wants
+  ## Чого вона хоче
 
-  Nobody outside the Dynasty knows. Her only public decree since the Long Night is the peace, and the Vanguard keeps it.
+  Поза Династією ніхто не знає. Її єдиний публічний указ після Довгої ночі — про мир. Авангард його дотримується.
 
-  ## From the Record
+  ## З архіву
 
-  *Bench interview, Rahkshan, name withheld, after a joint patrol came back from the Detune band one ship short.*
+  *Розмова в Суді з рахшаном, ім’я приховано. Спільний патруль повернувся з поясу Розладу без одного корабля.*
 
-  "Your ship drifted for two hours. The UN ship beside you is gone. Why are you still here?"
+  «Ваш корабель дрейфував дві години. Судно ООН поруч із вами зникло. Чому ви тут?»
 
-  "I prayed."
+  «Я молився».
 
-  "Everyone prays out there."
+  «Там усі моляться».
 
-  "Yes. But she answers."
+  «Так. Але вона відповідає».

@@ -1,12 +1,12 @@
 # Reforming with the other nymphs close by (WGGestaltSystem).
-wg-diona-gather-start = Your nymphs climb together. Stay close, and you will be yourself again.
-wg-diona-gather-stranger = You begin to grow a new body. It will have another face and another name.
-wg-diona-gather-confirm = { $reason } Press Reform again to come back as a stranger instead.
-wg-diona-gather-stopped = The reforming fails. { $reason }
-wg-diona-gather-done = The nymphs knot together, and { THE($name) } stands up again.
+wg-diona-gather-start = Ваші німфи сплітаються. Тримайтеся разом, і ви відновите своє тіло.
+wg-diona-gather-stranger = Ви починаєте вирощувати нове тіло. У нього буде інше обличчя й ім'я.
+wg-diona-gather-confirm = { $reason } Натисніть «Відновити тіло» ще раз, щоб повернутися іншим персонажем.
+wg-diona-gather-stopped = Відновлення тіла не вдалося. { $reason }
+wg-diona-gather-done = Німфи сплітаються, і { THE($name) } знову стає на ноги.
 
-wg-diona-gather-refuse-far = Your other two nymphs have to be alive, on the floor and within 2 tiles of you.
-wg-diona-gather-refuse-held = You have to be on the floor yourself, not carried or inside something.
-wg-diona-gather-refuse-played = Someone else is playing one of your nymphs. It is theirs until they leave it.
-wg-diona-gather-refuse-clone = A clone of you is alive. You can't be yourself twice.
-wg-diona-gather-refuse-body = Your old body is still there. You can't be yourself twice.
+wg-diona-gather-refuse-far = Дві інші ваші німфи мають бути живі й стояти на підлозі в межах 2 клітин від вас.
+wg-diona-gather-refuse-held = Станьте на підлогу самостійно. Не можна залишатися в когось на руках або всередині предмета.
+wg-diona-gather-refuse-played = Інший гравець керує однією з ваших німф. Вона лишається за ним, доки він її не покине.
+wg-diona-gather-refuse-clone = Ваш клон живий. Ви не можете існувати одночасно у двох тілах.
+wg-diona-gather-refuse-body = Ваше старе тіло ще існує. Ви не можете існувати одночасно у двох тілах.

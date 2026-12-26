@@ -1,1 +1,1 @@
-guide-entry-machine-systems = Машинні системи
+guide-entry-machine-systems = Системи машинних тіл

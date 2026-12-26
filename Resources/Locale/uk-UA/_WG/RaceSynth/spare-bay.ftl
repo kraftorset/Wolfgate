@@ -1,34 +1,34 @@
-wg-spare-cradle-slot = module
-wg-spare-cradle-examine-empty = It holds no module.
-wg-spare-cradle-examine-module = It holds { INDEFINITE($module) } { $module }.
+wg-spare-cradle-slot = модуль
+wg-spare-cradle-examine-empty = Модуль не встановлено.
+wg-spare-cradle-examine-module = Установлено: { $module }.
 
-wg-spare-refuse-frame = This only fits the spare slot of a Synth's own chassis.
-wg-spare-refuse-not-module = It only takes a cyborg module.
-wg-spare-refuse-module = The cradle doesn't take that kind of module. It is for work tools only.
-wg-spare-refuse-no-tools = That module has no fixed tools to fold out.
-wg-spare-refuse-empty = There is no module in your spare bay.
-wg-spare-refuse-bay-open = Close your chassis bay first.
-wg-spare-refuse-locked = The tools are locked in for now.
-wg-spare-refuse-inside = There is no room to fold them out in here.
-wg-spare-refuse-no-hands = You need a working hand of your own.
+wg-spare-refuse-frame = Це підходить лише до запасного гнізда шасі, для якого пристрій виготовлено.
+wg-spare-refuse-not-module = Сюди підходить лише модуль кіборга.
+wg-spare-refuse-module = Цей модуль сюди не підходить. Тримач призначено для робочих інструментів.
+wg-spare-refuse-no-tools = У цього модуля немає вбудованих висувних інструментів.
+wg-spare-refuse-empty = У запасному відсіку немає модуля.
+wg-spare-refuse-bay-open = Спершу закрийте відсік шасі.
+wg-spare-refuse-locked = Інструменти поки заблоковано.
+wg-spare-refuse-inside = Тут бракує місця, щоб висунути інструменти.
+wg-spare-refuse-no-hands = Потрібна справна власна рука.
 
-wg-spare-out = Your tools fold out of your forearms.
-wg-spare-in-cuffed = The cuffs force your tools back in.
-wg-spare-in-disarmed = The shove knocks your tools back in.
-wg-spare-in-emp = The pulse locks your tools in.
-wg-spare-in-power = There is no charge left for your tools. They fold in.
-wg-spare-examine = [color=yellow]{ CAPITALIZE(POSS-ADJ($target)) } forearms are open, with tools folded out: { $tools }.[/color]
+wg-spare-out = З передпліч висуваються інструменти.
+wg-spare-in-cuffed = Кайданки змушують інструменти втягнутися.
+wg-spare-in-disarmed = Від поштовху інструменти втягуються.
+wg-spare-in-emp = Імпульс блокує інструменти всередині.
+wg-spare-in-power = Живлення вичерпано. Інструменти втягуються.
+wg-spare-examine = [color=yellow]{ CAPITALIZE(POSS-ADJ($target)) } передпліччя відкриті, інструменти висунуто: { $tools }.[/color]
 
-wg-spare-ui-heading = SPARE BAY
-wg-spare-ui-no-cradle = NO CRADLE. A SPARE BAY CRADLE FROM THE EXOSUIT FABRICATOR TAKES THE BRICK'S PLACE.
-wg-spare-ui-no-module = CRADLE EMPTY. OPEN THE BAY AND USE A CYBORG MODULE ON YOURSELF.
-wg-spare-ui-module = MODULE: { $module }
-wg-spare-ui-tools = TOOLS: { $tools }
-wg-spare-ui-state-in = FOLDED IN
-wg-spare-ui-state-out = OUT, DRAWING { $rate } A SECOND
-wg-spare-ui-state-locked = LOCKED FOR { $seconds } S
-wg-spare-ui-fold-out = TOOLS OUT
-wg-spare-ui-fold-in = TOOLS IN
-wg-spare-ui-pull = PULL MODULE
-wg-spare-ui-tip-fold = Folds the module's tools out onto extra hands, or back in. Your own two hands stay free. The drop key folds them in too.
-wg-spare-ui-tip-pull = Pulls the module out of the cradle. Needs the bay open, and takes 4 seconds on yourself.
+wg-spare-ui-heading = ЗАПАСНИЙ ВІДСІК
+wg-spare-ui-no-cradle = ТРИМАЧА НЕМАЄ. ЗВІЛЬНІТЬ ЗАПАСНЕ ГНІЗДО Й УСТАНОВІТЬ ТРИМАЧ ІЗ ФАБРИКАТОРА ЕКЗОКОСТЮМІВ.
+wg-spare-ui-no-module = ТРИМАЧ ПОРОЖНІЙ. ВІДКРИЙТЕ ВІДСІК І ЗАСТОСУЙТЕ МОДУЛЬ КІБОРГА НА СОБІ.
+wg-spare-ui-module = МОДУЛЬ: { $module }
+wg-spare-ui-tools = ІНСТРУМЕНТИ: { $tools }
+wg-spare-ui-state-in = ВТЯГНУТО
+wg-spare-ui-state-out = ВИСУНУТО, ВИТРАТА { $rate } ОД./С
+wg-spare-ui-state-locked = ЗАБЛОКОВАНО НА { $seconds } С
+wg-spare-ui-fold-out = ВИСУНУТИ ІНСТРУМЕНТИ
+wg-spare-ui-fold-in = ВТЯГНУТИ ІНСТРУМЕНТИ
+wg-spare-ui-pull = ВИЙНЯТИ МОДУЛЬ
+wg-spare-ui-tip-fold = Висуває інструменти модуля в додаткові руки або втягує їх. Ваші власні руки лишаються вільними. Клавіша викидання теж втягує інструменти.
+wg-spare-ui-tip-pull = Виймає модуль із тримача. Потрібен відкритий відсік. Виймання власного модуля триває 4 секунди.

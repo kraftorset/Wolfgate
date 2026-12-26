@@ -1,27 +1,27 @@
-  # The Caelestinus Accord
+  # Целестінуська угода
 
-  *Signed at Caelestinus Central, some months after the Long Night, by the Colonel for the United Nations and the Grand Vizier for the Dynasty. Witnessed by the Overseer.*
+  *Підписано на Центральній станції Целестінуса через кілька місяців після Довгої ночі. Від ООН підписав полковник, від Династії — Великий візир. Свідком був Наглядач.*
 
-  The Accord is four articles long. Everyone in the sector can recite it. Few have read it.
+  В Угоді чотири статті. У секторі кожен може їх процитувати. Читали їх одиниці.
 
-  ## Article I: The Anchors
+  ## Стаття I. Якорі
 
-  The six pillars, every relay raised since, and Caelestinus Central belong to [the Bench](WGLoreJudges), which is sworn to neither navy. No navy may hold, garrison, or switch off an anchor.
+  Шість стовпів, усі зведені згодом ретранслятори й Центральна станція Целестінуса належать [Суду](WGLoreJudges), який не присягав жодному флоту. Жоден флот не може захоплювати якір, розміщувати на ньому гарнізон або вимикати його.
 
-  ## Article II: The Line
+  ## Стаття II. Лінія
 
-  When an anchor or relay is attacked, every ship of either signatory within reach answers it. Together.
+  Коли атакують якір або ретранслятор, на допомогу йдуть усі кораблі обох сторін, які можуть дістатися. Разом.
 
-  ## Article III: The War
+  ## Стаття III. Війна
 
-  The war between the United Nations and the Dynasty is set aside until reality is safe. It may be taken up again only if the Colonel and the Grand Vizier both declare it, and never within reach of an anchor.
+  Війну між ООН і Династією призупинено, доки реальність не стане безпечною. Вона може відновитися, лише якщо і полковник, і Великий візир оголосять про це. У межах дії якоря бойові дії не допускаються за жодних обставин.
 
-  ## Article IV: The Writ
+  ## Стаття IV. Статут
 
-  Between peoples, the [Common Writ](WGCommonWrit) is the law of the sector. Each navy keeps its own law aboard its own ships.
+  У відносинах між народами законом сектора є [Загальний статут](WGCommonWrit). Кожен флот дотримується власного законодавства на своїх кораблях.
 
-  ## From the Record
+  ## З архіву
 
-  *A note in the margin of the Bench's copy, in the Overseer's hand.*
+  *Запис на полях судового примірника, зроблений рукою Наглядача.*
 
-  "Until reality is safe? I asked them both what that meant and when that might be. They both said the same thing: Never again."
+  «Доки реальність не стане безпечною? Я запитав обох, що це означає й коли може настати. Обидва відповіли однаково: ніколи».

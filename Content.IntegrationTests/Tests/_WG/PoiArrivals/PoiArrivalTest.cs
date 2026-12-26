@@ -1,16 +1,24 @@
 #nullable enable
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Numerics;
+using Content.Client.UserInterface.Systems.Chat;
 using Content.Server._NF.GameRule;
 using Content.Server._WG.Contracts;
 using Content.Server._WG.PoiArrivals;
+using Content.Server.GameTicking;
+using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
 using Content.Shared._WG.PoiArrivals;
+using Content.Shared.Chat;
+using Content.Shared.GameTicking;
 using Content.Shared.Maps;
 using Content.Shared.Shuttles.Components;
+using Robust.Client.UserInterface;
 using Robust.Server.Console;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 using Robust.Shared.Map;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
@@ -139,12 +147,85 @@ public sealed class PoiArrivalTest
             Assert.That(entMan.GetComponent<MetaDataComponent>(station!.Value).EntityName,
                 Is.EqualTo(protos.Index<PointOfInterestPrototype>(Poi).Name));
 
+            var navigationName = entMan.System<ShuttleSystem>().GetNavigationName(grid);
+            Assert.That(navigationName, Is.EqualTo(Loc.GetString("wg-shuttle-poi-sevastopol")),
+                "An arrived point of interest must have the localized navigation name used by its arrival announcement.");
+            Assert.That(contracts.StationName(station), Is.EqualTo(navigationName),
+                "Contract destinations must show the same name as navigation.");
+            Assert.That(contracts.StationOf(Poi), Is.EqualTo(station),
+                "Contract lookup must still find the station by its prototype.");
+
             Assert.That(contracts.ContractorHomes().GetValueOrDefault(Contractor), Is.EqualTo(station.Value),
                 "Sevastopol's contractor did not find its station after it arrived.");
             var offer = contracts.PostOffer(InboundContract);
             Assert.That(offer, Is.Not.Null, "Sevastopol posted nothing after it arrived.");
             Assert.That(offer!.Destination, Is.EqualTo(station.Value), "Sevastopol's inbound run isn't bound for Sevastopol.");
+
+            const string renamed = "Renamed station";
+            entMan.System<MetaDataSystem>().SetEntityName(station.Value, renamed);
+            Assert.That(contracts.StationName(station), Is.EqualTo(renamed),
+                "A station rename must take precedence over the navigation label.");
         });
+
+        await pair.CleanReturnAsync();
+    }
+
+    /// <summary>A connected observer receives the localized station name in the in-round announcement.</summary>
+    [Test]
+    public async Task ArrivalAnnouncementUsesNavigationNameInRound()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { InLobby = true, Dirty = true });
+        var server = pair.Server;
+        var client = pair.Client;
+        var ticker = server.System<GameTicker>();
+        var arrivals = server.System<WGPoiArrivalSystem>();
+        var chat = client.ResolveDependency<IUserInterfaceManager>().GetUIController<ChatUIController>();
+
+        await server.WaitAssertion(() =>
+        {
+            ticker.SetGamePreset("Sandbox");
+            ticker.StartRound(force: true);
+            Assert.That(ticker.RunLevel, Is.EqualTo(GameRunLevel.InRound));
+            ticker.JoinAsObserver(pair.Player!);
+        });
+        await pair.RunTicksSync(5);
+        var sector = await pair.CreateTestMap();
+
+        var loc = server.ResolveDependency<ILocalizationManager>();
+        var previousCulture = loc.DefaultCulture!;
+        try
+        {
+            string expectedName = string.Empty;
+            string expectedSender = string.Empty;
+            await server.WaitAssertion(() =>
+            {
+                loc.DefaultCulture = CultureInfo.GetCultureInfo("uk-UA");
+                var poi = server.ProtoMan.Index<PointOfInterestPrototype>(Poi);
+                Assert.That(arrivals.Defer(poi, sector.MapId), Is.True);
+                var arrival = arrivals.ArrivalOf(Poi);
+                Assert.That(arrival, Is.Not.Null);
+                expectedName = loc.GetString("wg-shuttle-poi-sevastopol");
+                expectedSender = loc.GetString(arrival!.Sender);
+                Assert.That(expectedName, Is.Not.EqualTo(poi.Name));
+                Assert.That(arrivals.WarpIn(Poi), Is.True);
+            });
+
+            var announced = false;
+            for (var second = 0; second < MaxSeconds && !announced; second++)
+            {
+                await pair.RunTicksSync(60);
+                await client.WaitPost(() =>
+                    announced = chat.History.Any(entry => entry.Msg.Channel == ChatChannel.Radio
+                        && entry.Msg.Message.Contains(expectedName, StringComparison.Ordinal)
+                        && entry.Msg.WrappedMessage.Contains(expectedSender, StringComparison.Ordinal)));
+            }
+
+            Assert.That(announced, Is.True, "A radio announcement should name the arrived station using its navigation label.");
+        }
+        finally
+        {
+            await server.WaitPost(() => loc.DefaultCulture = previousCulture);
+        }
 
         await pair.CleanReturnAsync();
     }

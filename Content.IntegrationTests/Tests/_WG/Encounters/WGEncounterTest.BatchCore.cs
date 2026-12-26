@@ -9,11 +9,13 @@ using Content.Server.Power.Components;
 using Content.Server.Power.Generator;
 using Content.Server.Shuttles.Components;
 using Content.Shared._WG.Encounters;
+using Content.Shared._WG.Shuttles;
 using Content.Shared.Power.Components;
 using Content.Shared.Power.Generator;
 using Content.Shared.Radio.Components;
 using Content.Shared.Shuttles.Components;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 using Robust.Shared.Map;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
@@ -73,6 +75,16 @@ public sealed partial class WGEncounterTest
     objectives:
     - kind: GoTo
       offset: 2000, 0
+
+- type: wgEncounter
+  id: WGTestCoreLocalizedStops
+  name: wg-encounter-name-convoy
+  start: Manual
+  hidden: true
+  announcement: wg-encounter-announce-freighter
+  ships:
+  - key: lone
+    vessel: WGDredger
 
 - type: wgEncounter
   id: WGTestCoreTwoSides
@@ -192,6 +204,41 @@ public sealed partial class WGEncounterTest
 
             Assert.That(comp.Resolution, Is.Null, "A stranded ship is not out of the encounter for being unable to move.");
             Server.System<WGEncounterSystem>().End(encounter);
+        });
+        await RunTicks(10);
+    }
+
+    /// <summary>The announcement uses navigational labels for its origin and destination.</summary>
+    [Test]
+    public async Task EncounterAnnouncementUsesNavigationNames()
+    {
+        await Server.WaitAssertion(() =>
+        {
+            var map = new EntityCoordinates(MapData.MapUid, Vector2.Zero);
+            var origin = SEntMan.SpawnAttachedTo(null, map);
+            var destination = SEntMan.SpawnAttachedTo(null, map);
+            const string depotName = "Raw depot name";
+            const string depotKey = "wg-shuttle-poi-cargodepot";
+            const string destinationName = "Player-named stop";
+            var metadata = Server.System<MetaDataSystem>();
+            metadata.SetEntityName(origin, depotName);
+            metadata.SetEntityName(destination, destinationName);
+
+            var label = SEntMan.EnsureComponent<WGNavigationNameComponent>(origin);
+            label.Key = depotKey;
+            label.OriginalName = depotName;
+            label.Suffix = " A";
+
+            var prototype = Server.ResolveDependency<IPrototypeManager>().Index<WGEncounterPrototype>("WGTestCoreLocalizedStops");
+            var system = Server.System<WGEncounterSystem>();
+            Assert.That(system.TrySpawn(prototype, new MapCoordinates(new Vector2(39000, 39000), MapData.MapId),
+                out var encounter, stops: [origin, destination]), Is.True);
+            var announcement = SEntMan.GetComponent<WGEncounterComponent>(encounter).Announcement;
+            Assert.That(announcement, Does.Contain(Loc.GetString(depotKey) + " A").And.Contain(destinationName));
+
+            system.End(encounter);
+            SEntMan.DeleteEntity(origin);
+            SEntMan.DeleteEntity(destination);
         });
         await RunTicks(10);
     }
