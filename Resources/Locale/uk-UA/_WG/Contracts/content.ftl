@@ -351,188 +351,188 @@ wg-contract-pdv-faction-salvage-brief = Уламки вантажного суд
 
 ## Crew work: quotas too big for one shuttle, priced for a crew.
 
-wg-contract-mmc-bulk-ore = Bulk ore run for Hokkaido
-wg-contract-mmc-bulk-ore-brief = MMC is short of feedstock for a full smelter shift and wants {$goods}. That is too much for one miner. Bring a crew, fill the manifest parcel from the board and carry it aboard Hokkaido.
-wg-contract-mmc-deep-core = Deep core haul
-wg-contract-mmc-deep-core-brief = A forward contract MMC can't fill from its own claims: {$goods}. It needs a crew of two working rock together. Fill the manifest parcel and carry it aboard Hokkaido.
-wg-contract-mmc-strip-claim = Strip a claim for MMC
-wg-contract-mmc-strip-claim-brief = MMC has bought out a claim and wants it stripped bare before the lease runs out: {$goods}. It is work for a full mining crew. Fill the manifest parcel and carry it aboard Hokkaido.
-wg-contract-sb-foundation = Foundation pour for the colony
-wg-contract-sb-foundation-brief = The Colony Board is laying a new habitat deck and needs {$goods} all at once. Buy, print or refine them as a crew, then fill the manifest parcel and carry it aboard the Stellar Blessing.
-wg-contract-sb-colony-ore = Colony ore drive
-wg-contract-sb-colony-ore-brief = The colony's fabricators run on raw ore, and they have nearly run out. As a crew, fill the manifest parcel with {$goods} and carry it aboard the Stellar Blessing.
-wg-contract-tsf-faction-ore = Fleet ore requisition
-wg-contract-tsf-faction-ore-brief = Naval Requisitions needs {$goods} for the fleet's yards. Fill the manifest parcel and carry it aboard the Halcyon. Crew work, for UN personnel and civilians only. Paid in thalers and UN military credits.
-wg-contract-ussp-faction-ore = Commissariat ore quota
-wg-contract-ussp-faction-ore-brief = The Commissariat sets the quota, and the Freeport Guard meets it. This one calls for {$goods}. Fill the manifest parcel and carry it aboard Camelot. Crew work, for USSP citizens only.
+wg-contract-mmc-bulk-ore = Велика партія руди для Хоккайдо
+wg-contract-mmc-bulk-ore-brief = ММК бракує сировини на повну зміну в ливарні: {$goods}. Одному шахтарю стільки не видобути. Зберіть екіпаж, наповніть пакунок із маніфестом, який видають біля дошки, й доставте його на Хоккайдо.
+wg-contract-mmc-deep-core = Видобуток у глибині астероїдів
+wg-contract-mmc-deep-core-brief = ММК отримала попереднє замовлення, яке не може виконати з власних ділянок: {$goods}. Потрібні двоє шахтарів, які працюватимуть разом. Наповніть пакунок із маніфестом і привезіть його на Хоккайдо.
+wg-contract-mmc-strip-claim = Вичерпати ділянку для ММК
+wg-contract-mmc-strip-claim-brief = ММК викупила ділянку й хоче забрати з неї все до кінця оренди: {$goods}. Потрібен повний видобувний екіпаж. Наповніть пакунок із маніфестом і доставте його на Хоккайдо.
+wg-contract-sb-foundation = Фундамент для колонії
+wg-contract-sb-foundation-brief = Рада колонії облаштовує нову житлову палубу. Усе потрібне має прибути однією партією: {$goods}. Екіпажем купіть, надрукуйте або переробіть потрібне, наповніть пакунок із маніфестом і привезіть його на «Зоряне благословення».
+wg-contract-sb-colony-ore = Рудна кампанія колонії
+wg-contract-sb-colony-ore-brief = Виробничі лінії колонії працюють на необробленій руді, а запаси майже скінчилися. Екіпажем наповніть пакунок із маніфестом: {$goods}. Привезіть його на «Зоряне благословення».
+wg-contract-tsf-faction-ore = Руда для флоту
+wg-contract-tsf-faction-ore-brief = Службі постачання флоту потрібні {$goods} для верфей. Наповніть пакунок із маніфестом і доставте його на «Гальсіон». Завдання для екіпажу, лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-ussp-faction-ore = Рудна квота Комісаріату
+wg-contract-ussp-faction-ore-brief = Комісаріат установлює квоти, а варта Вільного порту їх виконує. Цього разу потрібні {$goods}. Наповніть пакунок із маніфестом і доставте його на Камелот. Завдання для екіпажу, лише для громадян ССП.
 
 ## Science: anomaly surveys.
 
-wg-contract-lab-survey = Anomaly survey
-wg-contract-lab-survey-brief = Survey drones picked up {$count ->
-        [one] an anomaly
-       *[other] {$count} anomalies
-    } aboard a derelict about {$km} km from the Lab. Fly out and scan {$count ->
-        [one] it
-       *[other] each one
-    } with an anomaly scanner before {$count ->
-        [one] it collapses
-       *[other] any of them collapse
-    }. Scanners are in the contractor tool loadout and on any protolathe.
-wg-contract-lab-infested-hulk = Infested hulk survey
-wg-contract-lab-infested-hulk-brief = A hulk about {$km} km from the Lab has gone over to flesh, and {$count} anomalies are feeding whatever crawls around in there. Bring a crew, cut through the infestation and scan every anomaly aboard before one goes critical.
-wg-contract-lab-xeno-nest = Xeno nest survey
-wg-contract-lab-xeno-nest-brief = The Directorate has found a xeno nest grown around {$count} anomalies, about {$km} km from the Lab. It wants readings from every one of them, and the nest won't make that easy. Bring an armed crew of three or more.
-wg-contract-lab-live-egg = Live xeno egg
-wg-contract-lab-live-egg-brief = The Directorate wants a live xenonid egg from Aerumna's hive. Print a stasis case at an autolathe and seal a dormant egg inside. Keep its cell charged all the way to the Lab, because if the power fails, the egg hatches.
-wg-contract-sev-signal-survey = Signal source survey
-wg-contract-sev-signal-survey-brief = Sevastopol's arrays are picking up interference from a derelict about {$km} km out. Scan the {$count ->
-        [one] anomaly
-       *[other] {$count} anomalies
-    } aboard with an anomaly scanner, so the archive can filter it out. Carp have been seen around it.
-wg-contract-tsf-faction-anomaly = Anomalous contact
-wg-contract-tsf-faction-anomaly-brief = A patrol logged {$count} anomalies and hostile life aboard a derelict about {$km} km from the Halcyon. Naval Intelligence wants every one scanned before they destabilise. Crew work, for UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-lab-survey = Обстеження аномалій
+wg-contract-lab-survey-brief = Розвідувальні дрони виявили {$count ->
+        [1] аномалію
+       *[other] аномалії ({$count} шт.)
+    } на покинутому судні приблизно за {$km} км від лабораторії. Вирушайте туди й проскануйте {$count ->
+        [1] її
+       *[other] кожну
+    } сканером аномалій, перш ніж {$count ->
+        [1] вона зруйнується
+       *[other] хоча б одна з них зруйнується
+    }. Сканер є в комплекті інструментів підрядника, його також можна надрукувати на будь-якому протолаті.
+wg-contract-lab-infested-hulk = Обстеження зараженого корпусу
+wg-contract-lab-infested-hulk-brief = Корпус приблизно за {$km} км від лабораторії заріс плоттю. Усередині {$count} аномалій живлять істот, що там повзають. Беріть екіпаж, пробийтеся крізь нарости й проскануйте кожну аномалію на борту, поки жодна не стала критичною.
+wg-contract-lab-xeno-nest = Обстеження гнізда ксенонідів
+wg-contract-lab-xeno-nest-brief = Дирекція знайшла гніздо ксенонідів, що розрослося довкола {$count} аномалій приблизно за {$km} км від лабораторії. Потрібні показання з кожної аномалії. Гніздо так просто їх не віддасть. Беріть озброєний екіпаж щонайменше з трьох осіб.
+wg-contract-lab-live-egg = Живе яйце ксеноніда
+wg-contract-lab-live-egg-brief = Дирекції потрібне живе яйце ксеноніда з вулика Аерумни. Надрукуйте стазисний контейнер на автолаті й запечатайте в ньому неактивне яйце. Підтримуйте заряд елемента живлення до лабораторії. Якщо живлення зникне, яйце вилупиться.
+wg-contract-sev-signal-survey = Обстеження джерела сигналу
+wg-contract-sev-signal-survey-brief = Антени Севастополя ловлять перешкоди від покинутого судна приблизно за {$km} км. Проскануйте на борту {$count ->
+        [1] аномалію
+       *[other] аномалії ({$count} шт.)
+    } сканером аномалій, щоб архів міг відфільтрувати сигнал. Поруч бачили коропів.
+wg-contract-tsf-faction-anomaly = Аномальний контакт
+wg-contract-tsf-faction-anomaly-brief = Патруль зафіксував аномалії ({$count} шт.) і ворожих істот на покинутому судні приблизно за {$km} км від «Гальсіона». Розвідка флоту вимагає просканувати кожну аномалію, поки вони стабільні. Завдання для екіпажу, лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
 ## Tows: bring a derelict hull in.
 
-wg-contract-cael-clear-lane = Clear a derelict from the lanes
-wg-contract-cael-clear-lane-brief = A dead hull is drifting about {$km} km out from Central, right across an approach lane. The Port Authority wants it towed in whole, so it can be broken up. You must carry a coil of rope and a tether installer to sign this contract.
-wg-contract-sb-scrap-hull = Scrap hull for the colony
-wg-contract-sb-scrap-hull-brief = The colony's recyclers can turn a wreck into hull plating. Tow the derelict about {$km} km out from the Stellar Blessing back to the colony. Carp have been nesting in it. You must carry a coil of rope and a tether installer to sign this contract.
-wg-contract-mmc-hauler-hull = Recover a lost ore hauler
-wg-contract-mmc-hauler-hull-brief = One of MMC's haulers lost power about {$km} km from Hokkaido, and its crew got out. MMC wants the hull back for a refit. Tow it to Hokkaido intact. You must carry a coil of rope and a tether installer to sign this contract.
-wg-contract-camelot-prize-hull = Prize hull for Camelot
-wg-contract-camelot-prize-hull-brief = The Harbourmaster has a buyer for a hull drifting about {$km} km from Camelot, if someone can bring it in. It's infested. Bring a crew, clear it out and tow the hull into the harbour. You must carry a coil of rope and a tether installer to sign this contract.
+wg-contract-cael-clear-lane = Звільнити підлітний маршрут
+wg-contract-cael-clear-lane-brief = Приблизно за {$km} км від Центральної знерухомлений корпус дрейфує просто поперек підлітного маршруту. Портова адміністрація хоче, щоб його відбуксирували цілим і розібрали біля станції. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення.
+wg-contract-sb-scrap-hull = Корпус на брухт для колонії
+wg-contract-sb-scrap-hull-brief = Переробники колонії можуть перетворити уламки на корпусні плити. Відбуксируйте покинуте судно приблизно за {$km} км від «Зоряного благословення» назад до колонії. Усередині гніздяться коропи. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення.
+wg-contract-mmc-hauler-hull = Повернути втрачений рудовоз
+wg-contract-mmc-hauler-hull-brief = Один із рудовозів ММК втратив живлення приблизно за {$km} км від Хоккайдо. Екіпаж евакуювався. ММК хоче повернути корпус для переобладнання. Відбуксируйте його цілим на Хоккайдо. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення.
+wg-contract-camelot-prize-hull = Трофейний корпус для Камелота
+wg-contract-camelot-prize-hull-brief = Начальник порту знайшов покупця на корпус, що дрейфує приблизно за {$km} км від Камелота. Потрібно лише його привезти. Корпус заражений. Зберіть екіпаж, зачистьте судно й відбуксируйте його в порт. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення.
 
 ## Who each contractor works for, shown with every contract.
 
-wg-contractor-cael-port-employer = the Caelestinus Central administration
-wg-contractor-cael-marshals-employer = Caelestinus Central's law enforcement
-wg-contractor-mmc-employer = the Mieyo Manufacturing Concern, a mining company
-wg-contractor-sevastopol-employer = Sevastopol Data Storage, an independent data haven
-wg-contractor-stellar-blessing-employer = the Stellar Blessing, a UN civilian colony
-wg-contractor-halcyon-employer = the United Nations Trans-Solar Marine Corps
-wg-contractor-camelot-employer = Freeport Camelot, a USSP port
-wg-contractor-anomalous-lab-employer = the Anomalous Lab, an independent research station
-wg-contractor-tsf-requisitions-employer = the United Nations Trans-Solar Navy (UN personnel and civilians only)
-wg-contractor-ussp-commissariat-employer = the USSP (USSP citizens only)
-wg-contractor-pdv-quartermaster-employer = the PDV, the Dynasty's Vanguard (Dynasty crews only)
+wg-contractor-cael-port-employer = адміністрація Центрального Целестінуса
+wg-contractor-cael-marshals-employer = правоохоронна служба Центрального Целестінуса
+wg-contractor-mmc-employer = виробничий концерн Mieyo, видобувна компанія
+wg-contractor-sevastopol-employer = центр зберігання даних «Севастополь», незалежне сховище даних
+wg-contractor-stellar-blessing-employer = «Зоряне благословення», цивільна колонія ООН
+wg-contractor-halcyon-employer = Транссонячний корпус морської піхоти ООН
+wg-contractor-camelot-employer = Вільний порт Камелот, порт ССП
+wg-contractor-anomalous-lab-employer = Аномальна лабораторія, незалежна дослідницька станція
+wg-contractor-tsf-requisitions-employer = Транссонячний флот ООН (лише для персоналу й цивільних ООН)
+wg-contractor-ussp-commissariat-employer = ССП (лише для громадян ССП)
+wg-contractor-pdv-quartermaster-employer = ПДВ, Авангард Династії (лише для екіпажів Династії)
 
 ## Second batch.
 
-wg-contract-halcyon-pouch = Diplomatic pouch to Camelot
-wg-contract-halcyon-pouch-brief = The Marine Corps has a sealed pouch for the Harbourmaster at Camelot, {$km} km away, and wants it carried by someone out of uniform. Deliver it unopened. The Commissariat watches who carries UN mail.
-wg-contract-camelot-pouch = Diplomatic pouch to the Halcyon
-wg-contract-camelot-pouch-brief = The Harbourmaster has a sealed pouch for the Halcyon, {$km} km away, and wants a neutral courier. Deliver it unopened. Naval Requisitions keeps a list of who runs errands for the freeport.
-wg-contract-camelot-fuel-relay = Plasma relay from Hokkaido
-wg-contract-camelot-fuel-relay-brief = Camelot's reactors are running lean. Collect {$count} crates of plasma canisters at {$origin} and haul them {$km} km to the freeport. They are heavy, so bring a ship with a hold.
-wg-contract-sb-livestock = Livestock for the colony farms
-wg-contract-sb-livestock-brief = The colony's farm decks are ready for animals. Collect {$count} livestock crates from the board and haul them to the Stellar Blessing, {$km} km away. Keep them warm and pressurised.
-wg-contract-sb-seed-bank = Seed bank for the colony
-wg-contract-sb-seed-bank-brief = The colony is building a seed bank and wants variety: {$goods}. Buy, grow or trade for them, then fill the manifest parcel and carry it aboard the Stellar Blessing.
-wg-contract-sev-electronics = Circuit boards for Sevastopol
-wg-contract-sev-electronics-brief = Sevastopol is expanding its archive and needs {$goods}. Print or salvage them, then fill the manifest parcel and carry it aboard Sevastopol.
-wg-contract-halcyon-shipwright = Shipwright order for the Halcyon
-wg-contract-halcyon-shipwright-brief = The Halcyon's yards are refitting patrol craft and need {$goods}. Fill the manifest parcel and carry it aboard the Halcyon.
-wg-contract-halcyon-pirate-cull = Pirate cull
-wg-contract-halcyon-pirate-cull-brief = A raider pack has spread itself thin over the lanes about {$km} km from the Halcyon: four light ships, each on its own. The Marine Corps pays for all four. Hunt them down one by one before they regroup.
-wg-contract-cael-repossession = Repossession
-wg-contract-cael-repossession-brief = A ship registered at Central left dock without settling its berthing fees or its loan. It was last seen about {$km} km out. The Port Authority wants {$target} disabled or destroyed before Camelot's fences can buy it.
-wg-contract-marshals-smuggler-convoy = Smuggler convoy
-wg-contract-marshals-smuggler-convoy-brief = Two smugglers are running cargo together about {$km} km from Central. A fast lead ship will try to slip away while an armed wing covers it. The Bench wants both stopped.
-wg-contract-marshals-ace = Ace hunt
-wg-contract-marshals-ace-brief = A veteran pilot in a fast light ship has been raiding traffic about {$km} km from Central, and runs from anything that can fight back. Catch {$target} and destroy it. Bring something quick.
-wg-contract-mmc-motherlode = Motherlode order
-wg-contract-mmc-motherlode-brief = MMC has signed a long contract and needs a mountain of ore: {$goods}. You have most of a shift to deliver it. Bring a crew, a big hold and plenty of drills, then carry the full manifest parcel aboard Hokkaido.
-wg-contract-mmc-annual-quota = Quota due
-wg-contract-mmc-annual-quota-brief = MMC's standing quota falls due this shift, and the company is short by {$goods}. It is the biggest job on the board, priced for a full mining crew working all shift. Carry the full manifest parcel aboard Hokkaido.
-wg-contract-tsf-faction-ammo = Ammunition drive
-wg-contract-tsf-faction-ammo-brief = Naval Requisitions is stocking the fleet's magazines and wants {$goods}. Fill the manifest parcel and carry it aboard the Halcyon. UN personnel and civilians only. Paid in thalers and UN military credits. The freeport and Helios won't thank you for it.
-wg-contract-ussp-faction-ammo = Ammunition drive
-wg-contract-ussp-faction-ammo-brief = The Commissariat is arming the Freeport Guard and wants {$goods}. Fill the manifest parcel and carry it aboard Camelot. For USSP citizens only. The UN keeps count of who arms the freeport.
+wg-contract-halcyon-pouch = Дипломатична пошта до Камелота
+wg-contract-halcyon-pouch-brief = Корпус морської піхоти має запечатану сумку для начальника порту Камелота, за {$km} км, і шукає кур’єра в цивільному. Доставте сумку не розкриваючи. Комісаріат стежить за тим, хто возить пошту ООН.
+wg-contract-camelot-pouch = Дипломатична пошта до «Гальсіона»
+wg-contract-camelot-pouch-brief = Начальник порту має запечатану сумку для «Гальсіона», за {$km} км, і шукає нейтрального кур’єра. Доставте сумку не розкриваючи. Служба постачання флоту веде список тих, хто виконує доручення Вільного порту.
+wg-contract-camelot-fuel-relay = Доставка плазми з Хоккайдо
+wg-contract-camelot-fuel-relay-brief = Реакторам Камелота бракує пального. Заберіть {$count} ящ. із балонами плазми на станції «{$origin}» і привезіть їх до Вільного порту, за {$km} км. Ящики важкі, тож потрібен корабель із трюмом.
+wg-contract-sb-livestock = Худоба для ферм колонії
+wg-contract-sb-livestock-brief = Фермерські палуби колонії готові прийняти тварин. Заберіть біля дошки {$count} ящ. із худобою та привезіть на «Зоряне благословення», за {$km} км. Підтримуйте тепло й тиск.
+wg-contract-sb-seed-bank = Банк насіння для колонії
+wg-contract-sb-seed-bank-brief = Колонія створює банк насіння й хоче мати різні види: {$goods}. Купіть, виростіть або виміняйте їх, наповніть пакунок із маніфестом і доставте на «Зоряне благословення».
+wg-contract-sev-electronics = Плати для Севастополя
+wg-contract-sev-electronics-brief = Севастополь розширює архів і потребує {$goods}. Надрукуйте їх або заберіть з уламків. Наповніть пакунок із маніфестом і доставте на станцію.
+wg-contract-halcyon-shipwright = Замовлення верфі «Гальсіона»
+wg-contract-halcyon-shipwright-brief = На верфях «Гальсіона» переобладнують патрульні судна. Потрібні {$goods}. Наповніть пакунок із маніфестом і привезіть його на корабель.
+wg-contract-halcyon-pirate-cull = Полювання на піратів
+wg-contract-halcyon-pirate-cull-brief = Група рейдерів розосередилася на маршрутах приблизно за {$km} км від «Гальсіона». Чотири легкі кораблі діють поодинці. Корпус морської піхоти платить за всі чотири. Перехопіть їх по черзі, поки вони не зібралися.
+wg-contract-cael-repossession = Вилучення корабля за борги
+wg-contract-cael-repossession-brief = Корабель, зареєстрований на Центральній, відстикувався, не сплативши зборів за стоянку й кредиту. Востаннє його бачили приблизно за {$km} км звідси. Портова адміністрація хоче, щоб «{$target}» вивели з ладу або знищили, поки скупники Камелота його не купили.
+wg-contract-marshals-smuggler-convoy = Конвой контрабандистів
+wg-contract-marshals-smuggler-convoy-brief = Два контрабандисти разом перевозять вантаж приблизно за {$km} км від Центральної. Швидке судно попереду спробує втекти під прикриттям озброєного напарника. Суд хоче зупинити обидва кораблі.
+wg-contract-marshals-ace = Полювання на аса
+wg-contract-marshals-ace-brief = Досвідчений пілот на швидкому легкому судні нападає на кораблі приблизно за {$km} км від Центральної. Від тих, хто може дати відсіч, він тікає. Наздоженіть «{$target}» і знищіть. Візьміть швидкий корабель.
+wg-contract-mmc-motherlode = Замовлення на велику партію руди
+wg-contract-mmc-motherlode-brief = ММК підписала довгостроковий контракт і потребує великої партії руди: {$goods}. На доставку є майже вся зміна. Зберіть екіпаж, візьміть корабель із великим трюмом і запас бурів. Наповнений пакунок із маніфестом доставте на Хоккайдо.
+wg-contract-mmc-annual-quota = Закрити квоту
+wg-contract-mmc-annual-quota-brief = Квоту ММК треба виконати до кінця зміни. Компанії бракує {$goods}. Це найбільше завдання на дошці, і платню розраховано на роботу повного видобувного екіпажу протягом усієї зміни. Привезіть наповнений пакунок із маніфестом на Хоккайдо.
+wg-contract-tsf-faction-ammo = Поповнення боєприпасів
+wg-contract-tsf-faction-ammo-brief = Служба постачання поповнює арсенали флоту й потребує {$goods}. Наповніть пакунок із маніфестом і доставте його на «Гальсіон». Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН. У Вільному порту й на Геліосі вам за це не подякують.
+wg-contract-ussp-faction-ammo = Поповнення боєприпасів
+wg-contract-ussp-faction-ammo-brief = Комісаріат озброює варту Вільного порту й потребує {$goods}. Наповніть пакунок із маніфестом і доставте його на Камелот. Лише для громадян ССП. В ООН стежать, хто озброює Вільний порт.
 
-wg-contract-goods-seeds = seed packets
-wg-contract-goods-machine-boards = machine circuit boards
-wg-contract-goods-computer-boards = computer circuit boards
-wg-contract-goods-ammo = full magazines or ammo boxes
+wg-contract-goods-seeds = пакети насіння
+wg-contract-goods-machine-boards = плати машин
+wg-contract-goods-computer-boards = плати комп’ютерів
+wg-contract-goods-ammo = споряджені магазини або коробки боєприпасів
 
-wg-contract-target-smuggler-convoy = Smuggler convoy {$designation}
-wg-contract-target-ace = Ace {$designation}
-wg-contract-target-repossession = Unpaid ship {$designation}
-wg-contract-target-pirate-cull = Raider pack {$designation}
+wg-contract-target-smuggler-convoy = Контрабандний конвой {$designation}
+wg-contract-target-ace = Ас {$designation}
+wg-contract-target-repossession = Судно боржника {$designation}
+wg-contract-target-pirate-cull = Група рейдерів {$designation}
 
-wg-contract-marshals-black-box = Black box from an infested hulk
-wg-contract-marshals-black-box-brief = A shuttle that went missing near Central has turned up about {$km} km out, overrun by flesh. The Bench wants its flight recorder for the inquiry. Cut your way in, recover the recorder and bring it to the board at Central.
-wg-contract-tsf-faction-hull = Warship hull for the Halcyon
-wg-contract-tsf-faction-hull-brief = Naval Requisitions has found a wrecked warship hull about {$km} km from the Halcyon and wants it brought in for study. Crew work, for UN personnel and civilians only. You must carry a coil of rope and a tether installer to sign this contract. Paid in thalers and UN military credits.
+wg-contract-marshals-black-box = Самописець із зараженого корпусу
+wg-contract-marshals-black-box-brief = Шатл, що зник біля Центральної, знайшли приблизно за {$km} км звідси. Його поглинула плоть. Судові потрібен бортовий самописець для розслідування. Пробийтеся всередину, заберіть самописець і привезіть його до дошки на Центральній.
+wg-contract-tsf-faction-hull = Корпус бойового корабля для «Гальсіона»
+wg-contract-tsf-faction-hull-brief = Служба постачання флоту знайшла розбитий корпус бойового корабля приблизно за {$km} км від «Гальсіона». Його треба доставити для дослідження. Завдання для екіпажу, лише для персоналу й цивільних ООН. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення. Оплата талерами й військовими кредитами ООН.
 
 ## Contracts on the new objectives.
 
-wg-contract-cael-mail-sweep = Mail sweep
-wg-contract-cael-mail-sweep-brief = Deliver the mail to {$count} stations. Carry each parcel aboard the station on its label. Total route length is about {$km} km.
-wg-contract-cael-lane-survey = Lane survey
-wg-contract-cael-lane-survey-brief = The Port Authority is re-charting the approach lanes. Fly within range of {$count} survey points out from Central to log them. Any ship will do.
-wg-contract-cael-beacon = Relight a nav beacon
-wg-contract-cael-beacon-brief = A navigation beacon on a derelict about {$km} km from Central is down. Weld it back together and fit a fresh power cell. Once it is broadcasting, the derelict jumps away on its own.
-wg-contract-marshals-carp-nests = Carp nest clearing
-wg-contract-marshals-carp-nests-brief = Carp have overrun a wreck about {$km} km from Central. Destroy every nest aboard to stop more from hatching.
-wg-contract-marshals-inspection = Customs inspection
-wg-contract-marshals-inspection-brief = A ship flagged for smuggling has stopped dead about {$km} km from Central. Board it, find the crate with the doctored manifest and inspect it. Its crew won't welcome you.
-wg-contract-marshals-lieutenant = Reaver lieutenant
-wg-contract-marshals-lieutenant-brief = A Reaver lieutenant and their wingman are running raids about {$km} km from Central. Take them down. The Bench expects the lieutenant's logs to point to whoever gives the orders.
-wg-contract-marshals-warlord-chain = The lieutenant's warlord
-wg-contract-marshals-warlord-chain-brief = The lieutenant's logs gave up their warlord's position, about {$km} km from Central. This offer is held for your crew alone, and it will not wait long. Bring a crewed warship.
-wg-contract-lab-artifact = Live artifact recovery
-wg-contract-lab-artifact-brief = A derelict about {$km} km from the Lab holds a live xenoarchaeology artifact. Recover it and bring it aboard the Lab. Every node you unlock on it before delivery adds to the pay.
-wg-contract-lab-gravity-readings = Gravity readings
-wg-contract-lab-gravity-readings-brief = The Directorate wants gravity readings from {$count} points in open space near the Lab. Fly within range of each, and the instruments do the rest.
-wg-contract-lab-twin-survey = Twin derelict survey
-wg-contract-lab-twin-survey-brief = Two derelicts drifting side by side about {$km} km from the Lab share {$count} anomalies between them. Scan every one before any of them collapse. Bring a crew.
-wg-contract-sev-archive-pull = Archive pull
-wg-contract-sev-archive-pull-brief = Copy the archive from a derelict about {$km} km away. The download pauses if nobody is beside the terminal. Expect repeated attacks during the transfer.
-wg-contract-sev-deep-archive = Deep archive recovery
-wg-contract-sev-deep-archive-brief = A derelict about {$km} km away contains an archive and a xeno nest. Bring a crew to guard the terminal for the entire download.
-wg-contract-sev-debris-charting = Debris charting
-wg-contract-sev-debris-charting-brief = Sevastopol is charting debris fields for its maps. Fly within range of {$count} points out from the station to log each one.
-wg-contract-sb-carp-nests = Carp nests near the colony
-wg-contract-sb-carp-nests-brief = Carp keep coming at the colony's shuttles from a wreck about {$km} km out. Destroy every nest aboard it.
-wg-contract-halcyon-beacon = Restore a patrol beacon
-wg-contract-halcyon-beacon-brief = One of the Marine Corps' patrol beacons is down, on a derelict about {$km} km from the Halcyon. Weld it back together and fit a power cell. The derelict jumps away once the beacon is broadcasting.
-wg-contract-halcyon-fleet-salvage = Fleet salvage operation
-wg-contract-halcyon-fleet-salvage-brief = A battle wreck about {$km} km from the Halcyon needs a full salvage crew. Scan its {$count} anomalies, bring its flight recorder to the Halcyon and tow the hull home. You must carry a coil of rope and a tether installer to sign this contract.
+wg-contract-cael-mail-sweep = Поштовий маршрут
+wg-contract-cael-mail-sweep-brief = Доставте пошту на {$count} станцій. Занесіть кожен пакунок на станцію, зазначену на етикетці. Загальна довжина маршруту — приблизно {$km} км.
+wg-contract-cael-lane-survey = Обстеження підлітних маршрутів
+wg-contract-cael-lane-survey-brief = Портова адміністрація оновлює карти підльоту. Підійдіть на потрібну відстань до {$count} точок обстеження довкола Центральної, щоб записати показання. Підійде будь-який корабель.
+wg-contract-cael-beacon = Відновити навігаційний маяк
+wg-contract-cael-beacon-brief = Навігаційний маяк на покинутому кораблі приблизно за {$km} км від Центральної вийшов з ладу. Полагодьте його зварюванням і поставте новий елемент живлення. Щойно маяк почне передавати сигнал, корабель сам піде в стрибок.
+wg-contract-marshals-carp-nests = Знищення гнізд коропів
+wg-contract-marshals-carp-nests-brief = Коропи заполонили уламки приблизно за {$km} км від Центральної. Знищіть усі гнізда на борту, щоб не вилуплювалися нові.
+wg-contract-marshals-inspection = Митна перевірка
+wg-contract-marshals-inspection-brief = Судно, позначене як контрабандне, зупинилося приблизно за {$km} км від Центральної. Підніміться на борт, знайдіть ящик із підробленим маніфестом та огляньте його. Екіпаж вас не привітає.
+wg-contract-marshals-lieutenant = Лейтенант рейверів
+wg-contract-marshals-lieutenant-brief = Лейтенант рейверів зі своїм напарником чинять набіги приблизно за {$km} км від Центральної. Зупиніть їх. Суд очікує, що записи лейтенанта вкажуть на того, хто віддає накази.
+wg-contract-marshals-warlord-chain = Ватажок лейтенанта
+wg-contract-marshals-warlord-chain-brief = Записи лейтенанта видали позицію його ватажка, приблизно за {$km} км від Центральної. Пропозицію ненадовго зарезервували за вашим екіпажем. Беріть бойовий корабель з екіпажем.
+wg-contract-lab-artifact = Повернути активний артефакт
+wg-contract-lab-artifact-brief = На покинутому судні приблизно за {$km} км від лабораторії є активний ксеноархеологічний артефакт. Заберіть його й привезіть у лабораторію. Кожен відкритий до доставки вузол збільшить винагороду.
+wg-contract-lab-gravity-readings = Вимірювання гравітації
+wg-contract-lab-gravity-readings-brief = Дирекції потрібні показання гравітації з {$count} точок у відкритому космосі біля лабораторії. Підійдіть на потрібну відстань до кожної точки, і прилади зроблять решту.
+wg-contract-lab-twin-survey = Обстеження двох покинутих суден
+wg-contract-lab-twin-survey-brief = На двох покинутих суднах, що дрейфують поруч приблизно за {$km} км від лабораторії, є аномалії ({$count} шт.). Проскануйте кожну, поки жодна не зруйнувалася. Беріть екіпаж.
+wg-contract-sev-archive-pull = Копія архіву
+wg-contract-sev-archive-pull-brief = Скопіюйте архів із покинутого судна приблизно за {$km} км звідси. Якщо біля термінала нікого немає, завантаження призупиняється. Під час передачі даних очікуйте повторних нападів.
+wg-contract-sev-deep-archive = Повернути архів із гнізда
+wg-contract-sev-deep-archive-brief = На покинутому судні приблизно за {$km} км звідси є архів і гніздо ксенонідів. Беріть екіпаж, щоб охороняти термінал до кінця завантаження.
+wg-contract-sev-debris-charting = Картографування полів уламків
+wg-contract-sev-debris-charting-brief = Севастополь наносить на карти поля уламків. Підійдіть на потрібну відстань до {$count} точок довкола станції, щоб зафіксувати кожну.
+wg-contract-sb-carp-nests = Гнізда коропів біля колонії
+wg-contract-sb-carp-nests-brief = Коропи нападають на шатли колонії з уламків приблизно за {$km} км звідси. Знищіть усі гнізда на борту.
+wg-contract-halcyon-beacon = Відновити патрульний маяк
+wg-contract-halcyon-beacon-brief = Один із патрульних маяків морської піхоти вийшов з ладу на покинутому судні приблизно за {$km} км від «Гальсіона». Полагодьте його зварюванням і поставте елемент живлення. Щойно маяк запрацює, судно піде в стрибок.
+wg-contract-halcyon-fleet-salvage = Пошуково-рятувальна операція флоту
+wg-contract-halcyon-fleet-salvage-brief = Бойові уламки приблизно за {$km} км від «Гальсіона» потребують повного екіпажу утилізаторів. Проскануйте аномалії ({$count} шт.), привезіть бортовий самописець на «Гальсіон» і відбуксируйте корпус. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення.
 
 ## Fifth batch.
 
-wg-contract-ussp-faction-mail = Citizens' mail to Camelot
-wg-contract-ussp-faction-mail-brief = {$count} parcels for freeport citizens are waiting at {$origin}. Carry them by hand to Camelot, {$km} km away. For USSP citizens only.
-wg-contract-ussp-faction-clinic = Clinic stock for the freeport
-wg-contract-ussp-faction-clinic-brief = The freeport clinic is short of {$goods}. Fill the manifest parcel and carry it aboard Camelot. For USSP citizens only.
-wg-contract-ussp-faction-approaches = Survey the freeport approaches
-wg-contract-ussp-faction-approaches-brief = The Commissariat wants the approaches to Camelot charted. Fly within range of {$count} points out from the freeport to log them. For USSP citizens only.
-wg-contract-ussp-faction-beacon = Freeport beacon repair
-wg-contract-ussp-faction-beacon-brief = A beacon that guides ships into Camelot sits dark on a derelict about {$km} km out. Weld it back together and fit a power cell. For USSP citizens only.
-wg-contract-ussp-faction-customs = Freeport customs inspection
-wg-contract-ussp-faction-customs-brief = A ship that has been cheating the freeport's tariffs has stopped dead about {$km} km from Camelot. Board it, find the crate with the doctored manifest and inspect it. Its crew will resist. For USSP citizens only.
-wg-contract-ussp-faction-scrap-tow = Scrap for the freeport
-wg-contract-ussp-faction-scrap-tow-brief = The freeport's yards will strip anything that floats. Tow the derelict about {$km} km from Camelot into the harbour. You must carry a coil of rope and a tether installer to sign this contract. For USSP citizens only.
-wg-contract-ussp-faction-records = Recover Commissariat records
-wg-contract-ussp-faction-records-brief = A Commissariat courier was lost with its records about {$km} km out, and something has made a nest of the wreck. Hold its terminal until the records are copied. Crew work, for USSP citizens only.
-wg-contract-ussp-faction-gunship = Reaver gunship on the freeport run
-wg-contract-ussp-faction-gunship-brief = A Reaver gunship is attacking ships bound for Camelot, about {$km} km out. The Commissariat will pay a full crew to destroy it. Crew work, for USSP citizens only.
-wg-contract-sev-backup-tapes = Backup tape run
-wg-contract-sev-backup-tapes-brief = Deliver Sevastopol's backup data to {$count} stations. Carry each case aboard the station on its label. The route covers about {$km} km.
-wg-contract-camelot-beacon = Harbour beacon repair
-wg-contract-camelot-beacon-brief = The beacon that guides traders into Camelot has failed, on a derelict about {$km} km out. Weld it back together and fit a power cell before someone misses the harbour.
-wg-contract-camelot-harbour-clearance = Harbour clearance
-wg-contract-camelot-harbour-clearance-brief = A dead hull is drifting into the approach to Camelot, about {$km} km out. Tow it into the harbour for scrap. You must carry a coil of rope and a tether installer to sign this contract.
-wg-contract-mmc-heavy-convoy = Heavy ore convoy escort to {$destination}
-wg-contract-mmc-heavy-convoy-brief = A heavy MMC freighter is hauling a season's ore to {$destination}, {$km} km out, and the Reavers want it. Meet {$target} near Hokkaido and bring it through. Crew work. Bring guns.
-wg-contract-mmc-outpost-core = Survey core from an abandoned outpost
-wg-contract-mmc-outpost-core-brief = Copy the survey core at an abandoned MMC outpost about {$km} km from Hokkaido. Stay near the terminal until the copy finishes. Carp are nesting inside.
-wg-contract-sb-census-mail = Colony census mail
-wg-contract-sb-census-mail-brief = Deliver the colony census returns to {$count} stations. Carry each parcel aboard the station on its label. The route covers about {$km} km.
-wg-contract-halcyon-lane-survey = Marine lane survey
-wg-contract-halcyon-lane-survey-brief = The Marine Corps is re-charting its patrol lanes. Fly within range of {$count} points out from the Halcyon to log them. Any ship will do.
+wg-contract-ussp-faction-mail = Пошта громадян для Камелота
+wg-contract-ussp-faction-mail-brief = {$count} пак. для громадян Вільного порту чекають на станції «{$origin}». Перенесіть їх у руках на Камелот, за {$km} км. Лише для громадян ССП.
+wg-contract-ussp-faction-clinic = Припаси для клініки Вільного порту
+wg-contract-ussp-faction-clinic-brief = Клініці Вільного порту бракує {$goods}. Наповніть пакунок із маніфестом і привезіть його на Камелот. Лише для громадян ССП.
+wg-contract-ussp-faction-approaches = Обстежити підльоти до Вільного порту
+wg-contract-ussp-faction-approaches-brief = Комісаріат хоче нанести на карту підльоти до Камелота. Підійдіть на потрібну відстань до {$count} точок довкола Вільного порту, щоб записати їх. Лише для громадян ССП.
+wg-contract-ussp-faction-beacon = Полагодити маяк Вільного порту
+wg-contract-ussp-faction-beacon-brief = На покинутому судні приблизно за {$km} км згас маяк, який скеровує кораблі до Камелота. Полагодьте його зварюванням і поставте елемент живлення. Лише для громадян ССП.
+wg-contract-ussp-faction-customs = Митна перевірка Вільного порту
+wg-contract-ussp-faction-customs-brief = Судно, яке обходило мита Вільного порту, зупинилося приблизно за {$km} км від Камелота. Підніміться на борт, знайдіть ящик із підробленим маніфестом та огляньте його. Екіпаж чинитиме опір. Лише для громадян ССП.
+wg-contract-ussp-faction-scrap-tow = Брухт для Вільного порту
+wg-contract-ussp-faction-scrap-tow-brief = Верфі Вільного порту розберуть усе, що плаває. Відбуксируйте покинуте судно приблизно за {$km} км від Камелота в порт. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення. Лише для громадян ССП.
+wg-contract-ussp-faction-records = Повернути записи Комісаріату
+wg-contract-ussp-faction-records-brief = Кур’єр Комісаріату зник із записами приблизно за {$km} км звідси. В уламках щось звило гніздо. Охороняйте термінал, доки записи не буде скопійовано. Завдання для екіпажу, лише для громадян ССП.
+wg-contract-ussp-faction-gunship = Канонерка рейверів на шляху до Вільного порту
+wg-contract-ussp-faction-gunship-brief = Канонерка рейверів нападає на судна, що прямують до Камелота, приблизно за {$km} км звідси. Комісаріат заплатить повному екіпажу за її знищення. Завдання для екіпажу, лише для громадян ССП.
+wg-contract-sev-backup-tapes = Доставка резервних копій
+wg-contract-sev-backup-tapes-brief = Доставте резервні копії Севастополя на {$count} станцій. Занесіть кожен кейс на станцію, вказану на етикетці. Довжина маршруту — приблизно {$km} км.
+wg-contract-camelot-beacon = Полагодити портовий маяк
+wg-contract-camelot-beacon-brief = Маяк, який скеровує торгові судна до Камелота, зламався на покинутому судні приблизно за {$km} км звідси. Полагодьте його зварюванням і поставте елемент живлення, поки хтось не проминув порт.
+wg-contract-camelot-harbour-clearance = Розчистити підхід до порту
+wg-contract-camelot-harbour-clearance-brief = Знерухомлений корпус приблизно за {$km} км дрейфує на підході до Камелота. Відбуксируйте його в порт на брухт. Щоб підписати контракт, майте при собі бухту троса й пристрій для його кріплення.
+wg-contract-mmc-heavy-convoy = Супровід важкого рудного конвою до «{$destination}»
+wg-contract-mmc-heavy-convoy-brief = Важке вантажне судно ММК везе сезонний видобуток до «{$destination}», за {$km} км. На вантаж полюють рейвери. Зустріньте «{$target}» біля Хоккайдо й доведіть до станції. Завдання для екіпажу. Беріть зброю.
+wg-contract-mmc-outpost-core = Дослідницьке ядро з покинутого форпосту
+wg-contract-mmc-outpost-core-brief = Скопіюйте дослідницьке ядро на покинутому форпості ММК приблизно за {$km} км від Хоккайдо. Залишайтеся біля термінала до завершення копіювання. Усередині гніздяться коропи.
+wg-contract-sb-census-mail = Пошта перепису колонії
+wg-contract-sb-census-mail-brief = Доставте відомості перепису колонії на {$count} станцій. Занесіть кожен пакунок на станцію, зазначену на етикетці. Довжина маршруту — близько {$km} км.
+wg-contract-halcyon-lane-survey = Обстеження маршрутів морської піхоти
+wg-contract-halcyon-lane-survey-brief = Корпус морської піхоти оновлює карти патрульних маршрутів. Підійдіть на потрібну відстань до {$count} точок довкола «Гальсіона», щоб зафіксувати їх.
 
 ## PDV board: Dynasty raiding, plunder and smuggling.
 
