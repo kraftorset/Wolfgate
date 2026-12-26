@@ -1,118 +1,122 @@
 guide-entry-wg-rests = Притулки й розломи
-cmd-wgrest-desc = Places the Coda's Rests, says where they are and what each opens on, or chooses what the nearest opens on.
-cmd-wgrest-help = Usage: wgrest place | wgrest where | wgrest set <pocket>
-cmd-wgrest-placed = Rests placed: {$count}
-cmd-wgrest-at = Rest at {$position}, holding {$radius} m, opening on {$pocket} (opened: {$open})
-cmd-wgrest-set-unknown = There is no pocket called {$pocket}.
-cmd-wgrest-set-none = There is no Rest on the map you are on.
-cmd-wgrest-set-open = Someone has already been through that Rest's rift, so its pocket is made.
-cmd-wgrest-set-done = The Rest at {$position} now opens on {$pocket}.
+cmd-wgrest-desc = Розміщує притулки Коди, показує їхні координати й місця призначення або змінює місце призначення найближчого притулку.
+cmd-wgrest-help = Використання: wgrest place | wgrest where | wgrest set <pocket>
+cmd-wgrest-placed = Розміщено притулків: {$count}
+cmd-wgrest-at = Притулок у точці {$position}, радіус {$radius} м, веде до «{$pocket}» (відкрито: {$open})
+cmd-wgrest-set-unknown = Кишені з назвою «{$pocket}» не знайдено.
+cmd-wgrest-set-none = На вашій мапі немає притулку.
+cmd-wgrest-set-open = Хтось уже пройшов крізь розлом цього притулку. Кишеню вже створено.
+cmd-wgrest-set-done = Притулок у точці {$position} тепер веде до «{$pocket}».
 
-ent-WGRift = rift
-    .desc = A wound in the dark. Hold a ship inside it and it will take her through.
-wg-rift-pocket-name = Pocket
-wg-rift-pocket-ftl-dead = No drive answers here. The only way out is the rift.
-wg-pocket-vorago-name = Vorago Pocket
-wg-pocket-pallor-name = Pallor Pocket
-wg-pocket-vestigia-name = Vestigia Pocket
-wg-pocket-noctis-name = Noctis Pocket
-wg-pocket-fracta-name = Fracta Pocket
-wg-pocket-amoena-name = Amoena Pocket
-wg-rift-pull = The rift takes hold of the ship.
-wg-rift-wants = The rift does not stir. It wants exotic matter.
-wg-rift-salvage = The { $ship } came home with you. She is yours by salvage, and her title is in your hand.
-ent-WGSalvageTitle = salvage title
-    .desc = A card written at the rift for a hull brought home out of it. It holds her deed, as a captain's ID holds a bought ship's.
+ent-WGRift = розлом
+    .desc = Рана в темряві. Утримуйте судно всередині, і його затягне на інший бік.
+wg-rift-pocket-name = Кишеня
+wg-rift-pocket-ftl-dead = Жоден FTL-двигун тут не відгукується. Вихід лише через розлом.
+wg-pocket-vorago-name = Кишеня Вораго
+wg-pocket-pallor-name = Кишеня Паллора
+wg-pocket-vestigia-name = Кишеня Вестігії
+wg-pocket-noctis-name = Кишеня Ноктіса
+wg-pocket-fracta-name = Кишеня Фракти
+wg-pocket-amoena-name = Кишеня Амоени
+wg-rift-pull = Розлом захоплює судно.
+wg-rift-wants = Розлом не реагує. Йому потрібна екзотична матерія.
+wg-rift-salvage = Судно «{ $ship }» повернулося разом із вами. Воно належить вам за правом порятунку. Документ про право власності у вас у руці.
+ent-WGSalvageTitle = свідоцтво про право на врятоване судно
+    .desc = Картка, видана біля розлому на судно, яке з нього вивели. Містить документ про право власності, як ID-картка капітана для купленого судна.
 
-ent-WGSurveyLogger = survey logger
-    .desc = It records a pocket beyond a rift once it has been kept there a few minutes. A recorded pocket is worth a good deal to whoever buys charts.
-wg-survey-logger-examine = It holds [color=#9fc4ff]{$surveys}[/color] recorded {$surveys ->
-    [one] pocket
-   *[other] pockets
+ent-WGSurveyLogger = реєстратор досліджень
+    .desc = Записує дані про кишеню за розломом, якщо залишити його там на кілька хвилин. Покупці карт добре платять за такі записи.
+wg-survey-logger-examine = Містить дані про [color=#9fc4ff]{$surveys}[/color] {$surveys ->
+    [one] кишеню
+    [few] кишені
+    [many] кишень
+   *[other] кишені
 }.
-wg-survey-logger-working = It is recording this one: {$percent}%.
-wg-survey-logger-known = This pocket has been recorded already.
-wg-survey-logger-done = The survey logger chimes. This pocket is recorded.
-wg-survey-logger-examine-worlds = It holds [color=#9fc4ff]{$worlds}[/color] recorded {$worlds ->
-    [one] world
-   *[other] worlds
-}, taken on the ground.
-wg-survey-logger-working-world = It is recording this world: {$percent}%.
-wg-survey-logger-known-world = This world has been recorded already.
-wg-survey-logger-done-world = The survey logger chimes twice. This world is recorded.
+wg-survey-logger-working = Записує дані про цю кишеню: {$percent}%.
+wg-survey-logger-known = Дані про цю кишеню вже записано.
+wg-survey-logger-done = Реєстратор досліджень подає сигнал. Дані про кишеню записано.
+wg-survey-logger-examine-worlds = Містить дані про [color=#9fc4ff]{$worlds}[/color] {$worlds ->
+    [one] світ
+    [few] світи
+    [many] світів
+   *[other] світу
+}, зібрані на поверхні.
+wg-survey-logger-working-world = Записує дані про цей світ: {$percent}%.
+wg-survey-logger-known-world = Дані про цей світ уже записано.
+wg-survey-logger-done-world = Реєстратор досліджень подає два сигнали. Дані про світ записано.
 
 # The worlds found in pockets.
-wg-planet-hiems-surface = Hiems
-wg-planet-scan-climate-hiems = Tundra, thawed hollows and meltwater lakes
-wg-cavern-hiems-name = the Hollow Drifts
-wg-cavern-hiems-map = Hiems Hollow Drifts
+wg-planet-hiems-surface = Гіємс
+wg-planet-scan-climate-hiems = Тундра, відталі улоговини й озера талої води
+wg-cavern-hiems-name = Порожні замети
+wg-cavern-hiems-map = Гіємс — Порожні замети
 
-wg-planet-silva-surface = Silva
-wg-planet-scan-climate-silva = Jungle, slow rivers and standing water
-wg-cavern-silva-name = the Green Sinks
-wg-cavern-silva-map = Silva Green Sinks
+wg-planet-silva-surface = Сільва
+wg-planet-scan-climate-silva = Джунглі, повільні річки й стояча вода
+wg-cavern-silva-name = Зелені провалля
+wg-cavern-silva-map = Сільва — Зелені провалля
 
-wg-planet-vestigia-surface = Vestigia
-wg-planet-scan-climate-vestigia = Grassland gone grey, with shadow growth spreading through it
-wg-cavern-vestigia-name = the Unlit Cellars
-wg-cavern-vestigia-map = Vestigia Unlit Cellars
+wg-planet-vestigia-surface = Вестігія
+wg-planet-scan-climate-vestigia = Посірілі луки, якими шириться тіньова порість
+wg-cavern-vestigia-name = Темні підвали
+wg-cavern-vestigia-map = Вестігія — Темні підвали
 
-wg-planet-noctis-surface = Noctis
-wg-planet-scan-climate-noctis = Sunless shadow ground and glowing groves
-wg-cavern-noctis-name = the Under-Dark
-wg-cavern-noctis-map = Noctis Under-Dark
+wg-planet-noctis-surface = Ноктіс
+wg-planet-scan-climate-noctis = Темна земля без сонця й світні гаї
+wg-cavern-noctis-name = Підземна пітьма
+wg-cavern-noctis-map = Ноктіс — Підземна пітьма
 
-wg-planet-fracta-surface = Fracta
-wg-planet-scan-climate-fracta = Broken basalt, open magma and bare ore
-wg-cavern-fracta-name = the Open Seams
-wg-cavern-fracta-map = Fracta Open Seams
+wg-planet-fracta-surface = Фракта
+wg-planet-scan-climate-fracta = Розколотий базальт, відкрита магма й оголена руда
+wg-cavern-fracta-name = Відкриті розломи
+wg-cavern-fracta-map = Фракта — Відкриті розломи
 
-wg-planet-amoena-surface = Amoena
-wg-planet-scan-climate-amoena = Meadow, copses and clear lakes
-wg-cavern-amoena-name = the Quiet Wells
-wg-cavern-amoena-map = Amoena Quiet Wells
+wg-planet-amoena-surface = Амоена
+wg-planet-scan-climate-amoena = Луки, гайки й чисті озера
+wg-cavern-amoena-name = Тихі криниці
+wg-cavern-amoena-map = Амоена — Тихі криниці
 
 # What is left on them.
-wg-poi-helios-ruin = Fallen fortress
-wg-poi-empty-house = Empty house
+wg-poi-helios-ruin = Упала фортеця
+wg-poi-empty-house = Порожній будинок
 
 # The fallen Helios on Vestigia: what its people left written.
-wg-helios-ruin-ledger = [bold]HELIOS II. Quartermaster's ledger.[/bold]
+wg-helios-ruin-ledger = [bold]«ГЕЛІОС II». Реєстр інтенданта.[/bold]
 
-    Ships returned this quarter: none.
-    Ships returned last quarter: none.
-    Stores in the strongroom: counted twice, the same both times, and of no use to anyone.
+    Судна, що повернулися цього кварталу: жодного.
+    Судна, що повернулися минулого кварталу: жодного.
+    Запаси в захищеному сховищі: двічі пораховані, обидва рази однаково, нікому не потрібні.
 
-    The lanes are empty. No convoy has come out from the core worlds since the sun fell, and no enemy has come either. I have stopped sending the pickets out. They come back with the same report and less fuel.
+    Маршрути порожні. Після падіння сонця не приходило конвоїв із центральних світів. Ворог теж не прийшов. Я перестав висилати дозори. Повертаються з тією самою доповіддю й меншим запасом пального.
 
-    Powder for sixty days. Bread for forty. Reaction mass for station-keeping, eleven.
-    I gave the Grand Vizier the last figure. I was asked to count again.
-wg-helios-ruin-order = [bold]By the hand of the Grand Vizier, to every Denasvar aboard.[/bold]
+    Пороху на шістдесят днів. Хліба на сорок. Реактивної маси для утримання позиції — на одинадцять.
+    Я доповів останню цифру великому візиру. Мене попросили порахувати знову.
+wg-helios-ruin-order = [bold]Від великого візира, кожному денасвару на борту.[/bold]
 
-    The fortress will be held. That was the Sultan's word, and no other word has come since.
+    Фортеця триматиметься. Так наказала Султанка. Відтоді іншого наказу не було.
 
-    The artificers say she is sinking toward the world below, a little each day. They say that nothing in this sky stays where it is put. Artificers have been wrong before.
+    Майстри кажуть, що вона щодня трохи опускається до світу під нами. Кажуть, на цьому небі ніщо не лишається там, де його поставили. Майстри й раніше помилялися.
 
-    No boat leaves without my seal. Any Rahkshan found provisioning one will answer to me. We are the Dynasty's far wall, and a wall does not go looking for somewhere safer to stand.
-wg-helios-ruin-letter = Aram,
+    Жоден човен не відійде без моєї печатки. Кожен рахшан, якого застануть за спорядженням човна, відповість переді мною. Ми дальня стіна Династії. Стіна не шукає безпечнішого місця, щоб стояти.
+wg-helios-ruin-letter = Араме,
 
-    They are letting the families go down in the boats tomorrow. The crews are to stay. The Grand Vizier has relented that far, and no further.
+    Завтра родинам дозволять спуститися на човнах. Екіпажі залишаться. На це великий візир пішов. На більше — ні.
 
-    From the gallery you can see the whole world now. It is green from edge to edge, and there is not a light on it. There are streets down there, and it's as if nobody has ever lived in them. The six pillars hang dark above it all. We have watched them every night, and they have never woken.
+    З галереї тепер видно цілий світ. Він зелений від краю до краю, і на ньому жодного вогника. Унизу є вулиці, ніби в них ніхто ніколи не жив. Над усім висять шість темних стовпів. Ми дивилися на них щоночі, й вони жодного разу не прокинулися.
 
-    I keep thinking of Helios I, the one in the old stories, with the fleets coming and going, her banner over the docks. I used to think that was the past. Now I think it was somewhere else.
+    Я весь час думаю про «Геліос I» зі старих оповідей, де флоти прибували й вирушали, а його прапор майорів над причалами. Колись думав, що то минуле. Тепер думаю, що то було десь-інде.
 
-    Find high ground. Keep the little one warm. I will come when she is down, if there is a way.
+    Знайди узвишшя. Бережи дитину від холоду. Я прийду, коли фортеця впаде, якщо буде шлях.
 
-    I love you.
-wg-helios-ruin-last-log = [bold]HELIOS II. Final entry.[/bold]
+    Люблю тебе.
+wg-helios-ruin-last-log = [bold]«ГЕЛІОС II». Останній запис.[/bold]
 
-    Station-keeping failed at the third bell. She is coming down on the grassland, and the artificers give her until evening.
+    На третьому дзвоні втрачено утримання позиції. Фортеця падає на рівнину. Майстри дають їй час до вечора.
 
-    The boats are away with everyone who would go. Thirty of us are staying with the banner. Nobody ordered it.
+    Човни відійшли з усіма, хто хотів піти. Тридцятеро з нас залишаються під прапором. Наказу на це не було.
 
-    Let whoever reads this know what was here. This was a fortress of the Phaethon Dynasty. It held four hundred souls, a fleet, a chapel, and a wall of names going back to the landing. All of it stood, and none of it was ever taken.
+    Нехай той, хто прочитає, знає, що тут було. Це була фортеця Династії Фаетон. У ній жили чотириста душ, стояв флот, була каплиця й стіна імен від часу висадки. Усе це стояло, і ніхто цього не захопив.
 
-    We were left where nothing holds.
+    Нас залишили там, де ніщо не тримається.
 
-    She told us to hold. We held.
+    Вона наказала триматися. Ми трималися.
