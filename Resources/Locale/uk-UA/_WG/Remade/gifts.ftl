@@ -1,40 +1,40 @@
-ent-WGMonolithShard = monolith shard
-    .desc = A chip of black stone cut with writing. Warm to the touch. Slot it where a power cell goes and it never runs down.
+ent-WGMonolithShard = уламок Моноліту
+    .desc = Скалка чорного каменя з письменами. Тепла на дотик. Вставте її замість батареї. Вона ніколи не розрядиться.
 
-wg-monolith-tap-climb = rising {$rate}% a minute
+wg-monolith-tap-climb = зростає на {$rate}% за хвилину
 
-wg-monolith-gift-power = Power
-wg-monolith-gift-matter = Matter
-wg-monolith-gift-flesh = Flesh
-wg-monolith-gift-reach = Reach
-wg-monolith-gift-ward = Ward
+wg-monolith-gift-power = Енергія
+wg-monolith-gift-matter = Матерія
+wg-monolith-gift-flesh = Плоть
+wg-monolith-gift-reach = Дальність
+wg-monolith-gift-ward = Захист
 
-wg-monolith-warning-quiet = The stone is quiet. It is only a rock until it is used.
-wg-monolith-warning-hymn = The stone hums. Some of the crew hear singing.
-wg-monolith-warning-growth = Corruption is growing out from the stone. Bodies left on it turn.
-wg-monolith-warning-harvest = The stone is feeding its growth, and the Remade are hunting the crew.
-wg-monolith-warning-rapture = The stone is nearly awake. Get it off the ship.
-wg-monolith-warning-crescendo = The stone has rooted. Matter, Flesh, Reach and Ward run at full and their dials are locked. Nothing quiets it now.
-wg-monolith-warning-flesh = Anyone the stone raises is marked. When they die again they get up as Remade.
+wg-monolith-warning-quiet = Камінь мовчить. Доки його не використовують, він звичайна брила.
+wg-monolith-warning-hymn = Камінь гуде. Дехто з екіпажу чує спів.
+wg-monolith-warning-growth = Від каменя поширюється скверна. Залишені на ній тіла перетворюються.
+wg-monolith-warning-harvest = Камінь живить нарости, а Перероблені полюють на екіпаж.
+wg-monolith-warning-rapture = Камінь майже прокинувся. Приберіть його з корабля.
+wg-monolith-warning-crescendo = Камінь укорінився. Матерія, Плоть, Дальність і Захист діють на повну, а їхні регулятори заблоковано. Камінь уже не втихомирити.
+wg-monolith-warning-flesh = Камінь мітить кожного, кого піднімає. Коли вони знову помруть, то підведуться Переробленими.
 wg-monolith-warning-shards = {$count ->
-    [one] One shard has been cut from the stone, and cutting more adds resonance.
-    *[other] {$count} shards have been cut from the stone, and cutting more adds resonance.
+    [1] Від каменя відкололи один уламок. Якщо відколоти ще, резонанс зросте.
+   *[other] Від каменя відкололи уламки ({$count} шт.). Якщо відколоти ще, резонанс зросте.
 }
 
-wg-noresale-examine = The stone made this. No buyer will touch it.
-wg-matter-no-eject = That is the stone's matter. It won't come out as sheets.
+wg-noresale-examine = Це зробив камінь. Жоден покупець цього не візьме.
+wg-matter-no-eject = Це матерія каменя. Її не можна вийняти листами.
 
-wg-flesh-rise = {CAPITALIZE($target)} gasps. It is not a breath of life.
-wg-flesh-marked-examine = Something is wrong with {POSS-ADJ($target)} eyes. They don't quite follow you.
+wg-flesh-rise = {CAPITALIZE($target)} хапає повітря. Це не подих життя.
+wg-flesh-marked-examine = З {POSS-ADJ($target)} очима щось негаразд. Погляд дивно слідує за вами.
 
-wg-shard-chip-loose = Wrench the stone down first. It shifts when you push on it.
-wg-shard-chip-barred = The stone is silent here. Nothing comes away.
-wg-shard-chip-none-left = Nothing more will come away. Not yet.
-wg-shard-chip-start = You set {THE($tool)} against the stone and start cutting.
-wg-shard-chipped = A shard comes away. The stone hums louder.
-wg-shard-rooted = Black threads push out of the shard and into the deck.
-wg-shard-cut-free = You cut the shard free. The threads go slack.
-wg-shard-stuck = It is rooted in the deck. You would have to cut it free.
-wg-shard-examine = A chip of the stone. Slot it where a power cell goes and it never runs down. Left still near a stone that has woken, it takes root.
-wg-shard-examine-rooted = Black threads hold it to the deck. You would need something sharp to cut it free.
-wg-ward-shattered = The Ward shatters!
+wg-shard-chip-loose = Спершу прикрутіть камінь ключем. Від поштовху він зсувається.
+wg-shard-chip-barred = Тут камінь мовчить. Від нього нічого не відділяється.
+wg-shard-chip-none-left = Більше нічого не відколюється. Поки що.
+wg-shard-chip-start = Ви прикладаєте інструмент «{THE($tool)}» до каменя й починаєте різати.
+wg-shard-chipped = Уламок відділяється. Камінь гуде голосніше.
+wg-shard-rooted = З уламка вибиваються чорні нитки й проростають у палубу.
+wg-shard-cut-free = Ви вирізаєте уламок. Нитки слабшають.
+wg-shard-stuck = Він уріс у палубу. Його доведеться вирізати.
+wg-shard-examine = Скалка каменя. Вставте замість батареї. Вона ніколи не розрядиться. Якщо лишити її нерухомою біля пробудженого каменя, вона пустить коріння.
+wg-shard-examine-rooted = Чорні нитки кріплять її до палуби. Щоб вирізати, знадобиться щось гостре.
+wg-ward-shattered = Захист розбивається!
