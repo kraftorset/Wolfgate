@@ -15,8 +15,8 @@ wg-encounter-cargo-munitions = боєприпаси
 wg-encounter-cargo-arms = зброя та спорядження
 wg-encounter-cargo-luxury = предмети розкоші
 wg-encounter-cargo-salvage = утиль і брухт
-wg-encounter-announce-freight-run = Це {$name}, входить у сектор із {$cargo}. Ми робимо {$stops} зупинок, перша — {$destination}. Весь рух по нашій смузі, будь ласка, тримайтеся осторонь.
-wg-encounter-announce-tsf-transport = Усі судна, це {$name}, транспорт ООН під конвоєм, прямує до {$destination}. Тримайтеся осторонь одного кілометра. Вас не попереджатимуть двічі.
+wg-encounter-announce-freight-run = На зв’язку {$name}. Входимо в сектор із вантажем «{$cargo}». Зупинок: {$stops}. Перша — {$destination}. Просимо звільнити наш курс.
+wg-encounter-announce-tsf-transport = Усім суднам. На зв’язку {$name}, транспорт ООН під охороною. Пункт призначення — {$destination}. Тримайтеся за кілометр від нас. Другого попередження не буде.
 # $need — це паливо, двигуни або нічого. Справжній виклик дає зареєстровану назву корабля, як її показують сканери, його позицію і чого йому бракує.
 wg-encounter-distress-adrift = Mayday, mayday. Це {$name}, дрейфує на {$x}, {$y}. { $need ->
     [fuel] Наші генератори сухі, а батареї розряджені. Нам потрібно паливо на борт, щоб запустити їх.
@@ -56,13 +56,13 @@ wg-encounter-reward-thanks-hauler = Хто б це не був, дякуємо. 
 wg-encounter-announce-trader = {$name} проходить через сектор, відкритий для бізнесу для будь-кого, хто підійде бортом. Невеликий запас, низькі ціни, без повернень.
 wg-encounter-name-ambush = Вантажний корабель {$designation} під атакою
 wg-encounter-name-station-blockade = Піратська блокада {$designation}
-wg-encounter-announce-station-blockade = Увесь рух: нападники утримують підходи до {$origin}. Лінії постачання перерізано, вантажні кораблі розвертаються. Будь-яке озброєне судно, здатне їх вибити, буде за це оплачено.
+wg-encounter-announce-station-blockade = Усім суднам. Рейдери перекрили підходи. Орієнтир — {$origin}. Шляхи постачання відрізано, вантажні судна повертають назад. За витіснення рейдерів озброєне судно отримає винагороду.
 wg-encounter-blockade-zone-warn-1 = {$intruder}, ви за {$distance} метрів від нас. Ця станція під блокадою. Розверніться.
 wg-encounter-blockade-zone-warn-2 = {$intruder}, ця смуга закрита. Розверніться зараз.
 wg-encounter-blockade-zone-warn-3 = Останнє попередження, {$intruder}. Відверніть від блокади.
 wg-encounter-blockade-zone-attack = {$intruder} прориває блокаду. Відкрити вогонь!
 wg-encounter-sender-traffic = Контроль руху сектора
-wg-encounter-announce-freighter = {$name} входить у сектор з {$origin}, прямує до {$destination} із загальним вантажем.
+wg-encounter-announce-freighter = {$name} входить у сектор із генеральним вантажем. Пункт відправлення — {$origin}. Пункт призначення — {$destination}.
 wg-encounter-announce-ambush = Mayday, mayday, mayday. {$name}. Нападники стрибнули на нас, і ми не можемо від них втекти. Будь-яке судно в радіусі, нам потрібна зброя тут. Будь ласка, поспішіть.
 
 wg-encounter-preset-quiet = Тихий сектор
@@ -284,7 +284,7 @@ wg-encounter-blackmarket-zone-attack = {$intruder}, це був ваш оста�
 # Флот династії Фаєтон. Його зонні рядки нікого не називають, бо ворожі сутички використовують їх на кожному кораблі.
 wg-encounter-name-pdv-patrol = Патруль династії {$designation}
 wg-encounter-name-pdv-transport = Вантажний конвой династії {$designation}
-wg-encounter-announce-pdv-transport = Усі судна, це {$name}, вантажний конвой династії Фаєтон під конвоєм Авангарду, прямує до {$destination}. Усі судна, тримайтеся осторонь одного кілометра. Вас не попереджатимуть двічі.
+wg-encounter-announce-pdv-transport = Усім суднам. На зв’язку {$name}, конвой постачання династії Фаетон під охороною Авангарду. Пункт призначення — {$destination}. Тримайтеся за кілометр від нас. Другого попередження не буде.
 wg-encounter-pdv-zone-warn-1 = {$intruder}, це Авангард. Ви за {$distance} метрів від нашого корабля. Відверніть.
 wg-encounter-pdv-zone-warn-2 = {$intruder}, очистіть зону патруля Авангарду, інакше стріляємо.
 wg-encounter-pdv-zone-warn-3 = {$intruder}, за наказом султана, тримайтеся осторонь цього судна.
@@ -309,9 +309,9 @@ wg-encounter-announce-pdv-frigate = Усі судна, усі судна, це {
 
 # Важчі та дивніші патрулі
 wg-encounter-name-patrol-heavy = Важкий патруль TSF {$designation}
-wg-encounter-announce-patrol-heavy = Контроль руху всім суднам: {$name}. Канонерський човен Федерації та конвой тримають позицію біля {$destination} протягом деякого часу. Усьому руху радять триматися осторонь.
+wg-encounter-announce-patrol-heavy = Диспетчерська служба, всім суднам. {$name}. Канонерський корабель Федерації з ескортом тимчасово тримає позицію. Орієнтир — {$destination}. Радимо триматися на відстані.
 wg-encounter-name-pdv-patrol-heavy = Важкий патруль династії {$designation}
-wg-encounter-announce-pdv-patrol-heavy = Контроль руху всім суднам: {$name}. Канонерський човен Авангарду та конвой тримають позицію біля {$destination} протягом деякого часу. Усьому руху радять триматися осторонь.
+wg-encounter-announce-pdv-patrol-heavy = Диспетчерська служба, всім суднам. {$name}. Канонерський корабель Авангарду з ескортом тимчасово тримає позицію. Орієнтир — {$destination}. Радимо триматися на відстані.
 wg-encounter-name-ussp-patrol = Залишок Союзу {$designation}
 wg-encounter-announce-ussp-patrol = Контроль руху всім суднам: {$name}. Кораблі Союзу тримають позицію у відкритому космосі і не відповідають ні на які виклики. Усьому руху радять триматися подалі.
 wg-encounter-ussp-zone-warn-1 = {$intruder}, відстань {$distance} метрів. Ви в просторі Союзу. Розверніться.
@@ -343,17 +343,17 @@ wg-encounter-announce-trader-exotic = {$name} у секторі під конв�
 
 # Патрулі фрегатів, капітальних і суперкапітальних кораблів
 wg-encounter-name-frigate-patrol = Патруль фрегатів TSF {$designation}
-wg-encounter-announce-frigate-patrol = Контроль руху всім суднам: {$name}. Фрегат Федерації та винищувальне крило тримають позицію біля {$destination} протягом деякого часу. Руху династії радять триматися осторонь.
+wg-encounter-announce-frigate-patrol = Диспетчерська служба, всім суднам. {$name}. Фрегат Федерації з крилом винищувачів тимчасово тримає позицію. Орієнтир — {$destination}. Суднам династії радимо триматися якомога далі.
 wg-encounter-name-pdv-frigate-patrol = Патруль фрегатів династії {$designation}
-wg-encounter-announce-pdv-frigate-patrol = Контроль руху всім суднам: {$name}. Фрегат Авангарду та винищувальне крило тримають позицію біля {$destination} протягом деякого часу. Руху Федерації радять триматися осторонь.
+wg-encounter-announce-pdv-frigate-patrol = Диспетчерська служба, всім суднам. {$name}. Фрегат Авангарду з крилом винищувачів тимчасово тримає позицію. Орієнтир — {$destination}. Суднам Федерації радимо триматися якомога далі.
 wg-encounter-name-capital-patrol = Патруль капітальних кораблів TSF {$designation}
-wg-encounter-announce-capital-patrol = Контроль руху всім суднам: {$name}. Капітальний корабель Федерації Flyssa та її винищувальне крило тримають позицію біля {$destination}. Руху династії радять триматися осторонь.
+wg-encounter-announce-capital-patrol = Диспетчерська служба, всім суднам. {$name}. Лінійний корабель Федерації «Флісса» з крилом винищувачів тримає позицію. Орієнтир — {$destination}. Суднам династії радимо триматися якомога далі.
 wg-encounter-name-pdv-capital-patrol = Патруль капітальних кораблів династії {$designation}
-wg-encounter-announce-pdv-capital-patrol = Контроль руху всім суднам: {$name}. Капітальний корабель Авангарду Saturn та її винищувальне крило тримають позицію біля {$destination}. Руху Федерації радять триматися осторонь.
+wg-encounter-announce-pdv-capital-patrol = Диспетчерська служба, всім суднам. {$name}. Лінійний корабель Авангарду «Сатурн» з крилом винищувачів тримає позицію. Орієнтир — {$destination}. Суднам Федерації радимо триматися якомога далі.
 wg-encounter-name-supercapital-patrol = Патруль суперкапітальних кораблів TSF {$designation}
-wg-encounter-announce-supercapital-patrol = Контроль руху всім суднам: {$name}. Суперкапітальний корабель Федерації Chengdu та її винищувальне крило тримають позицію біля {$destination}. Руху династії радять триматися осторонь.
+wg-encounter-announce-supercapital-patrol = Диспетчерська служба, всім суднам. {$name}. Надважкий лінійний корабель Федерації «Ченду» з крилом винищувачів тримає позицію. Орієнтир — {$destination}. Суднам династії радимо триматися якомога далі.
 wg-encounter-name-pdv-supercapital-patrol = Патруль суперкапітальних кораблів династії {$designation}
-wg-encounter-announce-pdv-supercapital-patrol = Контроль руху всім суднам: {$name}. Суперкапітальний корабель Авангарду Jupiter та її винищувальне крило тримають позицію біля {$destination}. Руху Федерації радять триматися осторонь.
+wg-encounter-announce-pdv-supercapital-patrol = Диспетчерська служба, всім суднам. {$name}. Надважкий лінійний корабель Авангарду «Юпітер» з крилом винищувачів тримає позицію. Орієнтир — {$destination}. Суднам Федерації радимо триматися якомога далі.
 
 # Торговці, що відповідають на виклик; викликач може попросити їх тримати позицію, щоб пристикуватися.
 wg-encounter-trader-hail-greet = Торговець на зв'язку, у русі. Чим можемо допомогти?

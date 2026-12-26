@@ -800,7 +800,9 @@ public sealed partial class WGEncounterSystem : EntitySystem
 
     private string PlaceName(EntityUid? place)
     {
-        return place is { } uid && !TerminatingOrDeleted(uid) ? MetaData(uid).EntityName : Loc.GetString("wg-encounter-open-space");
+        return place is { } uid && !TerminatingOrDeleted(uid)
+            ? _shuttles.GetNavigationName(uid)
+            : Loc.GetString("wg-encounter-open-space");
     }
 
     private static string Capped(string text, int length)
