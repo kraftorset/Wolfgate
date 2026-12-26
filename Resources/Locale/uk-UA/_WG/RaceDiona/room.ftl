@@ -1,26 +1,26 @@
 # Become the room (WGRoomSystem).
-ent-WGActionBecomeRoom = Become the Room
-    .desc = Stand still and let your vines run over everything around you. Your hands reach whatever they touch. Use it again to pull them back in.
-ent-WGRoomVine = flowering vines
-    .desc = They all run back to one Diona, and they are part of it. They are easy to cut, and they burn.
+ent-WGActionBecomeRoom = Стати кімнатою
+    .desc = Стійте нерухомо й розпустіть лози навколо. Ви можете діяти руками всюди, куди дотяглися лози. Скористайтеся дією ще раз, щоб втягнути їх.
+ent-WGRoomVine = квітучі лози
+    .desc = Усі лози ведуть до однієї діони й належать до її тіла. Їх легко перерізати, і вони горять.
 
-wg-diona-room-ask-alert-name = Vines on your ship?
-wg-diona-room-ask-alert-desc = A Diona wants to spread its vines over a room of your ship. It can then use everything they touch, up to 5 tiles away, and open what would open for it. It can't fight or search anyone through them. They burn, and anyone can cut them. Click to agree, or leave it to refuse.
-wg-diona-room-ask = { CAPITALIZE(THE($user)) } asks to spread its vines over this room. Click the alert to agree.
-wg-diona-room-ask-self = You ask the owner, and wait.
+wg-diona-room-ask-alert-name = Дозволити лози на кораблі?
+wg-diona-room-ask-alert-desc = Діона хоче розпустити лози в кімнаті вашого корабля. Так вона може користуватися предметами й відчиняти доступні їй двері на відстані до 5 клітин. Нападати чи обшукувати когось лозами неможливо. Лози горять, і будь-хто може їх перерізати. Натисніть, щоб погодитися, або залиште сповіщення без відповіді.
+wg-diona-room-ask = { CAPITALIZE(THE($user)) } просить дозволу розпустити лози в цій кімнаті. Натисніть сповіщення, щоб погодитися.
+wg-diona-room-ask-self = Ви просите дозволу у власника й чекаєте на відповідь.
 
-wg-diona-room-refuse-stand = Stand on your own feet, on a floor or on the ground.
-wg-diona-room-refuse-hurt = You were hurt just now. You can't let go of yourself yet.
-wg-diona-room-refuse-sap = You have too little sap to spread it around.
-wg-diona-room-refuse-owner = The ship's owner has to agree, and isn't aboard.
-wg-diona-room-refuse-asked = Give them a moment.
-wg-diona-room-held = You are the room. Pull your vines in first.
+wg-diona-room-refuse-stand = Станьте на власні ноги на підлозі або на землі.
+wg-diona-room-refuse-hurt = Вас щойно поранили. Ви ще не можете розпустити лози.
+wg-diona-room-refuse-sap = Вам бракує соку, щоб розпустити лози.
+wg-diona-room-refuse-owner = Потрібна згода власника корабля. Його зараз немає на борту.
+wg-diona-room-refuse-asked = Дайте трохи часу на відповідь.
+wg-diona-room-held = Ви вже стали кімнатою. Спочатку втягніть лози.
 
-wg-diona-room-spread = Vines run out of { THE($user) } over the floor.
-wg-diona-room-pull-in = You begin to gather yourself.
-wg-diona-room-in = The vines run back into { THE($user) }.
-wg-diona-room-withered = The vines wither all at once!
-wg-diona-room-step = Someone steps here.
-wg-diona-room-verb-pat = Pat Them with a Vine
-wg-diona-room-pat = A vine reaches up and pats { THE($target) } on the head.
-wg-diona-room-examine = { CAPITALIZE(POSS-ADJ($user)) } vines run all over the place.
+wg-diona-room-spread = Від тіла персонажа «{ THE($user) }» по підлозі розповзаються лози.
+wg-diona-room-pull-in = Ви починаєте втягувати лози.
+wg-diona-room-in = Лози втягуються в тіло персонажа «{ THE($user) }».
+wg-diona-room-withered = Лози вмить в'януть!
+wg-diona-room-step = Тут хтось ступає.
+wg-diona-room-verb-pat = Погладити лозою
+wg-diona-room-pat = Лоза здіймається й гладить по голові персонажа «{ THE($target) }».
+wg-diona-room-examine = { CAPITALIZE(POSS-ADJ($user)) } лози розповзлися довкола.
