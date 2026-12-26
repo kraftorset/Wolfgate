@@ -144,12 +144,21 @@ public sealed class PoiArrivalTest
             var navigationName = entMan.System<ShuttleSystem>().GetNavigationName(grid);
             Assert.That(navigationName, Is.EqualTo(Loc.GetString("wg-shuttle-poi-sevastopol")),
                 "An arrived point of interest must have the localized navigation name used by its arrival announcement.");
+            Assert.That(contracts.StationName(station), Is.EqualTo(navigationName),
+                "Contract destinations must show the same name as navigation.");
+            Assert.That(contracts.StationOf(Poi), Is.EqualTo(station),
+                "Contract lookup must still find the station by its prototype.");
 
             Assert.That(contracts.ContractorHomes().GetValueOrDefault(Contractor), Is.EqualTo(station.Value),
                 "Sevastopol's contractor did not find its station after it arrived.");
             var offer = contracts.PostOffer(InboundContract);
             Assert.That(offer, Is.Not.Null, "Sevastopol posted nothing after it arrived.");
             Assert.That(offer!.Destination, Is.EqualTo(station.Value), "Sevastopol's inbound run isn't bound for Sevastopol.");
+
+            const string renamed = "Renamed station";
+            entMan.System<MetaDataSystem>().SetEntityName(station.Value, renamed);
+            Assert.That(contracts.StationName(station), Is.EqualTo(renamed),
+                "A station rename must take precedence over the navigation label.");
         });
 
         await pair.CleanReturnAsync();

@@ -212,8 +212,8 @@ wg-contract-error-no-site = Не вдалося зарезервувати мі�
 
 wg-contract-message-wrap = [color=#9fd3e0][bold]Контракти:[/bold] {$message}[/color]
 wg-contract-accepted = Ти підписав контракт «{$title}». Маєш {$deadline} хв. Стеж за ним у застосунку «Контракти» на КПК.
-wg-contract-cargo-spot = Вантаж чекає на станції {$station}. Координати: {$x}, {$y}.
-wg-contract-cargo-spot-bearing = Вантаж чекає на станції {$station}, курс {$bearing}. Координати: {$x}, {$y}.
+wg-contract-cargo-spot = Вантаж чекає на борту. Станція — {$station}. Координати: {$x}, {$y}.
+wg-contract-cargo-spot-bearing = Вантаж чекає на борту. Станція — {$station}, курс {$bearing}. Координати: {$x}, {$y}.
 wg-contract-abandoned = Ти відмовився від контракту «{$title}». Заставу втрачено.
 wg-contract-completed = «{$title}» виконано. На ваш рахунок зараховано {$pay} {$pay ->
         [one] талер
@@ -297,8 +297,8 @@ wg-contract-parcel-on-pad = Твій пакунок чекає на майдан
 
 ## Where to go, and what to do
 
-wg-contract-location-courier = Забрати в {$origin} і доставити до {$destination} ({$km} км).
-wg-contract-location-supply = Поклади потрібні товари в пакунок за маніфестом і достав його до {$destination} ({$km} км).
+wg-contract-location-courier = Забрати вантаж. Пункт відправлення — {$origin}, пункт доставки — {$destination} ({$km} км).
+wg-contract-location-supply = Запакуй товари за маніфестом і достав пакунок. Пункт доставки — {$destination} ({$km} км).
 wg-contract-location-supply-outpost = Додавай товари до пакунка за маніфестом. Залиш його на форпості або вантажному складі світу {$world}.
 wg-contract-location-supply-planet = Збери те, що росте на {$world}. Поклади товари в пакунок за маніфестом.
 wg-contract-location-bounty = {$active ->
@@ -310,13 +310,13 @@ wg-contract-location-recovery = {$active ->
    *[false] За повідомленням, уламки приблизно за {$km} км від пункту «{$home}». Точне місце стане відомо після підписання контракту. Доправте знахідку до пункту «{$destination}».
 }
 
-wg-contract-objective-courier = Доставити вантаж до {$destination} ({$done}/{$count})
+wg-contract-objective-courier = Доставити вантаж. Пункт призначення — {$destination} ({$done}/{$count})
 wg-contract-objective-goods = {$active ->
     [true] Запакуйте товар «{$name}» ({$have}/{$count})
    *[false] Запакуйте {$count} од. товару «{$name}»
 }
-wg-contract-objective-crate = Доставити повний пакунок на борт {$destination}
-wg-contract-objective-crate-planet = Залишити повний пакунок на вантажному складі чи форпості світу {$world} або доставити на борт {$destination}
+wg-contract-objective-crate = Доставити повний пакунок на борт. Пункт призначення — {$destination}
+wg-contract-objective-crate-planet = Залишити повний пакунок на вантажному складі чи форпості світу {$world}. Або доставити на борт. Пункт призначення — {$destination}
 wg-contract-objective-bounty = Знищити {$target}
 wg-contract-objective-recover = Вилучіть предмет «{$item}» {$planet ->
     [true] з позначеної ділянки
@@ -326,7 +326,7 @@ wg-contract-objective-recover-many = Вилучіть усі предмети ({
     [true] з позначеної ділянки
    *[false] з уламків судна
 } й доправте до пункту «{$destination}» ({$done}/{$count})
-wg-contract-objective-return = Доставити {$item} до {$destination}
+wg-contract-objective-return = Доставити {$item}. Пункт призначення — {$destination}
 wg-contract-location-survey = {$active ->
     [true] Покинуте судно приблизно за {$km} км від пункту «{$home}». На борту можуть бути вороги.
    *[false] За повідомленням, покинуте судно приблизно за {$km} км від пункту «{$home}». Точне місце стане відомо після підписання контракту.
@@ -344,7 +344,7 @@ wg-contract-objective-survey = Проскануйте всі аномалії {$
    *[false] на борту
 } сканером аномалій ({$done}/{$count})
 wg-contract-objective-escort-meet = Зустріти {$target} у місці зустрічі
-wg-contract-objective-escort = Супроводити {$target} до {$destination}
+wg-contract-objective-escort = Супроводити {$target}. Пункт призначення — {$destination}
 wg-contract-location-escort = {$active ->
     [true] Зустріч за 1–2 км від пункту «{$home}». Далі супроводьте судно до пункту «{$destination}» ({$km} км). Воно чекатиме в точці зустрічі.
    *[false] Зустріч біля пункту «{$home}», далі супровід до пункту «{$destination}» ({$km} км). Точне місце стане відомо після підписання контракту.
@@ -406,7 +406,7 @@ guide-entry-wg-contracts = Контракти
 ## The second set of objectives.
 
 wg-contract-location-mail = Забери пакунки на дошці й достав кожен на станцію, зазначену на ньому. Маршрут охоплює близько {$km} км і має {$count} зупинок.
-wg-contract-objective-mail = Доставити пакунок для {$destination}
+wg-contract-objective-mail = Доставити пакунок. Пункт призначення — {$destination}
 wg-contract-location-sweep = {$active ->
     [true] Точок для обльоту: {$count}. Відстань від пункту «{$home}» — до {$km} км. Наступна точка вже в списку маршрутних точок.
    *[false] Точок для обльоту: {$count}. Відстань від пункту «{$home}» — до {$km} км. Координати стануть відомі після підписання контракту.

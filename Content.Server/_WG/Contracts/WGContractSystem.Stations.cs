@@ -4,6 +4,7 @@ using Content.Server._WG.PoiArrivals;
 using Content.Server.Warps;
 using Content.Shared._Mono.Company;
 using Content.Shared._WG.Contracts;
+using Content.Shared._WG.Shuttles;
 using Content.Shared.Maps;
 using Content.Shared.Physics;
 using Content.Shared.Station.Components;
@@ -316,8 +317,21 @@ public sealed partial class WGContractSystem
         return posA.MapId == posB.MapId ? (posA.Position - posB.Position).Length() : 0f;
     }
 
+    /// <summary>The station's display name for contract boards and route stops.</summary>
     public string StationName(EntityUid? station)
     {
-        return station is { } uid && !TerminatingOrDeleted(uid) ? Name(uid) : Loc.GetString("wg-contract-station-unknown");
+        if (station is not { } uid || TerminatingOrDeleted(uid))
+            return Loc.GetString("wg-contract-station-unknown");
+
+        var name = Name(uid);
+        if (TryComp<StationDataComponent>(uid, out var data)
+            && _station.GetLargestGrid((uid, data)) is { } grid
+            && TryComp<WGNavigationNameComponent>(grid, out var label)
+            && name == label.OriginalName)
+        {
+            return _shuttle.GetNavigationName(grid);
+        }
+
+        return name;
     }
 }
