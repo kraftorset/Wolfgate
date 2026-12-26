@@ -1,29 +1,29 @@
-  # The Monolith
+  # Моноліт
 
-  The sector is named for it, and nobody has seen it. [color=pink]The Monolith[/color] is the anomaly at the heart of Colossus: the reason ships cannot leave, the reason the dead do not always stay dead, and, some say, the reason Kyphrus fell.
+  Сектор названо на його честь, хоча ніхто його не бачив. [color=pink]Моноліт[/color] — аномалія в серці Колосса. Через нього кораблі не можуть піти, а мертві часом підводяться. Дехто каже, що через нього впав і Кіфрус.
 
-  What people *have* seen are its pieces.
+  Люди бачили лише його уламки.
 
-  ## Scions
+  ## Сціони
 
-  A **Scion** is a black stone about the size of a person. Wire it to a ship's grid and it gives power for nothing. Draw harder and it gives more: matter, healing, reach, a shield no gun can break.
+  **Сціон** — чорний камінь завбільшки з людину. Під’єднайте його до корабельної мережі, й він даватиме енергію задарма. Потягніть більше, й отримаєте матерію, зцілення, досяжність і щит, якого не проб’є жодна гармата.
 
-  It is never really free. The stone hums when it is fed. The more it gives, the louder it gets, and the louder it gets, the closer it comes to waking. Crews who draw too long start to hear whispers, and then a song.
+  Насправді платити доводиться. Коли камінь живиться, він гуде. Що більше дає, то голосніше гуде. Що голосніше гуде, то ближче до пробудження. Екіпажі, які задовго відбирають енергію, спочатку чують шепіт, а тоді пісню.
 
-  ## The Remade
+  ## Перероблені
 
-  When a Scion sings loud enough, the dead around it get back up. The **Remade** are what is left of the crews who drew too much: corpses wearing their old faces, hunting the living for the stone.
+  Коли Сціон співає досить голосно, мертві довкола підводяться. **Перероблені** — усе, що лишилося від екіпажів, які забрали забагато. Це трупи зі старими обличчями, які полюють для каменя на живих.
 
-  A Scion that reaches the end of its song roots in place as a **Prime**, and the whole sector hears it.
+  Сціон, що доспівав до кінця, укорінюється як **Прайм**. Його чує весь сектор.
 
-  ## In the Coda
+  ## У Коді
 
-  Scions are found far out, in [the Coda](WGLoreUnmooring) past the reach of [the Lattice](WGLoreLattice): dark hulls drifting with a stone bolted to the deck, and sometimes a dead freighter calling for help with one already deep in its walls. Garbled voices on the common channel give rough coordinates to anyone listening. The coordinates are never quite right.
+  Сціони трапляються далеко в [Коді](WGLoreUnmooring), за межами [Решітки](WGLoreLattice). Там дрейфують темні кораблі з каменем, прикрученим до палуби. Іноді мертвий вантажник кличе на допомогу, а камінь уже вріс глибоко в його стіни. Спотворені голоси на загальному каналі дають приблизні координати всім, хто слухає. Вони ніколи не бувають цілком точні.
 
-  Some hulls have keepers. [The Choir](WGLoreChoir) mind the stones and warn visitors off once.
+  За деякими кораблями хтось наглядає. [Хор](WGLoreChoir) доглядає за камінням і лише раз попереджає гостей, щоб ті пішли.
 
-  ## The Machines
+  ## Машини
 
-  Older things than the Remade wander the sector's wrecks: golems, gestalts and hell locusts of living crystal, which the first explorers called [color=pink]Monolithic[/color]. They guard fragments of the stone and do not negotiate.
+  Уламками кораблів блукають істоти, старші за Перероблених: големи, гештальти й пекельні сарани з живого кристала. Перші розвідники назвали їх [color=pink]монолітними[/color]. Вони бережуть уламки каменя й не ведуть переговорів.
 
-  To fight an outbreak, see [The Monolith and the Remade](WGRemadeGuide) in the guidebook.
+  Якщо маєте справу зі спалахом, див. [«Моноліт і Перероблені»](WGRemadeGuide) у довіднику.

@@ -1,44 +1,44 @@
-  # The Sector Today
+  # Сектор сьогодні
 
-  [A Short History](Timeline) ends with a war that stopped. Nobody has started it again, because nobody would live long enough to win it.
+  [Коротка історія](Timeline) закінчується війною, яка стихла. Її ніхто не поновив. До перемоги ніхто б не дожив.
 
-  ## After the War
+  ## Після війни
 
-  The [color=cyan]United Nations[/color] and the [color=orange]Vanguard[/color] fought each other for a long while, until the sun fell and the sky settled the argument for them. It took ships, worlds and people from every side.
+  [color=cyan]Організація Об’єднаних Націй[/color] і [color=orange]Авангард[/color] довго воювали, аж поки впало сонце й небо вирішило суперечку за них. Воно забрало кораблі, світи й людей з усіх боків.
 
-  Neither side has forgiven the other, and neither can do without the other. The *Halcyon*'s foundries build the parts that keep the relays standing. The Vanguard knows the sector, its people, and its dangers better than anyone who came from outside. The two share the docking ring at [Caelestinus Central](Caelestinus), the patrol lanes, and the casualty lists. The old soldiers on both sides still won't drink together. The young ones try.
+  Сторони досі не пробачили одна одну, хоча мусять покладатися одна на одну. Ливарні *«Гальсіона»* виготовляють деталі, без яких ретранслятори перестали б працювати. Авангард знає сектор, його мешканців і небезпеки краще за будь-кого з прибулих ззовні. Вони ділять стикувальне кільце [Центральної станції Целестінуса](Caelestinus), маршрути патрулювання та списки загиблих. Старі вояки досі не сідають разом випити. Молоді намагаються.
 
-  ## What Year Is It?
+  ## Який зараз рік?
 
-  Ask four people in Colossus what year it is, and you will get four answers. Some of those answers are centuries apart. The United Nations keeps one calendar, the Dynasty another, the Union a third, and the envoys at Lantern Post a fourth. Each of them can show you logs to prove it. Most people have stopped asking.
+  Запитайте чотирьох мешканців Колосса, який зараз рік, й отримаєте чотири відповіді. Деякі різняться на століття. В ООН один календар, у Династії — другий, у Союзу — третій, у посланців на посту «Ліхтар» — четвертий. Усі можуть показати журнали на підтвердження. Більшість людей уже не питає.
 
-  ## The Collapse
+  ## Колапс
 
-  Kyphrus, the sector's sun, is gone. In its place hangs a black hole ringed by a bright accretion disk. [The Collapse](WGLoreCollapse) changed every world in the system, and opened some of them to landing for the first time.
+  Кіфрус, сонце сектора, зник. На його місці висить чорна діра, оточена яскравим акреційним диском. [Колапс](WGLoreCollapse) змінив кожен світ системи. На деякі з них уперше стало можливо сісти.
 
-  ## The Lattice
+  ## Решітка
 
-  The black hole is not a quiet neighbour. Far from the sector's heart, reality comes loose: [the Unmooring](WGLoreUnmooring). Six ancient anchors around Caelestinus Central, [the Lattice](WGLoreLattice), hold it back. Inside their reach the sector is merely dangerous. Outside it, ships come back with stories nobody believes, rich with [color=#d070ff]exotic matter[/color], or not at all.
+  Чорна діра — неспокійна сусідка. Далеко від серця сектора реальність розхитується. Це [Роз’єднання](WGLoreUnmooring). Його стримують шість стародавніх якорів навколо Центральної станції Целестінуса, відомих як [Решітка](WGLoreLattice). У межах їхньої дії сектор просто небезпечний. Із-поза їхньої дії кораблі повертаються з неймовірними історіями та трюмами, повними [color=#d070ff]екзотичної матерії[/color]. Деякі не повертаються взагалі.
 
-  Every anchor that falls lets the Unmooring a little closer. If they all fall, there is no side left to be on.
+  Щоразу, коли падає якір, Роз’єднання підступає трохи ближче. Якщо впадуть усі, вибирати, чий ти бік, уже не буде кому.
 
-  ## The Bench
+  ## Суд
 
-  Nobody would trust a world that one navy could switch off, so both navies signed [the Caelestinus Accord](WGLoreAccord). It made the station's judges [the Bench](WGLoreJudges), keepers of the anchors and of the [Common Writ](WGCommonWrit). They ticket, they fine, they outlaw, and they take anything you bring back from beyond the anchors, with no questions answered.
+  Ніхто не довірився б світові, який один флот може вимкнути. Тому флоти підписали [Целестінуську угоду](WGLoreAccord). За нею судді станції утворили [Суд](WGLoreJudges), якому довірили якорі та [Загальний статут](WGCommonWrit). Судді виписують постанови, накладають штрафи, оголошують поза законом і забирають усе, що ви привезли з-за якорів. Пояснень не дають.
 
-  ## What Hunts Us
+  ## Хто на нас полює
 
-  - The [Ashfall Reavers](WGLoreReavers) grew out of the people the sector broke. They hold strongholds and raid anyone too weak to shoot back, and every relay they strip for parts is a hole in the line.
-  - The [Automated Defense System](WGLoreAds) woke. Its derelict hulls hold ground in the dark and ask every passing ship whether it is a threat.
-  - The [Chimera](WGLoreChimera) ride in on dead ships and sealed cargo. One clawed crewman is enough.
-  - The [Xenonids](WGLoreXenonids) own Aerumna's surface again, and their eggs have a way of getting aboard.
+  - [Рейвери «Ешфол»](WGLoreReavers) виросли з людей, яких зламав сектор. Вони утримують фортеці й нападають на тих, хто не здатен відстрілятися. Кожен розібраний ними ретранслятор лишає прогалину на лінії.
+  - [Автоматизована система оборони](WGLoreAds) прокинулася. Її занедбані кораблі тримають позиції в темряві й питають кожне судно, що пролітає повз, чи становить воно загрозу.
+  - [Химера](WGLoreChimera) прибуває на мертвих кораблях і в запечатаних вантажах. Вистачить одного подряпаного члена екіпажу.
+  - [Ксеноніди](WGLoreXenonids) знову володіють поверхнею Аерумни. Їхні яйця якось знаходять шлях на борт.
 
-  ## Who Else Is Here
+  ## Хто ще тут
 
-  - The [Astraeus Star Federation](WGAsf) keeps an envoy post on the sector's edge, watching and taking notes. It tells a different story about the United Nations than its own marines do.
-  - The judges of [the Bench](WGLoreJudges) fly patrol around the station, and further out than anyone else is allowed to.
-  - The United Nations' [reinforcements](WGLoreReinforcements) keep arriving, and nobody can say from where.
+  - [Зоряна Федерація Астрея](WGAsf) тримає пост посланців на краю сектора. Вони спостерігають і записують. Про ООН вони розповідають зовсім іншу історію, ніж піхотинці самої ООН.
+  - Екіпажі [Суду](WGLoreJudges) патрулюють простір довкола станції й літають далі, ніж дозволено решті.
+  - [Підкріплення](WGLoreReinforcements) ООН досі прибувають. Ніхто не знає звідки.
 
-  ## Things That Should Not Be
+  ## Те, чого не мало б існувати
 
-  Black stones that give power for nothing. Flesh that walks after it dies. Hives under alien soil. A choir that sings in the dark past the anchors. See [Things That Hunt](WGLoreThreats).
+  Чорні камені, які дають енергію задарма. Плоть, що ходить після смерті. Вулики під чужим ґрунтом. Хор, який співає в темряві за якорями. Див. [«Ті, хто полює»](WGLoreThreats).

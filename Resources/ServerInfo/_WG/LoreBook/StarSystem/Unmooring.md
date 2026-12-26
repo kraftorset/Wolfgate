@@ -1,40 +1,40 @@
-  # The Unmooring
+  # Роз’єднання
 
-  *Nobody agrees on what it is. Everybody agrees on where it starts.*
+  *Що це таке, ніхто не погоджується. Де воно починається, погоджуються всі.*
 
-  Since [the Collapse](WGLoreCollapse), the further a ship flies from the sector's heart, the less the world agrees with itself. Clocks aboard drift apart. Instruments report things that were never there, then deny it. Spacers call it [color=#d070ff]the Unmooring[/color], because that is what it feels like: the moment a ship slips its line and begins to turn with the current.
+  Після [Колапсу](WGLoreCollapse), що далі корабель летить від серця сектора, то сильніше світ суперечить сам собі. Годинники на борту розходяться. Прилади показують те, чого ніколи не було, а потім заперечують покази. Космольотчики називають це [color=#d070ff]Роз’єднанням[/color]. Відчуття таке, ніби корабель зірвався зі швартова й почав розвертатися за течією.
 
-  What holds it back is [the Lattice](WGLoreLattice). What lies beyond the Lattice's reach is a matter of record only in the sense that some of it was recorded.
+  Його стримує [Решітка](WGLoreLattice). Про те, що лежить поза її досяжністю, знаємо лише з уривків записів.
 
-  ## The Charts
+  ## Мапи
 
-  Every navigation computer in the sector carries the same warnings, and nobody remembers writing them. They are laid out in the same way as the UN fleet's own charts. The fleet finds that harder to explain than the warnings themselves. They mark the space past roughly eighteen kilometres as restricted, and they name its depths:
+  Кожен навігаційний комп’ютер у секторі має однакові попередження. Ніхто не пам’ятає, хто їх написав. Вони оформлені так само, як мапи флоту ООН. Флоту це пояснити ще важче, ніж зміст попереджень. Мапи позначають простір далі приблизно вісімнадцяти кілометрів як обмежений і називають його пояси:
 
-  - [color=#e0b040]Detune[/color].
-  - [color=#e08030]Dissonance[/color].
-  - [color=#e04030]Feedback[/color].
-  - [color=#d030a0]the C#d#[/color]. The charts have never printed the last name cleanly. Technicians have replaced the charts. The name still comes out wrong.
+  - [color=#e0b040]Розлад[/color].
+  - [color=#e08030]Дисонанс[/color].
+  - [color=#e04030]Зворотний зв’язок[/color].
+  - [color=#d030a0]К#д#[/color]. Остання назва ще жодного разу не відобразилася правильно. Техніки міняли мапи. Назва досі спотворена.
 
-  ## From the Record
+  ## З архіву
 
-  *Salvage log, MSV Harrow, partial. Recovered from a drifting hull at 27 km.*
+  *Уривок журналу пошукового судна «Борона» (MSV). Знято з корабля, що дрейфував за 27 км.*
 
-  "Day four out. Wren swears she heard Okafor calling from the cargo bay. Okafor is on the bridge with me. We checked the bay anyway. Nobody. The vents were warm."
+  «Четверта доба. Рен присягається, що чула, як Окафор кличе з вантажного відсіку. Окафор тут зі мною на містку. Все одно перевірили відсік. Нікого. Вентиляція була тепла».
 
-  "Day five. Scope shows a contact three hundred metres off the bow. Matching our speed. Pinged it. Nothing pinged back. It's still there when I look away."
+  «П’ята доба. На радарі контакт за триста метрів від носа. Іде з нашою швидкістю. Послали сигнал. Відповіді немає. Коли відводжу погляд, він досі там».
 
-  "Day six. The cat is gone. Okafor says there never was a cat. I remember the cat."
+  «Шоста доба. Кіт зник. Окафор каже, що кота ніколи не було. Я пам’ятаю кота».
 
-  *The rest of the log is the same sentence, written eleven hundred times. It has not been translated.*
+  *Решта журналу — одне й те саме речення, записане тисячу сто разів. Його не перекладали.*
 
-  ## What People Say
+  ## Що кажуть люди
 
-  - That the longer you stay out, the more it **takes**. Crews call it Drift, the way a ship drifts, and it does not leave when you do. It fades. Slowly.
-  - That nobody sees the same thing. Two crewmen side by side, one screaming at a figure in the corridor, the other seeing an empty corridor.
-  - That small minds go first. Pets. Vermin. *That they get back up.*
-  - That the rock out there is richer than anything in the inner sector. That it holds [color=#d070ff]exotic matter[/color], which should not exist and is worth more than the ship that carries it.
-  - That some who go deep come back humming. See [the Choir](WGLoreChoir).
+  - Що довше лишаєшся там, то більше воно **забирає**. Екіпажі називають це Дрейфом. Воно лишається з тобою навіть після повернення. Згасає. Повільно.
+  - Що ніхто не бачить того самого. Двоє стоять поруч. Один кричить, побачивши постать у коридорі, а другий бачить порожній коридор.
+  - Що маленькі істоти здаються першими. Улюбленці. Шкідники. *Що вони знову підводяться.*
+  - Що порода там багатша за будь-яку у внутрішньому секторі. Що в ній є [color=#d070ff]екзотична матерія[/color], якої не мало б існувати і яка коштує більше за корабель, що її везе.
+  - Що деякі з тих, хто дістався глибини, повертаються й мугикають. Див. [Хор](WGLoreChoir).
 
-  ## A Note in the Margin
+  ## Запис на полях
 
-  *This page has been reprinted four times. Each printing, someone has reported that it reads differently the longer they look at it. The printers have been asked to stop checking.*
+  *Цю сторінку передруковували чотири рази. Щоразу хтось повідомляв: що довше дивитися, то більше змінюється текст. Друкарів попросили припинити перевірки.*

@@ -1,15 +1,15 @@
-  # The Lore Book
+  # Книга лору
 
-  The guidebook tells you how things work. The **lore book** tells you why they are there: the history of the Colossus sector, its factions, its worlds and the things that hunt in it.
+  Довідник пояснює, як улаштована гра. **Книга лору** розповідає історію сектора Колосс, його фракцій і світів та істот, які в ньому полюють.
 
-  Open it with the book button on the top bar, from the game menu, or from the lobby. Gold links like this one open it at the right page: [Welcome to Colossus](lore:BasicLore).
+  Відкрийте її кнопкою з книжкою на верхній панелі, з меню гри або з лобі. Золоті посилання відкривають потрібну сторінку, наприклад [«Ласкаво просимо до сектора Колосс»](lore:BasicLore).
 
-  Objects with a lore page show a book button when you examine them. Click it to read about the thing in front of you.
+  Якщо предмет має сторінку в книзі лору, під час огляду з’явиться кнопка з книжкою. Клацніть її, щоб почитати про цей предмет.
 
-  ## Chapters
+  ## Розділи
 
-  - [Welcome to Colossus](lore:BasicLore): the primer, the timeline and the sector today. Read this first.
-  - [Factions](lore:Factions): who you can fly for, and who will shoot at you.
-  - [Star System](lore:MonoStarSystem): Kyphrus, its collapse and its worlds.
-  - [Things That Hunt](lore:WGLoreThreats): the Chimera and the xenonids.
-  - [Forbidden](lore:WGLoreForbidden): the Monolith, the Unmooring, the Lattice and the Choir. Read them with care.
+  - [Ласкаво просимо до сектора Колосс](lore:BasicLore) — вступ, хронологія та сучасний стан сектора. Починайте звідси.
+  - [Фракції](lore:Factions) — під чиїм прапором можна літати й хто відкриє по вас вогонь.
+  - [Зоряна система](lore:MonoStarSystem) — Кіфрус, його колапс і його світи.
+  - [Ті, хто полює](lore:WGLoreThreats) — Химера та ксеноніди.
+  - [Заборонене](lore:WGLoreForbidden) — Моноліт, Роз’єднання, Решітка й Хор. Читайте обережно.

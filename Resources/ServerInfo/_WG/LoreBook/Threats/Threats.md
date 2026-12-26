@@ -1,10 +1,10 @@
-  # Things That Hunt
+  # Ті, хто полює
 
-  The Colossus sector kills people. Most of it is ordinary: vacuum, hunger, a pirate with a cannon. Some of it is not.
+  Сектор Колосс убиває людей. Здебільшого все просто: вакуум, голод, пірат із гарматою. Бувають і дивніші випадки.
 
-  This chapter is about the things that are not.
+  Цей розділ саме про них.
 
-  - [Chimera](WGLoreChimera): the living flesh of Carcinoma, once turned loose on Aerumna.
-  - [Xenonids](WGLoreXenonids): the hives under Aerumna.
+  - [Химера](WGLoreChimera) — жива плоть Карциноми, яку колись випустили на Аерумні.
+  - [Ксеноніди](WGLoreXenonids) — вулики під поверхнею Аерумни.
 
-  Some of what hunts out past the anchors is kept in [Forbidden](WGLoreForbidden).
+  Про деяких із тих, хто полює за якорями, можна прочитати в розділі [«Заборонене»](WGLoreForbidden).

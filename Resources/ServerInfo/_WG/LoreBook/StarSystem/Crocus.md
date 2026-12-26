@@ -1,13 +1,13 @@
-  # Crocus
+  # Крокус
 
-  Crocus is the city of [Verda](Asclepiu), and the closest thing the sector has to a real one. It is never quite where the last map put it, which says more about the maps than the city.
+  Крокус — місто на [Верді](Asclepiu). З усього, що є в секторі, воно найбільше схоже на справжнє місто. Воно ніколи не опиняється саме там, де його позначили на останній мапі. Це більше говорить про мапи, ніж про місто.
 
-  It is named for a purple flower that nobody in the sector has ever seen. The Dynasty says its people first set foot on Verda here. The oldest tunnels beneath the city have bulkheads where a city would have walls.
+  Місто назвали на честь фіолетової квітки, якої в секторі ніхто не бачив. Династія стверджує, що саме тут її люди вперше ступили на Верду. У найдавніших тунелях під містом замість стін стоять перебірки, як на кораблі.
 
-  Its towers hold residents who were born there and do not intend to leave. Its streets have kerbs, street lights, traffic, and litter, and its lower floors run down into tunnels under the rock.
+  У вежах живуть ті, хто тут народився й нікуди не збирається. На вулицях є бордюри, ліхтарі, рух і сміття. Нижні поверхи переходять у тунелі під скелями.
 
-  ## Who Holds It
+  ## Хто тримає місто
 
-  Both the [color=cyan]TSF[/color] and the [color=orange]Vanguard[/color] keep infantry in Crocus, and both keep vendors, consoles, and turrets on its streets. During the war, neither had the numbers to take it. Now neither wants to, and the turrets on its streets point at the roads. Marines and Vanguard soldiers buy coffee from the same stall. The old ones pretend not to see each other. The young ones try to share a table.
+  І [color=cyan]ТСФ[/color], і [color=orange]Авангард[/color] тримають у Крокусі піхоту, торгові автомати, консолі й турелі. Під час війни жодна сторона не мала сил узяти місто. Тепер цього ніхто не хоче, а турелі дивляться на під’їзні дороги. Морпіхи й солдати Авангарду купують каву в одному кіоску. Старі вдають, що не помічають одне одного. Молоді намагаються сісти за один стіл.
 
-  Outside the city, the roads belong to whoever is driving on them. [Reaver](WGLoreReavers) APCs patrol the highways.
+  За містом дороги належать тим, хто ними їде. Шосе патрулюють БТР [рейверів](WGLoreReavers).
