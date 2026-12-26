@@ -65,7 +65,7 @@ Entry points: `WGRadarTagLayout` (the grouping, pure geometry) and `ShuttleNavCo
 - [`Content.Client/Shuttles/UI/BaseShuttleControl.xaml.cs`](../../Shuttles/UI/BaseShuttleControl.xaml.cs)
   - rings round a ship out of the middle reach further
   - round the ship, was MidPointVector
-  - on the ring, wherever it is centred
+  - label range rings in the current language with space between the labels
   - from a ship out of the middle too
   - from the ship, was MidPointVector
   - bearings from the ship, was MidPointVector

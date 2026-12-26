@@ -30,7 +30,7 @@ public abstract partial class SharedShuttleSystem
 
     public string? GetIFFLabel(EntityUid gridUid, bool self = false, IFFComponent? component = null)
     {
-        var entName = MetaData(gridUid).EntityName;
+        var entName = GetNavigationName(gridUid); // WOLFGATE(Shuttles): show the localized landmark on the radar
 
         if (self)
         {

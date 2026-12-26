@@ -14,6 +14,7 @@ using Robust.Shared.Random;
 using Content.Server._NF.Station.Systems;
 using Robust.Shared.EntitySerialization.Systems;
 using Content.Server._WG.PlanetCargoHubs; // WOLFGATE(PlanetCargoHubs)
+using Content.Shared._WG.Shuttles; // WOLFGATE(Shuttles)
 
 namespace Content.Server._NF.GameRule;
 
@@ -290,6 +291,19 @@ public sealed partial class PointOfInterestSystem : EntitySystem
 
         var meta = EnsureComp<MetaDataComponent>(loadedGrid);
         _meta.SetEntityName(loadedGrid, stationName, meta);
+
+        // WOLFGATE(Shuttles) START: translate the displayed landmark name and keep the generated depot suffix
+        var key = $"wg-shuttle-poi-{proto.ID.ToLowerInvariant()}";
+        if (Loc.TryGetString(key, out _) &&
+            (stationName == proto.Name || stationName.StartsWith(proto.Name + " ", StringComparison.Ordinal)))
+        {
+            var navigationName = EnsureComp<WGNavigationNameComponent>(loadedGrid);
+            navigationName.Key = key;
+            navigationName.OriginalName = stationName;
+            navigationName.Suffix = stationName[proto.Name.Length..];
+            Dirty(loadedGrid, navigationName);
+        }
+        // WOLFGATE END
 
         EntityManager.AddComponents(loadedGrid, proto.AddComponents);
         EnsureComp<WGTradeStationComponent>(loadedGrid).Id = proto.ID; // WOLFGATE(TradeGoods): stations take their economy role from their POI

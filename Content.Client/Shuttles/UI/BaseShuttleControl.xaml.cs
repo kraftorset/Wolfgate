@@ -103,19 +103,26 @@ public partial class BaseShuttleControl : MapGridControl
 
         var origin = WgInstrumentCentre; // Mono // WOLFGATE(RadarLabels): round the ship, was MidPointVector
 
-        for (var radius = minDistance; radius <= maxDistance; radius *= EquatorialMultiplier)
+        // WOLFGATE(RadarLabels) START: label range rings in the current language with space between the labels
+        var lastLabelRadius = float.PositiveInfinity;
+        for (var radius = maxDistance; radius >= minDistance; radius /= EquatorialMultiplier)
         {
             if (radius > cornerDistance)
                 continue;
 
             var color = Color.ToSrgb(gridLines).WithAlpha(0.05f);
             var scaledRadius = MinimapScale * radius;
-            var text = $"{radius:0}m";
-            var textDimensions = handle.GetDimensions(Font, text, UIScale);
-
             handle.DrawCircle(origin, scaledRadius, color, false);
-            handle.DrawString(Font, origin - new Vector2(0f, scaledRadius + textDimensions.Y), text, UIScale, color); // WOLFGATE(RadarLabels): on the ring, wherever it is centred
+
+            var text = Loc.GetString("wg-shuttle-range-ring", ("distance", (int) radius));
+            var textDimensions = handle.GetDimensions(Font, text, UIScale);
+            if (lastLabelRadius - scaledRadius < textDimensions.Y + 2f * UIScale)
+                continue;
+
+            handle.DrawString(Font, origin - new Vector2(0f, scaledRadius + textDimensions.Y), text, UIScale, color);
+            lastLabelRadius = scaledRadius;
         }
+        // WOLFGATE END
 
         const int gridLinesRadial = 8;
 
