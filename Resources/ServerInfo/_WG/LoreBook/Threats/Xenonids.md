@@ -1,17 +1,17 @@
-  # Xenonids
+  # Ксеноніди
 
-  When the [Chimera](WGLoreChimera) biomass on [Aerumna](Aerumna) died back, the surveys expected bare rock. They found fungal forests, glowing slugs and the hives.
+  Коли біомаса [Химери](WGLoreChimera) на [Аерумні](Aerumna) відступила, розвідники очікували побачити голі скелі. Натомість виявили грибні ліси, світних слимаків і вулики.
 
-  Xenonids had been there all along, sealed in resin chambers deep under the biomass, waiting it out. Now they own the surface again.
+  Ксеноніди весь цей час перечікували в запечатаних смоляних камерах глибоко під біомасою. Тепер поверхня знову належить їм.
 
-  ## The Hive
+  ## Вулик
 
-  A xenonid hive is one mind spread over many bodies, each grown for its job: drones that build, runners and lurkers that hunt, warriors and ravagers that fight, and a queen that lays the eggs that make more of them. Their resin walls and weeds spread wherever the hive goes.
+  Вулик ксенонідів — це один розум у багатьох тілах. Кожне вирощене для своєї роботи: трутні будують, бігуни й скрадачі полюють, воїни та спустошувачі б’ються, а королева відкладає яйця, з яких виростають нові ксеноніди. Куди б не просувався Вулик, за ним поширюються смоляні стіни й бур’яни.
 
-  Wild eggs lie across Aerumna's surface. Anyone who walks too close to one may carry something back to their ship.
+  По поверхні Аерумни розкидані дикі яйця. Той, хто підійде надто близько, може принести щось назад на свій корабель.
 
-  ## The Sector's Answer
+  ## Відповідь сектора
 
-  Nobody has managed to talk to a hive. The navies treat Aerumna as a quarantine world and its hives as something to burn on sight. Researchers would pay well for live samples. The two positions do not get along.
+  Досі нікому не вдалося поговорити з Вуликом. Флоти вважають Аерумну карантинним світом, а її вулики спалюють, щойно виявлять. Дослідники готові добре платити за живі зразки. Ці інтереси важко узгодити.
 
-  How the hive plays: see the [xenonid roles](RMCGuideXenonidRoles) in the guidebook.
+  Про гру за Вулик читайте на сторінці [«Касти ксенонідів»](RMCGuideXenonidRoles) у довіднику.

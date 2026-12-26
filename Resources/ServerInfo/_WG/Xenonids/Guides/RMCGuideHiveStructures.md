@@ -1,5 +1,5 @@
-  #Hive Structures
-  Xenonids thrive by constructing a range of specialized structures, these have to be made by a member of the drone caste line using the Order Construction ability on top of hive weeds then filled with plasma.
+  # Споруди Вулика
+  Ксеноніди зводять спеціалізовані споруди. Представник гілки трутня позначає споруду дією «Звести споруду» на бур’янах Вулика, після чого її наповнюють плазмою.
   <Box>
     <GuideEntityEmbed Entity="XenoHiveWeeds"/>
     <GuideEntityEmbed Entity="RMCGuidebookActionXenoOrderConstruction"/>
@@ -18,39 +18,39 @@
     <GuideEntityEmbed Entity="HiveAcidPillarXeno"/>
     <GuideEntityEmbed Entity="HiveSensorXeno"/>
   </Box>
-  ##Each have limits!
-  - 1 Hive Core
-  - 6 Egg Morphers
-  - 6 Recovery nodes
-  - 3 Plasma Trees
-  - 2 Resin Sensors
-  - 8 Hive Clusters
-  - 2 Hive Pylons
-  - 1 Acid Pillar per Hivelord or Queen
+  ## Ліміти споруд
+  - 1 ядро Вулика
+  - 6 інкубаторів яєць
+  - 6 вузлів відновлення
+  - 3 плазмові дерева
+  - 2 смоляні датчики
+  - 8 скупчень Вулика
+  - 2 пілони Вулика
+  - 1 кислотний стовп на кожного вулієвладику або Королеву
 
-  ## What Do They Do?
+  ## Призначення споруд
 
-  **Egg Morphers**: Egg morphers act as a large egg that launch parasites upon any host that enters its vicinity. Gradually produces up to 6 parasites and stores 12 which can be retrieved by Xenonids.
+  **Інкубатор яєць** працює як велике яйце й випускає паразитів у носіїв, які підходять близько. Поступово вирощує до 6 паразитів, а вмістити може до 12. Ксеноніди можуть їх забирати.
 
-  **Hive Core**: This is constructed at the start of the match usually by the Queen to designate where the hive will be located and allows other hive structures to be built. Once constructed it will provide bonus evolution point gain rate, energy to produce Lesser Drones, and hive weeds. If a dead larva is taken to the hivecore it will grant a burrowed larva so a new sister can be born! If the hivecore is destroyed then a 5 minute penalty will be incurred before another hivecore can be made, so be sure to protect it!
+  **Ядро Вулика** зазвичай на початку раунду зводить Королева. Ядро визначає місце Вулика й дозволяє зводити інші його споруди. Воно пришвидшує набір очок еволюції, дає енергію для вирощування менших трутнів і поширює бур’яни Вулика. Якщо принести до ядра мертву личинку, під землею з’явиться нова, за яку можна зіграти. Якщо ядро знищать, до зведення нового доведеться чекати 5 хвилин. Бережіть його.
 
-  **Hive Pylon**: These are created by ordering one on hive weeds and filling it with plasma. They generate lesser drones.
+  **Пілон Вулика** позначають на бур’янах і наповнюють плазмою. Пілони вирощують менших трутнів.
 
-  **Hive Cluster**: Hive Clusters emit hive weeds which allow other hive structures to be built around them, it also can be repaired with plasma if it loses any weeds or health.
+  **Скупчення Вулика** поширює бур’яни, на яких можна зводити інші споруди. Якщо воно втрачає бур’яни або зазнає шкоди, його можна відновити плазмою.
 
-  **Recovery Node**: Recovery Node allows for Xenonids resting near it to be healed. Only one Xenonid can be healed at a time.
+  **Вузол відновлення** лікує ксеноніда, який відпочиває поруч. Одночасно може лікувати лише одного ксеноніда.
 
-  **Plasma Tree**: Plasma Trees are just like Recovery Nodes but give plasma instead of healing to Xenonids.
+  **Плазмове дерево** працює подібно до вузла відновлення, але поповнює запаси плазми.
 
-  **Acid Pillar**: Defends the hive with acid.
+  **Кислотний стовп** захищає Вулик кислотою.
 
-  **Resin Sensor**: A mass scanner for the hive. Any Xenonid of the hive can use it to see the ships and grids nearby, centred on the sensor.
+  **Смоляний датчик** сканує масу довкола. Будь-який ксенонід свого Вулика може подивитися, які кораблі й сітки є в зоні дії датчика.
 
-  ## Where to Place!
-  Since they are limited it is always best to communicate with your hive when you are placing one.
+  ## Де зводити споруди
+  Кількість споруд обмежена, тому узгоджуйте їхнє розміщення з Вуликом.
 
-  Hive clusters can be used at the frontline to stall host attacks or at the backline for nesting spots, usually accompanied by a tunnel, these nesting spots will also have 2 or more egg morphers.
+  Скупчення на передовій затримують наступ носіїв. У тилу вони підходять для гніздування. Поруч із такими гніздами зазвичай є тунель і 2 або більше інкубаторів яєць.
 
-  Recovery nodes should be put at the frontline near a hive cluster to help sisters fight extended battles.
+  Вузли відновлення корисні на передовій біля скупчення. Вони допомагають сестрам витримувати затяжні бої.
 
-  Plasma trees can be used both at frontline (for healers and frontline builders) and at backline (for backline builders).
+  Плазмові дерева потрібні і на передовій, де допомагають цілителям і будівельникам, і в тилу, де підтримують тих, хто зводить споруди.

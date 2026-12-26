@@ -1,24 +1,24 @@
-  ### Xenonid Castes
+  ### Касти ксенонідів
 
-  Strain guides can be found attached to their parent caste.
+  Посібник кожного відгалуження є під посібником його основної касти.
 
-  Where the hives came from: [Xenonids](lore:WGLoreXenonids).
+  Про походження вуликів читайте у статті [«Ксеноніди»](lore:WGLoreXenonids).
 
-  Ghosts join the hive with the Join as Xeno action when burrowed larva are waiting. Humans can plant eggs anywhere, and a surgeon can remove a larva from an infected host.
+  Привиди можуть приєднатися до Вулика дією «Приєднатися як ксенонід», якщо під землею чекають личинки. Люди можуть садити яйця будь-де, а хірург може видалити личинку із зараженого носія.
 
-  - [Larva/Drone](RMCGuideRoleDrone)
-  - [Defender](RMCGuideRoleDefender)
-  - [Sentinel](RMCGuideRoleSentinel)
-  - [Runner](RMCGuideRoleRunner)
-  - [Lurker](RMCGuideRoleLurker)
-  - [Warrior](RMCGuideRoleWarrior)
-  - [Hivelord](RMCGuideRoleHivelord)
-  - [Carrier](RMCGuideRoleCarrier)
-  - [Burrower](RMCGuideRoleBurrower)
-  - [Ravager](RMCGuideRoleRavager)
-  - [Praetorian](RMCGuideRolePraetorian)
-  - [Boiler](RMCGuideRoleBoiler)
-  - [Crusher](RMCGuideRoleCrusher)
-  - [Queen](RMCGuideRoleQueen)
-  - [Parasite](RMCGuideRoleParasite)
+  - [Личинка й трутень](RMCGuideRoleDrone)
+  - [Захисник](RMCGuideRoleDefender)
+  - [Вартовий](RMCGuideRoleSentinel)
+  - [Бігун](RMCGuideRoleRunner)
+  - [Скрадач](RMCGuideRoleLurker)
+  - [Воїн](RMCGuideRoleWarrior)
+  - [Вулієвладика](RMCGuideRoleHivelord)
+  - [Носій](RMCGuideRoleCarrier)
+  - [Риєць](RMCGuideRoleBurrower)
+  - [Спустошувач](RMCGuideRoleRavager)
+  - [Преторіанець](RMCGuideRolePraetorian)
+  - [Бойлер](RMCGuideRoleBoiler)
+  - [Крушитель](RMCGuideRoleCrusher)
+  - [Королева](RMCGuideRoleQueen)
+  - [Паразит](RMCGuideRoleParasite)
 
