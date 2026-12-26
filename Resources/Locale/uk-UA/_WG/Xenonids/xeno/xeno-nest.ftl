@@ -1,13 +1,13 @@
-cm-xeno-nest-securing-self = We secrete a thick, vile resin, securing {$target} into the alien nest!
-cm-xeno-nest-securing-target = {$user} secretes a thick, vile resin, securing you into the alien nest!
-cm-xeno-nest-securing-observer = {$user} secretes a thick, vile resin, securing {$target} into the alien nest!
+cm-xeno-nest-securing-self = Ми виділяємо густу гидку смолу й закріплюємо ціль «{$target}» у гнізді!
+cm-xeno-nest-securing-target = {$user} виділяє густу гидку смолу й закріплює вас у гнізді!
+cm-xeno-nest-securing-observer = {$user} виділяє густу гидку смолу й закріплює ціль «{$target}» у гнізді!
 
-cm-xeno-nest-pin-self = We pin {$target} into the alien nest, preparing the securing resin.
-cm-xeno-nest-pin-target = {$user} pins you into the alien nest, preparing the securing resin.
-cm-xeno-nest-pin-observer = {$user} pins {$target} into the alien nest, preparing the securing resin.
+cm-xeno-nest-pin-self = Притискаємо ціль «{$target}» до гнізда й готуємо смолу, щоб закріпити її.
+cm-xeno-nest-pin-target = {$user} притискає вас до гнізда й готує смолу, щоб закріпити вас.
+cm-xeno-nest-pin-observer = {$user} притискає ціль «{$target}» до гнізда й готує смолу, щоб закріпити її.
 
-cm-xeno-nest-failed = {$target} can't be put into a nest!
-cm-xeno-nest-failed-target-resisting = {$target} is resisting, ground them!
-cm-xeno-nest-failed-cant-there = We can't create a nest there!
-cm-xeno-nest-failed-cant-already-there = There is already someone nested there!
-rmc-xeno-nest-failed-dead = This host is dead.
+cm-xeno-nest-failed = Ціль «{$target}» не можна помістити в гніздо!
+cm-xeno-nest-failed-target-resisting = {$target} чинить опір. Збиймо ціль із ніг!
+cm-xeno-nest-failed-cant-there = Там не можна створити гніздо!
+cm-xeno-nest-failed-cant-already-there = У гнізді вже хтось є!
+rmc-xeno-nest-failed-dead = Цей носій мертвий.
