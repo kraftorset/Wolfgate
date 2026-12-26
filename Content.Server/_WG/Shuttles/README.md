@@ -147,6 +147,7 @@ a landmark's entity name when the landmark is renamed.
 - [`Content.Server/_WG/Shuttles/Systems/ShipStatusSystem.cs`](Systems/ShipStatusSystem.cs)
 - [`Content.Server/_WG/Shuttles/Systems/ShipStatusSystem.Fuel.cs`](Systems/ShipStatusSystem.Fuel.cs)
 - [`Content.Server/_WG/Shuttles/Systems/ShipStatusSystem.Hull.cs`](Systems/ShipStatusSystem.Hull.cs)
+- [`Content.Server/_WG/Shuttles/Systems/ShipStatusSystem.Parts.cs`](Systems/ShipStatusSystem.Parts.cs)
 - [`Content.Server/_WG/Shuttles/Systems/ShuttleCameraSystem.cs`](Systems/ShuttleCameraSystem.cs)
 - [`Content.Server/_WG/Shuttles/Systems/ShuttleNavMapSystem.cs`](Systems/ShuttleNavMapSystem.cs)
 - [`Content.Server/_WG/Shuttles/Systems/WGCargoDockSystem.cs`](Systems/WGCargoDockSystem.cs)
