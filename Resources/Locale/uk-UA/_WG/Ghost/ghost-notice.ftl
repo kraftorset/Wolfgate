@@ -1,21 +1,21 @@
 wg-ghost-notice-chat = [color={$color}][bold]{$title}:[/bold] {$text}[/color]
-wg-ghost-notice-hint = Click to orbit. Right-click to dismiss.
+wg-ghost-notice-hint = Клацніть, щоб стежити. Клацніть правою кнопкою, щоб закрити.
 
-wg-ghost-notice-title-xeno = Xenonids
-wg-ghost-notice-title-choir = The Choir
-wg-ghost-notice-title-monolith = Monolith
-wg-ghost-notice-title-nuclear = Nuclear
-wg-ghost-notice-title-lattice = Lattice
+wg-ghost-notice-title-xeno = Ксеноніди
+wg-ghost-notice-title-choir = Хор
+wg-ghost-notice-title-monolith = Моноліт
+wg-ghost-notice-title-nuclear = Ядерна загроза
+wg-ghost-notice-title-lattice = Решітка
 
-wg-ghost-notice-infected = {CAPITALIZE(THE($victim))} has been infected by a parasite.
-wg-ghost-notice-burst = A larva is bursting out of {THE($victim)}!
-wg-ghost-notice-choir-offered = {CAPITALIZE(THE($player))} hears the song.
-wg-ghost-notice-choir-joined = {CAPITALIZE(THE($player))} answered the song and joined the Choir.
-wg-ghost-notice-choir-turning = {CAPITALIZE(THE($player))} answered the song and is turning Remade.
-wg-ghost-notice-offering = {CAPITALIZE(THE($corpse))} was offered to a Scion.
-wg-ghost-notice-scion-stage = A Monolith Scion has reached the {$stage}.
-wg-ghost-notice-flesh-ship = A flesh ship is closing on {THE($anchor)}.
-wg-ghost-notice-beacon = A nuclear drop beacon has been planted.
-wg-ghost-notice-warhead-armed = {CAPITALIZE(THE($warhead))} has been armed.
-wg-ghost-notice-warhead-countdown = {CAPITALIZE(THE($warhead))} is counting down!
-wg-ghost-notice-breach = {CAPITALIZE(THE($anchor))} has fallen.
+wg-ghost-notice-infected = {CAPITALIZE(THE($victim))} заражається паразитом.
+wg-ghost-notice-burst = Личинка проривається з тіла «{THE($victim)}»!
+wg-ghost-notice-choir-offered = {CAPITALIZE(THE($player))} чує пісню.
+wg-ghost-notice-choir-joined = {CAPITALIZE(THE($player))} відповідає на пісню й приєднується до Хору.
+wg-ghost-notice-choir-turning = {CAPITALIZE(THE($player))} відповідає на пісню й перетворюється на Переробленого.
+wg-ghost-notice-offering = {CAPITALIZE(THE($corpse))} принесено в жертву Сціону.
+wg-ghost-notice-scion-stage = Сціон Моноліту досяг стадії «{$stage}».
+wg-ghost-notice-flesh-ship = Корабель плоті наближається до якоря «{THE($anchor)}».
+wg-ghost-notice-beacon = Установлено маяк скидання ядерного заряду.
+wg-ghost-notice-warhead-armed = {CAPITALIZE(THE($warhead))} активовано.
+wg-ghost-notice-warhead-countdown = {CAPITALIZE(THE($warhead))} починає відлік!
+wg-ghost-notice-breach = {CAPITALIZE(THE($anchor))} більше не тримається.
