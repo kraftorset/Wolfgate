@@ -19,7 +19,8 @@ wg-kit-status-left = {$left} left
 wg-kit-status-job = {$jobs} only
 wg-kit-section-taken = {$name} ({$taken}/{$total} TAKEN)
 wg-kit-contents-many = {$count}× {$name}
-wg-kit-warning-cyber-arm = Its Shoulder Cannon only works with a cybernetic arm.
+# Legacy key. The Grom is installed in a cybernetic chest.
+wg-kit-warning-cyber-arm = Its Shoulder Cannon requires a cybernetic chest.
 wg-kit-warning-organic = Its Pain Editor only works in an organic body.
 
 # Infantry
