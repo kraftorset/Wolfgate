@@ -1,10 +1,10 @@
-wg-ghost-orbit-category-xenonid = Xenonids
+wg-ghost-orbit-category-xenonid = Ксеноніди
 wg-ghost-orbit-xenonid-larva = {$count ->
-    [one] 1 larva burrowed
-   *[other] {$count} larvae burrowed
+    [1] 1 личинка під землею
+   *[other] Личинок під землею: {$count}
 }
 
-ent-ActionJoinXeno = Join as Xeno
-    .desc = Find a burrowed larva to play. Every 10 active minutes as a xenonid earns your selected character 5u of black goo, up to 150u per round.
-wg-xeno-goo-paid = Hive reward! { $name } received { $amount }u of black goo. Bank balance is now { $total }/{ $capacity }u.
-wg-xeno-goo-full = The black goo bank for { $name } is full. Make room before the round ends to collect the rest of your hive rewards.
+ent-ActionJoinXeno = Приєднатися як ксенонід
+    .desc = Знайдіть личинку під землею та грайте за неї. За кожні 10 активних хвилин у ролі ксеноніда вибраний персонаж отримує 5 од. чорного слизу. Максимум 150 од. за раунд.
+wg-xeno-goo-paid = Винагорода Вулика! {$name} отримує {$amount} од. чорного слизу. На рахунку тепер {$total}/{$capacity} од.
+wg-xeno-goo-full = Сховище чорного слизу персонажа «{$name}» повне. Звільніть місце до кінця раунду, щоб забрати решту винагороди Вулика.

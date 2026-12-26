@@ -1,27 +1,27 @@
-ent-WGXenoWeedsWild = weeds
-    .desc = Black weeds, thick and old. This ground has been theirs far longer than any hive's.
-    .suffix = Wild
+ent-WGXenoWeedsWild = бур’яни
+    .desc = Старі густі чорні бур’яни. Ця земля належить їм довше, ніж будь-якому вулику.
+    .suffix = Дикі
 
-ent-WGXenoEggWild = egg
-    .desc = A leathery egg, warm to the touch. Something inside shifts when you come near.
-    .suffix = Wild
+ent-WGXenoEggWild = яйце
+    .desc = Шкірясте яйце, тепле на дотик. Коли ви наближаєтеся, всередині щось ворушиться.
+    .suffix = Дике
 
-wg-wild-hive-hardened = [color=violet]The shell is impenetrable. It will soften in {$seconds} seconds.[/color]
-ent-WGHiveCoreXenoWild = hive core
-    .desc = A giant pulsating mound of mass, grown wild in the dark. The older it gets, the more it raises.
-    .suffix = Wild
+wg-wild-hive-hardened = [color=violet]Оболонка непроникна. Вона розм’якшиться за {$seconds} с.[/color]
+ent-WGHiveCoreXenoWild = ядро вулика
+    .desc = Велетенська пульсуюча маса, що розрослася в темряві. Що вона старша, то більше потомства вирощує.
+    .suffix = Дике
 
-ent-WGXenoHiveWeedsCoreWild = weeds
-    .desc = Thick black weeds spreading from a wild hive's core.
-    .suffix = Wild
+ent-WGXenoHiveWeedsCoreWild = бур’яни
+    .desc = Густі чорні бур’яни, що поширюються від ядра дикого вулика.
+    .suffix = Дикі
 
-ent-WGHivePylonXenoWild = hive pylon
-    .desc = A towering spike of resin. The weeds around it are thick and wet.
-    .suffix = Wild
+ent-WGHivePylonXenoWild = пілон вулика
+    .desc = Високий смоляний шпиль. Навколо нього густі й мокрі бур’яни.
+    .suffix = Дикий
 
-ent-WGHiveMarkerPylon = resin spire
-    .desc = A spike of resin pushed up through the ground. Something below is feeding it.
+ent-WGHiveMarkerPylon = смоляний шпиль
+    .desc = Смоляний шпиль виріс із землі. Щось знизу його живить.
 
-wg-wild-hive-site-name = Xenonid hive
-wg-wild-xeno-role-name = Wild xenonid
-wg-wild-xeno-role-description = Guard a wild hive in Aerumna's caverns. You answer to no queen: keep intruders off your home turf.
+wg-wild-hive-site-name = Вулик ксенонідів
+wg-wild-xeno-role-name = Дикий ксенонід
+wg-wild-xeno-role-description = Охороняйте дикий вулик у печерах Аерумни. Ви не коритеся жодній королеві. Не пускайте чужинців на свою територію.
