@@ -70,7 +70,8 @@ public static class WGContractTheme
     public static int Pt(float px) => Math.Max(1, (int) MathF.Round(px * 0.75f));
 
     /// <summary>The display face for headings, numbers and markers, at a size in pixels.</summary>
-    public static Font Display(int px) => Load("/Fonts/Iceberg/Iceberg-Regular.ttf", Pt(px));
+    public static Font Display(int px) =>
+        Load("/Fonts/Iceberg/Iceberg-Regular.ttf", Pt(px), "/Fonts/NotoSans/NotoSans-Regular.ttf");
 
     public static Font Mono(int px, bool bold = false) =>
         Load(bold ? "/Fonts/RobotoMono/RobotoMono-Bold.ttf" : "/Fonts/RobotoMono/RobotoMono-Regular.ttf", Pt(px));
@@ -78,12 +79,14 @@ public static class WGContractTheme
     public static Font Sans(int px, bool bold = false) =>
         Load(bold ? "/Fonts/NotoSans/NotoSans-Bold.ttf" : "/Fonts/NotoSans/NotoSans-Regular.ttf", Pt(px));
 
-    private static Font Load(string path, int size)
+    private static Font Load(string path, int size, string? fallback = null)
     {
         if (Fonts.TryGetValue((path, size), out var font))
             return font;
 
-        font = new VectorFont(IoCManager.Resolve<IResourceCache>().GetResource<FontResource>(path), size);
+        var cache = IoCManager.Resolve<IResourceCache>();
+        var primary = new VectorFont(cache.GetResource<FontResource>(path), size);
+        font = fallback == null ? primary : new StackedFont(primary, new VectorFont(cache.GetResource<FontResource>(fallback), size));
         Fonts[(path, size)] = font;
         return font;
     }
