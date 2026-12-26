@@ -1,71 +1,71 @@
-  # The Lost Worlds
+  # Загублені світи
 
-  *"We know where they are. We cannot reach them."*
+  *«Ми знаємо, де вони. Ми не можемо до них дістатися».*
 
-  *A Vanguard officer, to an envoy from Lantern Post who had asked what became of the Dynasty's outer worlds.*
+  *Офіцерка Авангарду — посланцю з поста «Ліхтар», який спитав, що сталося із зовнішніми світами Династії.*
 
-  Every chart of Colossus drawn before [the Collapse](WGLoreCollapse) shows more worlds than a ship can fly to today. They lie out past the ones that remain, each with its port, its beacon, and its harbour fees. The [Dynasty](PDV_Entry) settled them long before anyone else arrived. The [Union](USSP_Entry) ran its convoys between them, and the [UN fleet](TSFMC_Entry) was on its way to take them when Kyphrus fell.
+  На кожній мапі Колосса, складеній до [Колапсу](WGLoreCollapse), є більше світів, ніж сьогодні може відвідати корабель. Вони лежать далі за ті, що лишилися. Кожен мав свій порт, свій маяк і свої портові збори. [Династія](PDV_Entry) заселила їх задовго до прибуття всіх інших. [Спілка](USSP_Entry) водила між ними конвої, а [флот ООН](TSFMC_Entry) саме летів їх захопити, коли впав Кіфрус.
 
-  ## What Went Dark
+  ## Згаслі порти
 
-  The Unmooring came in from the edge of the sector, and the outer worlds were the edge. [The Lattice](WGLoreLattice) was not yet whole. For forty days their harbours went quiet one after another, the furthest first. The Vanguard says [the Sultan](WGLoreSultan) held every world that one will could hold, and that the outer worlds lay beyond it. There is not a Vanguard family without a name out there.
+  Роз’єднання насувалося з краю сектора, а зовнішні світи й були тим краєм. [Решітку](WGLoreLattice) ще не замкнули. Сорок днів їхні порти замовкали один за одним, починаючи з найдальших. В Авангарді кажуть, що [Султан](WGLoreSultan) втримала всі світи, які могла втримати воля однієї людини. Зовнішні світи лежали поза її досяжністю. У кожної родини Авангарду там є чиєсь ім’я.
 
-  When the sixth pillar woke, the Unmooring stopped at the edge of the anchors' reach. The outer worlds were on the far side of that edge.
+  Коли прокинувся шостий стовп, Роз’єднання зупинилося на межі дії якорів. Зовнішні світи опинилися по той бік.
 
-  Nothing was wrecked. The few patrols that have reached the old bearings found no debris and no ash. There was not so much as a ring of dust where a world had been. The Bench records the outer worlds as missing, not destroyed. It is one of the few things the Bench and the Vanguard have never argued about.
+  Уламків немає. Ті кілька патрулів, що дісталися туди за старими пеленгами, не знайшли ані уламків, ані попелу. Там, де був світ, не лишилося навіть кільця пилу. Суд записав зовнішні світи до зниклих. Це одне з небагатьох питань, через які Суд і Авангард ніколи не сперечалися.
 
-  ## The New Suns
+  ## Нові сонця
 
-  Kyphrus was the only sun Colossus ever had. Since it fell, there have been others. They are small, and they stand close round the hole, where the old charts show nothing at all. Any crew can pick them out from a viewport. They creep round the hole over the course of a watch, and no two instruments agree on how far away one is.
+  Колосс мав лише одне сонце — Кіфрус. Після його падіння з’явилися інші. Малі сонця стоять тісним колом довкола діри, де на старих мапах порожньо. Будь-який екіпаж побачить їх з ілюмінатора. За одну вахту вони встигають трохи зміститися вздовж краю діри, а у двох приладів ніколи не збігаються покази відстані до них.
 
-  Nobody has reached one. A ship can burn toward a sun for a day and find it no nearer.
+  Ніхто до них не долетів. Корабель може цілу добу йти на тязі до такого сонця. Ближче воно не стане.
 
-  The Vanguard has counted them, and will not give its number. Anyone with an old chart can count the outer worlds. People who have done both tend to stop talking about it.
+  Авангард їх полічив, але числа не називає. За старою мапою кожен може полічити зовнішні світи. Ті, хто зробив і те, й інше, зазвичай більше про це не говорять.
 
-  ## The Missing
+  ## Зниклі
 
-  The Dynasty has held no funeral for the outer worlds. Its registers carry their people as posted, and a posting does not lapse. Pay is still entered against every name. Nobody collects it.
+  Династія не ховала зовнішні світи. У реєстрах їхні мешканці досі числяться у відрядженні, а строку давності у відряджень немає. На кожне ім’я й досі нараховують платню. Ніхто її не забирає.
 
-  The post office in [Crocus](WGLoreCrocus) still takes letters for the outer ports. A clerk stamps each one and puts it in the drawer. The clerks say the drawer never holds as many as went into it.
+  Поштове відділення в [Крокусі](WGLoreCrocus) досі приймає листи до зовнішніх портів. Службовець ставить на кожному штемпель і кладе в шухляду. Поштарі кажуть, що в шухляді завжди менше листів, ніж туди поклали.
 
-  The UN fleet lists its ships at the edge as overdue. The *Mandate* was the first of them to go quiet, and she is still first on the roll. The Union still bills its lost convoys for their berths at Freeport Camelot. It says it will collect when they dock.
+  Флот ООН досі вважає, що його кораблі на межі просто затримуються. *«Мандат»* першим перестав відповідати й досі стоїть першим у списку. Спілка все ще виставляє зниклим конвоям рахунки за причали Вільного порту «Камелот». Каже, стягне плату, коли вони пришвартуються.
 
-  Under the [Common Writ](WGCommonWrit), a person missing for long enough may be declared dead. The Bench has been asked to declare it many times. It has yet to find two calendars that agree on how long it has been.
+  За [Загальним статутом](WGCommonWrit), зниклу безвісти людину через певний час можна оголосити померлою. Суд не раз про це просили. Досі не знайшлося двох календарів, які показали б, скільки часу минуло.
 
-  ## The Rests
+  ## Притулки
 
-  Far out, in the band whose name the charts cannot print, crews find places where [the Unmooring](WGLoreUnmooring) stops. On a scope each one is a clean round hole in the static. Inside it the clocks agree, Drift stops climbing, and the things that hunt out there pass a ship by. Spacers call them [color=#d070ff]rests[/color], after the mark in a score that tells a player to be silent.
+  Далеко звідси, у поясі, назву якого мапа не може вивести, екіпажі знаходять місця, де [Роз’єднання](WGLoreUnmooring) зупиняється. На радарі це чисті круглі діри в перешкодах. Усередині годинники йдуть однаково, Дрейф перестає зростати, а тамтешні мисливці оминають корабель. Космольотчики звуть ці місця [color=#d070ff]притулками[/color]. Для них це пауза, як знак у партитурі, за яким музикант має замовкнути.
 
-  They are not silent. Something hums in a rest, very quietly, with long gaps between the notes. Crews who know the song say this is not it. They are not always believed.
+  У притулках не зовсім тихо. Там щось неголосно гуде, з довгими проміжками між нотами. Екіпажі, яким знайома пісня, кажуть, що це інша мелодія. Їм не завжди вірять.
 
-  At the middle of every rest hangs a rift. It looks like the hole Kyphrus left, made small enough to fly a ship around, and it holds one chord that never resolves.
+  Посеред кожного притулку висить розлом. Він схожий на діру, яку лишив Кіфрус, тільки малий настільки, що його можна облетіти. Звідти лунає один акорд, який ніяк не розв’яжеться.
 
-  A ship that waits beside a rift is taken through. The rift asks for one piece of [color=#d070ff]exotic matter[/color] from the hold, and a ship that carries none is left where it is. The chord resolves as the ship goes. Nobody has ever been charged for the way back.
+  Корабель, що затримався біля розлому, переносить на той бік. Розлом бере з трюму один шматок [color=#d070ff]екзотичної матерії[/color]. Якщо її немає, судно лишається на місці. Коли корабель проходить, акорд розв’язується. За дорогу назад ще ні з кого не брали плати.
 
-  What lies on the far side is not written here. The Bench has asked that it not be. A survey logger that has run for three minutes over there is worth two hundred thousand to somebody, and nobody has found out who is buying.
+  Що є по той бік, тут не написано. Так попросив Суд. Хтось платить двісті тисяч за реєстратор досліджень, що пропрацював там три хвилини. Хто купує, досі ніхто не з’ясував.
 
-  ## From the Record
+  ## З архіву
 
-  *Traffic control duty log, Caelestinus Central, night watch. The entry was struck from the log the following morning.*
+  *Журнал служби керування рухом Центрального Целестінуса, нічна вахта. Наступного ранку запис викреслили.*
 
-  "A beacon is answering on the Dynasty's old outer band. That band has been dead since the Long Night."
+  «На старій смузі зовнішніх світів Династії відгукується маяк. Там було тихо ще від Довгої ночі».
 
-  "It names itself as a Dynasty relay station. The station is on none of our charts. It gives the hour by the Dynasty's count, and the hour is right."
+  «Називається станцією-ретранслятором Династії. Її немає на жодній нашій мапі. Називає годину за відліком Династії. Година правильна».
 
-  "It asks whether we have seen its supply tender. It says the tender is forty days late."
+  «Спитали, чи ми бачили їхнє судно постачання. Кажуть, воно запізнюється на сорок днів».
 
-  "Took a bearing. The bearing runs out past the anchors and does not stop at anything."
+  «Взяла пеленг. Лінія йде за якорі й ні в що не впирається».
 
-  "It has asked again. I told it the tender was on its way. I do not know why I said that."
+  «Спитали знову. Я сказала, що судно в дорозі. Не знаю, чому так сказала».
 
-  *The controller was moved to the day watch at her own request. The outer band is no longer monitored.*
+  *Диспетчерку на її прохання перевели на денну вахту. Зовнішню смугу більше не прослуховують.*
 
-  ## What People Say
+  ## Що кажуть
 
-  - The Vanguard's priests say the Sultan still asks after every one of the outer worlds by name. [The Prince](WGLorePrince) has been asked whether that is so. He said that she is well, and that she asks after the anchors.
-  - [The Choir](WGLoreChoir) say the song kept every world it reached, each on a note of its own. They say it the way other people give good news.
-  - [The Bench](WGLoreJudges) says a world no ship can reach has no standing under the Writ. It takes every record of one at the dock all the same, with no questions answered.
+  - Священники Авангарду кажуть, що Султан досі питає про кожен зовнішній світ на ім’я. [Принца](WGLorePrince) спитали, чи це правда. Він відповів, що вона почувається добре й питає про якорі.
+  - У [Хорі](WGLoreChoir) кажуть, що пісня зберегла кожен світ, якого сягнула. Кожен тримається на своїй ноті. Кажуть про це так, як інші повідомляють добру новину.
+  - [Суд](WGLoreJudges) каже, що світ, до якого не може дістатися жоден корабель, не має статусу за Статутом. Усі записи про нього Суд усе одно забирає на причалі. На запитання не відповідає.
 
-  ## A Note in the Margin
+  ## Примітка на полях
 
-  *Earlier printings of this page listed the outer worlds by name. The list came out in a different order each time, and once it carried a name that nobody had set.*
+  *У попередніх виданнях на цій сторінці було надруковано назви зовнішніх світів. Щоразу список виходив у новому порядку, а одного разу в ньому з’явилася назва, якої ніхто не набирав.*

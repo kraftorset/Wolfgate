@@ -1,54 +1,54 @@
-  # The Lattice and Drift
+  # Решітка і Дрейф
 
-  Six reality anchors around Caelestinus Central hold the sector together. The further you fly from them, the worse things get, and the better the pickings. For the story behind it, see [The Unmooring](lore:WGLoreUnmooring).
+  Шість якорів реальності довкола Центрального Целестінуса тримають сектор разом. Що далі ви від них, то небезпечніше навколо й багатша здобич. Історію Решітки описано в розділі [«Роз’єднання»](lore:WGLoreUnmooring).
 
-  ## Bands
+  ## Пояси
 
-  Your radar draws the band edges as rings. Crossing one shows a warning.
+  На радарі межі поясів позначені кільцями. Коли перетинаєте межу, з’являється попередження.
 
-  - **Unison**, up to about 20 km from the centre: safe. Drift fades here.
-  - **Detune**, 20 to 34 km: Drift builds slowly. Fewer rocks, but ore yields a little more.
-  - **Dissonance**, 34 to 50 km: Drift builds faster. Rocks are sparser and richer.
-  - **Feedback**, 50 to 66 km: Drift builds fast. FTL drives stop working. Few rocks, but rich ones.
-  - **the Coda**, past 66 km: Drift climbs fastest of all, up to its cap. No FTL. Names and coordinates garble. Stay a while and Remade hunters come aboard; the hull rots and Remade flesh takes root unless a stabiliser runs; power, doors and engines fail now and then; the radar goes blind in patches; and something vast lives out there. The richest rocks, the only exotic matter, and Monolith hulks. Ordinary battles and distress calls don't turn up here.
+  - **Унісон**, приблизно до 20 км від центру. Тут безпечно, Дрейф спадає.
+  - **Розлад**, від 20 до 34 км. Дрейф зростає повільно. Астероїдів менше, але руди в них трохи більше.
+  - **Дисонанс**, від 34 до 50 км. Дрейф зростає швидше. Астероїди рідші й багатші.
+  - **Зворотний зв’язок**, від 50 до 66 км. Дрейф швидко зростає. FTL-двигуни не працюють. Астероїдів мало, зате вони багаті на руду.
+  - **Кода**, за 66 км. Дрейф найшвидше зростає до граничного значення. FTL-двигуни не працюють. Назви й координати спотворюються. Згодом на борт пробираються Перероблені мисливці. Без стабілізатора корпус гниє, а плоть Перероблених пускає коріння. Живлення, двері й двигуни час від часу відмовляють. Радар місцями сліпне, а десь тут живе щось велетенське. Тут є найбагатші астероїди, уламки Моноліту й єдине джерело екзотичної матерії. Звичайних боїв і сигналів лиха тут немає.
 
-  If an anchor is destroyed, the bands move inward on its side.
+  Коли якір знищують, із його боку пояси посуваються до центру.
 
-  ## Drift
+  ## Дрейф
 
-  Your ship builds Drift while you are aboard out in the bands; off a ship, you build your own. On a planet you take the band of the planet's place in the sector.
+  У поясах Дрейф накопичується на вашому кораблі, поки ви на борту. Поза кораблем Дрейф накопичується у вас. На поверхні планети діє той пояс, у якому вона перебуває.
 
-  - From low Drift: whispers, voices on the common channel, contacts on the radar that are not there.
-  - From about a quarter: footsteps and knocks, false hails from ships that do not exist.
-  - From about a third: your screen starts to swim.
-  - From about half: things glimpsed in the corner of your eye.
-  - From about seventy: a Remade standing in the dark. It is gone when you walk up to it. Probably.
+  - Від малих значень Дрейфу чути шепіт і голоси в загальному каналі, а на радарі з’являються неіснуючі контакти.
+  - Приблизно від чверті шкали чути кроки, стукіт і виклики кораблів, яких не існує.
+  - Приблизно від третини зображення починає пливти.
+  - Приблизно від половини шкали краєм ока можна дещо побачити.
+  - Приблизно від сімдесяти одиниць у темряві стоїть Перероблений. Якщо підійти, він зникне. Мабуть.
 
-  Only you see your hallucinations. In the Coda, a small animal aboard (a pet or a mouse) can die and rise as a Remade.
+  Галюцинації бачите лише ви. У Коді мала тварина на борту, наприклад миша чи улюбленець, може загинути й повернутися як Перероблена.
 
-  ## Protection
+  ## Захист
 
-  - **Drift stabiliser**: an autolathe flatpack (5 exotic matter). Bolt it to your ship and give it 6 kW from an APC. It keeps all Drift gain off the ship, lets none soak into the hull, and stops the Coda taking your animals.
-  - **Anchor charm**: an autolathe item (1 exotic matter). Wear it round your neck to keep half the Drift off yourself.
+  - **Стабілізатор Дрейфу** — комплект із автолата за 5 одиниць екзотичної матерії. Закріпіть його на кораблі та подайте 6 кВт від APC. Він не дає Дрейфу накопичуватися на борту й просочуватися в корпус та захищає малих тварин від Коди.
+  - **Амулет якоря** — предмет із автолата за 1 одиницю екзотичної матерії. Носіть на шиї, щоб удвічі сповільнити особисте накопичення Дрейфу.
 
-  ## Exotic Matter
+  ## Екзотична матерія
 
-  Mined from asteroid rock in the Coda, and nowhere else. It sells for 3,000 a shard and builds the stabiliser, the charm and relay anchors.
+  Її видобувають з астероїдів лише в Коді. Уламок продають за 3 000 талерів. Із цієї матерії виготовляють стабілізатор, амулет і ретрансляційні якорі.
 
-  ## Anchors
+  ## Якорі
 
-  The six primary anchors are shielded stations about 3 km out from the centre. Attack one and drones come out to defend it. Destroying an anchor's core is a breach: the whole sector is told, anchored space shrinks, and the black hole looks worse for everyone.
+  Шість основних якорів — станції під щитом приблизно за 3 км від центру. Якщо атакувати якір, на його захист вилетять дрони. Коли руйнується ядро якоря, весь сектор отримує сповіщення про пролом, закріплений простір стискається, а чорна діра для всіх стає страшнішою на вигляд.
 
-  A **relay anchor** (autolathe flatpack, 20 exotic matter) pushes anchored space outward around it. Bolt it down with 10 kW of power from an APC on a hull that stays still for a minute and it takes hold. Move the hull or cut the power and it lets go. It burns exotic matter while it holds: feed it shards by hand (up to six), and each one keeps it holding for ten minutes. Run it dry and it lets go.
+  **Ретрансляційний якір** розширює закріплений простір довкола себе. Комплект коштує 20 одиниць екзотичної матерії в автолаті. Закріпіть його на нерухомому корпусі та подайте 10 кВт від APC. За хвилину якір запрацює. Якщо корпус зрушить або живлення зникне, якір перестане тримати. Поки він працює, він витрачає екзотичну матерію. Завантажуйте уламки вручну, до шести одночасно. Одного вистачає на десять хвилин. Без палива якір відпускає.
 
-  ## The Hex Field
+  ## Шестикутне поле
 
-  The beams between the six anchors form a hex around Caelestinus Central. While every beam stands, nothing of a Monolith gets in: a ship carrying a Scion is thrown back at the beam and can't jump inside, and the Monolith's whispers and growth can't reach anyone within. Each lost anchor breaks the two beams to it, and the gap lets a Scion through. Only Caelestinus Central buys a Scion, so selling one means bringing an anchor down. Radars draw the beams, dashed red where broken.
+  Промені між шістьма якорями утворюють шестикутник довкола Центрального Целестінуса. Доки всі промені цілі, ніщо від Моноліту не пройде всередину. Промінь відштовхує корабель зі Сціоном, і той не може стрибнути всередину поля. Шепіт Моноліту й нарости не дістають до тих, хто всередині. Кожен втрачений якір обриває два промені, й Сціон може пройти крізь пролом. Сціона купує лише Центральний Целестінус, тож заради продажу доведеться збити якір. Радари показують промені, а місця розриву позначають червоним пунктиром.
 
-  Every anchor also keeps corruption off nearby hulls. Caelestinus Central has its own anchor for this. If it is destroyed, the station can be overgrown.
+  Кожен якір також захищає сусідні корпуси від скверни. Центральний Целестінус має для цього власний якір. Якщо його знищити, станція може зарости.
 
-  A woken Scion sends flesh ships against the anchors. They wear down the shield, then the core, and put Remade aboard. If the last anchor falls, every relay and station anchor lets go too, and over about 17 minutes the Coda closes in from the edge to the centre, killing FTL as it comes. Some 15 to 30 minutes after it has the whole sector, the black hole collapses and the lights go out.
+  Пробуджений Сціон посилає проти якорів кораблі з плоті. Вони спершу виснажують щит, тоді б’ють по ядру й висаджують Перероблених. Якщо впаде останній основний якір, відмовлять і всі ретрансляційні та станційні якорі. Приблизно за 17 хвилин Кода дійде від краю сектора до центру, і FTL-двигуни всюди відмовлять. Через 15–30 хвилин після того, як Кода охопить увесь сектор, чорна діра сколапсує і світло згасне.
 
-  ## The Choir
+  ## Хор
 
-  Very high Drift can bring an offer to join the Choir, an antagonist faction. It appears as an action you can use for five minutes. Ignore it and nothing happens. Answering asks you twice, because it is a coin toss: half who answer join the Choir, and the other half die on the spot and rise as Remade. A Choir member can never be revived; when one dies, the body turns Remade and the player goes with it. Ghosts and admins see a white C on red over Choir members, and their PDAs carry red glyphs. A surgeon can cut the song out: open the head, saw the skull, then excise it with a shard of exotic matter. It hurts the brain, and three times in ten the patient dies on the table and rises as a Remade. It can't be done in the Coda. The server's antagonist rules apply if you answer.
+  За дуже високого Дрейфу може надійти пропозиція вступити до Хору, фракції антагоністів. Вона з’явиться як дія, доступна п’ять хвилин. Якщо її проігнорувати, нічого не станеться. Відповідь треба підтвердити двічі, бо шанси рівні. Половина тих, хто відповість, вступить до Хору, а решта загине на місці й стане Переробленими. Члена Хору не можна повернути до життя. Після смерті тіло стає Переробленим, і гравець лишається в ньому. Привиди й адміністратори бачать над членами Хору білу літеру C на червоному тлі, а на їхніх КПК проступають червоні гліфи. Хірург може вирізати пісню. Для цього треба розкрити голову, розпиляти череп і вирізати її уламком екзотичної матерії. Це пошкоджує мозок. У трьох випадках із десяти пацієнт помирає на столі й стає Переробленим. У Коді операція неможлива. Якщо відповісте на пропозицію, на вас діятимуть серверні правила для антагоністів.
