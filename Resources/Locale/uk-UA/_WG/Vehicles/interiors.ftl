@@ -1,56 +1,56 @@
 # Going in and out of a vehicle.
-rmc-vehicle-enter-locked = The vehicle is locked.
-rmc-vehicle-enter-use-doorway = You need to use a doorway to enter.
-rmc-vehicle-enter-busy = Someone is already entering there.
-rmc-vehicle-enter-passenger-full = There's no room for more passengers inside.
-rmc-vehicle-enter-pulled-full = There's no room for who you're dragging inside.
-rmc-vehicle-exit-busy = Someone is already using this exit.
-rmc-vehicle-exit-blocked = The exit is blocked.
-rmc-vehicle-look-inside = Look inside
-wg-vehicle-viewport-driving = You already have a view of the outside from your seat.
-wg-vehicle-demolition-warning = A demolition charge is ticking on the hull! Get out!
+rmc-vehicle-enter-locked = Машину замкнено.
+rmc-vehicle-enter-use-doorway = Щоб зайти, скористайтеся дверима.
+rmc-vehicle-enter-busy = Хтось уже заходить через ці двері.
+rmc-vehicle-enter-passenger-full = У машині більше немає місця для пасажирів.
+rmc-vehicle-enter-pulled-full = Усередині бракує місця для того, кого ви тягнете.
+rmc-vehicle-exit-busy = Хтось уже користується цим виходом.
+rmc-vehicle-exit-blocked = Вихід заблоковано.
+rmc-vehicle-look-inside = Заглянути всередину
+wg-vehicle-viewport-driving = З вашого місця вже видно, що зовні.
+wg-vehicle-demolition-warning = На корпусі цокає заряд! Вибирайтеся!
 
 # The lock.
-rmc-vehicle-lock-not-driver = You need to be in the driver seat to lock or unlock the vehicle.
-rmc-vehicle-lock-broken-attempt = The vehicle cannot be locked until the broken lock is repaired.
-rmc-vehicle-lock-frame-destroyed = The vehicle cannot be locked while its frame is destroyed.
-rmc-vehicle-lock-set-locked = Vehicle doors locked.
-rmc-vehicle-lock-set-unlocked = Vehicle doors unlocked.
-rmc-vehicle-lock-broken-success = You break the vehicle lock.
-rmc-vehicle-lock-repaired = You repair the vehicle lock.
+rmc-vehicle-lock-not-driver = Замикати й відмикати машину можна лише з місця водія.
+rmc-vehicle-lock-broken-attempt = Машину можна замкнути лише після ремонту замка.
+rmc-vehicle-lock-frame-destroyed = Неможливо замкнути машину зі зруйнованою рамою.
+rmc-vehicle-lock-set-locked = Двері машини замкнено.
+rmc-vehicle-lock-set-unlocked = Двері машини відімкнено.
+rmc-vehicle-lock-broken-success = Ви зламали замок машини.
+rmc-vehicle-lock-repaired = Ви полагодили замок машини.
 
 # Keys.
-rmc-vehicle-key-name = vehicle key
-rmc-vehicle-key-name-copy = duplicate vehicle key
-rmc-vehicle-key-name-specific = {$vehicle} key
-rmc-vehicle-key-name-copy-specific = duplicate {$vehicle} key
-rmc-vehicle-key-bind-success = You imprint the key to the vehicle.
-rmc-vehicle-key-copy-success = You copy the vehicle key.
-rmc-vehicle-key-copy-invalid = That key cannot be copied.
-rmc-vehicle-key-copy-requires-source = You need to copy an existing vehicle key first.
-rmc-vehicle-key-unbound = The key is not bound to any vehicle.
-rmc-vehicle-key-invalid = The key does not fit this vehicle.
-wg-vehicle-key-blank-locked = The lock will not take a new key while the vehicle is locked.
-rmc-vehicle-key-examine-blank = [color=lightblue]This blank key can be imprinted onto a vehicle by using it on the vehicle.[/color]
-rmc-vehicle-key-examine-duplicator = [color=lightblue]This blank key can copy an existing vehicle key by using it on that key.[/color]
-rmc-vehicle-key-examine-bound = [color=lightblue]This key is bound to a vehicle lock.[/color]
+rmc-vehicle-key-name = ключ від машини
+rmc-vehicle-key-name-copy = дублікат ключа від машини
+rmc-vehicle-key-name-specific = ключ від машини «{$vehicle}»
+rmc-vehicle-key-name-copy-specific = дублікат ключа від машини «{$vehicle}»
+rmc-vehicle-key-bind-success = Ви прив’язали ключ до машини.
+rmc-vehicle-key-copy-success = Ви зробили дублікат ключа від машини.
+rmc-vehicle-key-copy-invalid = Цей ключ неможливо скопіювати.
+rmc-vehicle-key-copy-requires-source = Спершу скопіюйте чинний ключ від машини.
+rmc-vehicle-key-unbound = Ключ не прив’язаний до жодної машини.
+rmc-vehicle-key-invalid = Ключ не підходить до цієї машини.
+wg-vehicle-key-blank-locked = Щоб прив’язати новий ключ, спершу відімкніть машину.
+rmc-vehicle-key-examine-blank = [color=lightblue]Щоб прив’язати цю заготовку ключа до машини, застосуйте її на машині.[/color]
+rmc-vehicle-key-examine-duplicator = [color=lightblue]Застосуйте цю заготовку до чинного ключа від машини, щоб зробити дублікат.[/color]
+rmc-vehicle-key-examine-bound = [color=lightblue]Цей ключ прив’язано до замка машини.[/color]
 
 # Console command that toggles the doorway overlay (admin only).
-cmd-rmc_vehicle_entries-desc = Toggles the vehicle doorway overlay: where a vehicle can be entered, where entrants land and the exit markers.
-cmd-rmc_vehicle_entries-help = Usage: {$command}
+cmd-rmc_vehicle_entries-desc = Перемикає шар дверей машини: позначки входів, місця появи всередині й позначки виходів.
+cmd-rmc_vehicle_entries-help = Використання: {$command}
 
 # Entity names.
-ent-ActionVehicleToggleView = Toggle View
-    .desc = Switch between the interior and exterior view.
-ent-ActionVehicleLock = Toggle Vehicle Lock
-    .desc = Locks or unlocks vehicle entry doors.
-ent-RMCVehicleKey = vehicle key
-    .desc = A vehicle key cut for a specific lock.
-ent-RMCVehicleKeyBlank = blank vehicle key
-    .desc = An unprogrammed vehicle key that can be imprinted to a vehicle.
-ent-RMCVehicleKeyDuplicator = duplicate vehicle key blank
-    .desc = A blank vehicle key designed to copy an existing vehicle key.
-ent-VehicleExitArea = vehicle exit marker
-    .desc = A clickable marker used for vehicle exits.
-ent-RMCSeatDriver = driver's chair
-    .desc = A specially designed chair for driver to sit in.
+ent-ActionVehicleToggleView = Змінити вигляд
+    .desc = Перемикає між виглядом зсередини машини й зовнішнім оглядом.
+ent-ActionVehicleLock = Замкнути або відімкнути машину
+    .desc = Замикає або відмикає вхідні двері машини.
+ent-RMCVehicleKey = ключ від машини
+    .desc = Ключ від машини, який підходить до певного замка.
+ent-RMCVehicleKeyBlank = заготовка ключа від машини
+    .desc = Непрограмований ключ, який можна прив’язати до машини.
+ent-RMCVehicleKeyDuplicator = заготовка дубліката ключа від машини
+    .desc = Заготовка, з якої можна зробити дублікат чинного ключа.
+ent-VehicleExitArea = позначка виходу з машини
+    .desc = Натисніть на позначку, щоб вийти з машини.
+ent-RMCSeatDriver = сидіння водія
+    .desc = Сидіння, призначене для водія машини.

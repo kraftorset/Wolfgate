@@ -1,17 +1,17 @@
 # Console commands that toggle the ground vehicle debug overlays (admin only).
-cmd-rmc_vehicle_debug-desc = Toggles the vehicle debug overlay: fixtures, facing and tested tiles.
-cmd-rmc_vehicle_debug-help = Usage: {$command}
-cmd-rmc_vehicle_collision-desc = Toggles the vehicle collision overlay: probes and what blocked them.
-cmd-rmc_vehicle_collision-help = Usage: {$command}
-cmd-rmc_vehicle_movement-desc = Toggles the vehicle movement overlay: how each drive step was decided.
-cmd-rmc_vehicle_movement-help = Usage: {$command}
+cmd-rmc_vehicle_debug-desc = Перемикає налагоджувальний шар наземного транспорту: форми зіткнень, напрямок і перевірені клітинки.
+cmd-rmc_vehicle_debug-help = Використання: {$command}
+cmd-rmc_vehicle_collision-desc = Перемикає шар перевірки зіткнень машини й показує, що перешкодило рухові.
+cmd-rmc_vehicle_collision-help = Використання: {$command}
+cmd-rmc_vehicle_movement-desc = Перемикає шар, який показує, як визначено кожен крок руху машини.
+cmd-rmc_vehicle_movement-help = Використання: {$command}
 
-wg-vehicles-debug-admin-only = You must be an admin to use this command.
-wg-vehicles-debug-overlay-on = Vehicle {$overlay} overlay: enabled
-wg-vehicles-debug-overlay-off = Vehicle {$overlay} overlay: disabled
+wg-vehicles-debug-admin-only = Ця команда доступна лише адміністраторам.
+wg-vehicles-debug-overlay-on = Налагоджувальний шар транспорту «{$overlay}» увімкнено
+wg-vehicles-debug-overlay-off = Налагоджувальний шар транспорту «{$overlay}» вимкнено
 
 # Entity names.
-ent-WGVehicleTestChassis = test vehicle chassis
-    .desc = A bare box on a grid mover, for tests.
-ent-WGVehicleTestPusher = test vehicle pusher
-    .desc = The test chassis, strong enough to shove other vehicles.
+ent-WGVehicleTestChassis = випробувальне шасі
+    .desc = Коробка на рухомій сітці для випробувань.
+ent-WGVehicleTestPusher = випробувальний штовхач
+    .desc = Випробувальне шасі, досить потужне, щоб штовхати інші машини.

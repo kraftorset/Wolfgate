@@ -1,12 +1,12 @@
-rmc-vehicle-demolition-frame-intact = The vehicle frame is too intact to rig with charges. Destroy it first.
-rmc-vehicle-demolition-busy = Someone is already rigging this wreck.
-rmc-vehicle-demolition-start = You start rigging the wreck with explosives...
-rmc-vehicle-demolition-armed = The charge is planted and is counting down!
+rmc-vehicle-demolition-frame-intact = Рама машини ще надто ціла для встановлення заряду. Спершу зруйнуйте її.
+rmc-vehicle-demolition-busy = Хтось уже встановлює заряд на уламках.
+rmc-vehicle-demolition-start = Ви починаєте встановлювати заряд на уламках…
+rmc-vehicle-demolition-armed = Заряд установлено. Почався відлік!
 
-wg-vehicle-safety-returned = Something pulls you back inside the vehicle.
+wg-vehicle-safety-returned = Щось затягує вас назад у машину.
 
 # Entity names.
-ent-WGVehicleDemolitionCharge = vehicle demolition charge
-    .desc = A plastic charge for blowing up a vehicle wreck. Plant it on a vehicle whose frame is destroyed.
-ent-WGVehicleWreckExplosion = vehicle wreck explosion
-    .desc = The blast of a demolished vehicle.
+ent-WGVehicleDemolitionCharge = заряд для підриву машини
+    .desc = Заряд із пластичної вибухівки для знищення уламків машини. Установлюється на машину зі зруйнованою рамою.
+ent-WGVehicleWreckExplosion = вибух уламків машини
+    .desc = Вибух знищеної машини.
