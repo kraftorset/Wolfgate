@@ -1,22 +1,22 @@
-  # Black Goo
+  # Чорна смола
 
-  Black goo is a xenonid secretion. Bank it to buy or evolve mutations under **Bioaugments** in the character editor. Each unit buys one dose. Mutations are incompatible with cyberware.
+  Чорну смолу виділяють ксеноніди. Здавайте її в банкомат, щоб купувати й розвивати мутації у розділі **«Біоаугментації»** редактора персонажа. За одну одиницю можна купити одну дозу. Мутації несумісні з кібернетикою.
 
-  **Keep it out of your bloodstream.** Black goo is toxic to unadapted bodies. If your mutations need fuel, use a stem cell serum medipen.
+  **Бережіться потрапляння в кров.** Чорна смола отруйна для непристосованого організму. Для підживлення мутацій скористайтеся медипеном із сироваткою стовбурових клітин.
 
   <Box>
     <GuideReagentEmbed Reagent="WGBlackGoo"/>
     <GuideEntityEmbed Entity="WGStemCellSerumInjector"/>
   </Box>
 
-  ## Collecting Goo
+  ## Як добути смолу
 
-  Fit an empty beaker to a reagent grinder. Insert a xenonid specimen and select **Grind**. The grinder consumes the specimen and needs room for the entire yield.
+  Вставте порожню мірну склянку в подрібнювач реагентів. Покладіть у нього зразок ксеноніда й виберіть **«Подрібнити»**. Зразок буде витрачено, тож у склянці має вистачати місця на весь об’єм реагенту.
 
-  On Aerumna, wild hive cores harden for the first hour of the shift. Xenonids killed there during that time yield only a tenth of the usual goo from hearts and blood, even if dissected later.
+  На Аерумні ядра диких вуликів твердіють на першу годину зміни. Серця й кров ксенонідів, убитих там у цей період, дають лише десяту частину звичного виходу смоли, навіть якщо розітнути їх пізніше.
 
-  - A mature blood sample yields 15u and a hive plasma sample yields 40u.
-  - Hearts yield 15u, 35u, 75u or 200u depending on the caste. A Blood Queen heart yields 350u. Use a bluespace beaker for the largest hearts.
+  - Зрілий зразок крові дає 15 од. смоли, а зразок плазми вулика — 40 од.
+  - Серця дають 15, 35, 75 або 200 од. залежно від касти. Серце Кривавої Королеви дає 350 од. Для найбільших сердець використовуйте блюспейсову мірну склянку.
 
   <Box>
     <GuideEntityEmbed Entity="WGXenoBloodSample"/>
@@ -24,25 +24,25 @@
     <GuideEntityEmbed Entity="WGXenoRoyalJellyJar"/>
   </Box>
 
-  To stretch a supply, mix royal jelly into a beaker that already holds goo. Each unit of jelly turns into one unit of goo. A 10u jar added to 15u of goo gives you 25u.
+  Щоб збільшити запас, змішайте маточне молочко зі смолою, яка вже є в мірній склянці. Кожна одиниця молочка дає одиницю смоли. Якщо до 15 од. смоли додати банку на 10 од., отримаєте 25 од.
 
-  ## Chimera Mutations
+  ## Мутації химери
 
-  Count the stages across all your Chimera mutations. The first leaves dark veins under your skin. At three, chitin grows on your arms. At six, pulsing limbs sprout from your back. These signs remain even when you run out of serum.
+  Стадії всіх мутацій химери підсумовуються. Після першої стадії під шкірою проступають темні вени. Після третьої на руках відростає хітин. Після шостої зі спини виростають пульсуючі кінцівки. Ці ознаки залишаються, навіть якщо сироватка вичерпалася.
 
-  Three predators roam the Gut. Get behind a wall when the Butcher lowers its shoulders. Finish off the Choir before its scream draws blood leeches. Close ranks when the Burrower dives. Each leaves a valuable specimen you can sell.
+  У Кишці блукають три хижаки. Сховайтеся за стіною, коли М’ясник опускає плечі. Здолайте Хор, доки його крик не прикликав кров’яних п’явок. Зблизьтеся, коли Землекоп пірнає під землю. Кожен із них залишає цінний зразок, який можна продати.
 
-  Follow the heartbeat in Carcinoma's Gut. Touch the heart with an **empty hand** to grow an ichor bladder. Keep someone within five metres and in sight of the heart. The bladder swells as it fills. Examine the heart to see how much you've drawn.
+  Ідіть на звук серцебиття в Кишці Карциноми. Торкніться серця **порожньою рукою**, щоб виростити міхур з іхором. Хтось має залишатися в межах п’яти метрів від серця й у його полі зору. Міхур надувається в міру наповнення. Огляньте серце, щоб дізнатися, скільки іхору вже зібрано.
 
-  Once the bladder holds **10u**, touch the heart again with an empty hand. Tearing it free takes two seconds. Moving, taking damage or changing hands interrupts you. You keep the ichor inside, up to 500u. The rest is lost. Carry the bladder back and use it directly on a powered personal deposit ATM.
+  Коли в міхурі набереться **10 од.**, знову торкніться серця порожньою рукою. Щоб відірвати міхур, потрібні дві секунди. Рух, поранення або зміна активної руки переривають дію. Ви забираєте зібраний іхор, до 500 од. Решта втрачається. Віднесіть міхур до ввімкненого банкомата для особистих депозитів і застосуйте його до банкомата.
 
-  Taking even a small draw seals the vein for **one hour**. A faint heartbeat returns halfway through. Examine the heart to see how long it needs to recover. If everyone in the chamber dies before harvest, the heart reabsorbs the bladder and refills immediately.
+  Навіть після малого збору жила закривається на **одну годину**. Посередині цього часу повертається слабке серцебиття. Огляньте серце, щоб дізнатися, скільки лишилося до відновлення. Якщо всі в камері загинуть до завершення збору, серце втягне міхур і відразу відновить запас.
 
-  The first minute yields 60u. After that, reinforcements arrive between waves. Carcinoma senses everyone on the planet, including people on the surface and inside vehicles. Each extra living player strengthens the Avatar and draws more defenders, up to **eight players**. People in orbit don't count.
+  Перша хвилина дає 60 од. Потім між хвилями прибувають підкріплення. Карцинома відчуває всіх на планеті, зокрема на поверхні й усередині транспорту. Кожен додатковий живий гравець посилює аватара й приваблює більше захисників. Максимум враховуються **вісім гравців**. Ті, хто на орбіті, не враховуються.
 
-  Shoot swelling pustules from a distance. Leave green patches and red fissures immediately, even in a vehicle. At 350u the Avatar joins the fight. Dodge its eight lines of tendrils and move out of the square of acid.
+  Знищуйте набряклі пустули здалеку. Негайно залишайте зелені плями й червоні тріщини, навіть у транспорті. Коли набереться 350 од., у бій вступить аватар. Ухиляйтеся від восьми ліній щупалець і виходьте з ділянки, залитої кислотою.
 
-  The heart stops at **400u** while its Avatar lives. Take your haul and flee, or kill the Avatar and hold the chamber to draw the last **100u**.
+  Серце припиняє видавати іхор на **400 од.**, доки аватар живий. Можете забрати здобич і втекти або здолати аватара й утримувати камеру, щоб зібрати останні **100 од.**
 
   <Box>
     <GuideEntityEmbed Entity="WGProgenitorHeart"/>
@@ -51,28 +51,28 @@
     <GuideEntityEmbed Entity="WGAvatarCrest"/>
   </Box>
 
-  Each of these five mutations costs 250u of progenitor ichor to reach stage III.
+  Кожна з цих п’яти мутацій коштує 250 од. іхору пращура до стадії III.
 
-  - **Arm Blade** grows a serrated blade in your empty active hand for 1u of serum. It drains another 1u every 15 seconds until you retract it or run dry. Use Slash up close, Skewer at longer reach or Sunder against guards. Toggle the action or press Drop to retract it.
-  - **Tendon Snatch** pulls a gun or melee weapon from your target's active hand into yours. Keep that hand empty. The target has half a second to switch hands or break line of sight. Range increases from four to six tiles as you evolve.
-  - **Tendon Rupture** marks the floor in red. You have 1.5 seconds to step away, even if a crewmate cast it.
-  - **Blinding Bile** spits a glob up to six tiles. A direct hit blinds for up to two seconds. Dodge it or wear eye protection.
-  - **Disorienting Shriek** gives listeners within four tiles tunnel vision and a stutter for two to four seconds. Walls and earmuffs shield you. Watch for nearby crewmates.
+  - **Лезо на руці** вирощує зубчасте лезо на порожній активній руці за 1 од. сироватки. Далі витрачає 1 од. кожні 15 секунд, доки ви не сховаєте лезо або не вичерпаєте запас. Зблизька використовуйте різаний удар, на відстані — «Шпичак», проти захисту — розсічення. Щоб сховати лезо, перемкніть дію або натисніть «Кинути».
+  - **Вихоплення сухожиллям** вириває вогнепальну зброю або зброю ближнього бою з активної руки цілі у вашу. Тримайте цю руку порожньою. Ціль має пів секунди, щоб змінити руку або зникнути з поля зору. Зі стадіями дальність зростає від чотирьох до шести клітинок.
+  - **Розрив сухожиль** позначає підлогу червоним. У вас є 1,5 секунди, щоб відійти, навіть якщо здібність застосував член вашого екіпажу.
+  - **Осліплива жовч** випльовує згусток на відстань до шести клітинок. Пряме влучання осліплює до двох секунд. Ухиляйтеся або захищайте очі.
+  - **Дезорієнтувальний вереск** спричиняє тунельний зір і заїкання на дві-чотири секунди в межах чотирьох клітинок. Стіни й шумозахисні навушники захищають від нього. Зважайте на екіпаж поруч.
 
-  Rib Rampart and Predatory Metamorphosis each cost 500u of progenitor ichor to reach stage III. A full bladder covers either one.
+  Частокіл із ребер і Перетворення на хижака коштують по 500 од. іхору пращура до стадії III. Повного міхура вистачить на одну з цих мутацій.
 
-  Rib Rampart raises up to three sections of bone across your line of sight. They block movement and gunfire for 4 to 8 seconds. Shoot through a section to break it early.
+  Частокіл із ребер утворює до трьох кістяних секцій у межах видимості. Вони блокують рух і постріли на 4–8 секунд. Можна розстріляти секцію, щоб зламати її раніше.
 
-  Predatory Metamorphosis gives you 12 seconds to chase prey. Your sprint speed increases by 25/35/45%. Use Pounce every four seconds to spring up to five tiles across open ground. You can fight with your Arm Blade or another melee weapon. Guns won't fire until the hunt ends. Start with more than 10u of serum. The transformation spends 10u and collapses if the rest runs out.
+  Перетворення на хижака дає 12 секунд на погоню. Швидкість бігу зростає на 25/35/45%. Використовуйте «Стрибок хижака» раз на чотири секунди, щоб подолати до п’яти клітинок відкритої ділянки. Можна битися лезом на руці або іншою зброєю ближнього бою. Вогнепальна зброя недоступна до кінця полювання. Починайте з запасом понад 10 од. сироватки. Перетворення витрачає 10 од. і припиняється, якщо решта закінчиться.
 
-  ## Expedition Rewards
+  ## Винагороди експедиції
 
-  Check the public contracts on your PDA when a heart first yields ichor. The Anomalous Lab buys a conductor ganglion and a broodmother sac together. Collect them where the defenders fell. Pack them whole for the contract, sell them separately or grind the ganglion for 10u of puncturase and the sac for 10u of omnizine.
+  Коли із серця вперше вдасться зібрати іхор, перевірте відкриті контракти на КПК. Лабораторія аномалій купує разом синаптичний ганглій і виводковий мішок. Зберіть їх там, де полягли захисники. Запакуйте обидва зразки цілими для контракту або продайте їх окремо. Подрібнення ганглія дає 10 од. пунктурази, а мішка — 10 од. омінізину.
 
-  The Bench offers a bounty for the Avatar's crest. Use a knife on the fallen Avatar and deliver the crest in the manifest parcel.
+  Суд пропонує винагороду за гребінь аватара. Зріжте гребінь із полеглого аватара ножем і доправте його в пакунку з маніфестом.
 
-  ## Banking and Withdrawing
+  ## Внесення і зняття
 
-  Use a container of pure black goo or progenitor ichor on a powered personal deposit ATM. Each character can store 1,000u of each. The ATM takes whole units and leaves any excess in your container.
+  Застосуйте посудину з чистою чорною смолою або іхором пращура до ввімкненого банкомата для особистих депозитів. Кожен персонаж може зберігати до 1 000 од. кожного реагенту. Банкомат приймає цілі одиниці, а надлишок лишає в посудині.
 
-  To get a chemical back, open a personal ATM. Enter whole units under its name and press **Withdraw**. A large beaker appears at your feet for up to 120u. Larger withdrawals arrive in a metal barrel.
+  Щоб отримати реагент назад, відкрийте персональний банкомат. Введіть цілу кількість під назвою реагенту й натисніть **«Зняти»**. До 120 од. видаються у великій мірній склянці біля ваших ніг. Більші об’єми надходять у металевій бочці.
