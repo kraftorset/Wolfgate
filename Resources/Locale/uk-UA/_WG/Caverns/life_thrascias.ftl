@@ -1,35 +1,35 @@
 # The Rime Galleries' cave life.
 
-ent-WGMobCavernRimeBat = rime bat
-    .desc = A white bat with no use for eyes in the dark. It flutters about the hollows and keeps out of your way.
+ent-WGMobCavernRimeBat = інеєвий кажан
+    .desc = Білий кажан, якому в темряві не потрібні очі. Пурхає печерними порожнинами й оминає вас.
 
-ent-WGMobCavernFrostWeaver = frost weaver
-    .desc = A blind, pale spider that feels the web for prey. Anything that walks into its hollow gets bitten.
+ent-WGMobCavernFrostWeaver = морозний павук-ткач
+    .desc = Сліпий блідий павук відчуває здобич за тремтінням павутини. Кусає всіх, хто потрапляє до його сховку.
 
-ent-WGMobCavernRimeSlime = ice slime
-    .desc = A slime as clear as meltwater ice. Its touch is cold enough to numb the skin.
+ent-WGMobCavernRimeSlime = крижаний слайм
+    .desc = Слайм, прозорий, як крига з талої води. Його дотик настільки холодний, що шкіра німіє.
 
-ent-WGRimeCap = rime cap
-    .desc = A pale blue cap with a chill on it. Cook two with water in a big bowl for a warming soup.
+ent-WGRimeCap = інеєва шапинка
+    .desc = Блідо-блакитна холодна шапинка. З двох шапинок і води у великій мисці можна зварити зігрівальний суп.
 
-ent-WGHearthLichen = hearth lichen
-    .desc = A scrap of orange lichen, warm to hold. Eaten, it heats you from the inside.
+ent-WGHearthLichen = теплий лишайник
+    .desc = Клаптик помаранчевого лишайника теплий на дотик. Якщо з’їсти, він зігріває зсередини.
 
-ent-WGCavernRimeCapPlant = rime cap
-    .desc = A pale blue mushroom that grows in the drift hollows. Pick it and cook it.
+ent-WGCavernRimeCapPlant = інеєва шапинка
+    .desc = Блідо-блакитний гриб, що росте в заглибинах під заметами. Зірвіть його й приготуйте.
 
-ent-WGCavernHearthLichenPlant = hearth lichen
-    .desc = Orange lichen that keeps a little warmth in the cold rock. Cut it with a knife and it grows back.
+ent-WGCavernHearthLichenPlant = теплий лишайник
+    .desc = Помаранчевий лишайник зберігає трішки тепла серед холодних скель. Якщо зрізати ножем, він відросте.
 
-ent-WGCavernHangingIcicle = hanging icicle
-    .desc = A long spike of ice hangs over the way. It creaks when anyone walks under it.
+ent-WGCavernHangingIcicle = бурулька
+    .desc = Довгий крижаний шпичак звисає над проходом. Потріскує, коли хтось проходить під ним.
 
-ent-WGCavernFrostBulb = frost bulb
-    .desc = A swollen bulb, white with rime. Come too close and it bursts into a cloud of freezing mist.
+ent-WGCavernFrostBulb = морозна бульба
+    .desc = Набрякла бульба, біла від інею. Якщо підійти надто близько, вона лусне й випустить хмару крижаного туману.
 
-ent-WGCavernPlasmaBloom = plasma bloom
-    .desc = A bruise-coloured bulb that has drunk too deep from the lake. It vents plasma at anything that touches it.
+ent-WGCavernPlasmaBloom = плазмова квітка
+    .desc = Бульба кольору синця набралася рідини з озера. Якщо її торкнутися, вона випустить плазму.
 
-wg-cavern-icicle-creaks = The icicle above you creaks!
-wg-cavern-icicle-falls = The icicle falls in a shower of shards!
-wg-cavern-plasma-bloom-vents = The bloom vents a cloud of plasma!
+wg-cavern-icicle-creaks = Бурулька над вами потріскує!
+wg-cavern-icicle-falls = Бурулька падає й розлітається на друзки!
+wg-cavern-plasma-bloom-vents = Квітка випускає хмару плазми!

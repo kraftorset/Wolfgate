@@ -1,36 +1,36 @@
 # The Underkarst's cave life (Prototypes/_WG/Caverns/Life/asclepiu.yml).
 
-wg-recipe-cave-cap-soup = cave cap soup recipe
-wg-cave-root-grabs = Pale roots close round your legs!
-wg-cave-sporepuff-puff = The puffball bursts in a cloud of spores!
+wg-recipe-cave-cap-soup = рецепт супу з печерних грибів
+wg-cave-root-grabs = Бліде коріння обвивається навколо ваших ніг!
+wg-cave-sporepuff-puff = Дощовик лускає, випускаючи хмару спор!
 
-ent-WGCaveDropletLichen = droplet lichen
-    .desc = Pale, sappy lichen that beads with water. Eat it to ease cuts and burns, or cut it up to bind on a wound.
-ent-WGCaveCapMushroom = cave cap
-    .desc = A pale, blind mushroom from the dark. Cook two in a big bowl with water for a soup.
-ent-WGFoodSoupCaveCap = cave cap soup
-    .desc = A thin, earthy soup of pale cave mushrooms.
+ent-WGCaveDropletLichen = краплистий лишайник
+    .desc = Блідий соковитий лишайник, укритий краплями води. Його можна з’їсти, щоб полегшити порізи й опіки, або нарізати й прибинтувати до рани.
+ent-WGCaveCapMushroom = печерний гриб
+    .desc = Блідий гриб, що виріс у темряві. З двох таких грибів і води у великій мисці можна зварити суп.
+ent-WGFoodSoupCaveCap = суп із печерних грибів
+    .desc = Рідкий суп із блідих печерних грибів із землистим присмаком.
 
-ent-WGCaveLichenPatch = droplet lichen
-    .desc = A pale lichen on the flowstone, beaded with drip water. Pick it for a healing herb; it grows back.
-ent-WGCaveGraspingRoot = grasping roots
-    .desc = Pale roots that hang from the ceiling and close round the legs of anything that walks under them. Cut them or struggle free.
-ent-WGCavePaleReeds = pale reeds
-    .desc = Bleached reeds standing in the grotto shallows. Cut the stalks for plant fibre; they grow back.
-ent-WGCavePitcherPod = acid pitcher
-    .desc = A pitcher plant brimming with acid that it spits at anything that comes within five metres.
-ent-WGCaveAcidGlob = acid glob
-    .desc = A glob of caustic pitcher juice.
-ent-WGCaveCapPatch = cave caps
-    .desc = A patch of pale mushrooms in the damp soil. They're good to eat, and they grow back after picking.
-ent-WGCaveSporePuff = spore puffball
-    .desc = A swollen green puffball. It breathes out a poisonous, mind-fogging cloud at anyone who steps close, so pick your way round it.
+ent-WGCaveLichenPatch = краплистий лишайник
+    .desc = Блідий лишайник на натічній породі, укритий краплями води. Його можна зібрати для лікування, і він відросте.
+ent-WGCaveGraspingRoot = хапке коріння
+    .desc = Бліде коріння звисає зі стелі й обвиває ноги всіх, хто проходить під ним. Його можна перерізати або вирватися силою.
+ent-WGCavePaleReeds = блідий очерет
+    .desc = Вибілений очерет росте на мілководді грота. Якщо зрізати стебла на волокно, вони відростуть.
+ent-WGCavePitcherPod = кислотний глечик
+    .desc = Рослина з глечиком, повним кислоти. Вона плює кислотою в усе, що наближається на п’ять метрів.
+ent-WGCaveAcidGlob = згусток кислоти
+    .desc = Згусток їдкого соку кислотного глечика.
+ent-WGCaveCapPatch = печерні гриби
+    .desc = Групка блідих грибів у вологому ґрунті. Їх можна їсти. Після збирання вони відростають.
+ent-WGCaveSporePuff = споровий дощовик
+    .desc = Надутого зеленого дощовика краще обійти. Якщо наблизитися, він випускає отруйні спори, що затьмарюють свідомість.
 
-ent-WGMobCavePaleBat = pale cave bat
-    .desc = A blind bat the colour of bone. It finds you by the sound of your feet.
-ent-WGMobCaveFrog = cave frog
-    .desc = A blind, translucent frog. Hop hop hop in the dark.
-ent-WGMobCaveCrab = cave crab
-    .desc = A chalk-white crab that has never seen the sun. It still has a claw.
-ent-WGMobCaveSpider = cave spider
-    .desc = A pale, eyeless spider as big as a dog. The hollows are its web.
+ent-WGMobCavePaleBat = блідий печерний кажан
+    .desc = Сліпий кажан кістяного кольору. Знаходить вас за звуком кроків.
+ent-WGMobCaveFrog = печерна жаба
+    .desc = Сліпа напівпрозора жаба. Стриб, стриб, стриб у темряві.
+ent-WGMobCaveCrab = печерний краб
+    .desc = Білий, мов крейда, краб, що ніколи не бачив сонця. Клешня в нього досі є.
+ent-WGMobCaveSpider = печерний павук
+    .desc = Блідий безокий павук завбільшки із собаку. Усі тутешні порожнини — його павутина.
