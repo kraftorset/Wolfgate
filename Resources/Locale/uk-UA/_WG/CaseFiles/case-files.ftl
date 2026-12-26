@@ -1,54 +1,54 @@
 ## Server
 
-wg-case-default-title = Case { $number }
-wg-case-ticket-title = Ticket #{ $number } · { $name }
-wg-case-paste-header = Evidence from staff ({ $count ->
-    [one] 1 entry
-   *[other] { $count } entries
+wg-case-default-title = Справа { $number }
+wg-case-ticket-title = Звернення №{ $number } · { $name }
+wg-case-paste-header = Докази від адміністрації ({ $count ->
+    [1] 1 запис
+   *[other] записів: { $count }
 }):
-wg-case-paste-hidden = [hidden]
-wg-case-paste-deleted = [deleted]
+wg-case-paste-hidden = [приховано]
+wg-case-paste-deleted = [видалено]
 
 ## Panel
 
-wg-case-panel-title = Case file
-wg-case-new = New
-wg-case-new-tooltip = Starts a case file. Every staffer with log access can see it and add to it this round.
-wg-case-archive = Archive
-wg-case-archive-tooltip = Opens case files from past rounds. They can be read and pasted from, not changed.
-wg-case-archive-open = Open
-wg-case-archive-none = No past case files
-wg-case-archive-pick = Pick a past round
-wg-case-archive-round = Round { $round }
-wg-case-pick = Pick a case file
+wg-case-panel-title = Матеріали справи
+wg-case-new = Нова справа
+wg-case-new-tooltip = Створює справу. Усі адміністратори з доступом до журналів можуть переглядати й доповнювати її протягом раунду.
+wg-case-archive = Архів
+wg-case-archive-tooltip = Відкриває справи з минулих раундів. Їх можна переглядати й копіювати з них записи. Редагування недоступне.
+wg-case-archive-open = Відкрити
+wg-case-archive-none = Архівних справ немає
+wg-case-archive-pick = Виберіть минулий раунд
+wg-case-archive-round = Раунд { $round }
+wg-case-pick = Виберіть справу
 wg-case-pick-live = { $title } ({ $count })
-wg-case-pick-archived = R{ $round } · { $title } ({ $count })
-wg-case-title-placeholder = Case title
-wg-case-title-tooltip = Press Enter to rename the file.
-wg-case-info = By { $owner } · { $count ->
-    [one] 1 entry
-   *[other] { $count } entries
-} · round { $round }{ $ticket ->
+wg-case-pick-archived = Р{ $round } · { $title } ({ $count })
+wg-case-title-placeholder = Назва справи
+wg-case-title-tooltip = Натисніть Enter, щоб перейменувати справу.
+wg-case-info = Автор: { $owner } · { $count ->
+    [1] 1 запис
+   *[other] записів: { $count }
+} · раунд { $round }{ $ticket ->
     [0] {""}
-   *[other] {" "}· ticket #{ $ticket }
+   *[other] {" "}· звернення №{ $ticket }
 }{ $archived ->
-    [true] {" "}· archived
+    [true] {" "}· в архіві
    *[false] {""}
 }
-wg-case-none = No case files this round. Press New to start one.
-wg-case-none-open = Pick a case file above, or press New.
-wg-case-empty = Nothing here yet. Add logs and reports from the Log Investigator, or write a note below.
-wg-case-empty-archived = This archived file is empty.
-wg-case-note-placeholder = Write a note and press Enter
-wg-case-note-add = Add note
-wg-case-pick-all = Pick all
-wg-case-paste = Paste { $count } into ticket
-wg-case-paste-tooltip = Posts the picked entries in this ticket as your reply. Entity ids and other players' usernames are taken out; character names stay.
-wg-case-delete = Delete file
-wg-case-delete-tooltip = Deletes this case file for everyone. Click twice.
-wg-case-entry-pick = Pick to paste into the ticket
+wg-case-none = У цьому раунді справ ще немає. Натисніть «Нова справа», щоб створити першу.
+wg-case-none-open = Виберіть справу вище або натисніть «Нова справа».
+wg-case-empty = Тут поки порожньо. Додайте журнали й звіти з переглядача журналів або запишіть примітку нижче.
+wg-case-empty-archived = В архівній справі немає записів.
+wg-case-note-placeholder = Напишіть примітку й натисніть Enter
+wg-case-note-add = Додати примітку
+wg-case-pick-all = Вибрати все
+wg-case-paste = Вставити у звернення ({ $count })
+wg-case-paste-tooltip = Публікує вибрані записи у зверненні від вашого імені. Ідентифікатори сутностей та імена облікових записів інших гравців вилучаються. Імена персонажів зберігаються.
+wg-case-delete = Видалити справу
+wg-case-delete-tooltip = Видаляє справу для всіх. Натисніть двічі.
+wg-case-entry-pick = Позначити запис для вставлення у звернення
 wg-case-entry-by = { $author } · { $time }
-wg-case-entry-remove = Take this entry out of the file. Click twice.
-wg-case-kind-Log = Log
-wg-case-kind-Report = Report
-wg-case-kind-Note = Note
+wg-case-entry-remove = Вилучити цей запис зі справи. Натисніть двічі.
+wg-case-kind-Log = Журнал
+wg-case-kind-Report = Звіт
+wg-case-kind-Note = Примітка
