@@ -1,18 +1,18 @@
-  #Valkyrie, Tier 3
+  # Валькірія, рівень 3
 
   <GuideEntityEmbed Entity="RMCXenoPraetorianValkyrie"/>
 
-  ##Playing as a Valkyrie
-  Your whole arsenal of abilities change upon choosing this strain. You will be able to heal upon hitting any host. You additionally receive a fury reservoir which is needed for the activation of certain Abilities. You will lose your Tail Stab in exchange for another ability, Water Fountain.
+  ## Гра за валькірію
+  Це відгалуження змінює весь набір здібностей. Влучання по носіях відновлює вам здоров’я. Ви отримуєте запас люті для окремих умінь, а укол хвостом замінюється «Фонтаном із хвоста».
 
-  Stick behind your sisters as Valkyrie, you play a supportive role with your pheromones and retrieve, if your sisters are stunned, then use your Fight or Flight to save them.
+  Тримайтеся за сестрами. Підтримуйте їх феромонами й підтягуйте в безпечне місце. Якщо сестер приголомшили, допоможіть їм дією «Бий або тікай».
 
-  ##Abilities:
-  - **[color=green]PASSIVE[/color]**: Your slashes lifesteal and heal any sisters nearby you during the attack, this amount is boosted during Tantrum.
-  - **Tail Fountain**: It's a single target extinguish with a relatively short cooldown which can be used to put out fires on both xenonids and hosts. Useful for saving near death xenonids or captures from fire.
-  - **Tantrum**: Used on a sister, to enhance your and their defense temporarily. Additionally, it doubles the healing you get on target hit. Exceptions to this are Ravager and Crusher as they get a speed buff instead during the duration of Tantrum.
+  ## Здібності
+  - **[color=green]ПАСИВНА[/color]**. Удари кігтями відновлюють здоров’я вам і сестрам поруч. «Спалах люті» підсилює лікування.
+  - **Фонтан із хвоста** гасить одну ціль і швидко відновлюється. Гасіть ним і ксенонідів, і носіїв, щоб рятувати тяжко поранених сестер чи полонених.
+  - **Спалах люті** тимчасово посилює захист вам і вибраній сестрі. Лікування від влучань подвоюється. Спустошувач і крушитель під час дії спалаху натомість рухаються швидше.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoTantrum"/>
-  - **High Gallop**: Stomps on hosts and grenades. Hosts will be temporarily stunned on the ground. Grenades can be thrown back a couple of tiles in the direction of your cursor upon Ability usage.
-  - **Fight or Flight**: Upon usage, it will remove any debuffs from fellow xenonids, including stun, slow and daze. Its effective range can further be enhanced by having the same amount of fury you need for this ability left upon usage. Due to its hefty costs in fury, plasma and long cooldown, it is advised to use it sparingly.
-  - **Retrieve**: Saves xenonids from a distance by dragging them into safety. This uses half of your fury to reel in a Xeno in dire need of help. It may not work on certain caste while they stand up - mainly Queen and Crusher - meaning they need to lay down or be in critical health.
-  - **Emit Pheromones**: Emits one of the three pheromones, strength of said pheromone is dependant on caste and does not stack with pheromones of the same type.
+  - **Високий галоп** топче носіїв і гранати. Носії ненадовго падають і не можуть діяти. Гранати відлітають на кілька клітинок у напрямку курсора.
+  - **Бий або тікай** знімає із сестер негативні ефекти, зокрема оглушення, сповільнення й дезорієнтацію. Дальність зростає, якщо після застосування лишається стільки ж люті, скільки коштує здібність. Вона витрачає багато люті й плазми та довго відновлюється.
+  - **Підтягнути** витрачає половину вашої люті, щоб здалеку витягти сестру в безпечне місце. Королева й крушитель можуть бути завеликими, якщо стоять. Підтягуйте їх, коли вони лежать або в критичному стані.
+  - **Виділяти феромони** дає один із трьох типів феромонів. Їхня сила залежить від касти. Феромони одного типу не підсумовуються.

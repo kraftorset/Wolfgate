@@ -1,14 +1,14 @@
-  #Defender, Tier 1
+  # Захисник, рівень 1
   <GuideEntityEmbed Entity="CMXenoDefender"/>
-  ##Playing as a Defender
-  You can work both on defense and offense with your high armor. This can include charging in with headbutt to deliver a tailsweep or lowering your crest to protect retreating sisters and in some situations fortifying to break cades or cover for Boilers.
+  ## Гра за захисника
+  Міцна броня допомагає і в обороні, і в наступі. Увірвіться ударом головою й підсікайте хвостом або опустіть гребінь, щоб прикрити відступ сестер. За потреби займіть оборону, щоб розбити барикади або прикрити бойлерів.
 
-  They are also efficent cap carriers, as they can tackle and keep down hosts to devour and bring to a nest.
+  Захисник добре переносить полонених. Він може збити носія з ніг, утримати його, проковтнути й донести до гнізда.
 
-  For new players, using headbutt to propel yourself into hosts and then tailsweeping and then disengaging is enough, remember to toggle your crest after tailsweeping to not get stunned by shotguns.
+  Для початку вистачить простого прийому: наблизьтеся ударом головою, підсічіть хвостом і відступіть. Після підсікання опустіть гребінь, щоб постріли з дробовиків вас не приголомшили.
 
-  ##Abilities:
-  - **Headbutt**: Launches you into the target dealing low damage and knocking them back, if your crest is lowered then it will knock them back further.
-  - **Tail Sweep**: Spin around and uses your tail to cause all targets within a one tile range around you be knocked down and thrown, deals a small amount of damage.
-  - **Toggle Crest Defence**: Lowering your crest will increase your armor pool and make you immune to most forms of stun such as shotgun and grenades, however this will slow you down.
-  - **Fortify**: Locks you into a tile increasing your armor pool heavily and granting explosive resistance at the cost of being immobile.
+  ## Здібності
+  - **Удар головою** кидає вас на ціль, завдає невеликої шкоди й відкидає її. З опущеним гребенем ціль відлітає далі.
+  - **Підсікання хвостом** збиває з ніг і відкидає всі цілі в межах однієї клітинки, завдаючи невеликої шкоди.
+  - **Захисний гребінь** посилює броню й захищає від більшості видів оглушення, зокрема від дробовиків і гранат. З опущеним гребенем ви рухаєтеся повільніше.
+  - **Зайняти оборону** фіксує вас на клітинці, значно посилює броню й дає стійкість до вибухів.

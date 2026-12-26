@@ -1,21 +1,21 @@
-  # The Ashfall Reavers
+  # Рейвери «Ешфол»
 
-  The [color=#D9542B]Ashfall Reavers[/color] are what became of the mining crews, deserters, and debtors the Colossus sector chewed up and spat out. Among them are marines who walked away from the UN fleet, and refugees from five dead Freeports. They take their name from the ash belts of [Fervidus](Fervidus), where the first of them hid.
+  До [color=#D9542B]рейверів «Ешфол»[/color] пристали шахтарські екіпажі, дезертири й боржники, яких сектор Колосс пережував і виплюнув. Серед них є морські піхотинці, що покинули флот ООН, і біженці з п’яти загиблих Вільних портів. Назву вони взяли від попільних поясів [Фервідуса](Fervidus), де сховалися перші рейвери.
 
-  ## How They Live
+  ## Як вони живуть
 
-  Reavers fly whatever they can patch together: beat-up civilian hulls, stolen freighters, and old [color=yellow]Freeport[/color] hulls the Union lost in the Requisition. A captured Ledokol icebreaker serves some bands as a mobile stronghold.
+  Рейвери літають на всьому, що вдалося полагодити: на побитих цивільних суднах, викрадених вантажниках і старих суднах [color=yellow]Вільного порту[/color], які Спілка втратила під час Реквізиції. Деякі загони використовують захоплений криголам «Льодокол» як рухому базу.
 
-  They take what moves and cannot shoot back, then sell it on to anyone who does not ask. Both navies shoot them on sight. The Reavers return the favour.
+  Вони забирають усе, що рухається й не може відстрілюватися, а тоді продають тим, хто не ставить запитань. Обидва флоти стріляють у них без попередження. Рейвери відповідають тим самим.
 
-  ## How They Grow
+  ## Як вони розростаються
 
-  A Reaver band that survives digs in. It raises a stronghold, rings it with gun batteries, and sends out patrols. Strongholds left alone spread, reinforce, and send raiding parties after stations and convoys. At their worst, the bands unite behind a warlord and raise a citadel.
+  Загін рейверів, якому вдалося вціліти, закріплюється на місці. Він зводить фортецю, оточує її гарматними батареями й висилає патрулі. Якщо фортеці не чіпати, вони розростаються, дістають підкріплення й висилають загони нападати на станції та конвої. У найгіршому разі загони об’єднуються під проводом одного ватажка й зводять цитадель.
 
-  Their money comes from the Underground: every smuggled crate and fenced load of stolen freight ends up, sooner or later, paying for Reaver guns.
+  Гроші надходять із підпілля. Кожен ящик контрабанди й кожна партія краденого вантажу, продана скупникові, рано чи пізно оплачує гармати рейверів.
 
-  ## Enemies
+  ## Вороги
 
-  The Reavers fight everyone, but most of all the [ADS](WGLoreAds). The machines guard the cells and asteroids the Reavers want, and the two bleed each other across the sector map.
+  Рейвери воюють з усіма, та найбільше з [ADS](WGLoreAds). Машини охороняють комірки й астероїди, які потрібні рейверам. Обидві сторони виснажують одна одну по всьому сектору.
 
-  Planetside, Reaver encampments sit beside the roads of every world, and their APCs patrol the highways of Verda and Merak.
+  На планетах табори рейверів стоять біля доріг усіх світів, а їхні бронетранспортери патрулюють шляхи Верди й Мерака.

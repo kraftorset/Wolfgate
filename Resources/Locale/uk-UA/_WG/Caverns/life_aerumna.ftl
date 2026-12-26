@@ -1,37 +1,37 @@
 # The Umbral Deeps' cave life.
 
-ent-WGMobCavernDeepBat = deep bat
-    .desc = A black bat from the shadow groves. It is blind and keeps clear of you by its squeaks.
+ent-WGMobCavernDeepBat = глибинний кажан
+    .desc = Чорний кажан із тінистих гаїв. Він сліпий, орієнтується за писком і тримається від вас осторонь.
 
-ent-WGMobCavernUmbralSpider = umbral spider
-    .desc = A blind spider the colour of the chromite. It feels your footsteps through the rock and bites whatever it finds.
+ent-WGMobCavernUmbralSpider = тіньовий павук
+    .desc = Сліпий павук кольору хроміту. Відчуває кроки крізь породу й кусає все, що знаходить.
 
-ent-WGMobCavernGeodeCrab = geode crab
-    .desc = A crab grown from pink geode crystal. Break it open and the crystal inside spills out.
+ent-WGMobCavernGeodeCrab = жеодовий краб
+    .desc = Краб, що виріс із рожевого кристала жеоди. Якщо розколоти панцир, із нього висиплються кристали.
 
-ent-WGUmbralCap = umbral cap
-    .desc = A violet cap from the dark. Cook two with water in a big bowl for mushroom soup.
+ent-WGUmbralCap = тіньова шапинка
+    .desc = Фіолетова шапинка з темряви. З двох таких шапинок і води у великій мисці можна зварити грибний суп.
 
-ent-WGPaleLichen = pale lichen
-    .desc = A scrap of pale lichen that smells of medicine. Eat it for a little healing, or cut it up to bind on a wound.
+ent-WGPaleLichen = блідий лишайник
+    .desc = Клаптик блідого лишайника пахне ліками. Його можна з’їсти, щоб трохи зцілитися, або нарізати й прибинтувати до рани.
 
-ent-WGCavernUmbralCapPlant = umbral cap
-    .desc = A violet mushroom that grows where the chromite is damp. Pick it and cook it.
+ent-WGCavernUmbralCapPlant = тіньова шапинка
+    .desc = Фіолетовий гриб, що росте на вологому хроміті. Зірвіть його й приготуйте.
 
-ent-WGCavernPaleLichenPlant = pale lichen
-    .desc = A crust of pale lichen on the bedrock. Cut it with a knife and it grows back.
+ent-WGCavernPaleLichenPlant = блідий лишайник
+    .desc = Бліда кірка лишайника на корінній породі. Якщо зрізати її ножем, вона відросте.
 
-ent-WGCavernGeodeCluster = geode cluster
-    .desc = Pink crystal grown thick in a crack in the rock. A pickaxe or shovel chips shards off it, and it grows back.
+ent-WGCavernGeodeCluster = скупчення жеод
+    .desc = Густі нарости рожевого кристала в тріщині породи. Кайлом або лопатою можна відколоти уламки. Кристали відростають.
 
-ent-WGCavernGeodeBloom = geode bloom
-    .desc = A pink geode that has grown too full. Walk up to it and it cracks, then bursts in sharp shards.
+ent-WGCavernGeodeBloom = розбухла жеода
+    .desc = Рожева жеода, переповнена кристалами. Якщо підійти, вона трісне й розлетиться гострими уламками.
 
-ent-WGCavernRadiantCrystal = radiant crystal
-    .desc = A violet crystal that hums. It gives off more than light, so don't stand near it for long.
+ent-WGCavernRadiantCrystal = променистий кристал
+    .desc = Фіолетовий кристал гуде. Він випромінює дещо більше за світло. Не стійте біля нього довго.
 
-ent-WGCavernAcidSpitter = acid spitter
-    .desc = A dark bulb on a thin stalk. It spits acid at anything that comes within sight of it.
+ent-WGCavernAcidSpitter = кислотоплюй
+    .desc = Темна бульба на тонкій ніжці. Плює кислотою в усе, що бачить.
 
-wg-cavern-geode-cracks = The geode cracks open!
-wg-cavern-geode-bursts = The geode bursts in a spray of shards!
+wg-cavern-geode-cracks = Жеода тріскається!
+wg-cavern-geode-bursts = Жеода вибухає, розкидаючи уламки!

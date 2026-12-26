@@ -1,115 +1,117 @@
 wg-feedback-button = Report a Bug / Suggest
-wg-feedback-button-tooltip = Report a bug or suggest something
-wg-feedback-window-title = Bug reports and suggestions
-wg-feedback-tab-bug = Bug report
-wg-feedback-tab-suggestion = Suggestion
-wg-feedback-tab-history = My reports
+wg-feedback-button-tooltip = Повідомити про помилку або залишити пропозицію
+wg-feedback-window-title = Помилки та пропозиції
+wg-feedback-tab-bug = Помилка
+wg-feedback-tab-suggestion = Пропозиція
+wg-feedback-tab-history = Мої звернення
 
-wg-feedback-category = Area
-wg-feedback-category-gameplay = Gameplay
-wg-feedback-category-ships = Ships
-wg-feedback-category-combat = Combat
-wg-feedback-category-medical = Medical
-wg-feedback-category-interface = Interface
-wg-feedback-category-map = Maps
-wg-feedback-category-visual = Sprites and visuals
-wg-feedback-category-audio = Audio
-wg-feedback-category-performance = Performance
-wg-feedback-category-other = Other
+wg-feedback-category = Категорія
+wg-feedback-category-gameplay = Ігровий процес
+wg-feedback-category-ships = Кораблі
+wg-feedback-category-combat = Бій
+wg-feedback-category-medical = Медицина
+wg-feedback-category-interface = Інтерфейс
+wg-feedback-category-map = Мапи
+wg-feedback-category-visual = Спрайти й графіка
+wg-feedback-category-audio = Звук
+wg-feedback-category-performance = Продуктивність
+wg-feedback-category-other = Інше
 
-wg-feedback-severity = How bad
-wg-feedback-severity-minor = Minor
-wg-feedback-severity-major = Major
-wg-feedback-severity-blocking = Can't play
+wg-feedback-severity = Серйозність
+wg-feedback-severity-minor = Незначна
+wg-feedback-severity-major = Серйозна
+wg-feedback-severity-blocking = Грати неможливо
 
-wg-feedback-title = Title
-wg-feedback-title-placeholder = One line that says what this is about
-wg-feedback-description-bug = What happened
-wg-feedback-description-bug-placeholder = What went wrong? What were you doing at the time?
-wg-feedback-description-suggestion = What you'd like, and why
-wg-feedback-description-suggestion-placeholder = What would you change, and why?
-wg-feedback-steps = How to make it happen again
+wg-feedback-title = Заголовок
+wg-feedback-title-placeholder = Стисло передайте суть звернення
+wg-feedback-description-bug = Що сталося
+wg-feedback-description-bug-placeholder = Що пішло не так? Що ви тоді робили?
+wg-feedback-description-suggestion = Що ви пропонуєте й чому
+wg-feedback-description-suggestion-placeholder = Що ви змінили б і навіщо?
+wg-feedback-steps = Як відтворити помилку
 wg-feedback-steps-placeholder = 1. ...
-wg-feedback-expected = What you expected instead
-wg-feedback-expected-placeholder = Leave empty if it's obvious.
+wg-feedback-expected = Очікуваний результат
+wg-feedback-expected-placeholder = Залиште порожнім, якщо очікуваний результат очевидний.
 
-wg-feedback-screenshot = Include a screenshot taken when you opened this form
-wg-feedback-attached-note = [color=#999999]Reports include your character, location, surroundings, game build and recent errors from your game and the server.[/color]
-wg-feedback-submit = Send
-wg-feedback-sending = Sending...
-wg-feedback-sent = [color=#7fd17f]Sent as #{ $id }. Thank you.[/color]
+wg-feedback-screenshot = Додати знімок екрана, зроблений під час відкриття форми
+wg-feedback-attached-note = [color=#999999]До звернення додаються дані про персонажа, місце й оточення, а також версія гри та останні помилки клієнта й сервера.[/color]
+wg-feedback-submit = Надіслати
+wg-feedback-sending = Надсилання…
+wg-feedback-sent = [color=#7fd17f]Звернення №{ $id } надіслано. Дякуємо![/color]
 wg-feedback-error = [color=#e06c6c]{ $error }[/color]
 
-wg-feedback-error-invalid = That report can't be read. Try again.
-wg-feedback-error-title-short = Give it a title.
-wg-feedback-error-title-long = The title is too long.
-wg-feedback-error-description-short = Describe it in a sentence or two.
-wg-feedback-error-text-long = That's too long. Cut it down.
-wg-feedback-error-disabled = Reports are turned off on this server.
-wg-feedback-error-cooldown = Wait { $seconds } { $seconds ->
-    [one] second
-   *[other] seconds
-} before sending another.
-wg-feedback-error-daily = You've sent the most reports allowed in a day.
-wg-feedback-error-failed = The server couldn't store that. Try again later.
+wg-feedback-error-invalid = Не вдалося прочитати звернення. Спробуйте ще раз.
+wg-feedback-error-title-short = Додайте заголовок.
+wg-feedback-error-title-long = Заголовок задовгий.
+wg-feedback-error-description-short = Опишіть суть одним-двома реченнями.
+wg-feedback-error-text-long = Текст задовгий. Скоротіть його.
+wg-feedback-error-disabled = На цьому сервері звернення вимкнено.
+wg-feedback-error-cooldown = Зачекайте { $seconds } { $seconds ->
+    [one] секунду
+    [few] секунди
+    [many] секунд
+   *[other] секунди
+}, перш ніж надсилати ще одне звернення.
+wg-feedback-error-daily = Ви вже надіслали максимум звернень за день.
+wg-feedback-error-failed = Сервер не зміг зберегти звернення. Спробуйте пізніше.
 
-wg-feedback-history-loading = Loading...
-wg-feedback-history-empty = You haven't sent anything yet.
-wg-feedback-status-pending = Pending
-wg-feedback-status-checked = Checked
-wg-feedback-status-fixed = Fixed
-wg-feedback-status-nonissue = Non-Issue
-wg-feedback-status-accepted = Accepted
-wg-feedback-status-declined = Declined
-wg-feedback-status-read = Read
-wg-feedback-status-resolved = Resolved
-wg-feedback-status-withdrawn = Withdrawn
+wg-feedback-history-loading = Завантаження…
+wg-feedback-history-empty = Ви ще не надсилали звернень.
+wg-feedback-status-pending = Очікує розгляду
+wg-feedback-status-checked = Перевірено
+wg-feedback-status-fixed = Виправлено
+wg-feedback-status-nonissue = Помилки немає
+wg-feedback-status-accepted = Прийнято
+wg-feedback-status-declined = Відхилено
+wg-feedback-status-read = Прочитано
+wg-feedback-status-resolved = Вирішено
+wg-feedback-status-withdrawn = Відкликано
 wg-feedback-entry-header = [bold]#{ $id }[/bold] [color=#999999]{ $kind }, { $date }[/color] [color={ $color }][bold]{ $status }[/bold][/color]
 wg-feedback-entry-title = { $title }
-wg-feedback-entry-staff = [color=#8fb7e0]Staff: { $message }[/color]
+wg-feedback-entry-staff = [color=#8fb7e0]Адміністрація: { $message }[/color]
 
-wg-feedback-withdraw-open = Withdraw...
-wg-feedback-withdraw-tooltip = Take this report back, if it is fixed or you no longer want it looked at.
-wg-feedback-withdraw-reason = Reason, if you want to give one
-wg-feedback-withdraw = Withdraw
-wg-feedback-withdraw-warning = Staff still see the report, marked withdrawn. Only they can reopen it.
-wg-feedback-withdraw-error-cooldown = Wait a second before you withdraw another report.
-wg-feedback-withdraw-error-failed = The server couldn't withdraw that report. Try again later.
-wg-feedback-withdraw-error-refresh = The server couldn't load your reports. Open My reports again to see them.
+wg-feedback-withdraw-open = Відкликати…
+wg-feedback-withdraw-tooltip = Відкличте звернення, якщо проблему виправлено або розгляд уже не потрібен.
+wg-feedback-withdraw-reason = Причина відкликання (необов’язково)
+wg-feedback-withdraw = Відкликати
+wg-feedback-withdraw-warning = Адміністрація й надалі бачитиме звернення з позначкою «Відкликано». Знову відкрити його може лише адміністрація.
+wg-feedback-withdraw-error-cooldown = Зачекайте секунду, перш ніж відкликати ще одне звернення.
+wg-feedback-withdraw-error-failed = Сервер не зміг відкликати звернення. Спробуйте пізніше.
+wg-feedback-withdraw-error-refresh = Сервер не зміг завантажити ваші звернення. Відкрийте вкладку «Мої звернення» ще раз.
 
-wg-feedback-notice-title = Report update
-wg-feedback-notice-intro = Staff have looked at what you sent in.
-wg-feedback-notice-ok = OK
+wg-feedback-notice-title = Новини щодо звернення
+wg-feedback-notice-intro = Адміністрація переглянула ваше звернення.
+wg-feedback-notice-ok = Гаразд
 
-wg-feedback-kind-bug = bug report
-wg-feedback-kind-suggestion = suggestion
-wg-feedback-kind-survey = shift survey
-wg-feedback-entry-kind-bug = Bug report
-wg-feedback-entry-kind-suggestion = Suggestion
-wg-feedback-entry-kind-survey = Shift survey
+wg-feedback-kind-bug = повідомлення про помилку
+wg-feedback-kind-suggestion = пропозиція
+wg-feedback-kind-survey = відгук про зміну
+wg-feedback-entry-kind-bug = Повідомлення про помилку
+wg-feedback-entry-kind-suggestion = Пропозиція
+wg-feedback-entry-kind-survey = Відгук про зміну
 
-wg-feedback-survey-chip = [bold]How was your shift?[/bold] Staff read every response.
-wg-feedback-survey-chip-leaving = [bold]How was your shift?[/bold]
-wg-feedback-survey-chip-give = Give feedback
-wg-feedback-survey-chip-later = Not now
-wg-feedback-survey-chip-leave = Leave now
-wg-feedback-survey-chip-never = Never show again
-wg-feedback-survey-title = Shift survey
-wg-feedback-survey-enjoy = Did you enjoy your shift?
-wg-feedback-survey-enjoy-low = Not at all
-wg-feedback-survey-enjoy-high = Loved it
+wg-feedback-survey-chip = [bold]Як минула зміна?[/bold] Адміністрація читає кожну відповідь.
+wg-feedback-survey-chip-leaving = [bold]Як минула зміна?[/bold]
+wg-feedback-survey-chip-give = Залишити відгук
+wg-feedback-survey-chip-later = Іншим разом
+wg-feedback-survey-chip-leave = Вийти зараз
+wg-feedback-survey-chip-never = Більше не показувати
+wg-feedback-survey-title = Відгук про зміну
+wg-feedback-survey-enjoy = Вам сподобалася зміна?
+wg-feedback-survey-enjoy-low = Зовсім ні
+wg-feedback-survey-enjoy-high = Дуже сподобалася
 wg-feedback-survey-rating-1 = 1
 wg-feedback-survey-rating-2 = 2
 wg-feedback-survey-rating-3 = 3
 wg-feedback-survey-rating-4 = 4
 wg-feedback-survey-rating-5 = 5
-wg-feedback-survey-issues = Did you run into any issues?
-wg-feedback-survey-issues-placeholder = Did anything break or behave unexpectedly?
-wg-feedback-survey-frustrations = Did anything frustrate you?
-wg-feedback-survey-frustrations-placeholder = Anything that annoyed you or got in the way.
-wg-feedback-survey-note = [color=#999999]Check My reports in the game menu for replies from staff.[/color]
-wg-feedback-survey-sent = [color=#7fd17f]Sent as #{ $id }. Thank you.[/color]
-wg-feedback-survey-stored-title = Shift survey: { $rating }/{ $max }
-wg-feedback-error-rating = Pick how much you enjoyed it.
-wg-feedback-error-survey-done = You've already sent a survey this round.
-wg-feedback-admin-notice = { $player } sent { $kind } #{ $id }: { $title }
+wg-feedback-survey-issues = Виникали якісь проблеми?
+wg-feedback-survey-issues-placeholder = Щось зламалося або спрацювало неочікувано?
+wg-feedback-survey-frustrations = Щось вас засмутило?
+wg-feedback-survey-frustrations-placeholder = Напишіть, що дратувало або заважало грати.
+wg-feedback-survey-note = [color=#999999]Відповіді адміністрації можна переглянути на вкладці «Мої звернення» в меню гри.[/color]
+wg-feedback-survey-sent = [color=#7fd17f]Відгук №{ $id } надіслано. Дякуємо![/color]
+wg-feedback-survey-stored-title = Відгук про зміну: { $rating }/{ $max }
+wg-feedback-error-rating = Оцініть, наскільки вам сподобалася зміна.
+wg-feedback-error-survey-done = Ви вже залишали відгук у цьому раунді.
+wg-feedback-admin-notice = { $player } надсилає { $kind } №{ $id }: { $title }

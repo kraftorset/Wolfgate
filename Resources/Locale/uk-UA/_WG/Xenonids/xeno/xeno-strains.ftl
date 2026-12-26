@@ -1,210 +1,212 @@
-rmc-xeno-strain-specialized-into = It has specialized into {INDEFINITE($strain)} {$strain}.
+rmc-xeno-strain-specialized-into = Обране відгалуження: {$strain}.
 
-rmc-xeno-trapper-name = Sapper
-rmc-xeno-trapper-description = You trade your bombard, neurotoxin, acid shroud, acid spray, some speed and a little health to gain the ability to create acid explosions and restrain enemies within them.
-   You gain the ability to:
-   - Fire a close ranged shotgun of acid that deals high damage, further increased against trapped targets.
-   - - Gain stacks of Insight when you strike enemies with your shotgun. At 10 stacks, you empower your next trap deployment.
-   - - - Hitting a trapped enemy will instantly give you max stacks of Insight.
-   - Place a line of restraining traps at a distance to set up ambushes or disrupt enemies.
-   - - When empowered, the traps restrain for longer and empower your next Acid Mine explosion.
-   - Remotely detonate hidden Acid Mines, causing a delayed explosion of acid that burns enemies and corrodes through structures.
-   - - When empowered, deals greatly increased damage to structures and slightly increased damage to enemies. It also applies a lingering acid to enemies.
-   - Gain a temporary speed boost when hurt, allowing a swifter escape.
-rmc-xeno-trapper-popup = The battlefield is my canvas, this one, my painter. Melt them where they stand.
+rmc-xeno-trapper-name = Сапер
+rmc-xeno-trapper-description = Ви втрачаєте бомбардування, нейротоксин, кислотну завісу, кислотний струмінь і частину швидкості та здоров’я. Натомість можете спричиняти кислотні вибухи й утримувати в них ворогів.
+   Ви отримуєте:
+   - Дробовий плювок кислотою на близькій відстані. Завдає великої шкоди, ще більшої по цілях у пастці.
+   - Попадання дробовим плювком дають заряди спостережливості. На 10 зарядах посилюється наступне розміщення пасток.
+   - Влучання у ворога в пастці одразу дає максимум зарядів.
+   - Ряд пасток, які можна встановити здалеку для засідки або затримки ворога.
+   - Посилені пастки довше тримають ціль і підсилюють наступний вибух кислотної міни.
+   - Дистанційний підрив прихованої кислотної міни. Кислота із затримкою обпалює ворогів і роз’їдає споруди.
+   - Посилений вибух завдає значно більше шкоди спорудам і трохи більше ворогам. На ворогах також залишається кислота тривалої дії.
+   - Тимчасове прискорення після поранення полегшує відступ.
+rmc-xeno-trapper-popup = Поле бою — моє полотно, а ти — мій художник. Розчини їх там, де вони стоять.
 
-rmc-xeno-dancer-name = Dancer
-rmc-xeno-dancer-description = You trade your spit, acid ball, acid spray, corrosive acid, dash, and a small bit of armor for high single-target damage.
-   You lose:
-   - Your dash and acid abilities
-   - The ability to fully benefit from recovery pheromones better than 'strong'
-   You gain the ability to:
-   - Better health regen overtime.
-   - The ability to dodge every 6th projectile that would hit you (note: you can still be hit by snipers and rockets).
-   - Break walls and other simple structures with your slash attack.
-   - Cause enemies to be marked on slash and tail stab hits which effects your other abilities.
-   - Tail Lance, which can be used as a normal tail stab or one that has 1/3rd the cooldown, much less damage, but ignores armor.
-   - Impale an enemy for your base slash damage and pierce some armor, hitting twice on marked.
-   - Trip an enemy to disarm them, or stun them if marked.
-   - Cause critical marks on nearby enemies if you crit or kill an enemy. These act like normal marks, but impale and tail trip will have no cooldown if used on a critical marked enemy. Hitting a critical marked enemy with your slash or tail lash ends the cooldowns of both impale and tail trip.
-   - Gain a temporary speed boost that allows you to move through enemies and allies, as well as dodge every 3rd projectile instead of every 6th.
-rmc-xeno-dancer-popup = A performance fit for a Queen, this one will become my instrument of death.
+rmc-xeno-dancer-name = Танцівниця
+rmc-xeno-dancer-description = Ви обмінюєте плювок, кислотну кулю, кислотний струмінь, їдку кислоту, ривок і трохи броні на велику шкоду по одній цілі.
+   Ви втрачаєте:
+   - Ривок і кислотні здібності.
+   - Повний ефект від феромонів відновлення, сильніших за рівень «сильні».
+   Ви отримуєте:
+   - Пришвидшене відновлення здоров’я.
+   - Ухилення від кожного шостого снаряда, який мав би влучити. Снайперські постріли й ракети все ще можуть вас уразити.
+   - Здатність ламати стіни та прості споруди ударами кігтів.
+   - Мітки на ворогах після влучання кігтями або хвостом. Вони посилюють інші здібності.
+   - «Хвостовий спис» зі звичайним або швидким уколом. Швидкий укол відновлюється втричі швидше, завдає значно менше шкоди й ігнорує броню.
+   - Пронизувальний удар із базовою шкодою від кігтів, що частково пробиває броню. Позначена ціль отримує два удари.
+   - Підніжку, що роззброює ворога або приголомшує, якщо він позначений.
+   - Критичні мітки на сусідніх ворогах, коли ви тяжко раните або вбиваєте противника. Пронизування й підніжка не потребують відновлення, якщо застосовані до такої цілі. Удар кігтями або хльост хвостом по такій цілі одразу відновлює обидві здібності.
+   - Тимчасове прискорення, що дозволяє прослизати крізь ворогів і союзників та ухилятися від кожного третього снаряда замість шостого.
+rmc-xeno-dancer-popup = Вистава, гідна Королеви. Ти станеш моїм знаряддям смерті.
 
-rmc-xeno-oppressor-name = Oppressor
-rmc-xeno-oppressor-description = You trade your tail stab, spit, acid ball, acid spray, corrosive acid, dash, and a small bit of your slash damage and speed for higher explosive resistance and abilities to manipulate the battlefield.
-   You gain the ability to:
-   - Break walls and other simple structures with your slash attack.
-   - Do extra damage with your slash on downed, immobile, or slowed foes.
-   - Seize an enemy with your tail to pull them in, or Abduct a line of foes.
-   - Lash the foes in front of you pushing them back and slowing them.
-   - Punch an enemy, knocking them back, or rooting and piercing armor instead if they're downed, immobile, or slowed.
-rmc-xeno-oppressor-popup = My reach is endless, this one will pull down the heavens.
+rmc-xeno-oppressor-name = Гнобитель
+rmc-xeno-oppressor-description = Ви обмінюєте укол хвостом, плювок, кислотну кулю, кислотний струмінь, їдку кислоту, ривок і трохи різаної шкоди та швидкості на стійкість до вибухів і контроль поля бою.
+   Ви отримуєте:
+   - Можливість руйнувати стіни й прості споруди ударами кігтів.
+   - Додаткову шкоду кігтями по повалених, нерухомих або сповільнених ворогах.
+   - Захоплення ворога хвостом, щоб підтягнути його. Також можна захопити ряд ворогів.
+   - Хльост, що відкидає й сповільнює ворогів перед вами.
+   - Удар кулаком, що відкидає ворога. Якщо ворог повалений, нерухомий або сповільнений, удар натомість знерухомлює його й пробиває броню.
+rmc-xeno-oppressor-popup = Моя досяжність безмежна. Ти стягнеш із неба самі небеса.
 
-rmc-xeno-vanguard-name = Vanguard
-rmc-xeno-vanguard-description = You trade your spit, acid ball, acid spray, corrosive acid, and some health for a strong one hit shield that recharges out of combat.
-   You gain the ability to:
-   - Break walls and other simple structures with your slash attack.
-   - Pierce through enemies in a line, recharging your shield if you hit at least 2.
-   - Blitz to get into a group of enemies and use it again to hit all around you, recharging your shield if you hit at least 1.
-   - Cleave an enemy either flinging them or rooting them in place, both stronger with your shield up.
-rmc-xeno-vanguard-popup = Fearless you are born, fearless you serve, fearless you die. This one will become my Vanguard.
+rmc-xeno-vanguard-name = Авангард
+rmc-xeno-vanguard-description = Ви обмінюєте плювок, кислотну кулю, кислотний струмінь, їдку кислоту й частину здоров’я на міцний щит від одного удару, що відновлюється поза боєм.
+   Ви отримуєте:
+   - Можливість руйнувати стіни й прості споруди ударами кігтів.
+   - Пронизування ворогів уздовж лінії. Щит відновлюється, якщо влучите щонайменше у двох.
+   - Стрімкий ривок у натовп. Повторне застосування вражає всіх довкола й відновлює щит, якщо влучить бодай в одного ворога.
+   - Розмашистий удар, що відкидає або знерухомлює ціль. Обидва варіанти сильніші, доки діє щит.
+rmc-xeno-vanguard-popup = Без страху народжуєшся, без страху служиш, без страху помреш. Ти станеш моїм авангардом.
 
-rmc-xeno-valkyrie-name = Valkyrie
-rmc-xeno-valkyrie-description = You trade your tail stab, spit, acid ball, acid spray, and some speed to gain some armor and frontline support abilities.
-   You gain the ability to:
-   - Break the strongest of walls and other reinforced structures with your slash attack, and emit strong pheromones.
-   - Extinguish friend or capture alike with your tail, or knock away explosives and down enemies with your High Gallop.
-   - Heal you and your allies for every slash, gaining fury, then enrage yourself and ally for more armor and healing.
-   - Rejuvenate a group all at once with a rallying shriek, removing their ailments.
-   - Retrieve endangered, knocked-down or resting allies and pull them to your location.
-rmc-xeno-valkyrie-popup = This one will deny her sisters' deaths until they earn it. Fight or be forgotten.
+rmc-xeno-valkyrie-name = Валькірія
+rmc-xeno-valkyrie-description = Ви обмінюєте укол хвостом, плювок, кислотну кулю, кислотний струмінь і частину швидкості на додаткову броню та здібності підтримки на передовій.
+   Ви отримуєте:
+   - Можливість руйнувати кігтями найміцніші стіни й інші укріплення та виділяти сильні феромони.
+   - Можливість гасити хвостом як союзників, так і полонених, а «Високим галопом» — відкидати вибухові предмети та збивати ворогів із ніг.
+   - Лікування себе й союзників кожним ударом кігтів. Удари накопичують лють, якою можна посилити броню й лікування собі або союзникові.
+   - Підбадьорливий вереск, що відновлює сили цілої групи й усуває її недуги.
+   - Можливість підтягувати до себе союзників у небезпеці, повалених чи тих, хто відпочиває.
+rmc-xeno-valkyrie-popup = Ти відженеш смерть від сестер, доки вони самі її не заслужать. Боріться, або вас забудуть.
 
-rmc-xeno-gardener-name = Gardener
-rmc-xeno-gardener-description = You trade your choice of resin secretions, corrosive acid, and ability to transfer plasma for a tiny bit of extra health regeneration on weeds and several new abilities.
-  You gain the ability to:
-  - Plant up to six potent resin fruits for your sisters at the cost of a bit of your health for each fruit you shape.
-  - Plant hardier weeds.
-  - Pick and feed others fruits 2x as fast.
-  Your Resin Surge allows you to:
-  - Create patches of sticky resin.
-  - Temporarily reinforce structures with your plasma.
-  - Build short-lived walls
-  - Speed up the growth of your fruits.
-rmc-xeno-gardener-popup = The glory of gardening: hands in the weeds, head in the dark, heart with resin.
+rmc-xeno-gardener-name = Садівник
+rmc-xeno-gardener-description = Ви втрачаєте вибір смоляних виділень, їдку кислоту й передавання плазми. Здоров’я на бур’янах відновлюється трохи швидше, і відкриваються нові здібності.
+   Ви отримуєте:
+   - Можливість посадити до шести сильнодійних смоляних плодів для сестер. Кожен плід коштує трохи здоров’я.
+   - Стійкіші бур’яни.
+   - Збирання плодів і годування інших відбувається вдвічі швидше.
+   «Приплив смоли» дозволяє:
+   - Утворювати плями липкої смоли.
+   - Тимчасово укріплювати споруди плазмою.
+   - Зводити недовговічні стіни.
+   - Пришвидшувати дозрівання плодів.
+rmc-xeno-gardener-popup = Ось радість садівництва: руки в бур’янах, голова в темряві, серце зі смолою.
 
-rmc-xeno-healer-name = Healer
-rmc-xeno-healer-description = You lose your choice of resin secretions, a chunk of your slash damage, and you will experience a slightly increased difficulty in tackling hosts in exchange for strong pheromones, and the ability to heal your sisters wounds.
-    You gain the ability to:
-    - Plant up to 3 lesser resin fruits
-    - Heal sisters by using plasma and some of your health.
-rmc-xeno-healer-popup = Divided we fall, united we win. We live for the hive, we die for the hive.
+rmc-xeno-healer-name = Цілитель
+rmc-xeno-healer-description = Ви втрачаєте вибір смоляних виділень, частину шкоди кігтями й трохи гірше валите носіїв із ніг. Натомість отримуєте сильні феромони й здатність лікувати рани сестер.
+   Ви отримуєте:
+   - Можливість посадити до трьох слабших смоляних плодів.
+   - Можливість лікувати сестер ціною плазми й частини власного здоров’я.
+rmc-xeno-healer-popup = Поодинці впадемо, разом переможемо. Живемо заради Вулика й помираємо заради Вулика.
 
-rmc-xeno-resin-whisperer-name = Resin Whisperer
-rmc-xeno-resin-whisperer-description = You lose:
-  - Your corrosive acid
-  - Your ability to secrete thick resin
-  - Your ability to reinforce resin secretions
-  - Your ability to plant weed nodes outside of weeds
-  - A fifth of your plasma reserves.
-  You gain the ability to:
-  - Remotely place resin secretions including weed nodes up to a distance of twelve paces!
-  - Enhance your vision and gain a stronger connection to the resin.
-rmc-xeno-resin-whisperer-popup = We let the resin guide us. It whispers, so listen closely.
+rmc-xeno-resin-whisperer-name = Шептун смоли
+rmc-xeno-resin-whisperer-description = Ви втрачаєте:
+   - Їдку кислоту.
+   - Можливість виділяти густу смолу.
+   - Можливість укріплювати смоляні виділення.
+   - Можливість садити вузли поза бур’янами.
+   - П’яту частину запасу плазми.
+   Ви отримуєте:
+   - Можливість розміщувати смоляні виділення й вузли бур’янів на відстані до дванадцяти кроків.
+   - Гостріший зір і міцніший зв’язок зі смолою.
+rmc-xeno-resin-whisperer-popup = За нами веде смола. Вона шепоче, тож слухайте уважно.
 
-rmc-xeno-acider-name = Acider
-rmc-xeno-acider-description = You trade your leap, bone chips, long-range sight, and a little speed to gain more health, some armor, and a new organ that fills with volatile acid over time.
-  You gain the ability to:
-  - Cause your enemies to be covered in acid on hit.
-  - Gain acid reserves from slashing your enemies, and passively over time up to 400, which can be spent on corrosive acid as strong as a boiler's but applied much faster.
-  - Become a living bomb using all your stored up acid. Survive for 20 seconds and you explode, coating your enemies and their defenses with acid. You'll reincarnate as a larva afterwards.
-rmc-xeno-acider-popup = This one will be the last thing they hear. A martyr.
+rmc-xeno-acider-name = Кислотник
+rmc-xeno-acider-description = Ви обмінюєте стрибок, кістяні уламки, далекозорість і трохи швидкості на більше здоров’я, додаткову броню та орган, у якому накопичується нестійка кислота.
+   Ви отримуєте:
+   - Можливість вкривати ворогів кислотою при влучанні.
+   - Кислоту від ударів кігтями та з часом. Запас сягає 400 од. Його можна витратити на їдку кислоту, рівну за силою кислоті кипільника, але наноситься вона значно швидше.
+   - Можливість витратити всю накопичену кислоту й перетворитися на живу бомбу. Якщо протримаєтеся 20 секунд, вибух вкриє кислотою ворогів та їхні укріплення. Потім ви відродитеся личинкою.
+rmc-xeno-acider-popup = Твій голос буде останнім, що вони почують. Ти станеш мучеником.
 
-rmc-xeno-steelcrest-name = Steelcrest
-rmc-xeno-steelcrest-description = You trade your tail sweep and a small amount of slash damage for increased headbutt damage and fortified mobility to become a moving tank.
-   You gain the ability to:
-   - Move while fortified. Being fortified gives less armor and more directional armor, and no longer protects you from explosion stun.
-   - Headbutt while fortified. Headbutt doesn't lose damage and keeps its higher range with high knockback.
-   - Soak in damage for 6 seconds for a small heal that also refreshes your tail slam.
-rmc-xeno-steelcrest-popup = This one, like my will, is indomitable. It will become my steel crest against all that defy me.
+rmc-xeno-steelcrest-name = Сталевий гребінь
+rmc-xeno-steelcrest-description = Ви обмінюєте підсікання хвостом і частину шкоди кігтями на сильніший удар головою та рухливість в обороні.
+   Ви отримуєте:
+   - Можливість рухатися в обороні. Вона дає менше загальної броні, більше спрямованої й більше не захищає від оглушення вибухами.
+   - Можливість бити головою в обороні. Удар зберігає шкоду, збільшену дальність і сильне відкидання.
+   - Поглинання шкоди протягом 6 секунд. Після цього ви трохи зцілюєтеся, а розмашистий удар хвостом знову доступний.
+rmc-xeno-steelcrest-popup = Ти незламний, як моя воля. Станеш моїм сталевим гребенем проти всіх, хто мені перечить.
 
-rmc-xeno-maid-name = Cat Maid
-rmc-xeno-maid-description = You trade your dignity.
-    You gain the ability to:
-    - Cause mental anguish in friends and foes alike.
-rmc-xeno-maid-popup = Rawr :3
+rmc-xeno-maid-name = Покоївка-кицька
+rmc-xeno-maid-description = Ви віддаєте власну гідність.
+   Ви отримуєте:
+   - Можливість завдавати душевних страждань і друзям, і ворогам.
+rmc-xeno-maid-popup = Мр-р-р :3
 
-rmc-xeno-vampire-name = Vampire
-rmc-xeno-vampire-description = You lose all of your abilities and you forfeit a chunk of your health and damage in exchange for a large amount of armor, a little bit of movement speed, increased attack speed, and brand new abilities that make you an assassin.
-  You gain the ability to:
-  - Rush on your opponent to disorient them.
-  - Flurry to unleash a forward cleave that can hit and slow three talls and heal you for every tall you hit.
-  - A special AoE Tail Jab to knock talls away, doing more damage with direct hits and even more damage and a stun if they smack into walls.
-  - Execute unconscious talls with a headbite to heal your wounds.
-rmc-xeno-vampire-popup = Show no mercy! Slaughter them all!
+rmc-xeno-vampire-name = Вампір
+rmc-xeno-vampire-description = Ви втрачаєте всі здібності й частину здоров’я та шкоди. Натомість отримуєте значно більше броні, трохи швидкості руху, вищу швидкість атак і нові здібності вбивці.
+   Ви отримуєте:
+   - Ривок до супротивника, що дезорієнтує його.
+   - «Шквал» — розмашистий удар уперед. Може зачепити й сповільнити до трьох високих, зцілюючи вас за кожне влучання.
+   - Особливий удар хвостом по площі, що відкидає високих. Пряме влучання завдає більше шкоди. Якщо ціль ударяється об стіну, шкода ще більша й ціль приголомшує.
+   - Можливість добивати непритомних високих укусом за голову, щоб залікувати власні рани.
+rmc-xeno-vampire-popup = Не знайте пощади! Перебийте їх усіх!
 
-rmc-xeno-eggsac-name = Eggsac
-rmc-xeno-eggsac-description = You trade your ability to store parasites and make resin traps for stronger pheromones, more egg storage, and the ability to produce eggs.
-   You gain the ability to:
-   - Place eggs from slightly farther away.
-   - Put eggs on non-hive weeds. You can have 4 sustained this way at once, and they will last awhile while you're near and not long if you're far.
-   - Sustained Eggs will convert into normal eggs upon touching hive weeds, and cannot produce sentient parasites.
-   - Use plasma over time to make eggs.
-rmc-xeno-eggsac-popup = An egg is always an adventure; the next one may be different.
+rmc-xeno-eggsac-name = Яєчний мішок
+rmc-xeno-eggsac-description = Ви втрачаєте здатність зберігати паразитів і робити смоляні пастки. Натомість отримуєте сильніші феромони, більший запас яєць і можливість їх формувати.
+   Ви отримуєте:
+   - Можливість садити яйця з трохи більшої відстані.
+   - Можливість садити яйця на бур’янах поза Вуликом. Так можна підтримувати до чотирьох яєць. Вони зберігаються, поки ви поруч, і швидко гинуть, коли відходите.
+   - Яйця, які ви підтримуєте, стають звичайними на бур’янах Вулика. Самі по собі вони не дають розумних паразитів.
+   - Можливість формувати яйця, поступово витрачаючи плазму.
+rmc-xeno-eggsac-popup = Кожне яйце — несподіванка. Хтозна, яким буде наступне.
 
-rmc-xeno-berserker-name = Berserker
-rmc-xeno-berserker-description = You lose:
-  - Your empower, charge, and scissor cut.
-  - Some health.
-  - The ability to fully benefit from 'strong' or better frenzy pheromones
-  You gain:
-  - Movement speed, a slight increase in armor, and gain a new set of abilities that make you a terrifying melee monster.
-  - The ability to heal when you slash and gain a stack of rage that increases your armor, movement speed, and your heals per slash, to a maximum of six rage.
-  - Apprehend to increase your movement speed and apply a slow on the next target you slash.
-  - Eviscerate to unleash a devastating windmill attack that heals you for every enemy you hit after an immobilizing wind-up.
-  - Clothesline to fling your target to heal yourself, even more-so if you have a rage stack that will be used up.
-rmc-xeno-berserker-popup = Unbridled fury fills this one. You will become an extension of my rage.
+rmc-xeno-berserker-name = Берсерк
+rmc-xeno-berserker-description = Ви втрачаєте:
+   - Самопосилення, таран і удар ножицями.
+   - Частину здоров’я.
+   - Повний ефект від феромонів люті рівня «сильні» й вище.
+   Ви отримуєте:
+   - Вищу швидкість руху, трохи більше броні й нові здібності ближнього бою.
+   - Кожний удар кігтями лікує вас і дає заряд люті. Заряди посилюють броню, швидкість і лікування від ударів, до шести зарядів.
+   - «Схопити» підвищує швидкість руху й сповільнює наступного ворога, якого ви вдарите кігтями.
+   - «Розпорювання» знерухомлює вас на замаху. Далі ви завдаєте потужного кругового удару й лікуєтеся за кожного враженого ворога.
+   - Удар із відкиданням лікує вас. За наявності заряду люті витрачає його й лікує сильніше.
+rmc-xeno-berserker-popup = Тебе сповнює нестримна лють. Ти станеш продовженням моєї люті.
 
-rmc-xeno-charger-name = Charger
-rmc-xeno-charger-description = In exchange for:
-    - Your defensive shield ability.
-    - A little bit of your armor and damage.
-    - Your slowdown resist from turrets.
-    - Your influence under frenzy pheromones.
-    - Your stomp no longer knocking down talls.
-    - Your ability to lock your direction.
+rmc-xeno-charger-name = Таранник
+rmc-xeno-charger-description = Ви втрачаєте:
+   - Захисний щит.
+   - Частину броні та шкоди.
+   - Опір сповільненню від турелей.
+   - Ефект феромонів люті.
+   - Здатність збивати високих із ніг тупанням.
+   - Можливість фіксувати напрямок.
 
-    You gain:
-    - A considerable amount of health.
-    - Some speed.
-    - Your stomp does extra damage when stomping over a grounded tall.
-    - Your charge is now manually-controlled and momentum-based; the further you go, the more damage and speed you will gain until you achieve maximum momentum, indicated by your roar.
-    - Your armor is now directional, being the toughest on the front, weaker on the sides, and weakest from the back.
-    - You gain an ability to tumble to pass through enemies.
-    - You gain an ability to forcefully move enemies via ramming into them.
-rmc-xeno-charger-popup = Nothing stops this hive. This one will become both the immovable object and the unstoppable force.
+   Ви отримуєте:
+   - Значно більше здоров’я.
+   - Трохи більше швидкості.
+   - Додаткову шкоду тупанням по повалених високих.
+   - Ручне керування тараном. Що далі рухаєтеся, то більше швидкості й шкоди набираєте. Рик сповіщає про максимальний розгін.
+   - Спрямовану броню. Спереду вона найміцніша, з боків слабша, а ззаду найслабша.
+   - Перекид, щоб проходити крізь ворогів.
+   - Можливість зрушувати ворогів тараном.
+rmc-xeno-charger-popup = Ніщо не зупинить цей Вулик. Ти станеш і непорушною перепоною, і нестримною силою.
 
-rmc-xeno-hedgehog-name = Hedgehog
+rmc-xeno-hedgehog-name = Їжак
 # TODO RMC14 limb damage shrapnel and causing damage when they move
-rmc-xeno-hedgehog-description = You lose:
-  - Your empower, charge, and scissor cut abilities.
-  - Some movement speed and attack speed.
-  - Your plasma system is replaced with bone shards (max 300).
-  You gain:
-  - Armor that scales with shard count (up to 9 extra armor at 300 shards).
-  - Fire Spikes: Launch 8 spikes that embed in targets, slowing them. (75 shards, 10s cooldown).
-  - Spike Shield: Temporary shield that damages nearby enemies when hit (150 shards, 2s duration, 11s cooldown).
-  - Spike Shed: Launch all shards in all directions for massive damage, gain speed boost but lose shard generation for 30s (min 50 shards, 30s cooldown).
-rmc-xeno-hedgehog-popup = This one's hide bristles with deadly spines. Let them come and be pierced by your defenses.
+rmc-xeno-hedgehog-description = Ви втрачаєте:
+   - Самопосилення, таран і удар ножицями.
+   - Частину швидкості руху й атаки.
+   - Запас плазми. Його замінюють кістяні уламки (до 300).
+   Ви отримуєте:
+   - Броню, що посилюється з кількістю уламків (до 9 додаткових од. броні за 300 уламків).
+   - «Вистрілити шипами»: випускає 8 шипів, які застрягають у цілях і сповільнюють їх (75 уламків, відновлення 10 с).
+   - «Шипастий щит»: тимчасовий щит, що завдає шкоди ворогам поблизу, коли вас б’ють (150 уламків, тривалість 2 с, відновлення 11 с).
+   - «Скинути шипи»: розкидає всі уламки в різні боки, завдаючи великої шкоди. Ви прискорюєтеся, але уламки не відростають 30 с (щонайменше 50 уламків, відновлення 30 с).
+rmc-xeno-hedgehog-popup = Твоя шкура настовбурчилася смертоносними шипами. Нехай ідуть і наколються.
 
-rmc-xeno-watcher-name = Watcher
-rmc-xeno-watcher-description = You lose your ability to hide, but gain enhanced vision. You can toggle between normal enhanced vision and greatly enhanced vision.
-rmc-xeno-watcher-popup = My witness in the dark; watch, wait, and strike.
+rmc-xeno-watcher-name = Спостерігач
+rmc-xeno-watcher-description = Ви втрачаєте можливість ховатися, натомість зір стає гострішим. Можна перемикатися між посиленим і значно посиленим зором.
+rmc-xeno-watcher-popup = Мої очі в темряві. Спостерігай, чекай і бий.
 
-rmc-xeno-designer-name = Designer
-rmc-xeno-designer-description = You lose:
-    - Direct resin building
-    - Lose some plasma and health
-    You gain:
-    - A bit of speed and stronger pheromones
-    - Longer vision
-    - The ability to place up to 36 design nodes:
-        - Optimized nodes boost building speed by 50%
-        - Flexible nodes reduce plasma cost by 50%
-        - Construct nodes allow anyone to donate plasma to build weedbound resin walls or doors
-        - Drone evolutions create thick weedbound variants
-    - Can mark nodes as walls or doors
-    - Remotely upgrade resin
-    - Greater Resin Surge turns design nodes into weaker reflective walls
-    - Slightly stronger tackle
-rmc-xeno-designer-popup = You are hive's designer, go and expand the hive beyond its limit.
+rmc-xeno-designer-name = Проєктувальник
+rmc-xeno-designer-description = Ви втрачаєте:
+   - Безпосереднє будівництво зі смоли.
+   - Частину плазми й здоров’я.
+   Ви отримуєте:
+   - Трохи швидкості й сильніші феромони.
+   - Більшу дальність зору.
+   - Можливість розміщувати до 36 проєктних вузлів:
+      - Оптимізовані вузли пришвидшують будівництво на 50%.
+      - Гнучкі вузли зменшують витрати плазми на 50%.
+      - Будівельні вузли дозволяють будь-кому вкласти плазму, щоб звести смоляні стіни або двері, зрощені з бур’янами.
+      - Еволюційні форми трутня можуть зводити потовщені споруди, зрощені з бур’янами.
+   - Можливість позначити вузол як стіну або двері.
+   - Дистанційне посилення смоли.
+   - «Великий приплив смоли» перетворює проєктні вузли на слабші відбивні стіни.
+   - Трохи сильніший збивальний удар.
+rmc-xeno-designer-popup = Ти проєктувальник Вулика. Іди й розширюй наші межі.
 
-rmc-xeno-magicalgirl-name = Magical Girl
-rmc-xeno-magicalgirl-description = Receive your Plasma Wand from The Queen Mother and transform into your Magical Girl form to combat the forces of evil!
-rmc-xeno-magicalgirl-popup = With the power of Plasma and Resin! Transform!
+rmc-xeno-magicalgirl-name = Дівчина-чарівниця
+rmc-xeno-magicalgirl-description = Візьміть плазмовий жезл від Королеви-матері й перетворіться на дівчину-чарівницю, щоб боротися із силами зла!
+rmc-xeno-magicalgirl-popup = Силою плазми й смоли! Перетворення!
 
-rmc-xeno-destrain-choice = Destrain: {$caste}
-rmc-xeno-destrain-success = We shed our specialization and return to our original form.
-rmc-xeno-destrain-cooldown = We lack the strength to reset our strain. We will be able to reset it in {$minutes} {$minutes ->
-    [one] minute
-   *[other] minutes
+rmc-xeno-destrain-choice = Повернутися до касти «{$caste}»
+rmc-xeno-destrain-success = Ми скидаємо відгалуження й повертаємося до початкової форми.
+rmc-xeno-destrain-cooldown = Нам бракує сил, щоб скинути відгалуження. Зможемо зробити це за {$minutes} {$minutes ->
+    [one] хвилину
+    [few] хвилини
+    [many] хвилин
+   *[other] хвилини
 }.

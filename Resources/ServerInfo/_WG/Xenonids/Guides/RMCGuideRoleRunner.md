@@ -1,14 +1,14 @@
-  #Runner, Tier 1
+  # Бігун, рівень 1
   <GuideEntityEmbed Entity="CMXenoRunner"/>
-  ##Playing as a Runner
-  You are the fastest and weakest. Use your speed to transport hosts from the frontline and scout the backlines, you can run over window frames and under tables. Use your pounce to slash or begin tackling hosts, however beware of shotguns as they will kill you instantly at close range.
+  ## Гра за бігуна
+  Бігун — найшвидша й найвразливіша каста. Переносьте полонених із передової та розвідуйте тил. Ви можете перестрибувати віконні рами й пробігати під столами. Стрибайте на носіїв, щоб завдати удару кігтями або повалити їх. Бережіться дробовиків: постріл зблизька може вбити вас одразу.
 
-  If you are new, the easiest way to contribute is focusing on dragging captures from the frontline to backline, remember that if they stab you from the inside you can regurgitate and tackle them down again to devour.
+  Для початку найпростіше перетягувати полонених із передової в тил. Якщо носій коле вас зсередини, відригніть його, знову поваліть і проковтніть.
 
-  ##Abilities:
-  - **Hide**: Hide under objects such as tables.
+  ## Здібності
+  - **Сховатися** дозволяє ховатися під столами й іншими предметами.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoHide"/>
-  - **Leap**: Leap at a target, knocking them down for a brief moment and locking your movement a bit. This can also be used for mobility.
+  - **Стрибок** ненадовго збиває ціль із ніг і на мить обмежує ваш рух. Ним також можна швидко долати відстань.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPounce"/>
-  - **Bone Chips**: Shred some bone chips at your target which will slow them down.
-  - **Toggle Long-Range Sight**: Increases your vision.
+  - **Кістяні уламки** сповільнюють ціль, у яку ви ними влучили.
+  - **Далекозорість** збільшує дальність зору.

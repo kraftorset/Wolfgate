@@ -1,38 +1,38 @@
-  # Xenobiology
-  Xenobiology is breeding slimes and harvesting their extracts.
+  # Ксенобіологія
+  Ксенобіологія займається розведенням слаймів і добуванням екстрактів.
 
-  ## Getting Started
-  Research [color=#a4885c]Xenobiology[/color] in the Experimental tree to print a slime grinder board, a xenobiological bounty console board, a slime scanner and a xenovac. Cargo sells a starter crate with two grey slimes, a scanner and a xenovac.
+  ## Перші кроки
+  Дослідіть [color=#a4885c]Ксенобіологію[/color] в гілці експериментальних технологій. Це відкриє друк плати подрібнювача слаймів, плати консолі ксенобіологічних замовлень, сканера слаймів і ксенопилососа. У відділі постачання можна замовити стартовий ящик із двома сірими слаймами, сканером і ксенопилососом.
 
-  ## Feeding
-  Slimes eat anything: food, monkeys, and you. They latch onto other creatures and slowly digest them. One monkey is enough for a baby slime to grow into an adult.
+  ## Годування
+  Слайми їдять усе: їжу, мавп і навіть вас. Вони чіпляються за істот і повільно їх перетравлюють. Однієї мавпи досить, щоб малий слайм виріс у дорослого.
 
-  Pet a slime to tame it. A tamed slime only goes for you when it is grown and very hungry, and its offspring stay tame.
+  Погладьте слайма, щоб приручити його. Приручений слайм нападатиме на вас лише тоді, коли виросте й сильно зголодніє. Його нащадки теж будуть ручними.
 
-  Once an adult is well fed it shakes, then splits into one to four babies. Each baby may mutate into a new colour. Scan a slime to see its mutation chance and what it can become.
+  Ситий дорослий слайм починає тремтіти, а тоді ділиться на одного-чотирьох малих слаймів. Кожен із них може мутувати й змінити колір. Проскануйте слайма, щоб дізнатися ймовірність і можливі результати мутації.
 
-  ## Help, a Slime Is on My Face!
-  Pull it off, have someone xenovac you, or kill it.
+  ## Допоможіть, слайм на обличчі!
+  Відірвіть його, попросіть когось всмоктати його ксенопилососом або вбийте.
 
-  ## Moving Slimes
-  The xenovac sucks slimes into its backpack tank. Click the floor with the nozzle to blow them all back out.
+  ## Перенесення
+  Ксенопилосос всмоктує слаймів у наплічний бак. Клацніть насадкою по підлозі, щоб випустити всіх одразу.
 
-  ## Culling
-  Water hurts slimes; a fire extinguisher or a shower kills them quickly. A dead slime goes flat.
+  ## Умертвіння
+  Вода шкодить слаймам. Вогнегасник або душ швидко їх убиває. Мертвий слайм сплющується.
 
-  ## Grinding
-  Drag a dead slime onto a powered slime grinder. It spits out the slime's extracts after a moment.
+  ## Подрібнення
+  Перетягніть мертвого слайма на ввімкнений подрібнювач слаймів. За мить він видасть екстракти.
 
-  ## Extracts
-  Inject an extract with a reagent to set it off. Most react to plasma, water or blood; the scanner tells you which. Some make a reagent inside the extract, some make items, some do something nasty. Experiment!
+  ## Екстракти
+  Введіть в екстракт реагент, щоб запустити реакцію. Більшість екстрактів реагують на плазму, воду або кров. Сканер підкаже, на що саме. Одні екстракти утворюють у собі реагент, інші створюють предмети, а від деяких нічого доброго не чекайте. Експериментуйте!
 
-  ## Wild Slimes
-  Some worlds have slimes of their own that no lab can breed from grey. They live in small patches of their own ground, and sometimes in the caves beneath. A wild slime is docile and only fights back if hurt. Catch one with the xenovac or tame it, take it home, and it breeds like any other slime. Each world's slime suits its world, so expect it to shrug off things that would hurt others.
+  ## Дикі слайми
+  На деяких світах живуть власні види слаймів, яких неможливо вивести із сірих у лабораторії. Вони трапляються на невеликих ділянках рідного ґрунту, іноді й у печерах під ними. Дикі слайми спокійні й захищаються, лише якщо їх скривдити. Спіймайте слайма ксенопилососом або приручіть його. У рідному кліматі він розмножується, як і решта слаймів. Місцеві види пристосовані до своїх світів і можуть витримувати те, що шкодить іншим.
 
-  A wild slime grows and splits only in its home climate; examine one to see if it has settled.
-  - Verda: dew slimes, on pond jelly ringed by reeds. They breed in mild air, sitting in water.
-  - Merak: sandglass slimes, on fused glass at the edge of the oases. They breed in desert heat.
-  - Thrascias: rime slimes, on rime ice by the plasma pools. They breed in deep cold, and warm air hurts them.
+  Дикі слайми ростуть і діляться лише в рідному кліматі. Огляньте слайма, щоб дізнатися, чи він освоївся.
+  - Верда: росяні слайми на ставковому желе в кільці очерету. Розмножуються у воді за помірної температури.
+  - Мерак: піщано-скляні слайми на сплавленому пустельному склі по краях оаз. Розмножуються в пустельній спеці.
+  - Траскіас: наморозні слайми на наморозному льоду біля плазмових водойм. Розмножуються в сильному холоді. Тепле повітря їм шкодить.
 
-  ## Bounties
-  The xenobiological bounty console asks for extracts and pays research points to its research server. The board shows five bounties and draws new ones every twelve minutes; a bounty you hand in stays off the board until then. Consoles on the same research server share one board. An extract that has already reacted is not accepted.
+  ## Замовлення
+  Консоль ксенобіологічних замовлень приймає екстракти й нараховує очки під’єднаному дослідницькому серверу. На дошці п’ять замовлень. Нові з’являються кожні дванадцять хвилин. Виконане замовлення зникає з дошки до наступного оновлення. Консолі, під’єднані до одного дослідницького сервера, ділять одну дошку. Екстракти, які вже вступили в реакцію, не приймаються.

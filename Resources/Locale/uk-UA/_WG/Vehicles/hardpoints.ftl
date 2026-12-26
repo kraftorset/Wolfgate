@@ -1,24 +1,24 @@
 # Hardpoints: examine lines, popups and the errors the removal window shows.
-rmc-hardpoint-repaired = Hardpoint repaired.
-rmc-hardpoint-intact = Hardpoint is already intact.
-rmc-hardpoint-integrity-examine = Integrity: [color={$color}]{$current}/{$max} ({$percent}%)[/color]
-rmc-hardpoint-ammo-type-examine = Ammo type: {$type}
-rmc-hardpoint-armor-modifiers-examine = Damage modifiers: acid {$acid}, slash {$slash}, bullet {$bullet}, explosive {$explosive}, blunt {$blunt}
-rmc-hardpoint-disintegrates = {CAPITALIZE(THE($item))} disintegrates into a useless pile of scrap under the damage it suffered.
-rmc-vehicle-turret-no-base = No compatible turret is installed.
+rmc-hardpoint-repaired = Вузол кріплення полагоджено.
+rmc-hardpoint-intact = Вузол кріплення вже цілий.
+rmc-hardpoint-integrity-examine = Цілісність: [color={$color}]{$current}/{$max} ({$percent}%)[/color]
+rmc-hardpoint-ammo-type-examine = Тип боєприпасів: {$type}
+rmc-hardpoint-armor-modifiers-examine = Модифікатори шкоди: кислотна {$acid}, рубана {$slash}, кульова {$bullet}, вибухова {$explosive}, ударна {$blunt}
+rmc-hardpoint-disintegrates = {CAPITALIZE(THE($item))} від пошкоджень розлітається на непридатний брухт.
+rmc-vehicle-turret-no-base = Сумісної турелі не встановлено.
 
-wg-vehicles-hardpoint-too-damaged = {CAPITALIZE(THE($target))} has sustained too much structural damage to be repaired.
-wg-vehicles-hardpoint-finish-with-wrench = Finish tightening the frame with a wrench.
-wg-vehicles-hardpoint-weld-first = Weld the frame before tightening it.
+wg-vehicles-hardpoint-too-damaged = {CAPITALIZE(THE($target))} зазнає надто серйозних пошкоджень, ремонт неможливий.
+wg-vehicles-hardpoint-finish-with-wrench = Закінчіть затягувати кріплення рами гайковим ключем.
+wg-vehicles-hardpoint-weld-first = Перед затягуванням заваріть раму.
 
-wg-vehicles-hardpoint-error-cancelled = Hardpoint removal cancelled.
-wg-vehicles-hardpoint-error-no-access = Unable to access hardpoint slots.
-wg-vehicles-hardpoint-error-empty-slot = No hardpoint is installed in that slot.
-wg-vehicles-hardpoint-error-eject-failed = Couldn't remove the hardpoint. Free a hand and try again.
-wg-vehicles-hardpoint-error-invalid-slot = Invalid hardpoint slot.
-wg-vehicles-hardpoint-error-unknown-slot = That hardpoint slot does not exist.
-wg-vehicles-hardpoint-error-has-attachments = Remove the turret attachments before removing the turret.
-wg-vehicles-hardpoint-error-still-installing = Finish installing that hardpoint before removing it.
-wg-vehicles-hardpoint-error-need-tool = You need a prying tool to remove this hardpoint.
-wg-vehicles-hardpoint-error-already-removing = That hardpoint is already being removed.
-wg-vehicles-hardpoint-error-start-failed = Couldn't start hardpoint removal.
+wg-vehicles-hardpoint-error-cancelled = Зняття вузла кріплення скасовано.
+wg-vehicles-hardpoint-error-no-access = Немає доступу до місць кріплення.
+wg-vehicles-hardpoint-error-empty-slot = На цьому місці немає вузла кріплення.
+wg-vehicles-hardpoint-error-eject-failed = Не вдалося зняти вузол кріплення. Звільніть руку й спробуйте знову.
+wg-vehicles-hardpoint-error-invalid-slot = Некоректне місце кріплення.
+wg-vehicles-hardpoint-error-unknown-slot = Такого місця кріплення не існує.
+wg-vehicles-hardpoint-error-has-attachments = Перш ніж знімати турель, зніміть установлене на ній спорядження.
+wg-vehicles-hardpoint-error-still-installing = Перш ніж знімати вузол, закінчіть його встановлення.
+wg-vehicles-hardpoint-error-need-tool = Щоб зняти вузол, потрібен важільний інструмент.
+wg-vehicles-hardpoint-error-already-removing = Цей вузол кріплення вже знімають.
+wg-vehicles-hardpoint-error-start-failed = Не вдалося почати зняття вузла кріплення.

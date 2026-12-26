@@ -1,9 +1,9 @@
-﻿rmc-no-queen-hivemind-chat = There is no Queen. You are alone.
-rmc-new-queen = A new Queen has risen to lead the Hive! Rejoice!
-rmc-queen-death-cooldown-over = The Hive is ready for a new Queen to evolve. The hive can only survive for a limited time without a queen!
-rmc-no-queen-warning = You sense your chitin tremor weakly, your hive is on the brink of death. If no Queen evolves now the hive will die!
-rmc-hive-core-cooldown-over = The Hive has recovered from the destruction of its previous core. A new Hive Core can now be placed.
+﻿rmc-no-queen-hivemind-chat = Королеви немає. Ви самі.
+rmc-new-queen = Нова Королева постала, щоб очолити Вулик! Радійте!
+rmc-queen-death-cooldown-over = Вулик готовий до появи нової Королеви. Без Королеви йому лишилося жити недовго!
+rmc-no-queen-warning = Відчуваєте слабке тремтіння хітину. Ваш Вулик на межі загибелі. Якщо зараз не з’явиться нова Королева, Вулик загине!
+rmc-hive-core-cooldown-over = Вулик оговтався після знищення попереднього ядра. Тепер можна розмістити нове ядро Вулика.
 
-rmc-hive-supports-castes = The Hive can now support: {$castes}
-rmc-hive-supports-castes-human = You hear a distant screech and feel your insides freeze up...  something new is with you in this colony.
-rmc-hive-supports-castes-synth = You hear the distant call of an unknown bioform, it sounds like they're informing others to change form. You begin to analyze and decrypt the strange vocalization.
+rmc-hive-supports-castes = Вулик тепер може підтримувати такі касти: {$castes}
+rmc-hive-supports-castes-human = Чуєте далекий вереск, від якого холоне всередині… У колонії з’явилося щось нове.
+rmc-hive-supports-castes-synth = Чуєте далекий поклик невідомої біоформи. Схоже, вона сповіщає іншим про зміну форми. Ви починаєте аналізувати й розшифровувати цей звук.

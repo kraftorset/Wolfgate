@@ -1,15 +1,15 @@
-  #Eggsac, Tier 2
+  # Яєчний мішок, рівень 2
   <GuideEntityEmbed Entity="RMCXenoCarrierEggsac"/>
-  ##Playing as a Eggsac
-  You have given up your ability to store parasites. You can store 12 eggs, produce eggs with your eggsac, place 4 eggs off hive weeds that decay slower if you are near, and your pheromones have been strengthened.
+  ## Гра за носія з яєчним мішком
+  Ви втрачаєте можливість зберігати паразитів. Можете зберігати 12 яєць, формувати нові та підтримувати до 4 яєць поза бур’янами Вулика. Доки ви поруч, вони розкладаються повільніше. Ваші феромони посилюються.
 
-  Eggsac Carriers are specialised for egg production and can keep the hive supplied when queen isn't making eggs
+  Це відгалуження забезпечує Вулик яйцями, поки Королева їх не відкладає.
 
-  Your planted eggs are also unique as they can now be placed on regular weeds, however, they will decay if you move away from them. You can use these to make egg traps that hosts may walk into or help Oppressors by placing eggs near where they are going to hook.
+  Ваші яйця можна садити на звичайних бур’янах. Якщо відійдете, вони почнуть розкладатися. Садіть їх як пастки на шляху носіїв або біля місця, куди гнобитель збирається підтягнути носія.
 
-  ##Abilities:
-  - **Emit Pheromones**: Emits one of the three pheromones, strength of said pheromone is dependent on caste and does not stack with pheromones of the same type.
-  - **Plant Weeds**: Places a resin node which spreads weeds across a large area.
+  ## Здібності
+  - **Виділяти феромони** дає один із трьох типів феромонів. Їхня сила залежить від касти. Феромони одного типу не підсумовуються.
+  - **Посадити бур’яни** розміщує смоляний вузол. Від нього бур’яни поширюються на велику ділянку.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPlantWeeds"/>
-  - **Retrieve Egg**: Retrieves a egg once the ability is used
-  - **Generate Eggs**: Produces eggs over time with a passive plasma consumption
+  - **Дістати яйце** виймає одне яйце зі сховку.
+  - **Формувати яйця** поступово витрачає плазму, щоб вирощувати яйця.

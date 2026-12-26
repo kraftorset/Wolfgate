@@ -34,6 +34,8 @@ wg-photo-caption-mob = You can also see {$name} on the photo.
 wg-photo-caption-mob-hurt = You can also see {$name} on the photo, looking a bit hurt.
 wg-photo-caption-holding = {CAPITALIZE(SUBJECT($mob))} {CONJUGATE-BE($mob)} holding {$items}.
 wg-photo-caption-item = {INDEFINITE($item)} {$item}
+wg-photo-caption-items-pair = {$first} and {$last}
+wg-photo-caption-items-many = {$first}, and {$last}
 wg-photo-caption-ghost = You can also see a g-g-g-g-ghooooost!
 
 wg-photo-default-name = photo

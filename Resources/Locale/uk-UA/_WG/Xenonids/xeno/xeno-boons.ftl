@@ -1,83 +1,83 @@
-﻿rmc-boon-activate = Activate Boons
-rmc-boon-message = {$current} royal resin
-rmc-boon-name-cost = {$boon} ({$cost} resin, {$pylons} pylons)
-rmc-boon-not-enough-royal-resin = We don't have enough royal resin! We need {$cost} and have {$current}
-rmc-boon-not-enough-pylons = We don't have enough hive pylons! We need {$cost} and have {$current}
-rmc-boon-not-enough-time = Our hive is not mature enough yet to purchase this!
-rmc-boon-not-enough-marines = There is not enough danger to warrant hive buffs.
-rmc-boon-only-one-king = Only one King may exist at a time!
-rmc-boon-requires-core = You must first construct a hive core.
-rmc-boon-on-cooldown = Our hive has already used {$boon} recently! Wait {$minutes} minutes.
-rmc-boon-duplicate-active = We already have a boon of {$boon} active!
-rmc-boon-not-reusable = Our hive has already used {$boon} and cannot use it again!
+﻿rmc-boon-activate = Активувати дари Вулика
+rmc-boon-message = Королівська смола: {$current}
+rmc-boon-name-cost = {$boon} (смоли: {$cost}, пілонів: {$pylons})
+rmc-boon-not-enough-royal-resin = Нам бракує королівської смоли! Потрібно {$cost}, маємо {$current}.
+rmc-boon-not-enough-pylons = Нам бракує пілонів Вулика! Потрібно {$cost}, маємо {$current}.
+rmc-boon-not-enough-time = Наш Вулик ще не дозрів для цього дару!
+rmc-boon-not-enough-marines = Загроза недостатня, щоб посилювати Вулик.
+rmc-boon-only-one-king = Одночасно може існувати лише один Король!
+rmc-boon-requires-core = Спершу зведіть ядро Вулика.
+rmc-boon-on-cooldown = Наш Вулик нещодавно використав дар «{$boon}»! Зачекаймо {$minutes} хв.
+rmc-boon-duplicate-active = Дар «{$boon}» уже діє!
+rmc-boon-not-reusable = Вулик уже використав дар «{$boon}». Повторне використання недоступне!
 
-rmc-boon-pylon-announcement-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-pylon-announcement-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    Irregular build up of energy around communication relays at {$area}, biological hazard detected.
+    Незвичне накопичення енергії біля ретрансляторів зв’язку в районі «{$area}». Виявлено біологічну загрозу.
 
-    DANGER: Hazard is strengthening xenonids, advise urgent termination of hazard by ground forces.[/font][/color]
+    НЕБЕЗПЕКА: загроза посилює ксенонідів. Наземним силам слід терміново її усунути.[/font][/color]
 
-rmc-boon-pylon-destroyed-announcement-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-pylon-destroyed-announcement-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    Energy build up around communication relay at {$area} halted.[/font][/color]
+    Накопичення енергії біля ретранслятора зв’язку в районі «{$area}» припинилося.[/font][/color]
 
-rmc-boon-king-announcement-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    UNUSUAL ENERGY BUILDUP DETECTED IN {$area}.
+    ВИЯВЛЕНО НЕЗВИЧНЕ НАКОПИЧЕННЯ ЕНЕРГІЇ В РАЙОНІ «{$area}».
 
-    ESTIMATED TIME UNTIL COMPLETION - 10 MINUTES. RECOMMEND TERMINATION OF XENONID STRUCTURE AT THIS LOCATION, OR TERMINATION OF XENONID PYLON AT EITHER COMMUNICATIONS RELAY.[/font][/color]
-rmc-boon-king-announcement-xenos = The King is growing at {$area}. Protect it, as well as our pylons at their communications relays, at all costs!
+    ОРІЄНТОВНО ДО ЗАВЕРШЕННЯ: 10 ХВИЛИН. РЕКОМЕНДОВАНО ЗНИЩИТИ СПОРУДУ КСЕНОНІДІВ У ЦЬОМУ РАЙОНІ АБО ПІЛОН КСЕНОНІДІВ БІЛЯ БУДЬ-ЯКОГО З ДВОХ РЕТРАНСЛЯТОРІВ ЗВ’ЯЗКУ.[/font][/color]
+rmc-boon-king-announcement-xenos = Король росте в районі «{$area}». Будь-якою ціною захистімо його й наші пілони біля їхніх ретрансляторів!
 
-rmc-boon-king-announcement-paused-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-paused-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    UNUSUAL ENERGY BUILDUP IN {$area} HAS BEEN PAUSED.[/font][/color]
-rmc-boon-king-announcement-paused-xeno = One of our pylons was destroyed, the hatchery has paused its progress!
+    НЕЗВИЧНЕ НАКОПИЧЕННЯ ЕНЕРГІЇ В РАЙОНІ «{$area}» ПРИЗУПИНИЛОСЯ.[/font][/color]
+rmc-boon-king-announcement-paused-xeno = Один із наших пілонів знищено. Розвиток в інкубаторі призупинився!
 
-rmc-boon-king-announcement-resumed-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-resumed-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    UNUSUAL ENERGY BUILDUP IN {$area} HAS BEEN RESUMED.[/font][/color]
-rmc-boon-king-announcement-resumed-xeno = The hatchery's progress has resumed!
+    НЕЗВИЧНЕ НАКОПИЧЕННЯ ЕНЕРГІЇ В РАЙОНІ «{$area}» ВІДНОВИЛОСЯ.[/font][/color]
+rmc-boon-king-announcement-resumed-xeno = Розвиток в інкубаторі відновився!
 
-rmc-boon-king-announcement-stopped-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-stopped-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    UNUSUAL ENERGY BUILDUP IN {$area} HAS BEEN STOPPED.[/font][/color]
-rmc-boon-king-announcement-stopped-xeno = THE HATCHERY WAS DESTROYED! VENGEANCE!
+    НЕЗВИЧНЕ НАКОПИЧЕННЯ ЕНЕРГІЇ В РАЙОНІ «{$area}» ПРИПИНИЛОСЯ.[/font][/color]
+rmc-boon-king-announcement-stopped-xeno = ІНКУБАТОР ЗНИЩЕНО! ПОМСТІМОСЯ!
 
-rmc-boon-king-announcement-minutes-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-minutes-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    UNUSUAL ENERGY BUILDUP DETECTED IN {$area}.
+    ВИЯВЛЕНО НЕЗВИЧНЕ НАКОПИЧЕННЯ ЕНЕРГІЇ В РАЙОНІ «{$area}».
 
-    ESTIMATED TIME UNTIL COMPLETION - {$minutes} MINUTES. RECOMMEND TERMINATION OF XENONID STRUCTURE AT THIS LOCATION, OR TERMINATION OF XENONID PYLON AT EITHER COMMUNICATIONS RELAY.[/font][/color]
-rmc-boon-king-announcement-minutes-xeno = The King will hatch in approximately {$minutes} minutes.
+    ОРІЄНТОВНО ДО ЗАВЕРШЕННЯ: {$minutes} ХВ. РЕКОМЕНДОВАНО ЗНИЩИТИ СПОРУДУ КСЕНОНІДІВ У ЦЬОМУ РАЙОНІ АБО ПІЛОН КСЕНОНІДІВ БІЛЯ БУДЬ-ЯКОГО З ДВОХ РЕТРАНСЛЯТОРІВ ЗВ’ЯЗКУ.[/font][/color]
+rmc-boon-king-announcement-minutes-xeno = Король вилупиться приблизно за {$minutes} хв.
 
-rmc-boon-king-announcement-seconds-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-seconds-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    UNUSUAL ENERGY BUILDUP DETECTED IN {$area}.
+    ВИЯВЛЕНО НЕЗВИЧНЕ НАКОПИЧЕННЯ ЕНЕРГІЇ В РАЙОНІ «{$area}».
 
-    ESTIMATED TIME UNTIL COMPLETION - {$seconds} SECONDS. RECOMMEND TERMINATION OF XENONID STRUCTURE AT THIS LOCATION, OR TERMINATION OF XENONID PYLON AT EITHER COMMUNICATIONS RELAY.[/font][/color]
-rmc-boon-king-announcement-seconds-xeno = The King will hatch in approximately {$seconds} seconds.
+    ОРІЄНТОВНО ДО ЗАВЕРШЕННЯ: {$seconds} С. РЕКОМЕНДОВАНО ЗНИЩИТИ СПОРУДУ КСЕНОНІДІВ У ЦЬОМУ РАЙОНІ АБО ПІЛОН КСЕНОНІДІВ БІЛЯ БУДЬ-ЯКОГО З ДВОХ РЕТРАНСЛЯТОРІВ ЗВ’ЯЗКУ.[/font][/color]
+rmc-boon-king-announcement-seconds-xeno = Король вилупиться приблизно за {$seconds} с.
 
-rmc-boon-king-announcement-hatch-marine = [color=#CECECE][font size=16][bold]ARES v3.2 Biological Scanner[/bold][/font][/color][color=red][font size=16]
+rmc-boon-king-announcement-hatch-marine = [color=#CECECE][font size=16][bold]Біологічний сканер ARES v3.2[/bold][/font][/color][color=red][font size=16]
 
-    ALERT.
+    УВАГА.
 
-    EXTREME ENERGY INFLUX DETECTED IN {$area}.
+    ВИЯВЛЕНО НАДЗВИЧАЙНО ПОТУЖНИЙ ПРИПЛИВ ЕНЕРГІЇ В РАЙОНІ «{$area}».
 
-    CAUTION IS ADVISED.
-rmc-boon-king-announcement-hatch-xeno = All hail the King.
+    ДІЙТЕ ОБЕРЕЖНО.[/font][/color]
+rmc-boon-king-announcement-hatch-xeno = Слава Королю.

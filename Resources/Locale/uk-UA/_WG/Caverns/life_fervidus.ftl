@@ -1,31 +1,31 @@
 # The Cinder Vaults' cave life (Prototypes/_WG/Caverns/Life/fervidus.yml).
 
-wg-recipe-cinder-cap-soup = cinder cap soup recipe
-wg-cave-firepod-swells = The fire pod swells and glows white-hot!
-wg-cave-firepod-bursts = The fire pod bursts in a flash of heat!
-wg-cave-ventpuff-puff = The vent cap coughs out a yellow cloud!
+wg-recipe-cinder-cap-soup = рецепт супу з жарових грибів
+wg-cave-firepod-swells = Вогняний стручок набрякає й розжарюється добіла!
+wg-cave-firepod-bursts = Вогняний стручок лускає й випускає спалах жару!
+wg-cave-ventpuff-puff = Сірчаний гриб викидає жовту хмару!
 
-ent-WGCinderCapMushroom = cinder cap
-    .desc = A warm, orange-capped shelf fungus. Cook two in a big bowl with water for a soup; raw, it has a bite.
-ent-WGFoodSoupCinderCap = cinder cap soup
-    .desc = A peppery soup of cinder caps.
-ent-WGCaveSulphurCrust = sulphur crust
-    .desc = A yellow crust scraped from a sulphur bloom. Grind it for sulphur.
+ent-WGCinderCapMushroom = жаровий гриб
+    .desc = Теплий гриб-наріст із помаранчевою шапинкою. З двох грибів і води у великій мисці можна зварити суп. Сирим він пекучий.
+ent-WGFoodSoupCinderCap = суп із жарових грибів
+    .desc = Пікантний суп із жарових грибів.
+ent-WGCaveSulphurCrust = сірчана кірка
+    .desc = Жовта кірка, зішкребена із сірчаної квітки. Подрібніть її, щоб добути сірку.
 
-ent-WGCaveHeatShelf = cinder shelf
-    .desc = A shelf fungus that feeds on the heat of the glass. Pick the caps; they grow back.
-ent-WGCaveFirePod = fire pod
-    .desc = A pod glowing orange from within. It swells when someone stands near and bursts in a flash of heat; it grows back. Shoot it from afar.
-ent-WGCaveSulphurBloom = sulphur bloom
-    .desc = A yellow flower that grows on the crust round the vents. Scrape its petals for sulphur; it grows back.
-ent-WGCaveVentPuff = vent cap
-    .desc = A grey cap crusted yellow. It coughs a poisonous cloud at anyone who comes close.
+ent-WGCaveHeatShelf = жарові гриби
+    .desc = Гриби-нарости живляться теплом вулканічного скла. Зірвіть шапинки, і вони відростуть.
+ent-WGCaveFirePod = вогняний стручок
+    .desc = Стручок світиться зсередини помаранчевим. Коли хтось підходить, він набрякає й лускає зі спалахом жару. Потім відростає. Стріляйте в нього здалеку.
+ent-WGCaveSulphurBloom = сірчана квітка
+    .desc = Жовта квітка росте на кірці навколо віддушин. Зішкребіть пелюстки, щоб добути сірку. Вони відростуть.
+ent-WGCaveVentPuff = сірчаний гриб
+    .desc = Сіру шапинку вкриває жовта кірка. Гриб випускає отруйну хмару в усіх, хто наблизиться.
 
-ent-WGMobCinderSpider = cinder spider
-    .desc = A black spider with a glowing, cracked back, at home on the volcanic glass. The heat doesn't trouble it.
-ent-WGMobEmberViper = ember viper
-    .desc = A black cobra with embers in its hood, curled up on the warm ledges.
-ent-WGMobSlagTick = slag tick
-    .desc = A tick the colour of cooled slag. It lives on the sulphur crust and bites whatever walks over it.
-ent-WGMobSulphurCarp = sulphur carp
-    .desc = A yellow carp that swims the hot air over the vents as if it were water.
+ent-WGMobCinderSpider = жаровий павук
+    .desc = Чорний павук із потрісканою світною спиною живе на вулканічному склі. Спека йому не заважає.
+ent-WGMobEmberViper = жарова кобра
+    .desc = Чорна кобра з жаринами на каптурі скрутилася на теплому уступі.
+ent-WGMobSlagTick = шлаковий кліщ
+    .desc = Кліщ кольору вистиглого шлаку. Живе на сірчаній кірці й кусає всіх, хто по ній проходить.
+ent-WGMobSulphurCarp = сірчаний короп
+    .desc = Жовтий короп пливе гарячим повітрям над віддушинами, наче водою.

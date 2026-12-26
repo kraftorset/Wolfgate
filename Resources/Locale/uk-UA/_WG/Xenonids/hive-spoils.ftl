@@ -1,44 +1,44 @@
-reagent-name-wg-royal-jelly = royal jelly
-reagent-desc-wg-royal-jelly = Pale jelly scraped from a hive core. It knits bruises and burns fast but works the heart hard with every sip; more than a jar in the blood at once turns poisonous.
-wg-royal-jelly-heart-races = Your heart races.
+reagent-name-wg-royal-jelly = маточне молочко
+reagent-desc-wg-royal-jelly = Світле желе, зішкребене з ядра вулика. Швидко загоює забої й опіки, проте кожен ковток навантажує серце. Стає отруйним, якщо в кров одночасно потрапить більше однієї банки.
+wg-royal-jelly-heart-races = Ваше серце шалено калатає.
 
-ent-WGXenoRoyalJellyJar = jar of royal jelly
-    .desc = Royal jelly from a xenonid hive core, sealed in a jar. A strong healer with a cost to the heart. Researchers pay well for it. Mix it with black goo in a container to turn every unit of jelly into a unit of goo.
+ent-WGXenoRoyalJellyJar = банка маточного молочка
+    .desc = Маточне молочко з ядра вулика ксенонідів, запечатане в банці. Сильний загоювальний засіб, що навантажує серце. Дослідники добре за нього платять. Змішайте його з чорною смолою у посудині, щоб перетворити кожну одиницю молочка на одиницю смоли.
 
-ent-WGXenoEggStasisCase = egg stasis case
-    .desc = A powered specimen case. Use it on a dormant xenonid egg to seal the egg inside.
-ent-WGXenoEggStasisCaseSealed = egg stasis case
-    .desc = A sealed specimen case with a live xenonid egg asleep inside. It runs on its power cell; if that fails, the egg wakes.
-    .suffix = Sealed
+ent-WGXenoEggStasisCase = стазисний контейнер для яйця
+    .desc = Контейнер для зразків із живленням. Взаємодійте ним із яйцем ксеноніда в стані спокою, щоб запечатати яйце всередині.
+ent-WGXenoEggStasisCaseSealed = стазисний контейнер для яйця
+    .desc = Запечатаний контейнер із живим яйцем ксеноніда в стані спокою. Працює від батареї. Якщо живлення зникне, яйце прокинеться.
+    .suffix = Запечатаний
 
-wg-xeno-egg-stasis-not-dormant = Only a dormant egg can be sealed in.
-wg-xeno-egg-stasis-sealing = You start easing the egg into the case...
-wg-xeno-egg-stasis-sealed = The case seals with a hiss. The egg inside goes still.
-wg-xeno-egg-stasis-examine-dormant = [color=lightblue]The egg inside is dormant.[/color]
-wg-xeno-egg-stasis-examine-failing = [color=red]The stasis field is failing. Something inside is moving.[/color]
-wg-xeno-egg-stasis-failing = The stasis case loses power. Something inside begins to stir!
-wg-xeno-egg-stasis-restored = The stasis case hums back to life.
-wg-xeno-egg-stasis-hatched = The stasis case bursts open!
-wg-xeno-egg-stasis-verb-break = Break the seal
+wg-xeno-egg-stasis-not-dormant = Запечатати можна лише яйце в стані спокою.
+wg-xeno-egg-stasis-sealing = Ви починаєте обережно вкладати яйце в контейнер…
+wg-xeno-egg-stasis-sealed = Контейнер із шипінням замикається. Яйце всередині завмирає.
+wg-xeno-egg-stasis-examine-dormant = [color=lightblue]Яйце всередині в стані спокою.[/color]
+wg-xeno-egg-stasis-examine-failing = [color=red]Стазисне поле слабшає. Усередині щось ворушиться.[/color]
+wg-xeno-egg-stasis-failing = Стазисний контейнер втрачає живлення. Усередині щось починає ворушитися!
+wg-xeno-egg-stasis-restored = Стазисний контейнер знову гуде.
+wg-xeno-egg-stasis-hatched = Стазисний контейнер розривається!
+wg-xeno-egg-stasis-verb-break = Зірвати пломбу
 
-ent-WGXenoHeartSpecimenT1 = xenonid heart specimen
-    .desc = A small acidic heart cut whole from a xenonid. A research server can learn from it. Grind it for 15u of black goo.
-ent-WGXenoHeartSpecimenT2 = xenonid heart specimen
-    .desc = An acidic heart cut whole from a xenonid. A research server can learn a good deal from it. Grind it for 35u of black goo.
-ent-WGXenoHeartSpecimenT3 = xenonid heart specimen
-    .desc = A large acidic heart cut whole from a xenonid. A research server can learn a great deal from it. Grind it for 75u of black goo.
-ent-WGXenoHeartSpecimenTQ = royal heart specimen
-    .desc = The enormous heart of a xenonid queen or king, cut out whole. A research server can learn more from it than from almost anything else. Grind it for 200u of black goo.
+ent-WGXenoHeartSpecimenT1 = зразок серця ксеноніда
+    .desc = Невелике кислотне серце, вирізане з ксеноніда цілим. Його можна вивчити на дослідницькому сервері. Подрібнення дає 15 од. чорної смоли.
+ent-WGXenoHeartSpecimenT2 = зразок серця ксеноніда
+    .desc = Кислотне серце, вирізане з ксеноніда цілим. Воно дасть дослідницькому серверу чимало даних. Подрібнення дає 35 од. чорної смоли.
+ent-WGXenoHeartSpecimenT3 = зразок серця ксеноніда
+    .desc = Велике кислотне серце, вирізане з ксеноніда цілим. Воно дасть дослідницькому серверу багато даних. Подрібнення дає 75 од. чорної смоли.
+ent-WGXenoHeartSpecimenTQ = зразок королівського серця
+    .desc = Величезне серце королеви або короля ксенонідів, вирізане цілим. Це один із найцінніших зразків для дослідницького сервера. Подрібнення дає 200 од. чорної смоли.
 
-wg-xeno-immature-specimen = An immature specimen. It retains its research value but yields only {$amount}u of black goo when ground.
-wg-xeno-dissect-verb = Dissect
-wg-xeno-dissect-need-scalpel = You need a scalpel or another slicing tool.
-wg-xeno-dissect-start = You start cutting into {THE($xeno)}.
-wg-xeno-dissect-done = You extract {THE($heart)} and seal a blood sample from {THE($xeno)}.
-wg-xeno-dissected-examine = Its chest has been opened and its heart cut out.
+wg-xeno-immature-specimen = Недозрілий зразок. Зберігає цінність для досліджень, а при подрібненні дає лише {$amount} од. чорної смоли.
+wg-xeno-dissect-verb = Розітнути
+wg-xeno-dissect-need-scalpel = Вам потрібен скальпель або інший різальний інструмент.
+wg-xeno-dissect-start = Ви починаєте розтин. Зразок: {THE($xeno)}.
+wg-xeno-dissect-done = Ви дістаєте {THE($heart)} і запечатуєте зразок крові. Донор: {THE($xeno)}.
+wg-xeno-dissected-examine = Грудну клітку розкрито, серце вирізано.
 
-wg-xeno-heart-inserted = The server logs the heart: {$points} research points.
-wg-xeno-heart-inserted-repeat = The server has studied {$times ->
-    [one] a heart of this caste already
-   *[other] {$times} hearts of this caste already
-}: {$points} research points.
+wg-xeno-heart-inserted = Сервер реєструє серце. Очки досліджень: {$points}.
+wg-xeno-heart-inserted-repeat = Сервер уже вивчав { $times ->
+    [1] одне серце цієї касти
+   *[other] серця цієї касти ({$times} шт.)
+}. Очки досліджень: {$points}.

@@ -1,155 +1,155 @@
 ## The board's Stories tab and story chapters.
 
-wg-contract-category-errand = Odd jobs
-wg-contract-category-story = Stories
-wg-contract-story-line = {$story}, chapter {$chapter} of {$count}
-wg-contract-stories-help = Stories are chains of short contracts. Your progress is saved with your character between shifts, and the next chapter is held on the board for you.
-wg-contract-stories-finished = Finished
-wg-contract-stories-open = Open chapter {$chapter}
-wg-contract-stories-progress = {$done} of {$count} done
-wg-contract-option-newcomer-stories = Offer me the contract stories for new players
-wg-contract-story-debrief = {$story}, "{$title}": {$debrief}
-wg-contract-story-next = Chapter {$chapter} of {$story}, "{$title}", is waiting for you on the board.
-wg-contract-story-finished = You have finished {$story}.{$reward ->
+wg-contract-category-errand = Доручення
+wg-contract-category-story = Сюжети
+wg-contract-story-line = «{$story}» · розділ {$chapter} із {$count}
+wg-contract-stories-help = Сюжети складаються з коротких контрактів. Поступ зберігається між змінами разом із персонажем. Наступний розділ резервується для вас на дошці.
+wg-contract-stories-finished = Завершено
+wg-contract-stories-open = Відкрити розділ {$chapter}
+wg-contract-stories-progress = Виконано {$done} із {$count}
+wg-contract-option-newcomer-stories = Пропонувати сюжети для нових гравців
+wg-contract-story-debrief = «{$story}», «{$title}» — {$debrief}
+wg-contract-story-next = На дошці на вас чекає розділ {$chapter} сюжету «{$story}» — «{$title}».
+wg-contract-story-finished = Ви завершили сюжет «{$story}».{$reward ->
     [0] {""}
-   *[other] {" "}{$reward} thalers have been paid to your account as well.
+   *[other] {" "}На ваш рахунок також надійшло {$reward} тал.
 }
-wg-contract-story-finished-owed = You have finished {$story}. The {$reward} thalers it pays are owed to you and will be paid when you next open a contracts board.
-wg-contract-story-reward-thalers = {$story}: {$pay} thalers have been paid to your account.
-wg-contract-story-reward-items = {$story}: your reward is in your hands, or at your feet if your hands were full.
-wg-contract-reason-story-moved = your place in its story was changed.
-wg-contract-stories-sector-by = Sector event, for {$contractor}
-wg-contract-stories-sector-help = A sector event is open to the whole sector. Each chapter's jobs go up on every board for anyone to sign, and the event moves on once enough of them are done. Everyone who took part shares the reward at the end.
+wg-contract-story-finished-owed = Ви завершили сюжет «{$story}». Винагорода у {$reward} тал. надійде, коли ви наступного разу відкриєте дошку контрактів.
+wg-contract-story-reward-thalers = «{$story}» — на ваш рахунок надійшло {$pay} тал.
+wg-contract-story-reward-items = «{$story}» — нагорода у вас у руках. Якщо вони були зайняті, шукайте її біля ніг.
+wg-contract-reason-story-moved = ваш поступ у сюжеті змінено.
+wg-contract-stories-sector-by = Подія сектора від «{$contractor}»
+wg-contract-stories-sector-help = Подія відкрита для всього сектора. Завдання поточного розділу з’являються на всіх дошках, і взяти їх може будь-хто. Коли виконано достатньо завдань, починається наступний розділ. Наприкінці всі учасники ділять винагороду.
 
 ## Sector events, said on the cargo channel.
 
-wg-contract-sector-story-chapter = {$story}, chapter {$chapter}: "{$title}". The work is on every contract board, open to anyone.
-wg-contract-sector-story-chapter-done = {$story}: "{$title}" is done.
-wg-contract-sector-story-finished = {$story} is over. {$count ->
-    [0] Nobody took part.
-    [one] One contractor took part and has been paid.
-   *[other] {$count} contractors took part and have been paid.
+wg-contract-sector-story-chapter = «{$story}», розділ {$chapter} — «{$title}». Завдання є на всіх дошках контрактів і доступні всім.
+wg-contract-sector-story-chapter-done = «{$story}» — розділ «{$title}» завершено.
+wg-contract-sector-story-finished = Подія «{$story}» завершилася. {$count ->
+    [0] Учасників не було.
+    [1] Один підрядник узяв участь і отримав виплату.
+   *[other] Усі підрядники, які взяли участь ({$count}), отримали виплату.
 }
-wg-contract-sector-story-progress = This chapter: {$done} of {$needed} done across the sector.
-wg-contract-sector-story-cut-short-paid = The shift is ending before {$story} is over. You've been paid {$pay} thalers for your part in it.
-wg-contract-sector-story-round-end = Sector event: {$story} stood at {$done} of {$count} chapters when the shift ended, with {$people ->
-    [one] one contractor
-   *[other] {$people} contractors
-} taking part.
+wg-contract-sector-story-progress = У секторі виконано {$done} із {$needed} завдань цього розділу.
+wg-contract-sector-story-cut-short-paid = Зміна закінчується раніше за подію «{$story}». За участь вам виплачено {$pay} тал.
+wg-contract-sector-story-round-end = До кінця зміни в події сектора «{$story}» завершено {$done} із {$count} розділів. {$people ->
+    [1] Участь узяв один підрядник.
+   *[other] Кількість учасників — {$people}.
+}
 
 ## Errands on foot, a first flight and a first landing.
 
-wg-contract-errand-package-name = {$name} for the {$place} pad
+wg-contract-errand-package-name = {$name} для майданчика «{$place}»
 wg-contract-location-errand = {$known ->
-    [true] On foot at {$station}: the {$place} contract pad.
-   *[other] On foot at {$station}: another of its contract pads, named once you sign.
+    [true] Пішки станцією «{$station}» до майданчика контрактів «{$place}».
+   *[other] Пішки станцією «{$station}» до іншого майданчика контрактів. Його назву буде видно після підписання.
 }
 wg-contract-objective-errand = {$known ->
-    [true] Set the cargo down on the {$place} contract pad ({$done}/{$count})
-   *[other] Set the cargo down on another contract pad ({$done}/{$count})
+    [true] Покласти вантаж на майданчик контрактів «{$place}» ({$done}/{$count})
+   *[other] Покласти вантаж на інший майданчик контрактів ({$done}/{$count})
 }
-wg-contract-reason-pad-gone = the contract pad it was bound for is gone.
-wg-contract-pad-name = {$place} contract pad
-wg-contract-pad-inner = inner {$place}
-wg-contract-pad-outer = outer {$place}
+wg-contract-reason-pad-gone = майданчик, куди прямував вантаж, зник.
+wg-contract-pad-name = майданчик контрактів «{$place}»
+wg-contract-pad-inner = внутрішній · {$place}
+wg-contract-pad-outer = зовнішній · {$place}
 wg-contract-pad-numbered = {$place} {$number}
-wg-contract-pad-examine = This is the {$place} contract pad on {$station}. Cargo for contracts signed at the boards is left on these pads, and errands on foot are set down on them.
-wg-contract-pad-examine-yours = [color=#7fd18b]The cargo for "{$title}" goes here. Set it down on this pad.[/color]
-wg-contract-pad-set-down = This is the right pad. Put the cargo down on it. Cargo in your hands or a bag doesn't count.
-wg-contract-bearing = about {$metres} m {$direction} of {$from ->
-    [board] the board
-   *[other] you
+wg-contract-pad-examine = Це майданчик контрактів «{$place}» на станції «{$station}». Сюди привозять вантаж за контрактами з дошки й приносять пакунки за пішими дорученнями.
+wg-contract-pad-examine-yours = [color=#7fd18b]Вантаж за контрактом «{$title}» потрібно покласти на цей майданчик.[/color]
+wg-contract-pad-set-down = Це потрібний майданчик. Покладіть вантаж на нього. Вантаж у руках чи сумці не зараховується.
+wg-contract-bearing = приблизно за {$metres} м, напрямок — {$direction}, відлік {$from ->
+    [board] від дошки
+   *[other] від вас
 }
-wg-contract-bearing-here = right beside {$from ->
-    [board] the board
-   *[other] you
+wg-contract-bearing-here = просто поруч {$from ->
+    [board] із дошкою
+   *[other] із вами
 }
-wg-contract-bearing-pad = The pad is {$bearing}.
-wg-contract-bearing-pest = The nearest one is {$bearing}.
-wg-contract-errand-started = The cargo is on the contract pad beside the board. Set it down on the {$place} contract pad, {$bearing}. Examine the cargo or open the contract in your PDA to see which way the pad is from where you are.
-wg-contract-item-examine-errand = [color=#9fd3e0]Contract #{$id}, "{$title}", held by {$holder}. Set it down on the {$place} contract pad.[/color]
-wg-contract-direction-n = north
-wg-contract-direction-ne = north-east
-wg-contract-direction-e = east
-wg-contract-direction-se = south-east
-wg-contract-direction-s = south
-wg-contract-direction-sw = south-west
-wg-contract-direction-w = west
-wg-contract-direction-nw = north-west
-wg-contract-direction-middle = central
-wg-contract-direction-unknown = other
-wg-contract-location-launch = Aboard a ship you can fly, at least {$metres} m out from {$station}.
-wg-contract-objective-launch = Take a ship at least {$metres} m out from {$station}
-wg-contract-location-landing = The surface of any world in the sector except Carcinoma, which is quarantined.
-wg-contract-objective-landing = Set foot on one of the sector's worlds
+wg-contract-bearing-pad = Майданчик {$bearing}.
+wg-contract-bearing-pest = Найближча ціль {$bearing}.
+wg-contract-errand-started = Вантаж лежить на майданчику біля дошки. Покладіть його на майданчик «{$place}». Він розташований {$bearing}. Огляньте вантаж або відкрийте контракт у КПК, щоб дізнатися напрямок від вашого поточного місця.
+wg-contract-item-examine-errand = [color=#9fd3e0]Контракт №{$id} «{$title}». Вантаж у «{$holder}». Покладіть його на майданчик «{$place}».[/color]
+wg-contract-direction-n = північ
+wg-contract-direction-ne = північний схід
+wg-contract-direction-e = схід
+wg-contract-direction-se = південний схід
+wg-contract-direction-s = південь
+wg-contract-direction-sw = південний захід
+wg-contract-direction-w = захід
+wg-contract-direction-nw = північний захід
+wg-contract-direction-middle = центр
+wg-contract-direction-unknown = інший напрямок
+wg-contract-location-launch = На борту корабля, яким ви можете керувати, щонайменше за {$metres} м від станції «{$station}».
+wg-contract-objective-launch = Відлетіти на кораблі щонайменше на {$metres} м від станції «{$station}»
+wg-contract-location-landing = Поверхня будь-якого світу сектора, крім Карциноми. Там діє карантин.
+wg-contract-objective-landing = Ступити на поверхню одного зі світів сектора
 
 ## Odd jobs on foot at Central.
 
 wg-contract-cael-errand-parcels = {$count ->
-    [one] A parcel for another pad
-   *[other] Parcels for another pad
+    [1] Пакунок для іншого майданчика
+   *[other] Пакунки для іншого майданчика
 }
 wg-contract-cael-errand-parcels-brief = {$count ->
-    [one] A parcel needs to go across Central on foot, to another of its contract pads. The label names the pad once you sign. The Port Authority adds a chit for Central's shops.
-   *[other] {$count} parcels need to go across Central on foot, to another of its contract pads. The labels name the pad once you sign. The Port Authority adds a chit for Central's shops.
+    [1] Віднесіть пакунок через Центральну станцію до іншого майданчика контрактів. Після підписання його назву буде видно на етикетці. Портова адміністрація додає купон для крамниць станції.
+   *[other] Кількість пакунків — {$count}. Віднесіть їх через Центральну станцію до іншого майданчика контрактів. Після підписання його назву буде видно на етикетках. Портова адміністрація додає купон для крамниць станції.
 }
-wg-contract-cael-errand-spares = Spare parts across the station
-wg-contract-cael-errand-spares-brief = A crate of spare parts is waiting at the board for one of the other contract pads. It's too heavy to carry, so drag it there. No ship needed.
+wg-contract-cael-errand-spares = Запчастини через усю станцію
+wg-contract-cael-errand-spares-brief = Біля дошки чекає ящик запчастин для іншого майданчика контрактів. Ящик заважкий, щоб нести, тож дотягніть його до місця призначення. Корабель не потрібен.
 
 ## Admin command.
 
-cmd-contractstory-desc = Sets how many chapters of a contract story a character has finished, and posts the next. 0 grants an admin's story.
-cmd-contractstory-help = Usage: contractstory <wgContractStory id> <chapters finished> [<player> <character|->]. Without a player, it uses your own character.
-cmd-contractstory-invalid = Give a story id and a number of chapters from 0 to the story's length.
-cmd-contractstory-no-character = You need to be playing a character to hold a story.
-cmd-contractstory-done = {$story}: {$chapters} of {$count} chapters finished.
+cmd-contractstory-desc = Задає кількість розділів сюжету, завершених персонажем, і публікує наступний. Значення 0 видає адміністраторський сюжет.
+cmd-contractstory-help = Синтаксис: contractstory <wgContractStory id> <chapters finished> [<player> <character|->]. Якщо гравця не вказано, команда застосовується до вашого персонажа.
+cmd-contractstory-invalid = Укажіть ідентифікатор сюжету й кількість розділів від 0 до його повної довжини.
+cmd-contractstory-no-character = Щоб узяти сюжет, потрібно грати персонажем.
+cmd-contractstory-done = «{$story}» — завершено {$chapters} із {$count} розділів.
 cmd-contractstory-hint-story = <story>
 cmd-contractstory-hint-chapters = <chapters finished>
 
 ## Restored with the stories: First steps and Dead letters.
 
-wg-contract-stories-none = No stories are open to you yet.
-wg-story-first-steps = First steps
-wg-story-first-steps-desc = The Port Authority starts every new arrival the same way. First comes a job on the plaza, then tools, a ship, a delivery run, a salvage job and a landing. If you don't need it, turn it off in the Interface tab of the Wolfgate options.
-wg-story-first-steps-ending = 30,000 thalers from the Port Authority towards a hull of your own, and a favour owed.
-wg-story-first-steps-1 = A parcel across the plaza
-wg-story-first-steps-2 = Tools from the vendors
-wg-story-first-steps-3 = A ship of your own
-wg-story-first-steps-4 = First run
-wg-story-first-steps-5 = First salvage
-wg-story-first-steps-6 = First landing
-wg-story-first-steps-debrief-1 = Caelestinus Central answers to no navy. Since the Caelestinus Accord, the station and the six anchors around it belong to the Bench. Its judges enforce the Common Writ on everyone who docks here, whatever flag they fly.
-wg-story-first-steps-debrief-2 = Most people in Colossus fly no flag. They carry the ore that feeds the Halcyon's foundries and the food that feeds Helios. They pull wrecks apart, crew the freighters and staff the clinics. The navies hold the line, and the civilians are most of what stands behind it.
-wg-story-first-steps-debrief-3 = Six ancient anchors around Caelestinus Central hold back the Unmooring. Inside their reach, the sector is merely dangerous. Past it, reality comes loose. Ships come back from out there with exotic matter worth a fortune, and some never come back. Your ship's radar draws where each band of their hold ends.
-wg-story-first-steps-debrief-4 = Every station that pays for work posts it on Central's boards. Sevastopol keeps the sector's records. Hokkaido buys ore by the crate. The Anomalous Lab pays well for anything strange, as long as it arrives intact.
-wg-story-first-steps-debrief-5 = The war between the United Nations and the Vanguard stopped when Kyphrus fell. Its wrecks still drift in rings round the worlds, beside the hulks of the Union's lost Freeports. Insurers pay well for papers like the manifest you found. Anything found beyond the anchors must be handed to the Bench.
-wg-story-first-steps-debrief-6 = Kyphrus, the sector's sun, is gone. In its place hangs a black hole ringed by a bright accretion disk. The Collapse changed every world in the system, and opened some of them to landing for the first time. Their ground pays better than open space, and it is harder on the careless.
-wg-contract-first-steps-plaza = A parcel across the plaza
-wg-contract-first-steps-plaza-brief = The Port Authority wants to see that you can follow a label. A parcel is waiting at the board. Carry it to the contract pad named on it and set it down there. No ship needed.
-wg-contract-first-steps-tools = Tools from the vendors
-wg-contract-first-steps-tools-brief = Nobody works the docks without tools. Buy a crowbar and a wrench from the YouTool vendor, and pack each one by using it on the manifest parcel. The parcel is taken as soon as it is full. The Port Authority keeps the tools for its dock crews, and pays well over their price.
-wg-contract-first-steps-launch = A ship of your own
-wg-contract-first-steps-launch-brief = Most work is further out and needs a ship. Buy a small hull at the shipyard, or join a crew that has one. Then take the ship at least half a kilometre out from Central. The Port Authority logs every new pilot's first flight.
-wg-contract-first-steps-run = First run to {$destination}
-wg-contract-first-steps-run-brief = A sealed parcel is waiting at the board for {$destination}. Fly it there. It counts as delivered as soon as it is aboard the station, and most stations take visiting ships at their docking arms.
-wg-contract-first-steps-salvage = First salvage
-wg-contract-first-steps-salvage-brief = A small wreck is drifting a few kilometres out with its cargo manifest still aboard. Find it and bring the manifest back aboard Central, and the insurers will pay for the trouble. Your ship's radar marks the wreck once you sign.
-wg-contract-first-steps-landing = First landing
-wg-contract-first-steps-landing-brief = Much of the best-paid work is down on the sector's worlds. Fly down to any of them except Carcinoma, and step out onto the ground. Your radar marks each world's landing zone from orbit.
-wg-contract-goods-crowbar = crowbar
-wg-contract-goods-wrench = wrench
-wg-story-dead-letters = Dead letters
-wg-story-dead-letters-desc = A courier skiff was lost on the Central run with a sack of mail aboard. The Port Authority still wants its letters delivered.
-wg-story-dead-letters-ending = 25,000 thalers and a favour owed by the Port Authority.
-wg-story-dead-letters-1 = The skiff's mail sack
-wg-story-dead-letters-2 = Late deliveries
-wg-story-dead-letters-3 = The last letter
-wg-story-dead-letters-debrief-1 = The skiff's log stops partway through an entry. Its pilot had logged two stops and was writing up the third. The sack itself was sealed and dry, and the Port Authority logged it as recovered intact.
-wg-story-dead-letters-debrief-2 = Most of the letters were signed for. A neighbour took one in and promised to pass it on. Another was opened and read right there on the dock. One came back, because nobody was at its address to take it.
-wg-story-dead-letters-debrief-3 = Sevastopol filed the letter under the name on its envelope and marked it as held for collection. Its register has a great many entries like that one.
-wg-contract-dead-letters-sack = The skiff's mail sack
-wg-contract-dead-letters-sack-brief = The courier skiff on the Central run went missing some time ago. Its wreck has turned up a few kilometres out, and the mail sack should still be aboard. Bring the sack back aboard Central for the Port Authority to sort.
-wg-contract-dead-letters-round = Late deliveries
-wg-contract-dead-letters-round-brief = Most of the letters can still go where they were addressed. The Port Authority has bundled them into {$count} parcels, one for each station. A parcel only counts at the station it's addressed to. The letters are late, but the clerks want them delivered anyway.
-wg-contract-dead-letters-last = The last letter
-wg-contract-dead-letters-last-brief = One letter came back. It was addressed to a hab that has since closed, so nobody was there to sign for it. Sevastopol keeps the sector's records, and it keeps letters like this one in case someone comes asking. Take it to {$destination}.
+wg-contract-stories-none = Поки що вам недоступні сюжети.
+wg-story-first-steps = Перші кроки
+wg-story-first-steps-desc = Для всіх новоприбулих у Портової адміністрації одна програма. Спершу доручення на площі, потім інструменти, корабель, доставка, пошук уламків і посадка. Цей сюжет можна вимкнути на вкладці «Інтерфейс» у налаштуваннях Wolfgate.
+wg-story-first-steps-ending = 30 000 талерів від Портової адміністрації на власний корабель і одна послуга від неї.
+wg-story-first-steps-1 = Пакунок через площу
+wg-story-first-steps-2 = Інструменти з автомата
+wg-story-first-steps-3 = Власний корабель
+wg-story-first-steps-4 = Перший рейс
+wg-story-first-steps-5 = Перший пошук уламків
+wg-story-first-steps-6 = Перша посадка
+wg-story-first-steps-debrief-1 = Центральний Целестінус не підпорядковується жодному флоту. За Целестінуською угодою станція й шість якорів довкола неї належать Суду. Його судді вимагають дотримання Спільного статуту від усіх, хто стикується зі станцією, під будь-яким прапором.
+wg-story-first-steps-debrief-2 = Більшість мешканців Колосса літає без прапора. Вони возять руду для ливарень «Гальсіона» та їжу для Геліоса. Розбирають уламки, працюють на вантажних суднах і в клініках. Флоти тримають оборону, а цивільні забезпечують життя за цією лінією.
+wg-story-first-steps-debrief-3 = Шість стародавніх якорів навколо Центрального Целестінуса стримують Роз’єднання. Під їхнім захистом сектор просто небезпечний. За його межами розпадається сама реальність. Деякі кораблі повертаються звідти з екзотичною речовиною вартістю в цілий статок. Деякі зникають. Радар корабля показує межі кожної смуги дії якорів.
+wg-story-first-steps-debrief-4 = Кожна станція, якій потрібні підрядники, публікує завдання на дошках Центральної. Севастополь зберігає записи сектора. Хоккайдо купує руду ящиками. Аномальна лабораторія добре платить за все дивне, якщо його привезти цілим.
+wg-story-first-steps-debrief-5 = Війна між ООН і ПДВ скінчилася з падінням Кіфруса. Уламки тієї війни досі дрейфують кільцями навколо світів, поруч із корпусами втрачених Вільних портів Союзу. Страховики добре платять за документи на кшталт знайденого вами маніфесту. Усе знайдене за якорями належить передати Суду.
+wg-story-first-steps-debrief-6 = Кіфрус, сонце сектора, зник. На його місці чорна діра з яскравим акреційним диском. Колапс змінив усі світи системи й уперше зробив можливими посадки на деякі з них. Робота на поверхні приносить більше грошей, ніж у відкритому космосі, і дорожче обходиться необачним.
+wg-contract-first-steps-plaza = Пакунок через площу
+wg-contract-first-steps-plaza-brief = Портова адміністрація хоче перевірити, чи ви вмієте читати етикетки. Біля дошки чекає пакунок. Віднесіть його до вказаного майданчика контрактів і покладіть там. Корабель не потрібен.
+wg-contract-first-steps-tools = Інструменти з автомата
+wg-contract-first-steps-tools-brief = У доках без інструментів не працюють. Купіть лом і гайковий ключ в автоматі YouTool. Щоб запакувати кожен інструмент, використайте його на пакунку з маніфестом. Щойно всі інструменти будуть усередині, пакунок заберуть. Портова адміністрація залишить їх докерам і заплатить більше за ціну покупки.
+wg-contract-first-steps-launch = Власний корабель
+wg-contract-first-steps-launch-brief = Більшість роботи чекає далі, тож знадобиться корабель. Купіть невелике судно на верфі або приєднайтеся до екіпажу, в якого воно є. Відлетіть щонайменше на пів кілометра від Центральної. Портова адміністрація записує перший політ кожного нового пілота.
+wg-contract-first-steps-run = Перший рейс до «{$destination}»
+wg-contract-first-steps-run-brief = Біля дошки чекає запечатаний пакунок для «{$destination}». Доставте його туди кораблем. Доставка зараховується, щойно пакунок опиниться на борту станції. Більшість станцій приймає гостей біля стикувальних рукавів.
+wg-contract-first-steps-salvage = Перший пошук уламків
+wg-contract-first-steps-salvage-brief = За кілька кілометрів дрейфує невеликий уламок із вантажним маніфестом на борту. Знайдіть і привезіть маніфест на Центральну. Страховики заплатять за клопіт. Після підписання радар позначить уламок.
+wg-contract-first-steps-landing = Перша посадка
+wg-contract-first-steps-landing-brief = Чимало високооплачуваної роботи є на поверхні світів сектора. Сядьте на будь-якому з них, крім Карциноми, і ступіть на поверхню. На орбіті радар позначить посадкову зону.
+wg-contract-goods-crowbar = лом
+wg-contract-goods-wrench = гайковий ключ
+wg-story-dead-letters = Невручені листи
+wg-story-dead-letters-desc = Кур’єрський катер із поштою зник на маршруті до Центральної. Портова адміністрація досі хоче доставити листи.
+wg-story-dead-letters-ending = 25 000 талерів і послуга від Портової адміністрації.
+wg-story-dead-letters-1 = Поштова сумка з катера
+wg-story-dead-letters-2 = Запізніла доставка
+wg-story-dead-letters-3 = Останній лист
+wg-story-dead-letters-debrief-1 = Судновий журнал обривається посеред запису. Пілот устиг відмітити дві зупинки й саме описував третю. Сумка лишилася запечатаною й сухою. Портова адміністрація записала, що її повернули неушкодженою.
+wg-story-dead-letters-debrief-2 = Більшість листів отримали під підпис. Один забрав сусід і пообіцяв передати адресатові. Інший розпечатали й прочитали просто на причалі. Один повернувся, бо за адресою не було кому його прийняти.
+wg-story-dead-letters-debrief-3 = У Севастополі лист внесли до реєстру під іменем з конверта й залишили до запитання. У реєстрі багато таких записів.
+wg-contract-dead-letters-sack = Поштова сумка з катера
+wg-contract-dead-letters-sack-brief = Кур’єрський катер на маршруті до Центральної зник деякий час тому. За кілька кілометрів знайшли його уламки. Мішок із поштою має бути на борту. Привезіть його на Центральну, щоб Портова адміністрація розсортувала листи.
+wg-contract-dead-letters-round = Запізніла доставка
+wg-contract-dead-letters-round-brief = Більшість листів іще можна доправити за адресами. Портова адміністрація зібрала їх у пакунки ({$count} шт.), по одному на станцію. Кожен пакунок зараховується лише за своєю адресою. Листи запізнилися, але поштарі все одно хочуть їх доставити.
+wg-contract-dead-letters-last = Останній лист
+wg-contract-dead-letters-last-brief = Один лист повернувся. Житловий модуль за вказаною адресою закрили, тож підписати отримання було нікому. Севастополь зберігає записи сектора й приймає такі листи на випадок, якщо хтось за ними прийде. Відвезіть лист до «{$destination}».

@@ -1,36 +1,36 @@
-ent-WGMobCarcinomaBurrower = bone burrower
-    .desc = A pale, rib-plated thing that tunnels under the bone fields and bites whatever walks overhead.
+ent-WGMobCarcinomaBurrower = кістяний землерий
+    .desc = Бліда істота, вкрита пластинами з ребер. Риє ходи під кістяними полями й кусає всіх, хто проходить над нею.
 
-ent-WGMobCarcinomaSpider = hive spider
-    .desc = A meat-red spider that watches from the resin. It was bred here and it knows the hive.
+ent-WGMobCarcinomaSpider = вуликовий павук
+    .desc = М’ясисто-червоний павук спостерігає зі смоляної засідки. Його виростили тут, і він добре знає вулик.
 
-ent-WGMobCarcinomaSlurva = scab slurva
-    .desc = A scabby little grazer that works the blood lake shores. It wants nothing from you.
+ent-WGMobCarcinomaSlurva = струпувата слурва
+    .desc = Маленька вкрита струпами істота пасеться на берегах кривавих озер. Ви її зовсім не цікавите.
 
 
-ent-WGVitaeBead = vitae bead
-    .desc = A drop of vitae, set like amber. One is only a taste of what the fountain gives.
+ent-WGVitaeBead = крапля вітае
+    .desc = Крапля вітае, застигла, мов бурштин. У ній лише дрібка того, що дає фонтан.
 
-ent-WGMeatFruit = meat-fruit
-    .desc = A glossy red fruit that heals if you eat it. It also sets something growing in the gut; cut it up and bind it on instead.
+ent-WGMeatFruit = м’ясний плід
+    .desc = Блискучий червоний плід. Якщо його з’їсти, він зцілює, але в кишках починає щось рости. Краще розрізати й прибинтувати до рани.
 
-ent-WGBoneShard = bone shard
-    .desc = A splinter of bone with an edge on it. It cuts, barely.
+ent-WGBoneShard = уламок кістки
+    .desc = Кістяна скалка із заточеним краєм. Ріже, хоч і ледве.
 
-ent-WGCarcinomaVitaeBlister = vitae blister
-    .desc = A taut, golden blister of flesh. A clean cut with a blade would drain a bead of vitae from it, and it fills again slowly.
+ent-WGCarcinomaVitaeBlister = пухир із вітае
+    .desc = Пружний золотавий пухир із плоті. Акуратний надріз лезом випустить краплю вітае. Пухир заповнюється знову поволі.
 
-ent-WGCarcinomaBonePile = bone pile
-    .desc = A heap of marrow-stained bones with loose, sharp shards in it. You could pull a few free.
+ent-WGCarcinomaBonePile = купа кісток
+    .desc = Купа кісток у плямах кісткового мозку. З неї стирчать гострі уламки. Кілька можна витягти.
 
-ent-WGCarcinomaMeatFruitBush = meat-fruit bush
-    .desc = A low, red bush hung with glossy fruit. It is ripe when the fruit is bright.
+ent-WGCarcinomaMeatFruitBush = кущ із м’ясними плодами
+    .desc = Низький червоний кущ із блискучими плодами. Коли плоди яскраві, їх можна збирати.
 
-ent-WGCarcinomaTendonVine = grasping tendon
-    .desc = A deep-red strand that looks like the rest of the tendons, and moves more. Don't stand too close.
+ent-WGCarcinomaTendonVine = хапкий сухожилок
+    .desc = Темно-червона жила, схожа на решту сухожилків. Вона рухається активніше за інші. Не підходьте надто близько.
 
-ent-WGCarcinomaWeepingPolyp = weeping polyp
-    .desc = A soft pink polyp that beads blood at the mouth. It opens and breathes out a mist when something comes near.
+ent-WGCarcinomaWeepingPolyp = кровоточивий поліп
+    .desc = М’який рожевий поліп, на отворі якого проступає кров. Коли щось наближається, він розкривається й видихає туман.
 
-wg-flora-vine-grabs = A tendon coils round your leg and holds fast!
-wg-flora-weeping-polyp-puffs = The polyp opens and breathes a bloody mist over you!
+wg-flora-vine-grabs = Сухожилок обвиває вашу ногу й міцно тримає!
+wg-flora-weeping-polyp-puffs = Поліп розкривається й огортає вас кривавим туманом!

@@ -1,66 +1,66 @@
-wg-armor-spec-spall-liner-examine = [color=#8fb7d6]Spall Liner:[/color] Bullets that get through are usually caught by the liner, so they seldom lodge in your body or leave shrapnel behind, and there's seldom anything for a medic to dig out afterward.
-wg-armor-spec-sealed-examine = [color=#8fb7d6]Sealed Layer:[/color] Covered skin is sealed against acid and extreme cold, so you can't suffer chemical burns or frostbite there.
-wg-armor-spec-sealed-spall-examine = [color=#8fb7d6]Sealed Spall Liner:[/color] Covered skin is sealed against acid and extreme cold, so you can't suffer chemical burns or frostbite there. Bullets that get through are usually caught by the liner, so they seldom lodge in your body or leave shrapnel behind.
-wg-armor-spec-insulation-examine = [color=#8fb7d6]Insulated:[/color] Electric shocks can't burn you internally, and synthetic wearers can't be short-circuited.
-wg-armor-spec-insulation-crush-examine = [color=#8fb7d6]Insulated and Crush-Rated:[/color] Electric shocks can't burn you internally, and synthetic wearers can't be short-circuited. Crushing blows need twice the usual force to cause a crush injury or internal bleeding.
-wg-armor-spec-tendon-ward-examine = [color=#8fb7d6]Tendon Guards:[/color] Blades can't sever your tendons, so a cut can't cripple your grip or your stride.
-wg-armor-spec-concussion-ward-examine = [color=#8fb7d6]Shock-Mounted Padding:[/color] Blows to the head can't concuss you.
-wg-armor-spec-bone-plating-examine = [color=#8fb7d6]Bone Plating:[/color] Crushing blows need twice the usual force to cause a crush injury, dislocate a joint, or start internal bleeding.
-wg-armor-spec-shock-absorbers-examine = [color=#8fb7d6]Shock Absorbers:[/color] Blunt impacts need twice the usual force to concuss you or bruise your organs.
-wg-armor-spec-trauma-gel-examine = [color=#8fb7d6]Trauma Gel:[/color] A gel layer seals around any cut or bullet that would reach an artery, so you can't suffer an arterial bleed.
-wg-armor-spec-mining-examine = [color=#8fb7d6]Cave-In Rated:[/color] Crushing blows need twice the usual force to cause a crush injury or bruise your organs.
-wg-armor-spec-commander-examine = [color=#8fb7d6]Commander's Weave:[/color] Shock-mounted padding means blows to the head can't concuss you, and a trauma gel layer seals around any cut or bullet that would reach an artery, so you can't suffer an arterial bleed.
+wg-armor-spec-spall-liner-examine = [color=#8fb7d6]Протиуламкова підкладка:[/color] Підкладка зазвичай затримує кулі, які пробили броню. Кулі й уламки рідко лишаються в тілі, тож медикам майже нічого видаляти з ран.
+wg-armor-spec-sealed-examine = [color=#8fb7d6]Герметичний шар:[/color] Захищає прикриту шкіру від кислоти й надзвичайного холоду, запобігаючи хімічним опікам та обмороженню.
+wg-armor-spec-sealed-spall-examine = [color=#8fb7d6]Герметична протиуламкова підкладка:[/color] Захищає прикриту шкіру від кислоти й надзвичайного холоду, запобігаючи хімічним опікам та обмороженню. Підкладка зазвичай затримує кулі, які пробили броню, тож кулі й уламки рідко лишаються в тілі.
+wg-armor-spec-insulation-examine = [color=#8fb7d6]Електроізоляція:[/color] Удари струмом не викликають внутрішніх опіків, а синтетики захищені від коротких замикань.
+wg-armor-spec-insulation-crush-examine = [color=#8fb7d6]Електроізоляція й захист від здавлювання:[/color] Удари струмом не викликають внутрішніх опіків, а синтетики захищені від коротких замикань. Травма від здавлювання або внутрішня кровотеча потребують удвічі сильнішого удару.
+wg-armor-spec-tendon-ward-examine = [color=#8fb7d6]Захист сухожиль:[/color] Леза не можуть перерізати сухожилля, тож порізи не заважають ходити й тримати предмети.
+wg-armor-spec-concussion-ward-examine = [color=#8fb7d6]Амортизувальні вставки:[/color] Удари по голові не спричиняють струсу мозку.
+wg-armor-spec-bone-plating-examine = [color=#8fb7d6]Пластини для захисту кісток:[/color] Травма від здавлювання, вивих суглоба або внутрішня кровотеча потребують удвічі сильнішого удару.
+wg-armor-spec-shock-absorbers-examine = [color=#8fb7d6]Амортизатори:[/color] Струс мозку або забій внутрішніх органів потребують удвічі сильнішого тупого удару.
+wg-armor-spec-trauma-gel-examine = [color=#8fb7d6]Протитравматичний гель:[/color] Гель герметизує рани від порізів і куль, що досягають артерії, запобігаючи артеріальній кровотечі.
+wg-armor-spec-mining-examine = [color=#8fb7d6]Захист від обвалів:[/color] Травма від здавлювання або забій внутрішніх органів потребують удвічі сильнішого удару.
+wg-armor-spec-commander-examine = [color=#8fb7d6]Командирське плетіння:[/color] Амортизувальні вставки запобігають струсу мозку від ударів по голові. Протитравматичний гель герметизує рани від порізів і куль, що досягають артерії, запобігаючи артеріальній кровотечі.
 
-wg-armor-spec-limb-lock-examine = [color=#8fb7d6]Limb Lock:[/color] Your covered limbs can't be severed unless a single hit deals at least {$breakthrough} damage of one type.
-wg-armor-spec-limb-lock-total-examine = [color=#8fb7d6]Limb Lock:[/color] Nothing can sever your covered limbs, not even an explosion.
-wg-armor-spec-pain-dampener-examine = [color=#8fb7d6]Pain Dampener:[/color] Dulls pain about as well as a mild painkiller, helping you stay on your feet when wounded. It stacks with painkillers.
-wg-armor-spec-ablative-examine = [color=#8fb7d6]Ablative Coat ({$percent}% left):[/color] Absorbs half of incoming burn damage until the coat is spent. It recovers after a few seconds without being hit.
-wg-armor-spec-tourniquet-examine = [color=#8fb7d6]Auto-Tourniquet ({$charges}/{$max} charges):[/color] Automatically ties a tourniquet around a covered limb with an arterial bleed. Each tourniquet uses one charge, and charges recover over time. A medic can loosen it like any other tourniquet.
-wg-armor-spec-tourniquet-popup = Your suit cinches a tourniquet tight around your limb!
+wg-armor-spec-limb-lock-examine = [color=#8fb7d6]Фіксація кінцівок:[/color] Прикриту кінцівку можна відсікти, лише якщо один удар завдасть щонайменше {$breakthrough} од. шкоди одного типу.
+wg-armor-spec-limb-lock-total-examine = [color=#8fb7d6]Фіксація кінцівок:[/color] Прикриті кінцівки неможливо відірвати навіть вибухом.
+wg-armor-spec-pain-dampener-examine = [color=#8fb7d6]Приглушення болю:[/color] Діє приблизно як слабке знеболювальне й допомагає триматися на ногах після поранення. Ефект поєднується зі знеболювальними.
+wg-armor-spec-ablative-examine = [color=#8fb7d6]Абляційне покриття (лишилося {$percent}%):[/color] Поглинає половину шкоди від опіків, доки покриття не вичерпається. Відновлюється після кількох секунд без влучань.
+wg-armor-spec-tourniquet-examine = [color=#8fb7d6]Автоматичний турнікет (зарядів: {$charges}/{$max}):[/color] Автоматично накладає турнікет на прикриту кінцівку з артеріальною кровотечею. На кожен турнікет витрачається один заряд. Заряди з часом відновлюються. Медик може послабити його, як звичайний турнікет.
+wg-armor-spec-tourniquet-popup = Костюм затягує турнікет на вашій кінцівці!
 
-wg-armor-spec-cold-sealed-examine = [color=#8fb7d6]Cold-Sealed:[/color] Covered skin is sealed against extreme cold, so you can't suffer frostbite there.
-wg-armor-spec-impact-dampers-examine = [color=#8fb7d6]Impact Dampers:[/color] Being thrown or slammed into something can't dislocate your joints, and blunt impacts need twice the usual force to concuss you.
-wg-armor-spec-overseer-examine = [color=#8fb7d6]Spall Liner, Tendon Guards and Shock-Mounted Padding:[/color] Bullets that get through seldom lodge in your body or leave shrapnel behind, blades can't sever your tendons and blows to the head can't concuss you.
-wg-armor-spec-warden-examine = [color=#8fb7d6]Spall Liner, Tendon Guards and Shock-Absorbers:[/color] Bullets that get through seldom lodge in your body or leave shrapnel behind, blades can't sever your tendons and blunt impacts need twice the usual force to concuss you or bruise your organs.
-wg-armor-spec-enforcer-examine = [color=#8fb7d6]Spall Liner, Tendon Guards and Shock-Absorbers:[/color]
-wg-armor-spec-comedic-examine = [color=#8fb7d6]Comedic Padding:[/color] Hits can't concuss you or dislocate your joints, and blunt hits honk.
-wg-armor-spec-plush-lining-examine = [color=#8fb7d6]Plush Lining:[/color] Soft padding dulls pain about as well as a mild painkiller, helping you stay on your feet when wounded. It stacks with painkillers.
-wg-armor-spec-fire-rated-examine = [color=#8fb7d6]Fire-Rated ({$percent}% left):[/color] Absorbs half of incoming heat damage until the lining is spent. It recovers after a few seconds away from the flames.
+wg-armor-spec-cold-sealed-examine = [color=#8fb7d6]Захист від холоду:[/color] Прикрита шкіра захищена від сильного холоду й обмороження.
+wg-armor-spec-impact-dampers-examine = [color=#8fb7d6]Гасники ударів:[/color] Падіння й зіткнення не можуть вивихнути суглоб. Струс мозку потребує удвічі сильнішого тупого удару.
+wg-armor-spec-overseer-examine = [color=#8fb7d6]Протиуламкова підкладка, захист сухожиль та амортизувальні вставки:[/color] Кулі й уламки, які пробили броню, рідко лишаються в тілі. Леза не можуть перерізати сухожилля, а удари по голові не спричиняють струсу мозку.
+wg-armor-spec-warden-examine = [color=#8fb7d6]Протиуламкова підкладка, захист сухожиль та амортизатори:[/color] Кулі й уламки, які пробили броню, рідко лишаються в тілі, а леза не можуть перерізати сухожилля. Струс мозку або забій внутрішніх органів потребують удвічі сильнішого тупого удару.
+wg-armor-spec-enforcer-examine = [color=#8fb7d6]Протиуламкова підкладка, захист сухожиль та амортизатори:[/color]
+wg-armor-spec-comedic-examine = [color=#8fb7d6]Клоунська підкладка:[/color] Удари не спричиняють струсу мозку чи вивихів. Тупі удари супроводжуються гудком.
+wg-armor-spec-plush-lining-examine = [color=#8fb7d6]Плюшева підкладка:[/color] М’яка підкладка діє приблизно як слабке знеболювальне й допомагає триматися на ногах після поранення. Ефект поєднується зі знеболювальними.
+wg-armor-spec-fire-rated-examine = [color=#8fb7d6]Вогнетривка підкладка (лишилося {$percent}%):[/color] Поглинає половину термічної шкоди, доки підкладка не вичерпається. Відновлюється після кількох секунд поза полум’ям.
 
-wg-armor-spec-plasma-examine = [color=#8fb7d6]Plasma Reserve ({$units}/{$max}u):[/color] Holds universal synthetic plasma for your patients. Use "Transfuse from suit" on a patient beside you to run a line to them; it can't feed you. Refill it by using universal globin packs on the suit.
-wg-armor-spec-plasma-verb-connect = Transfuse from suit
-wg-armor-spec-plasma-verb-disconnect = Disconnect suit line
-wg-armor-spec-plasma-connect-begin-others = {CAPITALIZE(THE($user))} starts running a plasma line into {THE($target)}.
-wg-armor-spec-plasma-connected = You run your suit's plasma line into {THE($target)}.
-wg-armor-spec-plasma-disconnected = The plasma line is taken out of {THE($target)}.
-wg-armor-spec-plasma-line-pulled = The plasma line pulls free of {THE($target)}!
-wg-armor-spec-plasma-cannot = You can't run a line to {THE($target)} from here.
-wg-armor-spec-plasma-empty = Your suit's plasma reserve is empty.
-wg-armor-spec-plasma-ran-dry = Your suit's plasma reserve runs dry and the line comes out.
-wg-armor-spec-plasma-full = The plasma reserve is already full.
-wg-armor-spec-plasma-refilled = You empty the universal globin pack into the plasma reserve ({$units}/{$max}u).
+wg-armor-spec-plasma-examine = [color=#8fb7d6]Запас плазми ({$units}/{$max} од.):[/color] Містить універсальну синтетичну плазму для пацієнтів. Оберіть «Перелити плазму з костюма» біля пацієнта, щоб під’єднати його. Переливання власникові костюма недоступне. Поповнюйте резерв зі стандартних пакетів універсального глобіну.
+wg-armor-spec-plasma-verb-connect = Перелити плазму з костюма
+wg-armor-spec-plasma-verb-disconnect = Від’єднати трубку костюма
+wg-armor-spec-plasma-connect-begin-others = {CAPITALIZE(THE($user))} починає під’єднувати трубку для переливання плазми. Пацієнт: {THE($target)}.
+wg-armor-spec-plasma-connected = Ви під’єднуєте трубку костюма. Пацієнт: {THE($target)}.
+wg-armor-spec-plasma-disconnected = Трубку для переливання плазми від’єднано. Пацієнт: {THE($target)}.
+wg-armor-spec-plasma-line-pulled = Трубку для переливання плазми висмикнуто! Пацієнт: {THE($target)}.
+wg-armor-spec-plasma-cannot = Звідси не вдасться під’єднати трубку. Пацієнт: {THE($target)}.
+wg-armor-spec-plasma-empty = Резерв плазми у вашому костюмі порожній.
+wg-armor-spec-plasma-ran-dry = Запас плазми в костюмі вичерпано. Трубку від’єднано.
+wg-armor-spec-plasma-full = Резерв плазми вже повний.
+wg-armor-spec-plasma-refilled = Ви спорожнюєте пакет універсального глобіну в резерв плазми ({$units}/{$max} од.).
 
-wg-armor-spec-steady-hands-examine = [color=#8fb7d6]Steady Hands:[/color] Light hits won't interrupt your bandaging, splinting, suturing, tourniquets or surgery.
-wg-armor-spec-sterile-examine = [color=#8fb7d6]Sterile Weave:[/color] Wounds under the suit can't get infected, and wounds you treat are left clean.
-wg-armor-spec-stasis-weave-examine-ready = [color=#8fb7d6]Emergency Stasis Weave (ready):[/color] If you go critical, the suit holds all your bleeding for a short while. It takes a few minutes to recharge.
-wg-armor-spec-stasis-weave-examine-charging = [color=#8fb7d6]Emergency Stasis Weave (recharging):[/color] If you go critical, the suit holds all your bleeding for a short while. It takes a few minutes to recharge.
-wg-armor-spec-stasis-weave-fired = The suit's stasis weave locks tight, holding the bleeding!
-wg-armor-spec-servo-examine = [color=#8fb7d6]Servo Assist:[/color] Your tool work (welding, prying, unbolting) goes {$percent}% faster.
-wg-armor-spec-rad-sink-examine = [color=#8fb7d6]Rad Sink:[/color] Absorbs {$percent}% of incoming radiation and slowly sheds the radiation you've already absorbed.
-wg-armor-spec-emp-hardened-examine = [color=#8fb7d6]EMP-Hardened:[/color] EMPs can't drain or disable you or anything you're carrying.
-wg-armor-spec-wildlife-examine = [color=#8fb7d6]Wildlife Padding:[/color] Creatures such as carp, spiders and goliaths deal {$percent}% less damage to you.
-wg-armor-spec-haul-frame-examine = [color=#8fb7d6]Haul Frame:[/color] Dragging bodies, crates and machines doesn't slow you down.
-wg-armor-spec-decon-examine = [color=#8fb7d6]Decon Coating:[/color] Chemicals splashed, sprayed or spilled on you don't soak in, and neither does smoke or foam. Showers and antiseptic still work.
-wg-armor-spec-blast-liner-examine = [color=#8fb7d6]Blast Liner:[/color] Explosions can't take your covered limbs, bruise your organs or cause internal bleeding, though they still hurt.
-wg-armor-spec-thrusters-examine = [color=#8fb7d6]Emergency Thrusters:[/color] Gives you one thruster burst in zero gravity, pushing you the way you're facing. It takes a minute and a half to recharge.
-wg-armor-spec-thrusters-gravity = Your thrusters only work in zero gravity.
-wg-armor-spec-thrusters-fired = Your suit's thrusters fire!
-wg-armor-spec-living-tissue-examine = [color=#8fb7d6]Living Tissue:[/color] Small bleeding wounds under the suit close up on their own. Arterial bleeds still need a medic.
-wg-armor-spec-vow-examine = [color=#8fb7d6]Vow of Silence:[/color] You make no sound when you're hurt, and your footsteps are muffled.
+wg-armor-spec-steady-hands-examine = [color=#8fb7d6]Тверда рука:[/color] Легкі удари не переривають накладання пов’язок, шин, швів і турнікетів або хірургічні операції.
+wg-armor-spec-sterile-examine = [color=#8fb7d6]Стерильне плетіння:[/color] Рани під костюмом не інфікуються, а рани пацієнта лишаються чистими після вашого лікування.
+wg-armor-spec-stasis-weave-examine-ready = [color=#8fb7d6]Аварійне стазисне плетіння (готове):[/color] Якщо ваш стан стане критичним, костюм на короткий час зупинить усі кровотечі. Перезаряджається кілька хвилин.
+wg-armor-spec-stasis-weave-examine-charging = [color=#8fb7d6]Аварійне стазисне плетіння (перезаряджається):[/color] Якщо ваш стан стане критичним, костюм на короткий час зупинить усі кровотечі. Перезаряджається кілька хвилин.
+wg-armor-spec-stasis-weave-fired = Стазисне плетіння костюма затягується й зупиняє кровотечу!
+wg-armor-spec-servo-examine = [color=#8fb7d6]Сервоприводи:[/color] Ви зварюєте, підважуєте й відкручуєте на {$percent}% швидше.
+wg-armor-spec-rad-sink-examine = [color=#8fb7d6]Поглинач радіації:[/color] Поглинає {$percent}% випромінювання й поступово зменшує вже накопичену вами дозу.
+wg-armor-spec-emp-hardened-examine = [color=#8fb7d6]Захист від ЕМІ:[/color] Електромагнітні імпульси не можуть розрядити чи вивести з ладу вас або ваше спорядження.
+wg-armor-spec-wildlife-examine = [color=#8fb7d6]Захист від дикої фауни:[/color] Коропи, павуки, голіафи та інші істоти завдають вам на {$percent}% менше шкоди.
+wg-armor-spec-haul-frame-examine = [color=#8fb7d6]Вантажна рама:[/color] Перетягування тіл, ящиків і машин вас не сповільнює.
+wg-armor-spec-decon-examine = [color=#8fb7d6]Захисне покриття:[/color] Костюм не пропускає розлиті чи розпилені хімікати, дим і піну. Душ і антисептики діють як завжди.
+wg-armor-spec-blast-liner-examine = [color=#8fb7d6]Противибухова підкладка:[/color] Вибухи все одно завдають шкоди, проте не відривають прикритих кінцівок і не спричиняють забоїв органів чи внутрішніх кровотеч.
+wg-armor-spec-thrusters-examine = [color=#8fb7d6]Аварійні рушії:[/color] У невагомості дають один імпульс у напрямку погляду. Перезаряджаються півтори хвилини.
+wg-armor-spec-thrusters-gravity = Ваші рушії працюють лише в невагомості.
+wg-armor-spec-thrusters-fired = Рушії вашого костюма спрацьовують!
+wg-armor-spec-living-tissue-examine = [color=#8fb7d6]Жива тканина:[/color] Невеликі кровоточиві рани під костюмом затягуються самі. Артеріальна кровотеча потребує допомоги медика.
+wg-armor-spec-vow-examine = [color=#8fb7d6]Обітниця мовчання:[/color] Ви не видаєте звуків від поранень, а ваші кроки приглушені.
 
 # Vest specializations
-wg-armor-spec-fast-hands-examine = [color=#8fb7d6]Fast hands:[/color] nothing binds your wrists, so reloads, cuffs, bandages and tool work finish faster.
-wg-armor-spec-low-signature-examine = [color=#8fb7d6]Low signature:[/color] motion trackers don't pick up the wearer.
-wg-armor-spec-unrestricted-examine = [color=#8fb7d6]Unrestricted:[/color] free shoulders, so the guns you hold spread less.
-wg-armor-spec-second-wind-examine = [color=#8fb7d6]Second wind:[/color] once you're badly hurt, a burst of speed to get clear. It comes back once you've healed.
-wg-armor-spec-second-wind-popup = A second wind carries you forward!
+wg-armor-spec-fast-hands-examine = [color=#8fb7d6]Спритні руки:[/color] Нічого не сковує зап’ястки. Ви швидше перезаряджаєте зброю, накладаєте кайданки й пов’язки та працюєте інструментами.
+wg-armor-spec-low-signature-examine = [color=#8fb7d6]Непомітність:[/color] Датчики руху не виявляють того, хто носить цей жилет.
+wg-armor-spec-unrestricted-examine = [color=#8fb7d6]Свобода руху:[/color] Жилет не сковує плечі, тож розкид зброї у ваших руках менший.
+wg-armor-spec-second-wind-examine = [color=#8fb7d6]Друге дихання:[/color] Після тяжкого поранення ви ненадовго прискорюєтеся, щоб утекти. Здатність відновлюється після лікування.
+wg-armor-spec-second-wind-popup = Друге дихання несе вас уперед!

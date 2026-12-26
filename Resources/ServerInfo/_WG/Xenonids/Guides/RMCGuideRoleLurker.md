@@ -1,16 +1,16 @@
-  #Lurker, Tier 2
+  # Скрадач, рівень 2
   <GuideEntityEmbed Entity="CMXenoLurker"/>
-  ##Playing as a Lurker
-  What you lose in speed is gained in health and invisibility, being capable to quickly drag off hosts from the frontline and backline to capture.
+  ## Гра за скрадача
+  Скрадач повільніший, зате має більше здоров’я й може ставати невидимим. Так він швидко відтягує носіїв із передової або вихоплює їх у тилу.
 
-  To execute the Lurker combo, you must first be invisible then leap onto your target. Time your slash to hit after your leap connects and then use Crippling Strike to drag them off and tackle. You can also otherwise continue with a burst of damage.
+  Для комбінації спершу станьте невидимим і стрибніть на ціль. Ударте кігтями одразу після стрибка, а потім застосуйте «Калічний удар», щоб відтягнути й повалити ціль. Можна також продовжити атаку й завдати багато шкоди за короткий час.
 
-  Remember to monitor your invisibility, as it could run out at a inopportune time. You are also not entirely invisible so stick to low light conditions.
+  Стежте, скільки лишилося невидимості. Вас усе одно трохи видно, тож тримайтеся слабко освітлених місць.
 
-  ##Abilities:
-  - **Pounce**: Leap at a target pinning them to the ground only if invisible, this stun is longer than a runner but will root you onto your target unless you slash after.
+  ## Здібності
+  - **Стрибок із засідки** притискає ціль до підлоги, тільки якщо ви невидимі. Оглушення триває довше, ніж у бігуна, але ви лишаєтеся біля цілі, доки не вдарите кігтями.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoPounce"/>
-  - **Turn Invisible**: Become partially invisible, your movement speed is increased but if you attack or pounce your invisibility will wear off.
+  - **Стати невидимим** частково приховує вас і прискорює рух. Атака чи стрибок припиняють невидимість.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoTurnInvisible"/>
-  - **Crippling Strike**: The next target you slash will do more damage and slow them down.
+  - **Калічний удар** посилює наступний удар кігтями й сповільнює ціль.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoCripplingStrike"/>

@@ -1,22 +1,22 @@
-  #Vanguard, Tier 3
+  # Авангард, рівень 3
 
   <GuideEntityEmbed Entity="RMCXenoPraetorianVanguard"/>
 
-  ##Playing as a Vanguard
+  ## Гра за авангард
 
-  What changes from your Base form: You lose a portion of your health, but you are now slightly faster than your base form. You also trade your corrosive acid and spit to get a regenerating shield that perfectly blocks one attack, which recharges out of combat.
+  Це відгалуження втрачає частину здоров’я, їдку кислоту й плювок. Натомість воно рухається трохи швидше й має щит, що повністю блокує один удар і відновлюється поза боєм.
 
-  You gain the ability to use Pierce, that penetrates through opponents, and it will also instantly recharge your shield if you hit 2 targets.
+  «Пронизування» проходить крізь супротивників. Якщо влучите у 2 цілі, щит відновиться миттєво.
 
-  You also gain cleave, which has two states: Root, which will immobilise a target and Fling, which will fling a target away from you.
+  Розмашистий удар має два режими. «Знерухомити» затримує ціль на місці, а «Відкинути» відкидає її від вас.
 
-  Your dash has changed as well, it now has an area slash after you dash. By activating your dash again, you can do the area slash.
+  Після ривка можна вдарити по площі. Для цього активуйте ривок повторно.
 
-  Vanguard is similar to an upgraded Warrior, specializing in consistent melee attacks or doing heavy burst damage and having a dash ability. They can combine multiple abilities to deal bursts of damage from around corners or just frontline combat.
+  Авангард нагадує посиленого воїна: стабільно завдає шкоди зблизька, може швидко провести серію атак і має ривок. Поєднуйте здібності, щоб завдати великої шкоди з-за рогу або на передовій.
 
-  ##Abilities:
-  - **[color=green]PASSIVE[/color]**: You are granted a shield that perfectly blocks one attack and rapidly decays after you're hit. The shield recharges while out of combat.
-  - **Pierce**: Stab through your enemies with your tail against hosts. If you hit two people with your pierce, your shield is instantly recharged. This ability does slight extra damage than normal slash. The ability also has slight AP (armor piercing).
-  - **Blitz**: Charge through enemies with a range of 4 tiles. Upon stopping, activate again to do an AoE slash in a 3x3 tile range, otherwise the ability will activate automatically after a 3 second delay. If the AoE slash hits, it will instantly regenerate your shield.
-  - **Root**: Immobilizes your target shortly, making them a sitting duck. Shares cooldown with Fling.
-  - **Fling**: Flings your target away from you, sending them flying backwards. Shares cooldown with Root.
+  ## Здібності
+  - **[color=green]ПАСИВНА[/color]**. Щит повністю блокує один удар і швидко згасає після влучання. Відновлюється поза боєм.
+  - **Пронизування** пробиває ворогів хвостом. Якщо влучить у двох, щит миттєво відновиться. Завдає трохи більше шкоди за звичайний удар кігтями й частково пробиває броню.
+  - **Стрімкий ривок** кидає вас крізь ворогів на відстань до 4 клітинок. Коли зупинитеся, застосуйте його знову, щоб завдати удару по ділянці 3×3 клітинки. Через 3 секунди удар спрацює сам. Влучання миттєво відновлює щит.
+  - **Знерухомити** ненадовго фіксує ціль на місці. Має спільний час відновлення з відкиданням.
+  - **Відкинути** жбурляє ціль від вас. Має спільний час відновлення зі знерухомленням.

@@ -1,63 +1,63 @@
-wg-planet-scan-tag = SANCTIONED
-wg-planet-scan-tag-unsanctioned = UNSANCTIONED
-wg-planet-scan-tag-body = NO SURFACE
-wg-planet-scan-range = Range
-wg-planet-scan-metres = {$metres} m
-wg-planet-scan-kilometres = {$kilometres} km
-wg-planet-scan-no-surface = No landing surface charted.
-wg-planet-scan-gravity = Gravity
+wg-planet-scan-tag = ВХІД ДОЗВОЛЕНО
+wg-planet-scan-tag-unsanctioned = ВХІД ЗАБОРОНЕНО
+wg-planet-scan-tag-body = БЕЗ ПОВЕРХНІ
+wg-planet-scan-range = Відстань
+wg-planet-scan-metres = {$metres} м
+wg-planet-scan-kilometres = {$kilometres} км
+wg-planet-scan-no-surface = Придатну для посадки поверхню не нанесено на мапу.
+wg-planet-scan-gravity = Гравітація
 wg-planet-scan-gravity-value = {$gravity} g
-wg-planet-scan-lift = Ship's lift
-wg-planet-scan-lift-value = {$percent}% of weight
-wg-planet-scan-air = Air
-wg-planet-scan-air-breathable = {$pressure} kPa, breathable
-wg-planet-scan-air-unbreathable = {$pressure} kPa, unbreathable
-wg-planet-scan-temperature = Temperature
+wg-planet-scan-lift = Підйомна сила судна
+wg-planet-scan-lift-value = {$percent}% від ваги
+wg-planet-scan-air = Повітря
+wg-planet-scan-air-breathable = {$pressure} кПа, придатне для дихання
+wg-planet-scan-air-unbreathable = {$pressure} кПа, непридатне для дихання
+wg-planet-scan-temperature = Температура
 wg-planet-scan-temperature-value = {$celsius} °C
-wg-planet-scan-no-hazards = No known hazards.
-wg-planet-scan-sites = Known sites
+wg-planet-scan-no-hazards = Відомих небезпек немає.
+wg-planet-scan-sites = Відомі об’єкти
 wg-planet-scan-sites-count = {$count}
-wg-planet-scan-unsurveyed = not surveyed
+wg-planet-scan-unsurveyed = не обстежено
 wg-planet-scan-site-kind = {$kind ->
-    [Building] Buildings
-    [House] Houses
-    [Fuel] Fuel stops
-    [Vault] Vaults
-    [Facility] Facilities
-    [City] Cities
-    [Camp] Camps
-    [Wreck] Wrecks
-    [Depot] Cargo depots
-    [Hive] Xenonid hives
-   *[other] Unidentified
+    [Building] Будівлі
+    [House] Житлові будинки
+    [Fuel] Заправки
+    [Vault] Сховища
+    [Facility] Комплекси
+    [City] Міста
+    [Camp] Табори
+    [Wreck] Уламки суден
+    [Depot] Вантажні депо
+    [Hive] Вулики ксенонідів
+   *[other] Невідомі об’єкти
 }
-wg-planet-scan-depot = {$depot}: land on its berths
+wg-planet-scan-depot = {$depot}: сідайте на його посадкових майданчиках
 wg-planet-scan-site-kind-count = {$count}
-wg-planet-scan-landing = Landing zone
-wg-planet-scan-landing-clear = {$radius} m clear at centre
-wg-planet-scan-landing-none = none kept clear
-wg-planet-scan-contacts = Contacts
-wg-planet-scan-contacts-value = {$vessels} ships, {$people} people
+wg-planet-scan-landing = Зона посадки
+wg-planet-scan-landing-clear = Радіус вільного простору в центрі: {$radius} м
+wg-planet-scan-landing-none = розчищеної ділянки немає
+wg-planet-scan-contacts = Контакти
+wg-planet-scan-contacts-value = Суден: {$vessels}, людей: {$people}
 
-wg-planet-scan-hazard-unsanctioned = Unsanctioned: no law enforcement
-wg-planet-scan-hazard-air = Unbreathable air
-wg-planet-scan-hazard-toxic = Toxic air
-wg-planet-scan-hazard-cold = Lethal cold
-wg-planet-scan-hazard-heat = Lethal heat
-wg-planet-scan-hazard-gravity = Heavy gravity
-wg-planet-scan-hazard-thunderstorms = Thunderstorms
-wg-planet-scan-hazard-ash-storms = Ash storms
-wg-planet-scan-hazard-dust-storms = Dust storms
-wg-planet-scan-hazard-snowstorms = Snowstorms
-wg-planet-scan-hazard-blood-storms = Blood storms
-wg-planet-scan-hazard-lava = Lava flows
-wg-planet-scan-hazard-plasma = Plasma pools
-wg-planet-scan-hazard-wildlife = Hostile wildlife
-wg-planet-scan-hazard-biohazard = Biohazard quarantine
+wg-planet-scan-hazard-unsanctioned = Вхід заборонено. Правоохоронців немає
+wg-planet-scan-hazard-air = Повітря непридатне для дихання
+wg-planet-scan-hazard-toxic = Токсичне повітря
+wg-planet-scan-hazard-cold = Смертельний холод
+wg-planet-scan-hazard-heat = Смертельна спека
+wg-planet-scan-hazard-gravity = Сильна гравітація
+wg-planet-scan-hazard-thunderstorms = Грози
+wg-planet-scan-hazard-ash-storms = Попільні бурі
+wg-planet-scan-hazard-dust-storms = Пилові бурі
+wg-planet-scan-hazard-snowstorms = Заметілі
+wg-planet-scan-hazard-blood-storms = Криваві бурі
+wg-planet-scan-hazard-lava = Потоки лави
+wg-planet-scan-hazard-plasma = Калюжі плазми
+wg-planet-scan-hazard-wildlife = Агресивна фауна
+wg-planet-scan-hazard-biohazard = Карантин через біологічну небезпеку
 
-wg-planet-scan-climate-verda = Temperate grassland, wet
-wg-planet-scan-climate-fervidus = Volcanic basalt plains
-wg-planet-scan-climate-merak = Hot desert with oases
-wg-planet-scan-climate-aerumna = Dim fungal forest
-wg-planet-scan-climate-thrascias = Frozen ice and crystal fields
-wg-planet-scan-climate-carcinoma = Living flesh, blood rivers
+wg-planet-scan-climate-verda = Вологі луки помірного поясу
+wg-planet-scan-climate-fervidus = Вулканічні базальтові рівнини
+wg-planet-scan-climate-merak = Спекотна пустеля з оазами
+wg-planet-scan-climate-aerumna = Напівтемний грибний ліс
+wg-planet-scan-climate-thrascias = Крижані рівнини й кристалічні поля
+wg-planet-scan-climate-carcinoma = Жива плоть і ріки крові

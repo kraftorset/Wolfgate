@@ -83,157 +83,157 @@ wg-contract-callin-commend = Подяка
 wg-contract-callin-commend-desc = Замовник назве ваше ім’я й оголосить подяку в каналі логістики.
 wg-contract-callin-drill = Видобувний бур напрокат
 wg-contract-callin-drill-desc = Видобувний бур позичають на 45 хвилин.
-wg-contract-callin-voucher = Drydock voucher
-wg-contract-callin-voucher-desc = Pays for one full repair of any ship at the Anvilhold Drydock.
-wg-contract-callin-meal = Rations and a medkit
-wg-contract-callin-meal-desc = A box of rations and a first aid kit.
-wg-contract-callin-pod = Supply drop
-wg-contract-callin-pod-desc = A pod with rations, medkits and a spare air tank, dropped close to you. Only works on a world's surface.
-wg-contract-callin-rations = Ration crate
-wg-contract-callin-rations-desc = A full crate of field rations, delivered where you're standing.
-wg-contract-callin-scanner = Anomaly scanner loan
-wg-contract-callin-scanner-desc = An anomaly scanner on loan for 45 minutes.
-wg-contract-callin-scrip-tsf = Military credits
-wg-contract-callin-scrip-tsf-desc = 3 UN military credits to spend at the requisition station.
-wg-contract-callin-scrip-pdv = Data chits
-wg-contract-callin-scrip-pdv-desc = 3 data chits to spend at the requisition station.
-wg-contract-callin-scrip-asf = Reward grants
-wg-contract-callin-scrip-asf-desc = 3 reward grants to spend at the grant kiosk.
-wg-contract-callin-scrip-mmc = Industrial credits
-wg-contract-callin-scrip-mmc-desc = 3 MMC industrial credits to spend at the requisition kiosk.
-wg-contract-callin-stabiliser = Drift stabiliser loan
-wg-contract-callin-stabiliser-desc = A Drift stabiliser flatpack on loan for 60 minutes. It's taken back when the time is up, even if you've built it.
-wg-contract-callin-crate = Ship component crate
-wg-contract-callin-crate-desc = One crate of ship components. Unlike most things here, it can be sold.
-wg-contract-callin-hidden-market = Hidden market access
-wg-contract-callin-hidden-market-desc = Shows Helios and the Underground's fence in your Market app's Underground tab for the rest of the shift, with their prices, wants and alerts.
-wg-contract-callin-hidden-market-feed = Hidden market feed
-wg-contract-callin-hidden-market-feed-desc = Sevastopol's feed on the hidden markets. Shows Helios and the Underground's fence in your Market app's Underground tab for the rest of the shift.
+wg-contract-callin-voucher = Ваучер на ремонт
+wg-contract-callin-voucher-desc = Покриває один повний ремонт будь-якого корабля в сухому доку Анвілголд.
+wg-contract-callin-meal = Пайки й аптечка
+wg-contract-callin-meal-desc = Коробка пайків і аптечка першої допомоги.
+wg-contract-callin-pod = Капсула постачання
+wg-contract-callin-pod-desc = Капсулу з пайками, аптечками й запасним балоном повітря скинуть поблизу вас. Виклик доступний з поверхні планети.
+wg-contract-callin-rations = Ящик пайків
+wg-contract-callin-rations-desc = Повний ящик польових пайків доставлять туди, де ви стоїте.
+wg-contract-callin-scanner = Сканер аномалій напрокат
+wg-contract-callin-scanner-desc = Сканер аномалій позичають на 45 хвилин.
+wg-contract-callin-scrip-tsf = Військові кредити
+wg-contract-callin-scrip-tsf-desc = 3 військові кредити ООН для пункту постачання.
+wg-contract-callin-scrip-pdv = Жетони даних
+wg-contract-callin-scrip-pdv-desc = 3 жетони даних для пункту постачання.
+wg-contract-callin-scrip-asf = Гранти АСФ
+wg-contract-callin-scrip-asf-desc = 3 гранти АСФ, які можна витратити в кіоску грантів.
+wg-contract-callin-scrip-mmc = Промислові кредити
+wg-contract-callin-scrip-mmc-desc = 3 промислові кредити ММК для кіоску постачання.
+wg-contract-callin-stabiliser = Стабілізатор дрейфу напрокат
+wg-contract-callin-stabiliser-desc = Комплект для складання стабілізатора дрейфу на 60 хвилин. Після цього його заберуть, навіть якщо ви вже зібрали пристрій.
+wg-contract-callin-crate = Ящик корабельних запчастин
+wg-contract-callin-crate-desc = Один ящик корабельних запчастин, який можна перепродати.
+wg-contract-callin-hidden-market = Доступ до прихованих ринків
+wg-contract-callin-hidden-market-desc = До кінця зміни у вкладці «Підпілля» застосунку «Ринок» буде видно ринок Геліоса й скупника Підпілля, їхні ціни, запити та сповіщення.
+wg-contract-callin-hidden-market-feed = Зведення з прихованих ринків
+wg-contract-callin-hidden-market-feed-desc = Зведення із Севастополя відкриває ринок Геліоса й скупника Підпілля у вкладці «Підпілля» застосунку «Ринок» до кінця зміни.
 
 ## Shops: chits and the contractor short of hands
 
-wg-contract-price-chit = Shop chit
-wg-contract-price-card = Loyalty card
-wg-contract-price-and-card = {$rule}, and a loyalty card
-wg-contract-price-short-handed = Thanks from {$contractor}
-wg-contract-chit-spent = The {$chit} is spent.
-wg-contract-chit-examine = {$percent}% off {$reusable ->
-    [true] every purchase
-   *[false] one purchase
-} at {$station} ({$services}).
+wg-contract-price-chit = Купон на знижку
+wg-contract-price-card = Картка лояльності
+wg-contract-price-and-card = {$rule} та картка лояльності
+wg-contract-price-short-handed = Подяка від замовника «{$contractor}»
+wg-contract-chit-spent = Купон «{$chit}» використано.
+wg-contract-chit-examine = Знижка {$percent}% на {$reusable ->
+    [true] кожну покупку
+   *[false] одну покупку
+} на станції «{$station}» ({$services}).
 wg-contract-chit-examine-anywhere = {$percent ->
-    [100] Covers up to {$max} thalers of {$services} anywhere.
-   *[other] {$percent}% off {$services} anywhere, up to {$max} thalers off.
+    [100] Покриває до {$max} талерів за послуги «{$services}» у будь-якому пункті.
+   *[other] Знижка {$percent}% на послуги «{$services}» у будь-якому пункті, до {$max} талерів.
 }
-wg-contract-chit-replaces = It doesn't add to other discounts: you pay the lower of the two prices, and it's only spent if its price is the lower one.
-wg-contract-chit-bound = It's made out to {$name} and only works for them.
-wg-contract-chip-short-handed = Short-handed
-wg-contract-short-handed-radio = {$contractor} is short-handed this shift. Finish a job for it and you get {$percent}% off at {$station} until the shift ends.
-wg-contract-short-handed-note = {$contractor} is short-handed this shift. Finish a job for it and you get {$percent}% off at {$station} until the shift ends.
-wg-contract-short-handed-thanks = {$contractor} thanks you: {$percent}% off at its station for the rest of the shift.
+wg-contract-chit-replaces = З двох знижок діє та, що дає нижчу ціну. Купон витрачається, якщо саме він дає нижчу ціну.
+wg-contract-chit-bound = Купон оформлено на ім’я «{$name}» і діє лише для цієї особи.
+wg-contract-chip-short-handed = Бракує працівників
+wg-contract-short-handed-radio = Замовнику «{$contractor}» у цій зміні бракує людей. Виконайте його завдання й отримайте знижку {$percent}% на станції «{$station}» до кінця зміни.
+wg-contract-short-handed-note = Замовнику «{$contractor}» у цій зміні бракує людей. Виконайте його завдання й отримайте знижку {$percent}% на станції «{$station}» до кінця зміни.
+wg-contract-short-handed-thanks = Замовник «{$contractor}» дякує вам і надає знижку {$percent}% на своїй станції до кінця зміни.
 
 ## The counter, and favours that call on other systems
 
-wg-contract-callin-tow-kit = Tow kit
-wg-contract-callin-tow-kit-desc = 30 m of tow cable and a tether installer, both to keep.
-wg-contract-callin-recall = Recall beacon
-wg-contract-callin-recall-desc = Use it in your hand and keep hold of it. After 15 seconds it takes you to their station. Single use.
-wg-contract-callin-deposit-voucher = Deposit box voucher
-wg-contract-callin-deposit-voucher-desc = Up to 1,000,000 thalers off one safety deposit box at any station that rents them. It takes the place of a standing discount and doesn't add to it.
-wg-contract-callin-tug = Luggage tug loan
-wg-contract-callin-tug-desc = A tug and 2 trolleys on loan for 60 minutes, for moving crates around a station.
-wg-contract-callin-maintenance-pass = Maintenance pass
-wg-contract-callin-maintenance-pass-desc = Opens the station's maintenance doors while you hold it. On loan for 30 minutes.
-wg-contract-callin-jetpack-buy = Jetpack
-wg-contract-callin-jetpack-buy-desc = A filled jetpack to keep.
-wg-contract-callin-warrants = Warrant intel
-wg-contract-callin-warrants-desc = Marks every open warrant on your current world on radar and tells you where each target is.
-wg-contract-callin-drill-buy = Mining drill
-wg-contract-callin-drill-buy-desc = A mining drill to keep.
-wg-contract-callin-drydock-note = Drydock credit note
-wg-contract-callin-drydock-note-desc = Covers up to 15,000 thalers of drift cleaning, repairs or refits at any drydock that takes thalers.
-wg-contract-callin-market-tip = Market tip
-wg-contract-callin-market-tip-desc = Tells you which 3 goods are selling furthest above their usual price right now, and where.
-wg-contract-callin-exchange-tsf = Exchange for military credits
-wg-contract-callin-exchange-tsf-desc = Trade 5 of any other faction's scrip from your hand for 3 UN military credits.
-wg-contract-callin-exchange-pdv = Exchange for data chits
-wg-contract-callin-exchange-pdv-desc = Trade 5 of any other faction's scrip from your hand for 3 data chits.
-wg-contract-callin-exchange-asf = Exchange for reward grants
-wg-contract-callin-exchange-asf-desc = Trade 5 of any other faction's scrip from your hand for 3 reward grants.
-wg-contract-callin-exchange-mmc = Exchange for industrial credits
-wg-contract-callin-exchange-mmc-desc = Trade 5 of any other faction's scrip from your hand for 3 MMC industrial credits.
-wg-contract-callin-medkit-buy = First aid kit
-wg-contract-callin-medkit-buy-desc = A full first aid kit.
-wg-contract-callin-rations-buy = Ration crate
-wg-contract-callin-rations-buy-desc = A full crate of field rations, delivered where you're standing.
-wg-contract-callin-combat-medkit-buy = Combat medkit
-wg-contract-callin-combat-medkit-buy-desc = A full combat medkit.
-wg-contract-callin-fuel-note = Counter credit note
-wg-contract-callin-fuel-note-desc = Covers up to 5,000 thalers at any trader's counter, refuelling included.
-wg-contract-callin-licence = Import licence
-wg-contract-callin-licence-desc = Lets you buy 3 more crates of capped luxury goods from each station's vendors for the rest of the shift.
-wg-contract-callin-scanner-buy = Anomaly scanner
-wg-contract-callin-scanner-buy-desc = An anomaly scanner to keep.
-wg-contract-callin-escort = Escort wing
-wg-contract-callin-escort-desc = Two of their armed ships escort yours for 20 minutes. They only fire on ADS and Reaver ships. Call it in from aboard a ship in open space.
-wg-contract-callin-relay-buy = Relay anchor
-wg-contract-callin-relay-buy-desc = A relay anchor flatpack to build and keep.
-wg-contract-callin-vehicle = Vehicle loan
-wg-contract-callin-vehicle-desc = A drop beacon for an ATV, on loan for 60 minutes. Use it outdoors on open ground.
-wg-contract-callin-quiet-exit = Recall beacon
-wg-contract-callin-quiet-exit-desc = Takes you to the Vipers' office at Camelot. Use it in your hand and keep hold of it for 15 seconds. Single use.
-wg-contract-callin-loyalty-card = Loyalty card
-wg-contract-callin-loyalty-card-desc = 10% off every purchase at their station's shops, on top of any other discount. It's made out to you and only works for you.
-wg-contract-callin-commendation-ribbon = Commendation ribbon
-wg-contract-callin-commendation-ribbon-desc = A ribbon for long service with them, worn at the neck.
-wg-contract-callin-item-loyalty-card = {$contractor} loyalty card
-wg-contract-callin-item-ribbon = {$contractor} commendation ribbon
-wg-contract-callin-item-ribbon-desc = Awarded by {$contractor} for long service.
+wg-contract-callin-tow-kit = Буксирний комплект
+wg-contract-callin-tow-kit-desc = 30 м буксирного троса й пристрій для його кріплення залишаються у вас.
+wg-contract-callin-recall = Маяк повернення
+wg-contract-callin-recall-desc = Активуйте маяк і тримайте його в руці. Через 15 секунд він перенесе вас на станцію замовника. Одноразовий.
+wg-contract-callin-deposit-voucher = Ваучер на банківську комірку
+wg-contract-callin-deposit-voucher-desc = До 1 000 000 талерів знижки на одну банківську комірку на будь-якій станції, де їх здають. Ваучер замінює знижку за репутацію.
+wg-contract-callin-tug = Багажний тягач напрокат
+wg-contract-callin-tug-desc = Тягач і 2 візки на 60 хвилин для перевезення ящиків станцією.
+wg-contract-callin-maintenance-pass = Перепустка до технічних приміщень
+wg-contract-callin-maintenance-pass-desc = Відчиняє службові двері станції, поки ви тримаєте перепустку. Діє 30 хвилин.
+wg-contract-callin-jetpack-buy = Реактивний ранець
+wg-contract-callin-jetpack-buy-desc = Заправлений реактивний ранець залишається у вас.
+wg-contract-callin-warrants = Дані про розшук
+wg-contract-callin-warrants-desc = Показує на радарі всі чинні ордери на цій планеті й повідомляє, де кожна ціль.
+wg-contract-callin-drill-buy = Видобувний бур
+wg-contract-callin-drill-buy-desc = Видобувний бур залишається у вас.
+wg-contract-callin-drydock-note = Сертифікат сухого доку
+wg-contract-callin-drydock-note-desc = Покриває до 15 000 талерів за очищення від дрейфу, ремонт чи переобладнання в будь-якому сухому доку, що приймає талери.
+wg-contract-callin-market-tip = Ринкова підказка
+wg-contract-callin-market-tip-desc = Показує три товари, ціни на які зараз найбільше перевищують звичайні, та місця, де їх можна продати.
+wg-contract-callin-exchange-tsf = Обмін на військові кредити
+wg-contract-callin-exchange-tsf-desc = Візьміть у руку 5 одиниць валюти іншої фракції, щоб обміняти їх на 3 військові кредити ООН.
+wg-contract-callin-exchange-pdv = Обмін на жетони даних
+wg-contract-callin-exchange-pdv-desc = Візьміть у руку 5 одиниць валюти іншої фракції, щоб обміняти їх на 3 жетони даних.
+wg-contract-callin-exchange-asf = Обмін на гранти АСФ
+wg-contract-callin-exchange-asf-desc = Візьміть у руку 5 одиниць валюти іншої фракції, щоб обміняти їх на 3 гранти АСФ.
+wg-contract-callin-exchange-mmc = Обмін на промислові кредити
+wg-contract-callin-exchange-mmc-desc = Візьміть у руку 5 одиниць валюти іншої фракції, щоб обміняти їх на 3 промислові кредити ММК.
+wg-contract-callin-medkit-buy = Аптечка першої допомоги
+wg-contract-callin-medkit-buy-desc = Повністю укомплектована аптечка першої допомоги.
+wg-contract-callin-rations-buy = Ящик пайків
+wg-contract-callin-rations-buy-desc = Повний ящик польових пайків доставлять туди, де ви стоїте.
+wg-contract-callin-combat-medkit-buy = Бойова аптечка
+wg-contract-callin-combat-medkit-buy-desc = Повністю укомплектована бойова аптечка.
+wg-contract-callin-fuel-note = Сертифікат для розрахунку в торговців
+wg-contract-callin-fuel-note-desc = Покриває до 5 000 талерів у будь-якого торговця, зокрема за заправку.
+wg-contract-callin-licence = Ліцензія на імпорт
+wg-contract-callin-licence-desc = До кінця зміни дає змогу купити в торговців кожної станції ще 3 ящики предметів розкоші понад установлений ліміт.
+wg-contract-callin-scanner-buy = Сканер аномалій
+wg-contract-callin-scanner-buy-desc = Сканер аномалій залишається у вас.
+wg-contract-callin-escort = Ланка супроводу
+wg-contract-callin-escort-desc = Два озброєні кораблі супроводжують ваш корабель 20 хвилин. Вони відкривають вогонь лише по кораблях ADS і рейверів. Виклик доступний з борту корабля у відкритому космосі.
+wg-contract-callin-relay-buy = Якір ретранслятора
+wg-contract-callin-relay-buy-desc = Комплект для складання якоря ретранслятора, який залишиться у вас.
+wg-contract-callin-vehicle = Всюдихід напрокат
+wg-contract-callin-vehicle-desc = Маяк виклику всюдихода на 60 хвилин. Активуйте його надворі на відкритій місцевості.
+wg-contract-callin-quiet-exit = Маяк повернення
+wg-contract-callin-quiet-exit-desc = Переносить до офісу «Вайпера» на Камелоті. Активуйте маяк і тримайте його в руці 15 секунд. Одноразовий.
+wg-contract-callin-loyalty-card = Картка лояльності
+wg-contract-callin-loyalty-card-desc = Додаткова знижка 10% на кожну покупку в крамницях станції замовника. Іменна картка діє лише для вас.
+wg-contract-callin-commendation-ribbon = Нагородна стрічка
+wg-contract-callin-commendation-ribbon-desc = Нагородна стрічка за тривалу службу. Носять на шиї.
+wg-contract-callin-item-loyalty-card = картка лояльності «{$contractor}»
+wg-contract-callin-item-ribbon = нагородна стрічка «{$contractor}»
+wg-contract-callin-item-ribbon-desc = Відзнака за тривалу службу від «{$contractor}».
 
-wg-contract-callin-exchange-none = Hold at least {$count} of another faction's scrip in your hand.
-wg-contract-callin-escort-no-ship = An escort wing can only meet a ship in open space. Call it in from aboard one.
-wg-contract-callin-escort-coming = An escort wing is on its way to {$ship}.
-wg-contract-callin-tip-none = Nothing is selling above its usual price right now.
-wg-contract-callin-tip = Best prices right now:
-wg-contract-callin-tip-line = {$good}: {$pay} thalers at {$station}.
-wg-contract-callin-licence-granted = You can buy {$count} more crates of capped goods from each station's vendors until the shift ends.
-wg-contract-callin-warrants-no-world = Warrant intel only covers the world you're on. Call it in from one.
-wg-contract-callin-warrants-none = There are no open warrants on this world.
+wg-contract-callin-exchange-none = Візьміть у руку щонайменше {$count} одиниць валюти іншої фракції.
+wg-contract-callin-escort-no-ship = Ланка супроводу може зустріти корабель лише у відкритому космосі. Викличте її з борту.
+wg-contract-callin-escort-coming = Ланка супроводу прямує до корабля «{$ship}».
+wg-contract-callin-tip-none = Зараз жоден товар не продається дорожче за звичайну ціну.
+wg-contract-callin-tip = Найкращі ціни зараз
+wg-contract-callin-tip-line = {$good} — {$pay} тал. на станції «{$station}».
+wg-contract-callin-licence-granted = До кінця зміни ви можете купити в торговців кожної станції ще {$count} ящиків товарів понад установлений ліміт.
+wg-contract-callin-warrants-no-world = Дані про розшук доступні для планети, з якої ви їх запитуєте.
+wg-contract-callin-warrants-none = На цій планеті немає чинних ордерів.
 wg-contract-callin-warrants-found = {$count ->
-    [one] One open warrant on this world, now marked on radar:
-   *[other] {$count} open warrants on this world, now marked on radar:
+    [1] На цій планеті один чинний ордер. Його позначено на радарі.
+   *[other] Чинних ордерів на планеті — {$count}. Їх позначено на радарі.
 }
-wg-contract-callin-warrants-line = {$name}, near {$x}, {$y}.
+wg-contract-callin-warrants-line = {$name}, поблизу координат {$x}, {$y}.
 
-wg-contract-recall-armed = The beacon is counting down from {$seconds} seconds. Keep hold of it.
-wg-contract-recall-cancelled = You cancel the beacon.
-wg-contract-recall-nowhere = The beacon can't find a station to take you to.
-wg-contract-recall-contained = The beacon can't pull you out of there.
-wg-contract-recall-done = The beacon brings you to {$station}.
-wg-contract-hull-locked = You need to be {$rank} or higher with {$contractor} to buy this hull.
+wg-contract-recall-armed = Маяк почав відлік із {$seconds} с. Тримайте його в руці.
+wg-contract-recall-cancelled = Виклик маяка скасовано.
+wg-contract-recall-nowhere = Маяк не знайшов станції для повернення.
+wg-contract-recall-contained = Маяк не може перенести вас звідси.
+wg-contract-recall-done = Маяк переносить вас на станцію «{$station}».
+wg-contract-hull-locked = Щоб придбати цей корпус, потрібен ранг «{$rank}» або вищий у замовника «{$contractor}».
 
-wg-contract-newcomer-pay = Your first contract this shift pays {$percent}% more: {$pay} thalers on top.
-wg-contract-retainer = {$contractor} pays you its retainer for the shift: {$pay} thalers.
-wg-contract-buy-back = {$contractor} pays {$percent}% over the usual rate for your goods: {$pay} thalers on top.
-wg-contract-price-sale-day = Sale day at {$station}
-wg-contract-chip-sale-day = Sale day
-wg-contract-sale-day-radio = Sale day at {$station}: {$percent}% off every vending machine aboard until the shift ends.
-wg-contract-sale-day-note = It's sale day at {$station}: {$percent}% off every vending machine aboard until the shift ends.
+wg-contract-newcomer-pay = Оплату за ваш перший контракт у цій зміні збільшено на {$percent}%. Доплата — {$pay} тал.
+wg-contract-retainer = Замовник «{$contractor}» виплачує вам {$pay} тал. за готовність працювати протягом зміни.
+wg-contract-buy-back = Замовник «{$contractor}» платить за ваші товари на {$percent}% понад звичайну ставку. Доплата — {$pay} тал.
+wg-contract-price-sale-day = День знижок на станції «{$station}»
+wg-contract-chip-sale-day = День знижок
+wg-contract-sale-day-radio = На станції «{$station}» день знижок. До кінця зміни всі торговельні автомати на борту дають знижку {$percent}%.
+wg-contract-sale-day-note = На станції «{$station}» день знижок. До кінця зміни всі торговельні автомати на борту дають знижку {$percent}%.
 
-wg-contract-location-pests = Loose aboard {$station}. No ship needed.
+wg-contract-location-pests = Шкідники розбіглися станцією «{$station}». Корабель не потрібен.
 wg-contract-objective-pests = {$active ->
-    [true] Kill the vermin ({$done}/{$count})
-   *[false] Kill {$count} vermin
+    [true] Знищити шкідників ({$done}/{$count})
+   *[false] Знищити шкідників. Ціль — {$count}
 }
 
-wg-encounter-name-favour-escort-tsf = UN escort wing {$designation}
-wg-encounter-name-favour-escort-pdv = Vanguard escort wing {$designation}
-wg-encounter-name-ferry = Port Authority ferry {$designation}
-wg-encounter-announce-ferry = This is {$name}, the Port Authority ferry, calling at {$stops} stations, first {$destination}. Passengers can board or leave while we're docked. The ride is free.
-wg-contract-callin-loaner = Loaner shuttle
-wg-contract-callin-loaner-desc = A Port Authority Guppy, docked at the station you're on and lent for 45 minutes. It flies itself back once the time is up and nobody is aboard.
-wg-contract-callin-loaner-none = There's nowhere here to dock a loaner. Call it in from aboard a station.
-wg-contract-callin-loaner-docked = {$ship} is docked at {$station} and yours for {$minutes} minutes.
-wg-contract-callin-loaner-due = {$ship} is due back. Get off and it flies home on its own.
-wg-contract-callin-loaner-gone = {$ship} has gone back to the Port Authority.
-wg-contract-callin-loaner-taken = {$ship} is overdue and has gone back to the Port Authority. You were dropped off at the station it was lent from.
+wg-encounter-name-favour-escort-tsf = Ланка супроводу ООН {$designation}
+wg-encounter-name-favour-escort-pdv = Ланка супроводу ПДВ {$designation}
+wg-encounter-name-ferry = Пором портової адміністрації {$designation}
+wg-encounter-announce-ferry = На зв’язку «{$name}», пором портової адміністрації. На маршруті {$stops} зупинок. Перша — «{$destination}». Під час стоянки можна сісти або вийти. Проїзд безкоштовний.
+wg-contract-callin-loaner = Шатл напрокат
+wg-contract-callin-loaner-desc = Шатл «Гупі» портової адміністрації, пришвартований до вашої станції, позичають на 45 хвилин. Коли час спливе й усі вийдуть, шатл повернеться сам.
+wg-contract-callin-loaner-none = Тут немає місця для стикування шатла. Викличте його зі станції.
+wg-contract-callin-loaner-docked = Шатл «{$ship}» пришвартовано до станції «{$station}». Він у вашому розпорядженні на {$minutes} хв.
+wg-contract-callin-loaner-due = Час повертати шатл «{$ship}». Вийдіть із нього, і він сам полетить назад.
+wg-contract-callin-loaner-gone = Шатл «{$ship}» повернувся до портової адміністрації.
+wg-contract-callin-loaner-taken = Термін оренди сплив. Шатл «{$ship}» повернувся до портової адміністрації. Вас висадили на станції, де ви його позичили.

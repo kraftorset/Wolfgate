@@ -1,37 +1,37 @@
 # Core vehicle features (overcharge, horn, spotlight) and the hardpoint window.
-ent-WGActionVehicleOvercharge = Overcharge engine
-    .desc = Pushes the engine past its limit for a few seconds of extra top speed. It needs time to recover afterwards.
+ent-WGActionVehicleOvercharge = Форсувати двигун
+    .desc = На кілька секунд збільшує максимальну швидкість, змушуючи двигун працювати понад норму. Після цього двигуну потрібен час на відновлення.
 
-rmc-hardpoint-ui-title = Hardpoints
-rmc-hardpoint-ui-empty-slot = Empty
-rmc-hardpoint-ui-removing = Removing...
+rmc-hardpoint-ui-title = Вузли кріплення
+rmc-hardpoint-ui-empty-slot = Порожньо
+rmc-hardpoint-ui-removing = Знімається…
 rmc-hardpoint-ui-integrity = {$current}/{$max} ({$percent}%)
 
-wg-vehicles-hardpoint-ui-heading = Vehicle Hardpoints
-wg-vehicles-hardpoint-ui-frame-integrity = Frame Integrity
+wg-vehicles-hardpoint-ui-heading = Вузли кріплення машини
+wg-vehicles-hardpoint-ui-frame-integrity = Цілісність рами
 wg-vehicles-hardpoint-ui-part-integrity = {$current}/{$max}
-wg-vehicles-hardpoint-ui-open-slot = Open: {$slot}
+wg-vehicles-hardpoint-ui-open-slot = Вільний вузол: {$slot}
 wg-vehicles-hardpoint-ui-nested-slot = {$parent} / {$slot}
 
-cmd-rmc_vehicle_hardpoint-desc = Toggles the vehicle hardpoint overlay: turret anchors and offsets.
-cmd-rmc_vehicle_hardpoint-help = Usage: {$command}
+cmd-rmc_vehicle_hardpoint-desc = Вмикає або вимикає відображення вузлів кріплення машини, опор турелі та їхніх зміщень.
+cmd-rmc_vehicle_hardpoint-help = Використання: {$command}
 
-wg-vehicles-entity-category = Vehicles
+wg-vehicles-entity-category = Транспорт
 
-wg-vehicle-plow-working = The plow bites into the structure. Keep pushing forward!
-wg-vehicle-plow-indestructible = The plow cannot break through this structure.
+wg-vehicle-plow-working = Відвал врізається в конструкцію. Продовжуйте рух уперед!
+wg-vehicle-plow-indestructible = Відвал не може проламати цю конструкцію.
 
-ent-WGActionVehicleSteeringMode = Switch steering
-    .desc = Switch between free steering and fixed four-way driving.
-ent-WGActionVehicleScanner = Scanner
-    .desc = Open the vehicle's mass scanner.
-wg-vehicle-scanner-position = Position: { $x }, { $y }
-wg-vehicle-steering-free = Steering: free.
-wg-vehicle-steering-fixed = Steering: four-way.
-wg-vehicle-steering-no-room = No room to square the vehicle up.
+ent-WGActionVehicleSteeringMode = Змінити режим кермування
+    .desc = Перемикає між вільним рухом і рухом у чотирьох фіксованих напрямках.
+ent-WGActionVehicleScanner = Сканер
+    .desc = Відкриває мас-сканер машини.
+wg-vehicle-scanner-position = Позиція: { $x }, { $y }
+wg-vehicle-steering-free = Кермування: вільне.
+wg-vehicle-steering-fixed = Кермування: у чотирьох напрямках.
+wg-vehicle-steering-no-room = Бракує місця, щоб вирівняти машину.
 
-ent-WGActionVehicleStairs = Drive on cavern stairs
-    .desc = Stop at the top or foot of open stairs with the engine running. The whole vehicle needs a clear landing.
-wg-vehicle-stairs-stop = Stop with the engine running and the parking brake released to use the stairs.
-wg-vehicle-stairs-approach = Line up at the top or foot of an open cavern stairway.
-wg-vehicle-stairs-blocked = There isn't enough clear space for the vehicle on the other side.
+ent-WGActionVehicleStairs = Проїхати печерними сходами
+    .desc = Зупиніться вгорі або внизу відкритих сходів із запущеним двигуном. На іншому кінці має бути досить вільного місця для всієї машини.
+wg-vehicle-stairs-stop = Щоб скористатися сходами, зупиніться, залиште двигун увімкненим і відпустіть ручне гальмо.
+wg-vehicle-stairs-approach = Вирівняйте машину біля верхнього або нижнього кінця відкритих печерних сходів.
+wg-vehicle-stairs-blocked = На іншому кінці сходів бракує вільного місця для машини.

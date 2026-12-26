@@ -1,5 +1,5 @@
-ent-WGAsfClothingModsuitField = блок керування модкостюмом ASF Pathfinder
-    .desc = Полевой модкостюм ASF на дослідницькій рамі Minerva з додатковим бронюванням для робіт, що пішли не так. Приймає бронепластини.
+ent-WGAsfClothingModsuitField = блок керування модкостюмом АСФ Pathfinder
+    .desc = Польовий модкостюм АСФ на дослідницькому каркасі Minerva з додатковим бронюванням для робіт, що пішли не так. Приймає бронепластини.
 ent-WGAsfClothingModsuitFieldPowerCell = { ent-WGAsfClothingModsuitField }
     .desc = { ent-WGAsfClothingModsuitField.desc }
 ent-WGAsfClothingModsuitHelmetField = шолом модкостюма Pathfinder
@@ -11,7 +11,7 @@ ent-WGAsfClothingModsuitChestplateField = нагрудник модкостюм�
 ent-WGAsfClothingModsuitBootsField = черевики модкостюма Pathfinder
     .desc = Герметичні броньовані черевики модкостюма з магнітними затискачами, що тримають навіть поза корпусом.
 
-ent-WGAsfClothingModsuitAegis = блок керування модкостюмом ASF Aegis
+ent-WGAsfClothingModsuitAegis = блок керування модкостюмом АСФ Aegis
     .desc = Pathfinder, переобладнаний жорсткосвітловим випромінювачем у блоці керування. Поки костюм герметичний, може проєктувати особистий щит, що поглинає постріли і кинуті предмети, доки не зламається. Ударна зброя, включно з отруєними клинками, проходить крізь нього.
 ent-WGAsfClothingModsuitAegisPowerCell = { ent-WGAsfClothingModsuitAegis }
     .desc = { ent-WGAsfClothingModsuitAegis.desc }
@@ -26,5 +26,5 @@ ent-WGAsfClothingModsuitBootsAegis = черевики модкостюма Aegis
 
 wg-asf-modsuit-aegis-shield-hint = Загерметизуйте костюм, потім використайте дію щита або alt-клацніть по блоці керування, щоб підняти жорсткосвітловий щит. Він зупиняє постріли і кинуті предмети, але не ударну зброю.
 wg-asf-modsuit-shield-unsealed = Спочатку загерметизуйте костюм.
-wg-asf-research-field-modsuit = модкостюм ASF Pathfinder
-wg-asf-research-aegis-modsuit = модкостюм ASF Aegis з жорсткосвітловим щитом
+wg-asf-research-field-modsuit = модкостюм АСФ Pathfinder
+wg-asf-research-aegis-modsuit = модкостюм АСФ Aegis з жорсткосвітловим щитом

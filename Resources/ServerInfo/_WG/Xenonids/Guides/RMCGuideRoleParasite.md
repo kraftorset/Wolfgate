@@ -1,19 +1,19 @@
-  #Parasite
-  <GuideEntityEmbed Entity="CMXenoParasite" Caption="Child / Parasite"/>
-  ##How to play as a Parasite
-  Parasites are unique from regular Xenonid gameplay, they are expendable and help infect captured hosts, or can attempt to hide under objects to catch unsuspecting victims.
+  # Паразит
+  <GuideEntityEmbed Entity="CMXenoParasite" Caption="Дитя / Паразит"/>
+  ## Гра за паразита
+  Паразити заражають полонених носіїв. Можна також сховатися під предметом і підстерегти того, хто нічого не підозрює.
 
-  To become a parasite you can use the Find Parasite ability as a ghost or click on an egg. Parasites that infect a human start a new larva, and humans can also plant eggs anywhere, not only xenos. A surgeon can remove a larva from an infected host before it bursts. If you have recently died you will have to wait to become one.
+  Щоб стати паразитом, привид може скористатися дією «Знайти паразита» або клацнути по яйцю. Коли паразит заражає людину, у ній починає рости личинка. Люди також можуть садити яйця будь-де. Хірург може видалити личинку, доки вона не вирвалася назовні. Після недавньої смерті треба трохи зачекати, щоб стати паразитом.
 
-  Once you have become a parasite, you can walk to the front and wait for your sisters to drag a cap. To infect somebody on the ground, you must use [color=yellow]**[keybind="Use"]**[/color] on them and wait for the action to complete.
+  Дістаньтеся передової й дочекайтеся, поки сестри притягнуть полоненого. Щоб заразити поваленого носія, натисніть на ньому [color=yellow]**[keybind="Use"]**[/color] і дочекайтеся завершення дії.
 
-  Every successful infection you get will let you become a parasite again without the need to wait. You can also infect standing targets by leaping onto them within a one tile range. If you leap from far away it won't infect them, only briefly stunning them and leaving you exposed.
+  Після кожного успішного зараження можна одразу знову стати паразитом. Носія, який стоїть, можна заразити стрибком із відстані до однієї клітинки. Стрибок здалеку лише ненадовго приголомшить ціль і залишить вас уразливими.
 
-  ##Non-Player Parasites
-  A parasite nobody controls hunts by itself once a host comes within ten tiles. It leaps at hosts on their feet and climbs onto those lying down, in crit or nested. It stays still while a sister holds or stores it.
+  ## Некеровані паразити
+  Паразит без гравця починає полювати, коли в межах десяти клітинок з’являється носій. Він стрибає на тих, хто стоїть, і заповзає на повалених, критично поранених або прикріплених до гнізда. У руках чи сховку сестри він завмирає.
 
-  Drones, carriers and hivelords can all pick up uncontrolled parasites and use them to infect captures in the same way by using [color=yellow]**[keybind="Use"]**[/color] on them while they are held.
+  Трутні, носії й вулієвладики можуть піднімати некерованих паразитів і заражати ними полонених. Для цього скористайтеся [color=yellow]**[keybind="Use"]**[/color] на цілі, тримаючи паразита в руці.
 
-  - If your target is nested on a wall then you may need to walk closer to it with a parasite in hand and use [color=yellow]**[keybind="UIRightClick"/]**[/color] to bring up the context menu, then [color=yellow]**[keybind="Use"]**[/color] the target.
+  - Якщо ціль закріплена в гнізді на стіні, можливо, доведеться підійти ближче з паразитом у руці, відкрити контекстне меню клавішею [color=yellow]**[keybind="UIRightClick"/]**[/color] і вибрати [color=yellow]**[keybind="Use"]**[/color] для цілі.
 
-  Uncontrolled parasites will die if not held by a sister and left for 30 seconds. Make sure to keep them in safe spots such as on a host or in an egg morpher. You can also put them inside empty eggs to refill them or fill resin holes as a trap.
+  Некеровані паразити помирають, якщо сестра їх не тримає і вони пролежали 30 секунд. Тримайте їх у безпечних місцях, наприклад на носії або в інкубаторі яєць. Ними також можна наповнювати порожні яйця та смоляні пастки.

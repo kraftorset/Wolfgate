@@ -1,127 +1,127 @@
 wg-ship-module-key = { $label } { $charges }/{ $max }
 wg-ship-module-key-toggle = { $label } { $on ->
-    [true] ON
-   *[false] OFF
+    [true] УВІМК.
+   *[false] ВИМК.
 }
-wg-ship-module-tooltip = Fire with { $key } while piloting, or press this key.
-wg-ship-module-status-ready = READY
-wg-ship-module-status-cooldown = COOLDOWN
-wg-ship-module-status-charging = CHARGING { $seconds }s
-wg-ship-module-status-unpowered = HELM UNPOWERED
-wg-ship-module-status-shields = SHIELDS ON
-wg-ship-module-status-ftl = IN FTL
-wg-ship-module-status-docked = DOCKED
-wg-ship-module-status-anchored = ANCHORED
-wg-ship-module-status-venting = VENTING
-wg-ship-module-status-overloaded = OVERLOADED
-wg-ship-module-status-held = HELD
-wg-ship-module-status-planet = OVER PLANET
-wg-ship-module-status-nofield = NO FIELD
-wg-ship-module-status-burntout = BURNT OUT
-wg-ship-module-status-active = ACTIVE { $seconds }s
-wg-ship-module-status-engaged = ENGAGED
-wg-ship-module-status-online = ONLINE
+wg-ship-module-tooltip = Щоб запустити модуль, натисніть { $key } за штурвалом або клацніть цю кнопку.
+wg-ship-module-status-ready = ГОТОВО
+wg-ship-module-status-cooldown = ВІДНОВЛЕННЯ
+wg-ship-module-status-charging = ЗАРЯДЖАННЯ { $seconds } с
+wg-ship-module-status-unpowered = ШТУРВАЛ ЗНЕСТРУМЛЕНО
+wg-ship-module-status-shields = ЩИТИ ПІДНЯТО
+wg-ship-module-status-ftl = У СТРИБКУ
+wg-ship-module-status-docked = ПРИСТИКОВАНО
+wg-ship-module-status-anchored = ЗАКРІПЛЕНО
+wg-ship-module-status-venting = СКИДАННЯ ТЕПЛА
+wg-ship-module-status-overloaded = ПЕРЕВАНТАЖЕНО
+wg-ship-module-status-held = УТРИМУЄТЬСЯ
+wg-ship-module-status-planet = НАД ПЛАНЕТОЮ
+wg-ship-module-status-nofield = ПОЛЯ НЕМАЄ
+wg-ship-module-status-burntout = СИСТЕМИ ВІДМОВИЛИ
+wg-ship-module-status-active = АКТИВНИЙ { $seconds } с
+wg-ship-module-status-engaged = ЗАДІЯНО
+wg-ship-module-status-online = ПРАЦЮЄ
 wg-ship-module-status-reserve = { $percent }%
-wg-ship-module-status-empty = EMPTY
+wg-ship-module-status-empty = ПОРОЖНЬО
 
-wg-ship-module-refused-unpowered = The helm has no power to fire it.
-wg-ship-module-refused-shields = A shield generator is on. Switch it off and give the field a few seconds to clear.
-wg-ship-module-refused-ftl = Not during a jump.
-wg-ship-module-refused-docked = Not while docked.
-wg-ship-module-refused-anchored = The hull is held fast.
-wg-ship-module-refused-venting = Not while the ship vents its heat.
-wg-ship-module-refused-overloaded = Not while the shield generator is overloaded.
-wg-ship-module-refused-empty = No charge ready.
-wg-ship-module-refused-held = Something has hold of the hull.
-wg-ship-module-refused-planet = Not over a planet.
-wg-ship-module-refused-nofield = Raise the ship's shield field first.
-wg-ship-module-refused-burntout = The ship is burnt out. Wait for it to come back.
-wg-ship-module-refused-passive = It is always on while fitted.
-wg-ship-module-refused-running = It is already running.
+wg-ship-module-refused-unpowered = Штурвал знеструмлено. Запустити модуль неможливо.
+wg-ship-module-refused-shields = Генератор щита ввімкнено. Вимкніть його й зачекайте кілька секунд, доки поле зникне.
+wg-ship-module-refused-ftl = Під час стрибка модуль недоступний.
+wg-ship-module-refused-docked = На пристикованому судні модуль недоступний.
+wg-ship-module-refused-anchored = Корпус судна надійно закріплено.
+wg-ship-module-refused-venting = Під час скидання тепла модуль недоступний.
+wg-ship-module-refused-overloaded = Модуль недоступний, поки генератор щита перевантажено.
+wg-ship-module-refused-empty = Зарядів немає.
+wg-ship-module-refused-held = Щось утримує корпус судна.
+wg-ship-module-refused-planet = Над планетою модуль недоступний.
+wg-ship-module-refused-nofield = Спершу підніміть щит судна.
+wg-ship-module-refused-burntout = Системи судна відмовили. Дочекайтеся їх відновлення.
+wg-ship-module-refused-passive = Установлений модуль працює постійно.
+wg-ship-module-refused-running = Модуль уже працює.
 
-wg-ship-module-jets-name = MJ-3 "Sidestep" Maneuvering Jets
-wg-ship-module-jets-description = Kicks the ship whichever way the pilot steers. Three charges, one back every 8 s. Won't fire while a shield generator is on, except a deflector. Light hulls get the biggest push.
-wg-ship-module-jets-label = JETS
-wg-ship-module-jets-no-direction = Hold a direction to burn along.
+wg-ship-module-jets-name = Маневрові рушії MJ-3 «Крок убік»
+wg-ship-module-jets-description = Штовхають судно в напрямку, який задає пілот. Три заряди, один відновлюється за 8 с. За активного генератора щита працюють лише з дефлектором. Легкі корпуси отримують найбільший поштовх.
+wg-ship-module-jets-label = РУШІЇ
+wg-ship-module-jets-no-direction = Утримуйте клавішу потрібного напрямку для поштовху.
 
-wg-ship-module-skimmer-name = PS-2 "Wolf" Phase Skimmer
-wg-ship-module-skimmer-description = Phases the ship out and drops it back up to 160 m along its course: the way it is moving, or the way the pilot steers if it is nearly still. Stops short of other hulls, shakes off missile locks and heats the hull a little. Heavy ships skim less. Three charges, one back every 10 s.
-wg-ship-module-skimmer-label = SKIM
-wg-ship-module-skimmer-blocked = No clear space to skim into.
+wg-ship-module-skimmer-name = Фазовий стрибковий модуль PS-2 «Вовк»
+wg-ship-module-skimmer-description = Виводить судно з фази й повертає його на відстані до 160 м за курсом руху. Якщо судно майже не рухається, напрямок задає пілот. Зупиняється перед іншими корпусами, скидає наведення ракет і трохи нагріває корпус. Важкі судна переміщуються на меншу відстань. Три заряди, один відновлюється за 10 с.
+wg-ship-module-skimmer-label = ФАЗА
+wg-ship-module-skimmer-blocked = Немає вільного місця для фазового переміщення.
 
-wg-ship-module-gyros-name = GX-4 Advanced Gun Gyros
-wg-ship-module-gyros-description = Every turning ship gun on the hull swings half as fast again. Always on.
-wg-ship-module-gyros-label = GYROS
+wg-ship-module-gyros-name = Удосконалені гіроскопи гармат GX-4
+wg-ship-module-gyros-description = Усі поворотні гармати на корпусі обертаються в півтора раза швидше. Працює постійно.
+wg-ship-module-gyros-label = ГІРОСКОПИ
 
-wg-ship-module-fortress-name = FS-9 "Bastille" Fortress Shield
-wg-ship-module-fortress-description = Hardens the raised shield field: hits it absorbs heat the ship a quarter as much. While it is on the guns stay silent and the field builds hard heat every second, so it can overload you. Switch it on and off; it drops when the field does.
-wg-ship-module-fortress-label = FORTRESS
+wg-ship-module-fortress-name = Фортечний щит FS-9 «Бастилія»
+wg-ship-module-fortress-description = Зміцнює піднятий щит. Поглинені влучання нагрівають судно вчетверо менше. Поки модуль працює, гармати мовчать, а поле щосекунди додає поглинене тепло й може спричинити перевантаження. Модуль можна вмикати й вимикати. Коли щит падає, модуль вимикається.
+wg-ship-module-fortress-label = ФОРТЕЦЯ
 
-wg-ship-module-feeder-name = AF-2 Accelerated Ammo Feeder
-wg-ship-module-feeder-description = For 6 s every ballistic ship gun fires twice as fast, and heats the ship twice as fast too. Energy guns and missile launchers are left alone. One charge, back in 24 s.
-wg-ship-module-feeder-label = FEEDER
+wg-ship-module-feeder-name = Прискорена подача боєприпасів AF-2
+wg-ship-module-feeder-description = Протягом 6 с усі балістичні гармати судна стріляють удвічі швидше й удвічі швидше його нагрівають. Енергетична зброя й ракетні установки працюють у звичайному режимі. Один заряд відновлюється за 24 с.
+wg-ship-module-feeder-label = ПОДАЧА
 
-wg-ship-module-radiator-name = RF-2 Radiator Fins
-wg-ship-module-radiator-description = Soft heat, the kind your own guns make, cools 50% faster. The ship shows up from much further away on sensors. Always on. One soft heat sink per ship.
-wg-ship-module-radiator-label = RADIATORS
+wg-ship-module-radiator-name = Радіаторні ребра RF-2
+wg-ship-module-radiator-description = Тепло від власних гармат розсіюється на 50% швидше. Датчики бачать судно зі значно більшої відстані. Працює постійно. На судні може бути лише одне обладнання для розсіювання тепла гармат.
+wg-ship-module-radiator-label = РАДІАТОРИ
 
-wg-ship-module-flush-name = EF-1 Emergency Flush
-wg-ship-module-flush-description = Dumps all of the ship's soft heat in 2 s with the shield still up. The guns can't fire for 4 s and the ship flares on sensors. Hard heat stays. One charge, back in 45 s. One soft heat sink per ship.
-wg-ship-module-flush-label = FLUSH
-wg-ship-module-flush-cold = There is next to no soft heat to flush.
+wg-ship-module-flush-name = Аварійне скидання тепла EF-1
+wg-ship-module-flush-description = За 2 с скидає все тепло від гармат, лишаючи щит піднятим. Гармати не стріляють 4 с, а покази судна на датчиках різко посилюються. Поглинене тепло залишається. Один заряд відновлюється за 45 с. На судні може бути лише одне обладнання для розсіювання тепла гармат.
+wg-ship-module-flush-label = СКИДАННЯ
+wg-ship-module-flush-cold = Тепла від гармат майже немає, скидати нічого.
 
-wg-ship-module-exchanger-name = HX-6 Heat Exchanger
-wg-ship-module-exchanger-description = Slowly turns hard heat, the kind that comes through the shield, into soft heat, even under fire. The ship is just as hot, but soft heat cools with the shield up. Stops while a fortress shield is on. Always on.
-wg-ship-module-exchanger-label = EXCHANGER
+wg-ship-module-exchanger-name = Теплообмінник HX-6
+wg-ship-module-exchanger-description = Поволі переводить поглинене щитом тепло в тепло, яке розсіюється так само, як від гармат. Працює навіть під обстрілом. Загальна температура не падає відразу, зате це тепло може розсіюватися з піднятим щитом. Зупиняється, коли ввімкнено фортечний щит. Працює постійно.
+wg-ship-module-exchanger-label = ОБМІННИК
 
-wg-ship-module-redline-name = RR-0 Redline Reactor
-wg-ship-module-redline-description = Guns fire twice as fast and hit 50% harder, thrust is up 75% and the ship flies faster. Guns and engines both heat the ship, and hot guns no longer hold their fire. Past 75% heat, guns and thrusters cut out at random. At 100% the reactor goes critical and the ship blows up 5 s later. Venting won't stop it. Near a station it shuts down instead and leaves the ship dead for 45 s. Missile launchers get nothing. One ill-advised module per ship.
-wg-ship-module-redline-label = REDLINE
-wg-ship-module-redline-warning = Reactor past its redline! Parts are cutting out.
-wg-ship-module-redline-critical = REACTOR CRITICAL! { $seconds } s
-wg-ship-module-redline-scram = The reactor shut itself down. The ship is dead for now.
-wg-ship-module-redline-radar = REACTOR CRITICAL
+wg-ship-module-redline-name = Форсований реактор RR-0
+wg-ship-module-redline-description = Гармати стріляють удвічі швидше й завдають на 50% більше шкоди. Тяга зростає на 75%, судно летить швидше. І гармати, і рушії нагрівають судно, а гармати не припиняють стріляти від перегрівання. Понад 75% нагріву гармати й рушії починають випадково вимикатися. На 100% реактор переходить у критичний стан, і за 5 с судно вибухає. Скидання тепла цього не зупинить. Біля станції реактор натомість аварійно вимикається, і судно не працює 45 с. Дія не поширюється на ракетні установки. На судні може бути лише один ризикований модуль.
+wg-ship-module-redline-label = ФОРСАЖ
+wg-ship-module-redline-warning = Реактор перевищив межу! Обладнання вимикається.
+wg-ship-module-redline-critical = РЕАКТОР У КРИТИЧНОМУ СТАНІ! { $seconds } с
+wg-ship-module-redline-scram = Реактор аварійно вимкнувся. Судно тимчасово не працює.
+wg-ship-module-redline-radar = КРИТИЧНИЙ СТАН РЕАКТОРА
 
-wg-ship-module-last-name = LA-1 Last Argument
-wg-ship-module-last-description = Every ship gun does triple damage for 5 s. Then the ship has no guns, shields or thrust for 25 s. Missile launchers get nothing. One charge, back in 90 s. One ill-advised module per ship.
-wg-ship-module-last-label = LAST ARG
+wg-ship-module-last-name = LA-1 «Останній аргумент»
+wg-ship-module-last-description = Протягом 5 с корабельні гармати завдають утричі більше шкоди. Після цього гармати, щити й рушії судна вимикаються на 25 с. Дія не поширюється на ракетні установки. Один заряд відновлюється за 90 с. На судні може бути лише один ризикований модуль.
+wg-ship-module-last-label = АРГУМЕНТ
 
-wg-ship-module-unshielded-name = UR-8 Unshielded Reactor
-wg-ship-module-unshielded-description = The ship holds twice the heat and cools twice as fast. The largest generator irradiates everyone nearby, worse the hotter the ship runs. Always on. One ill-advised module per ship.
-wg-ship-module-unshielded-label = UNSHIELDED
+wg-ship-module-unshielded-name = Реактор без захисту UR-8
+wg-ship-module-unshielded-description = Судно вміщує вдвічі більше тепла й охолоджується вдвічі швидше. Найбільший генератор опромінює всіх поблизу. Чим гарячіше судно, тим сильніше опромінення. Працює постійно. На судні може бути лише один ризикований модуль.
+wg-ship-module-unshielded-label = БЕЗ ЗАХИСТУ
 
-wg-ship-module-burnhull-name = BH-3 Hull Burner
-wg-ship-module-burnhull-description = Heat never overloads the shield. Heat the ship can't hold melts its walls and starts fires aboard instead. Always on. One ill-advised module per ship.
-wg-ship-module-burnhull-label = HULL BURN
+wg-ship-module-burnhull-name = BH-3 «Палкий корпус»
+wg-ship-module-burnhull-description = Тепло не перевантажує щит. Якщо корпус не вміщує решту тепла, воно плавить стіни й спричиняє пожежі на борту. Працює постійно. На судні може бути лише один ризикований модуль.
+wg-ship-module-burnhull-label = ПЛАВЛЕННЯ
 
-wg-ship-module-armor-name = HA-5 Heavy Armor
-wg-ship-module-armor-description = Walls, guns and thrusters take 25% less damage. Thrust and turning are down 15%. Always on.
-wg-ship-module-armor-label = ARMOR
+wg-ship-module-armor-name = Важка броня HA-5
+wg-ship-module-armor-description = Стіни, гармати й рушії отримують на 25% менше шкоди. Тяга й швидкість повороту зменшуються на 15%. Працює постійно.
+wg-ship-module-armor-label = БРОНЯ
 
-wg-ship-module-overrides-name = SO-7 Safety Overrides
-wg-ship-module-overrides-description = 50% more thrust, 30% faster turning, a higher top speed and twice the cooling. Ship guns reach half as far and the ship can't vent. Missile launchers keep their range. Always on.
-wg-ship-module-overrides-label = OVERRIDES
+wg-ship-module-overrides-name = Відключення запобіжників SO-7
+wg-ship-module-overrides-description = Тяга зростає на 50%, поворот пришвидшується на 30%, максимальна швидкість вища, а охолодження вдвічі швидше. Дальність корабельних гармат зменшується вдвічі, скидання тепла недоступне. Дальність ракетних установок не змінюється. Працює постійно.
+wg-ship-module-overrides-label = ЗАПОБІЖНИКИ
 
-wg-ship-module-burndrive-name = BD-2 Burn Drive
-wg-ship-module-burndrive-description = Drives the ship hard along its nose for 5 s. It barely turns while burning. Won't fire while a shield generator is on, except a deflector. Heavy ships get less of a push. One charge, back in 30 s.
-wg-ship-module-burndrive-label = BURN
+wg-ship-module-burndrive-name = Форсажний рушій BD-2
+wg-ship-module-burndrive-description = Протягом 5 с різко прискорює судно носом уперед. Під час форсажу судно майже не повертає. За активного генератора щита працює лише з дефлектором. Важкі судна отримують менший поштовх. Один заряд відновлюється за 30 с.
+wg-ship-module-burndrive-label = РОЗГІН
 
 wg-ship-module-family = { $family ->
-    [IllAdvised] ill-advised module
-    [SoftSink] soft heat sink
-   *[other] module of its kind
+    [IllAdvised] ризикований модуль
+    [SoftSink] обладнання для розсіювання тепла гармат
+   *[other] модуль цього типу
 }
 
-ui-options-function-wg-ship-module-first = Ship Module 1
-ui-options-function-wg-ship-module-second = Ship Module 2
-ui-options-function-wg-ship-module-third = Ship Module 3
+ui-options-function-wg-ship-module-first = Корабельний модуль 1
+ui-options-function-wg-ship-module-second = Корабельний модуль 2
+ui-options-function-wg-ship-module-third = Корабельний модуль 3
 
-cmd-shipmodule-desc = Fits a ship module into a slot of any ship, free and at once, or empties the slot.
-cmd-shipmodule-help = Usage: { $command } <grid entity | here> <slot 1-3> <module id | none>
-cmd-shipmodule-hint-slot = <slot 1-3>
-cmd-shipmodule-hint-module = <module id | none>
-cmd-shipmodule-unknown = "{ $module }" isn't a ship module.
-cmd-shipmodule-fitted = Fitted { $module } into slot { $slot }.
-cmd-shipmodule-fitted-elsewhere = { $module } is already fitted in slot { $slot }; a ship carries each module once.
-cmd-shipmodule-family = Can't fit { $module }: slot { $slot } already holds a { wg-ship-module-family }, and a ship carries one.
-cmd-shipmodule-emptied = Emptied slot { $slot }.
+cmd-shipmodule-desc = Одразу й безплатно встановлює корабельний модуль у гніздо будь-якого судна або звільняє гніздо.
+cmd-shipmodule-help = Використання: { $command } <grid entity | here> <slot 1-3> <module id | none>
+cmd-shipmodule-hint-slot = <гніздо від 1 до 3>
+cmd-shipmodule-hint-module = <ідентифікатор модуля або none>
+cmd-shipmodule-unknown = «{ $module }» не є корабельним модулем.
+cmd-shipmodule-fitted = Модуль «{ $module }» установлено в гніздо { $slot }.
+cmd-shipmodule-fitted-elsewhere = Модуль «{ $module }» уже в гнізді { $slot }. На судні можна встановити лише один примірник кожного модуля.
+cmd-shipmodule-family = Неможливо встановити «{ $module }». У гнізді { $slot } уже є { wg-ship-module-family }. На судні можна мати лише один.
+cmd-shipmodule-emptied = Гніздо { $slot } звільнено.

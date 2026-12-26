@@ -1,20 +1,20 @@
-  #Oppressor, Tier 3
+  # Гнобитель, рівень 3
   <GuideEntityEmbed Entity="RMCXenoPraetorianOppressor"/>
-  ##Playing as an Oppressor
-  You are now specialized in being the Queen of Fishing. What changes from your Base form: You trade a portion of your speed, a bit of slash damage, slight loss in armor, and acid abilities to become a bulwark of the Queen that gains stun resistance from grenades. Your slashes deal increased damage to prone targets, and you gain a lash that knocks over and flings opponents in front of you as well as two abilities that can pull in hosts.
+  ## Гра за гнобителя
+  Гнобитель — королівський рибалка. Він втрачає частину швидкості, шкоди кігтями й броні, а також кислотні здібності. Отримує стійкість до оглушення від гранат, завдає більше шкоди поваленим цілям і може відкидати ворогів перед собою ударом хвоста. Дві здібності дозволяють підтягувати носіїв.
 
-  Oppressor is unique in its playstyle, specializing in capturing hosts from afar and keeping them there to them to be captured.
+  Захоплюйте носіїв здалеку й утримуйте їх, доки сестри не заберуть полоненого.
 
-  Your dislocation abilities can become very lethal when used in the right way. The usual combo is to first abduct, dislocate them, then walking behind them to tail lash them towards the hive, and tackling if it's safe to do so.
+  Звичайна комбінація починається із захоплення. Вивихніть суглоб цілі, обійдіть її й відкиньте ударом хвоста в бік Вулика. Якщо безпечно, збийте носія з ніг.
 
-  Remember to use your hive to your advantage by hooking hosts into your weeds and structures, by either standing behind them and abducting or tail seizing.
+  Станьте за бур’янами й спорудами Вулика. Так зможете тягти носіїв до них захопленням або уколом хвоста.
 
-  ##Abilities:
-  - **[color=green]PASSIVE[/color]**: Your slashes deal additional damage to prone/knock targets.
-  - **Abduct**: Landing this long ranged ability on:
-  - 1 person will drag them in front of you and slow them.
-  - 2 people will drag them in front of you, slow them, daze them and briefly root them.
-  - 3 or more people will drag them in front of you, slow them and briefly stun them.
-  - **Dislocate**: A powerful punch, similar to the warrior's punch. Deals armor piercing damage, more if your enemy is slowed. Will also root slowed targets. Reduces other ability cooldowns.
-  - **Tail Lash**: Knock hosts back in a 2x3 area in front of you and slow them. Take note that this ability has a wind up.
-  - **Tail Seize**: The Oppressor has a unique tail stab, instead called Tail Seize. It has a range of 3 tiles - dealing 40 damage, pulling the target in towards you and slowing them upon their arrival.
+  ## Здібності
+  - **[color=green]ПАСИВНА[/color]**. Удари кігтями завдають більше шкоди поваленим цілям.
+  - **Захопити** діє здалеку. Ефект залежить від кількості цілей.
+  - 1 ціль опиниться перед вами й сповільниться.
+  - 2 цілі опиняться перед вами, сповільняться, втратять орієнтацію й ненадовго завмруть.
+  - 3 або більше цілей опиняться перед вами, сповільняться й ненадовго будуть приголомшені.
+  - **Вивихнути** завдає потужного удару кулаком. Удар пробиває броню й завдає більше шкоди сповільненим ворогам, додатково знерухомлюючи їх. Також пришвидшує відновлення інших здібностей.
+  - **Хльоснути хвостом** відкидає й сповільнює носіїв на ділянці 2×3 клітинки перед вами. Перед ударом потрібен замах.
+  - **Схопити хвостом** замінює звичайний укол. Дальність — 3 клітинки, шкода — 40 одиниць. Ціль підтягується до вас і сповільнюється.

@@ -1,24 +1,24 @@
-  #Ravager Tier 3
+  # Спустошувач, рівень 3
   <GuideEntityEmbed Entity="CMXenoRavager"/>
-  ##Playing as a Ravager
-  You don't need to hide anymore.
+  ## Гра за спустошувача
+  Тепер можна виходити з укриття.
 
-  Turning from an ambush caste to a slow brawler, they are very offensive on the frontline and excel at dealing damage. By using their Empower on 3 or more targets, they become super empowered which upgrades their Scissor Cut and Assault.
+  Спустошувач — повільний боєць передової, який завдає великої шкоди зблизька. Якщо «Самопосилення» охопить 3 або більше цілей, воно додатково підсилить «Удар ножицями» й «Штурм».
 
-  Their passives include having their slash damage increased based on the amount of targets they currently empower from, and being explosion-resistant.
+  Шкода від кігтів зростає з кількістю цілей, охоплених самопосиленням. Спустошувач також стійкий до вибухів.
 
-  Your first activation of Empower will grant shield, on the second activation for every target nearby you, gain extra shield. It is suggested that you quickly Empower twice once nearby hosts before unleashing the rest of your attacks.
+  Перше застосування «Самопосилення» дає щит. Друге додає міцності щиту за кожну ціль поблизу. Підійшовши до носіїв, застосуйте здібність двічі поспіль перед рештою атак.
 
-  Make sure to play around explosives as you will be their biggest target, walk up to hordes from behind doors and quickly double empower, then begin slashing and using Assault. Once your Empower runs out, retreat and heal.
+  Бережіться вибухів: вороги насамперед ціляться у вас. Підходьте до групи з-за дверей, двічі застосуйте самопосилення, а тоді бийте кігтями й використовуйте «Штурм». Коли посилення скінчиться, відступіть і відновіть здоров’я.
 
-  Scissor Cut can also be used to slash hosts from afar, reducing risk.
+  «Удар ножицями» також дозволяє вразити носіїв із безпечнішої відстані.
 
-  ##Abilities:
-  - **Empower**: On first activation, grants shield, on second activation, for every target in your line of sight and near you, gain extra shield and slash damage.
-  - Empowering from 3 or more targets will make you super empowered, upgrading your other abilities.
+  ## Здібності
+  - **Самопосилення** при першому застосуванні дає щит. Друге підсилює щит і шкоду від кігтів за кожну близьку ціль у полі зору.
+  - Посилення від 3 або більше цілей покращує інші здібності.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoEmpower"/>
-  - **Assault**: Lunge forwards, if super empowered you will fling, knock down, and slash any target you hit. Slashing any targets will reduce this ability's cooldown.
+  - **Штурм** кидає вас уперед. Під максимальним посиленням відкидає, збиває з ніг і розсікає цілі на шляху. Удари кігтями пришвидшують його відновлення.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoAssault"/>
-  - **Scissor Cut**: Slash in a 2x4 line.
-  - If super empowered, whoever hit will be slowed.
+  - **Удар ножицями** розсікає цілі на ділянці 2×4 клітинки перед вами.
+  - Під максимальним посиленням також сповільнює вражені цілі.
   <GuideEntityEmbed Entity="RMCGuidebookActionXenoScissorCut"/>

@@ -1,35 +1,35 @@
-ent-WGMobGlowSlug = glowing slug
-    .desc = A fat green slug that gives off its own light. It wants nothing to do with you.
+ent-WGMobGlowSlug = світний слимак
+    .desc = Гладкий зелений слимак, що сам світиться. Ви його зовсім не цікавите.
 
-ent-WGMobGravityCrab = gravity crab
-    .desc = An ore crab grown dense and slow under Aerumna's weight. Each claw hits like a falling boulder.
+ent-WGMobGravityCrab = гравітаційний краб
+    .desc = Рудний краб, що під тяжінням Аерумни став важким і повільним. Кожна клешня б’є, наче валун, що падає.
 
-ent-WGAerumnaGlowcap = glowcap
-    .desc = A pale cap that glows a soft green. Carry it as a light, or cook two in a bowl for soup.
+ent-WGAerumnaGlowcap = шапинка світного гриба
+    .desc = Бліда шапинка м’яко світиться зеленим. Її можна носити як ліхтар, а з двох у мисці можна зварити суп.
 
-ent-WGAerumnaSapPod = sap pod
-    .desc = A pod of glowing blue sap. It gives off light, and the sap inside is sweet and harmless.
+ent-WGAerumnaSapPod = стручок зі світним соком
+    .desc = Стручок зі світним блакитним соком. Світиться, а сік усередині солодкий і нешкідливий.
 
-ent-WGAerumnaMindFogCap = mind-fog cap
-    .desc = A purple cap that smells faintly of rain. Eating it clouds the mind and makes things swim.
+ent-WGAerumnaMindFogCap = шапинка туманного гриба
+    .desc = Фіолетова шапинка з ледь чутним запахом дощу. Якщо її з’їсти, свідомість затьмарюється, а предмети пливуть перед очима.
 
-ent-WGAerumnaGlowshroom = glowshrooms
-    .desc = A patch of glowing mushrooms. The caps can be picked and carried as lights, and they grow back.
+ent-WGAerumnaGlowshroom = світні гриби
+    .desc = Групка світних грибів. Шапинки можна зривати й носити як ліхтарі. Зірвані гриби відростають.
 
-ent-WGAerumnaSapPlant = sap plant
-    .desc = A thin stalk hung with pods of glowing blue sap. They can be picked, and they grow back.
+ent-WGAerumnaSapPlant = рослина зі світним соком
+    .desc = Тонке стебло, обвішане стручками зі світним блакитним соком. Стручки можна зірвати, і вони відростуть.
 
-ent-WGAerumnaSporePod = spore pod
-    .desc = A taut white bulb. It looks ready to burst into blinding spores if anything gets close, then needs time to fill again.
+ent-WGAerumnaSporePod = спорова коробочка
+    .desc = Пружна біла бульба. Коли щось наближається, вона готова луснути й випустити сліпучі спори. Потім їй потрібен час, щоб наповнитися знову.
 
-ent-WGAerumnaLuceVine = luce-vine
-    .desc = A tangle of blue vine that tends the xenonids nesting nearby and lashes anything else that comes close.
+ent-WGAerumnaLuceVine = світлолоза
+    .desc = Клубок блакитної лози. Вона доглядає ксенонідів, що гніздяться поруч, і шмагає всіх інших, хто наблизиться.
 
-ent-WGAerumnaMindFogMushroom = mind-fog mushroom
-    .desc = A purple mushroom that grows only in the deepest forest. The cap can be picked, but eating it clouds the mind.
+ent-WGAerumnaMindFogMushroom = туманний гриб
+    .desc = Фіолетовий гриб, що росте лише в гущавині лісу. Шапинку можна зірвати, але якщо її з’їсти, свідомість затьмариться.
 
-reagent-name-wg-glow-sap = glow sap
-reagent-desc-wg-glow-sap = A sweet, glowing sap from Aerumna's sap pods. Harmless.
+reagent-name-wg-glow-sap = світний сік
+reagent-desc-wg-glow-sap = Солодкий світний сік зі стручків Аерумни. Нешкідливий.
 
-wg-flora-sporepod-burst = The spore pod bursts in your face!
-wg-flora-lucevine-lash = {CAPITALIZE(THE($plant))} lashes out at you!
+wg-flora-sporepod-burst = Спорова коробочка вибухає просто перед вашим обличчям!
+wg-flora-lucevine-lash = {CAPITALIZE(THE($plant))} шмагає вас!

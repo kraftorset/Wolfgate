@@ -1,21 +1,21 @@
-cm-xeno-devour-self = We devour {$target}!
-cm-xeno-devour-target = {$user} devours you!
-cm-xeno-devour-observer = {$user} devours {$target}!
+cm-xeno-devour-self = Ми ковтаємо ціль «{$target}»!
+cm-xeno-devour-target = {$user} ковтає вас!
+cm-xeno-devour-observer = {$user} ковтає ціль «{$target}»!
 
-cm-xeno-devour-start-self = We start to devour {$target}
-cm-xeno-devour-start-target = {$user} is trying to devour you!
-cm-xeno-devour-start-observer = {$user} starts to devour {$target}!
+cm-xeno-devour-start-self = Починаємо ковтати ціль «{$target}»
+cm-xeno-devour-start-target = {$user} намагається вас проковтнути!
+cm-xeno-devour-start-observer = {$user} починає ковтати ціль «{$target}»!
 
-cm-xeno-devour-regurgitate = We're about to regurgitate {$target}...
-cm-xeno-devour-hurl-out = We hurl out the contents of our stomach!
+cm-xeno-devour-regurgitate = Ось-ось відригнемо ціль «{$target}»…
+cm-xeno-devour-hurl-out = Вибльовуємо вміст шлунка!
 
-cm-xeno-devour-fake-host = That wouldn't serve a purpose.
-cm-xeno-devour-success = That wouldn't taste very good.
+cm-xeno-devour-fake-host = У цьому немає сенсу.
+cm-xeno-devour-success = Навряд чи це буде смачно.
 
-cm-xeno-devour-failed = You can't devour {$target}!
-cm-xeno-devour-failed-cant-now = You can't do that right now!
-cm-xeno-devour-failed-stomach-full = You already have something in your belly, there's no way that will fit!
-cm-xeno-devour-failed-target-roting = Ew, {$target} is already starting to rot.
-cm-xeno-devour-failed-target-buckled = {$target} is buckled to {$strap}.
-cm-xeno-devour-failed-target-resisting = {$target} is resisting, ground them!
-cm-xeno-devour-failed-target-not-grabbed = We need to get a better grip on {$target}, grab them!
+cm-xeno-devour-failed = Ви не можете проковтнути ціль «{$target}»!
+cm-xeno-devour-failed-cant-now = Зараз цього зробити не можна!
+cm-xeno-devour-failed-stomach-full = У животі вже щось є. Більше не влізе!
+cm-xeno-devour-failed-target-roting = Гидота. Ціль «{$target}» вже починає гнити.
+cm-xeno-devour-failed-target-buckled = Ціль «{$target}» пристебнута. Кріплення: {$strap}.
+cm-xeno-devour-failed-target-resisting = {$target} чинить опір. Збиймо ціль із ніг!
+cm-xeno-devour-failed-target-not-grabbed = Потрібно міцніше схопити ціль «{$target}»!

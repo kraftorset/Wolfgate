@@ -3,114 +3,114 @@
 # The Dynasty Quartermaster.
 
 wg-contract-pdv-faction-errand-shells = {$count ->
-    [one] Shells for the batteries
-   *[other] Shells for the batteries ({$count} crates)
+    [1] Снаряди для батарей
+   *[other] Снаряди для батарей (ящики: {$count})
 }
-wg-contract-pdv-faction-errand-shells-brief = The Quartermaster wants {$count ->
-    [one] a crate of shells
-   *[other] {$count} crates of shells
-} moved from the board to another contract pad on this station. Shell crates are too heavy to carry, so pull the cargo there. No ship needed. Dynasty crews only. Paid in thalers and data chits.
-wg-contract-pdv-faction-marker = Знову ввімкнути маяк-маркер
-wg-contract-pdv-faction-marker-brief = Маяк-маркер ПДВ на уламках за {$km} км від {$home} не працює. Зваріть його й установіть елемент живлення. Потрібні зварювач і елемент живлення. На борту нікого немає. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
+wg-contract-pdv-faction-errand-shells-brief = Інтендант просить перетягнути {$count ->
+    [1] ящик зі снарядами
+   *[other] ящики зі снарядами ({$count})
+} від дошки до іншого майданчика контрактів на цій станції. Ящики надто важкі, щоб нести їх у руках. Судно не потрібне. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
+wg-contract-pdv-faction-marker = Відновити сигнальний маяк
+wg-contract-pdv-faction-marker-brief = Сигнальний маяк ПДВ на уламках за {$km} км від пункту «{$home}» не працює. Полагодьте його зварюванням і вставте елемент живлення. Знадобляться зварювальний апарат і елемент живлення. На борту нікого немає. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
 wg-contract-pdv-faction-logs = Скопіювати журнали з уламків
-wg-contract-pdv-faction-logs-brief = На уламках за {$km} км від {$home} зберігся журнал навігації. Постій хвилину біля термінала, поки копіюються дані. Може з’явитися карп. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
+wg-contract-pdv-faction-logs-brief = На уламках за {$km} км від пункту «{$home}» збереглися навігаційні журнали. Лишайтеся біля термінала одну хвилину, поки копіюються дані. Може з’явитися короп. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
 
 # UN Naval Requisitions.
 
-wg-contract-tsf-faction-errand-mail = Пошта надійшла
-wg-contract-tsf-faction-errand-mail-brief = На дошці чекає пошта для екіпажів. Перенесіть {$count} посилок на інший майданчик контрактів цієї станції. Судно не потрібне. Лише для персоналу ООН і цивільних. Оплата талерами й військовими кредитами ООН.
-wg-contract-tsf-faction-lane-beacon = Знову ввімкнути маршрутний маяк
-wg-contract-tsf-faction-lane-beacon-brief = Маршрутний маяк на уламках за {$km} км від {$home} не працює. Зваріть його й установіть елемент живлення. Потрібні зварювач і елемент живлення. На борту нікого немає. Лише для персоналу ООН і цивільних. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-errand-mail = Пошта для екіпажів
+wg-contract-tsf-faction-errand-mail-brief = Біля дошки є пошта для екіпажів. Перенесіть посилки ({$count}) до іншого майданчика контрактів на цій станції. Судно не потрібне. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-lane-beacon = Відновити навігаційний маяк
+wg-contract-tsf-faction-lane-beacon-brief = Навігаційний маяк на уламках за {$km} км від пункту «{$home}» не працює. Полагодьте його зварюванням і вставте елемент живлення. Знадобляться зварювальний апарат і елемент живлення. На борту нікого немає. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
 wg-contract-tsf-faction-flight-log = Скопіювати журнал польоту
-wg-contract-tsf-faction-flight-log-brief = На уламках за {$km} км від {$home} зберігся бортовий самописець. Постій хвилину біля термінала, поки копіюється запис. Може з’явитися карп. Лише для персоналу ООН і цивільних. Оплата талерами й військовими кредитами ООН.
+wg-contract-tsf-faction-flight-log-brief = На уламках за {$km} км від пункту «{$home}» зберігся бортовий самописець. Лишайтеся біля термінала одну хвилину, поки копіюється запис. Може з’явитися короп. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
 # The Bench.
 
 wg-contract-marshals-errand-evidence = {$count ->
-    [one] Evidence to the lock-up
-   *[other] Evidence to the lock-up ({$count} boxes)
+    [1] Речові докази до сховища
+   *[other] Речові докази до сховища (ящики: {$count})
 }
-wg-contract-marshals-errand-evidence-brief = Sealed evidence from the last shift's arrests is waiting at the board. Carry {$count ->
-    [one] the box
-   *[other] the {$count} boxes
-} to another contract pad on this station without opening {$count ->
-    [one] it
-   *[other] them
-}. No ship needed. The Bench can't pay much, but the judges will owe you a favour.
+wg-contract-marshals-errand-evidence-brief = Біля дошки є опечатані речові докази після арештів попередньої зміни. Перенесіть {$count ->
+    [1] ящик
+   *[other] усі ящики ({$count})
+} до іншого майданчика контрактів на цій станції, не відкриваючи {$count ->
+    [1] його
+   *[other] їх
+}. Судно не потрібне. Суд небагато заплатить, зате судді будуть вам винні послугу.
 wg-contract-marshals-empty-skiff = Обшукати порожній катер
-wg-contract-marshals-empty-skiff-brief = A skiff flagged for smuggling was found empty about {$km} km from {$home}. Board it, find the crate with the doctored manifest and inspect it. Its crew is long gone.
+wg-contract-marshals-empty-skiff-brief = Катер, який підозрюють у перевезенні контрабанди, знайшли порожнім приблизно за {$km} км від пункту «{$home}». Підніміться на борт, знайдіть ящик із підробленим маніфестом і огляньте його. Екіпаж давно пішов.
 wg-contract-marshals-patrol-log = Знайти журнал патруля
-wg-contract-marshals-patrol-log-brief = A wrecked patrol skiff about {$km} km from {$home} still holds its log. Stand by its terminal for a minute while it copies. A carp may turn up.
+wg-contract-marshals-patrol-log-brief = В уламках патрульного катера приблизно за {$km} км від пункту «{$home}» зберігся журнал. Лишайтеся біля термінала одну хвилину, поки він копіюється. Може з’явитися короп.
 
 # Colonial Development.
 
 wg-contract-colonial-errand-plans = {$count ->
-    [one] Outpost plans across the station
-   *[other] Outpost plans across the station ({$count} cases)
+    [1] Доставка креслень форпосту в межах станції
+   *[other] Доставка креслень форпосту (футляри: {$count})
 }
-wg-contract-colonial-errand-plans-brief = Colonial Development's plans for a new outpost are boxed up at the board. Carry {$count ->
-    [one] the case
-   *[other] the {$count} cases
-} to another contract pad on this station. No ship needed. The office can't pay much, but it will owe you a favour.
-wg-contract-colonial-survey-beacon = Relight a survey beacon
-wg-contract-colonial-survey-beacon-brief = A survey beacon on a wreck about {$km} km from {$home} is down, and the office needs its readings. Weld it back together and fit a power cell. You'll need a welder and a cell. Nobody is aboard.
+wg-contract-colonial-errand-plans-brief = Креслення нового форпосту від Бюро розвитку колоній запаковано й залишено біля дошки. Перенесіть {$count ->
+    [1] футляр
+   *[other] усі футляри ({$count})
+} до іншого майданчика контрактів на цій станції. Судно не потрібне. Бюро небагато заплатить, зате буде вам винне послугу.
+wg-contract-colonial-survey-beacon = Відновити розвідувальний маяк
+wg-contract-colonial-survey-beacon-brief = Розвідувальний маяк на уламках приблизно за {$km} км від пункту «{$home}» не працює, а бюро потрібні його покази. Полагодьте його зварюванням і вставте елемент живлення. Знадобляться зварювальний апарат і елемент живлення. На борту нікого немає.
 
 # The Halcyon.
 
-wg-contract-halcyon-lane-marker = Relight a lane marker
-wg-contract-halcyon-lane-marker-brief = A lane marker on a wreck about {$km} km from the Halcyon is down. Weld it back together and fit a power cell. You'll need a welder and a cell. Nobody is aboard.
-wg-contract-halcyon-sensor-log = Copy a sensor log
-wg-contract-halcyon-sensor-log-brief = A wreck about {$km} km from the Halcyon logged a contact before it died. Stand by its terminal for a minute while the log copies. A carp may turn up.
-wg-contract-halcyon-hauler-check = Check a drifting hauler
-wg-contract-halcyon-hauler-check-brief = An empty hauler is drifting about {$km} km from the Halcyon with a crate its manifest doesn't list. Board it, find the crate and inspect it. Nobody is aboard.
+wg-contract-halcyon-lane-marker = Відновити маршрутний маяк
+wg-contract-halcyon-lane-marker-brief = Маршрутний маяк на уламках приблизно за {$km} км від «Гальсіона» не працює. Полагодьте його зварюванням і вставте елемент живлення. Знадобляться зварювальний апарат і елемент живлення. На борту нікого немає.
+wg-contract-halcyon-sensor-log = Скопіювати журнал датчиків
+wg-contract-halcyon-sensor-log-brief = Судно розбилося приблизно за {$km} км від «Гальсіона». Перед аварією його датчики зафіксували контакт. Лишайтеся біля термінала одну хвилину, поки копіюється журнал. Може з’явитися короп.
+wg-contract-halcyon-hauler-check = Оглянути вантажник
+wg-contract-halcyon-hauler-check-brief = Вантажне судно без екіпажу дрейфує приблизно за {$km} км від «Гальсіона» з ящиком, якого немає в маніфесті. Підніміться на борт, знайдіть ящик і огляньте його. На борту нікого немає.
 
 # The Viper Group.
 
-wg-contract-vg-errand-handoff = Передача
-wg-contract-vg-errand-handoff-brief = A sealed parcel is waiting at the board for someone across the station. Carry it to another contract pad, set it down and walk away. No ship needed. Vipers only.
-wg-contract-vg-ledger = Lift a ledger
-wg-contract-vg-ledger-brief = A wreck about {$km} km from {$home} holds a ledger someone would rather were lost. Stand by its terminal for a minute while it copies. A carp may turn up. Vipers only. Paid in thalers and a ship component crate.
+wg-contract-vg-errand-handoff = Передача запечатаного пакунка
+wg-contract-vg-errand-handoff-brief = Біля дошки залишили запечатаний пакунок для когось з іншого кінця станції. Віднесіть його на інший майданчик контрактів, покладіть і йдіть. Судно не потрібне. Лише для членів групи «Вайпер».
+wg-contract-vg-ledger = Викрасти облікову книгу
+wg-contract-vg-ledger-brief = В уламках приблизно за {$km} км від пункту «{$home}» є облікова книга, яку дехто волів би втратити. Лишайтеся біля термінала одну хвилину, поки вона копіюється. Може з’явитися короп. Лише для членів групи «Вайпер». Оплата талерами й одним ящиком корабельних деталей.
 wg-contract-vg-drop-check = Перевірити схованку
-wg-contract-vg-drop-check-brief = A drop ship about {$km} km from {$home} should be holding a crate of ours. Board it, find the crate and inspect it before anyone else does. Nobody is aboard. Vipers only.
+wg-contract-vg-drop-check-brief = На транспорті приблизно за {$km} км від пункту «{$home}» має бути наш ящик. Підніміться на борт, знайдіть ящик і огляньте його, доки вас ніхто не випередив. На борту нікого немає. Лише для членів групи «Вайпер».
 
 # Pest control.
 
 wg-contract-cael-pests = Миші на площі
-wg-contract-cael-pests-brief = Mice have got out of the stores and are loose around the station. Kill all {$count} of them. Your PDA's Contracts app shows which way the nearest one is. No ship needed.
+wg-contract-cael-pests-brief = Миші вибралися зі сховищ і розбіглися станцією. Знищте всіх ({$count}). Застосунок «Контракти» на КПК показує напрямок до найближчої миші. Судно не потрібне.
 wg-contract-marshals-pests = Таргани з камер
-wg-contract-marshals-pests-brief = Roaches from the holding cells have spread through the station. Kill all {$count} before the next prisoner arrives. Your PDA's Contracts app shows which way the nearest one is. No ship needed.
+wg-contract-marshals-pests-brief = Таргани з камер розповзлися станцією. Знищте всіх ({$count}), перш ніж привезуть наступного затриманого. Застосунок «Контракти» на КПК показує напрямок до найближчого таргана. Судно не потрібне.
 wg-contract-mmc-ops-pests = Шкідники на борту «Хоккайдо»
-wg-contract-mmc-ops-pests-brief = Mice and roaches have got out of the ore hall and into the rest of the station. Kill all {$count} of them. Your PDA's Contracts app shows which way the nearest one is. No ship needed. MMC staff only. Paid in thalers and an industrial credit.
+wg-contract-mmc-ops-pests-brief = Миші й таргани розбіглися з рудного залу по станції. Знищте всіх ({$count}). Застосунок «Контракти» на КПК показує напрямок до найближчого шкідника. Судно не потрібне. Лише для працівників ММК. Оплата талерами й одним промисловим кредитом.
 wg-contract-colony-pests = Миші у сховищі насіння
-wg-contract-colony-pests-brief = Mice from the seed stores are loose around the station. Kill all {$count} before they spoil the next planting. Your PDA's Contracts app shows which way the nearest one is. No ship needed. For UN civilians only.
+wg-contract-colony-pests-brief = Миші зі сховищ насіння розбіглися станцією. Знищте всіх ({$count}), доки вони не зіпсували наступну сівбу. Застосунок «Контракти» на КПК показує напрямок до найближчої миші. Судно не потрібне. Лише для цивільних ООН.
 wg-contract-asf-pests = Молі-таргани в архіві
-wg-contract-asf-pests-brief = Mothroaches are loose around the post and eating every paper they find. Kill all {$count}. Your PDA's Contracts app shows which way the nearest one is. No ship needed. For ASF members only. Paid in thalers and a reward grant.
+wg-contract-asf-pests-brief = Молі-таргани розбіглися постом і їдять кожен папірець, який знаходять. Знищте всіх ({$count}). Застосунок «Контракти» на КПК показує напрямок до найближчого шкідника. Судно не потрібне. Лише для членів АСФ. Оплата талерами й одним грантом АСФ.
 wg-contract-tsf-faction-pests = Таргани на борту
-wg-contract-tsf-faction-pests-brief = Roaches have got out of the galley and spread through the Halcyon. Kill all {$count} before the cooks see them. Your PDA's Contracts app shows which way the nearest one is. No ship needed. UN personnel and civilians only. Paid in thalers and a UN military credit.
+wg-contract-tsf-faction-pests-brief = Таргани вибралися з камбуза й розповзлися «Гальсіоном». Знищте всіх ({$count}), поки кухарі їх не побачили. Застосунок «Контракти» на КПК показує напрямок до найближчого таргана. Судно не потрібне. Лише для особового складу та цивільних ООН. Оплата талерами й одним військовим кредитом ООН.
 wg-contract-pdv-faction-pests = Миші в пороховій
-wg-contract-pdv-faction-pests-brief = Mice have been at the powder bags and are loose around the station. Kill all {$count} of them. Your PDA's Contracts app shows which way the nearest one is. No ship needed. Dynasty crews only. Paid in thalers and a data chit.
-wg-contract-ussp-pests = Шкідники у сховищах комісаріату
-wg-contract-ussp-pests-brief = Vermin have got out of the Commissariat's stores and are loose around the freeport, and the ration count is due. Kill all {$count}. Your PDA's Contracts app shows which way the nearest one is. No ship needed. For USSP citizens only.
+wg-contract-pdv-faction-pests-brief = Миші погризли мішки з порохом і розбіглися станцією. Знищте всіх ({$count}). Застосунок «Контракти» на КПК показує напрямок до найближчої миші. Судно не потрібне. Лише для екіпажів Династії. Оплата талерами й одним жетоном даних.
+wg-contract-ussp-pests = Шкідники у сховищах Комісаріату
+wg-contract-ussp-pests-brief = Шкідники вибралися зі сховищ Комісаріату й розбіглися Вільним портом, а вже час рахувати пайки. Знищте всіх ({$count}). Застосунок «Контракти» на КПК показує напрямок до найближчого шкідника. Судно не потрібне. Лише для громадян ССП.
 
 # Range work.
 
 wg-contract-objective-range = Знищте всі навчальні мішені на борту ({$done}/{$count})
-wg-contract-tsf-faction-range = Кваліфікація стрільби
-wg-contract-tsf-faction-range-brief = Requisitions has set up {$count} practice targets on a wreck about {$km} km from {$home}. Shoot every one down. Nobody shoots back. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-range = Залік зі стрільби
+wg-contract-tsf-faction-range-brief = Служба постачання встановила навчальні мішені ({$count}) на уламках приблизно за {$km} км від пункту «{$home}». Збийте всі. У відповідь ніхто не стрілятиме. Лише для особового складу та цивільних ООН. Оплата талерами й військовими кредитами ООН.
 wg-contract-pdv-faction-range = Навчання артилеристів
-wg-contract-pdv-faction-range-brief = The Quartermaster has set up {$count} practice targets on a wreck about {$km} km from {$home}. Shoot every one down. Nobody shoots back. Dynasty crews only. Paid in thalers and data chits.
+wg-contract-pdv-faction-range-brief = Інтендант установив навчальні мішені ({$count}) на уламках приблизно за {$km} км від пункту «{$home}». Збийте всі. У відповідь ніхто не стрілятиме. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
 
 # Errands at the stations with a second pad.
 
-wg-contract-mmc-ops-errand-parts = Деталі через рудний зал
+wg-contract-mmc-ops-errand-parts = Доставка деталей через рудний зал
 wg-contract-mmc-ops-errand-parts-brief = {$count ->
-    [one] A crate of spare parts is
-   *[other] {$count} crates of spare parts are
-} waiting at the board for another contract pad on this station. Pull the cargo there. No ship needed. MMC staff only. Paid in thalers and an industrial credit.
+    [1] Ящик із запчастинами чекає
+   *[other] Ящики із запчастинами ({$count}) чекають
+} біля дошки. Перетягніть вантаж до іншого майданчика контрактів цієї станції. Судно не потрібне. Лише для працівників ММК. Оплата талерами й одним промисловим кредитом.
 wg-contract-colony-errand-seed = Насіння для посіву
-wg-contract-colony-errand-seed-brief = The council has {$count} parcels of seed at the board for another contract pad on this station. Carry them over. No ship needed. The council can't pay much, but it will owe you a favour. For UN civilians only.
+wg-contract-colony-errand-seed-brief = Рада залишила біля дошки пакунки з насінням ({$count}) для іншого майданчика контрактів на цій станції. Перенесіть їх туди. Судно не потрібне. Рада небагато заплатить, зате буде вам винна послугу. Лише для цивільних ООН.
 wg-contract-asf-errand-samples = Зразки до лабораторії
 wg-contract-asf-errand-samples-brief = {$count ->
-    [one] A sample case is
-   *[other] {$count} sample cases are
-} waiting at the board for another contract pad on this station. Carry the cargo over without dropping it. No ship needed. For ASF members only. Paid in thalers and a reward grant.
+    [1] Контейнер зі зразками чекає
+   *[other] Контейнери зі зразками ({$count}) чекають
+} біля дошки. Перенесіть вантаж до іншого майданчика контрактів на цій станції й ніде його не ставте дорогою. Судно не потрібне. Лише для членів АСФ. Оплата талерами й одним грантом АСФ.

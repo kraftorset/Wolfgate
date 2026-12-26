@@ -1,9 +1,9 @@
-cm-xeno-death-gasp = lets out a waning guttural screech, green blood bubbling from its maw.
+cm-xeno-death-gasp = видає згаслий гортанний вереск, а в пащі булькає зелена кров.
 
-cm-xeno-death = Hive: {$xeno} has died at {$location}!
-cm-xeno-death-queen =  A sudden tremor ripples through the hive... the Queen has been slain! Vengeance!
+cm-xeno-death = Вулик: {$xeno} гине в районі «{$location}»!
+cm-xeno-death-queen = Вулик раптом здригається… Королеву вбито! Помстімося!
 
-rmc-xeno-hibernation = The Queen has left without us. We quickly find a hiding place to enter hibernation as we lose touch with the hive mind...
-rmc-xeno-death-king =  A sudden tremor ripples through the hive... the King has fallen!
+rmc-xeno-hibernation = Королева покинула нас. Наш зв’язок зі свідомістю Вулика слабшає. Поспішімо знайти схованку й залягти у сплячку…
+rmc-xeno-death-king = Вулик раптом здригається… Король упав!
 
-rmc-xeno-larva-recovered = {CAPITALIZE($larva)} melds into the hivecore, a new larva will emerge soon.
+rmc-xeno-larva-recovered = {CAPITALIZE($larva)} зливається з ядром Вулика. Незабаром з’явиться нова личинка.

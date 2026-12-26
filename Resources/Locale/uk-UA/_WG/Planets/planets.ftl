@@ -1,105 +1,105 @@
 ## Map and marker names
-wg-planet-orbit-map-name = { $planet } orbit
-wg-planet-orbit-marker-name = { $planet } orbital marker
-wg-planet-network-name = { $planet } planet network
-wg-planet-air-map-name = { $planet } airspace { $level }
-wg-planet-cloud-map-name = { $planet } cloud deck
-wg-planet-lower-map-name = { $planet } lower level { $level }
+wg-planet-orbit-map-name = { $planet } (орбіта)
+wg-planet-orbit-marker-name = { $planet } (орбітальна позначка)
+wg-planet-network-name = { $planet } (мережа рівнів планети)
+wg-planet-air-map-name = { $planet } (повітряний простір, рівень { $level })
+wg-planet-cloud-map-name = { $planet } (хмарний шар)
+wg-planet-lower-map-name = { $planet } (нижній рівень { $level })
 wg-shuttle-map-surface = { $name } (поверхня)
 wg-shuttle-map-sector = { $name } (космос сектора)
 wg-shuttle-map-transit = Між рівнями
 wg-shuttle-map-level = Рівень { $level }
-wg-planet-asclepiu-surface = Verda
+wg-planet-asclepiu-surface = Верда
 
 ## FTL
-wg-shuttle-console-in-transit = Cannot engage FTL while changing altitude.
+wg-shuttle-console-in-transit = Неможливо запустити FTL під час зміни висоти.
 
 ## Shuttle console orbit controls
-wg-shuttle-console-enter-orbit = Enter orbit: { $planet }
-wg-shuttle-console-leave-orbit = Leave orbit: { $planet }
-wg-shuttle-console-orbit-none = No planet in range
-wg-orbit-no-hull = This console is not aboard a flyable hull.
-wg-orbit-no-network = { $planet } has no orbit layer to drop into.
-wg-orbit-no-sector = This orbit layer has no sector body to return to.
-wg-orbit-not-in-sector = { $planet } is not in this system.
-wg-orbit-not-in-orbit = This hull is not in planet orbit.
-wg-orbit-outside-bounds = Outside the world's edge; no ground to descend to here.
-wg-orbit-out-of-range = Too far from { $planet } for orbital insertion.
-wg-orbit-refused = Orbital insertion refused.
-wg-orbit-hopping = Already on the way.
-wg-orbit-in-ftl = Can't do this mid-jump.
-wg-orbit-protected = This ship can't be moved.
-wg-orbit-anchored = This ship is anchored in place.
-wg-orbit-world-forming = { $planet } is still forming. Try again in a moment.
+wg-shuttle-console-enter-orbit = Вийти на орбіту: { $planet }
+wg-shuttle-console-leave-orbit = Покинути орбіту: { $planet }
+wg-shuttle-console-orbit-none = У межах досяжності немає планет
+wg-orbit-no-hull = Ця консоль не на борту судна, здатного літати.
+wg-orbit-no-network = Планета «{ $planet }» не має орбітального рівня, на який можна перейти.
+wg-orbit-no-sector = Орбітальний рівень не має відповідного небесного тіла, до якого можна повернутися в секторі.
+wg-orbit-not-in-sector = Планети «{ $planet }» немає в цій системі.
+wg-orbit-not-in-orbit = Це судно не перебуває на орбіті планети.
+wg-orbit-outside-bounds = Ви за межами планети. Тут немає поверхні, на яку можна спуститися.
+wg-orbit-out-of-range = Планета «{ $planet }» надто далеко для виходу на орбіту.
+wg-orbit-refused = Вихід на орбіту відхилено.
+wg-orbit-hopping = Судно вже переходить між рівнями.
+wg-orbit-in-ftl = Під час стрибка це недоступно.
+wg-orbit-protected = Це судно неможливо перемістити.
+wg-orbit-anchored = Судно закріплено на місці.
+wg-orbit-world-forming = Планета «{ $planet }» ще формується. Спробуйте за мить.
 
 ## Round-start hold
-wg-planet-round-hold = Worlds are still forming. The round starts as soon as they are done.
-wg-planet-round-hold-expired = Worlds are still forming, but the round is starting anyway.
+wg-planet-round-hold = Планети ще формуються. Раунд почнеться, щойно вони будуть готові.
+wg-planet-round-hold-expired = Планети ще формуються. Раунд уже починається.
 
 ## wgplanet command
-cmd-wgplanet-desc = Build, inspect and tear down Wolfgate planet networks.
-cmd-wgplanet-help = Usage: { $command } <list | build <planet> | delete <planet> | spawn <surface id> | system <starSystem id> | tp <planet>>
-cmd-wgplanet-disabled = Planet networks are off. Set wg.planet_networks to true.
-cmd-wgplanet-invalid-args = Expected one of: list, build, delete, spawn, system, tp.
-cmd-wgplanet-unknown-planet = No sector planet named "{ $planet }".
-cmd-wgplanet-unknown-surface = No wgPlanetSurface prototype "{ $surface }".
-cmd-wgplanet-unknown-system = No starSystem prototype "{ $system }".
-cmd-wgplanet-no-surface = { $planet } has no Wolfgate surface.
-cmd-wgplanet-already-built = { $planet } already has a network ({ $network }).
-cmd-wgplanet-not-built = { $planet } has no network.
-cmd-wgplanet-built = Built { $layers } layers for { $planet }: network { $network }, orbit { $orbit }.
-cmd-wgplanet-build-failed = Failed to build a network for { $planet }; see the server log.
-cmd-wgplanet-deleted = Deleted the network for { $planet }.
-cmd-wgplanet-row = { $planet } | surface: { $surface } | network: { $network }
-cmd-wgplanet-row-none = none
-cmd-wgplanet-empty = No sector planets registered.
-cmd-wgplanet-system-set = Set { $system } on map { $map }.
-cmd-wgplanet-no-map = Run this with a map in mind: attach to an entity on the sector map first.
-cmd-wgplanet-tp-done = Moved to the orbit layer of { $planet }.
+cmd-wgplanet-desc = Створює, оглядає та видаляє мережі рівнів планет Wolfgate.
+cmd-wgplanet-help = Використання: { $command } <list | build <planet> | delete <planet> | spawn <surface id> | system <starSystem id> | tp <planet>>
+cmd-wgplanet-disabled = Мережі рівнів планет вимкнено. Установіть для wg.planet_networks значення true.
+cmd-wgplanet-invalid-args = Очікується одна з команд: list, build, delete, spawn, system, tp.
+cmd-wgplanet-unknown-planet = У секторі немає планети з назвою «{ $planet }».
+cmd-wgplanet-unknown-surface = Прототип wgPlanetSurface «{ $surface }» не знайдено.
+cmd-wgplanet-unknown-system = Прототип starSystem «{ $system }» не знайдено.
+cmd-wgplanet-no-surface = Планета «{ $planet }» не має поверхні Wolfgate.
+cmd-wgplanet-already-built = Планета «{ $planet }» уже має мережу рівнів ({ $network }).
+cmd-wgplanet-not-built = Планета «{ $planet }» не має мережі рівнів.
+cmd-wgplanet-built = Створено { $layers } рівнів для планети «{ $planet }». Мережа: { $network }, орбіта: { $orbit }.
+cmd-wgplanet-build-failed = Не вдалося створити мережу для планети «{ $planet }». Див. журнал сервера.
+cmd-wgplanet-deleted = Мережу рівнів планети «{ $planet }» видалено.
+cmd-wgplanet-row = { $planet } | поверхня: { $surface } | мережа: { $network }
+cmd-wgplanet-row-none = немає
+cmd-wgplanet-empty = У секторі немає зареєстрованих планет.
+cmd-wgplanet-system-set = Систему «{ $system }» установлено на мапі { $map }.
+cmd-wgplanet-no-map = Перш ніж виконати команду, прив’яжіться до сутності на мапі сектора.
+cmd-wgplanet-tp-done = Вас переміщено на орбітальний рівень планети «{ $planet }».
 cmd-wgplanet-hint-sub = <list|build|delete|spawn|system|tp>
-cmd-wgplanet-hint-planet = <planet name>
-cmd-wgplanet-hint-surface = <wgPlanetSurface id>
-cmd-wgplanet-hint-system = <starSystem id>
+cmd-wgplanet-hint-planet = <назва планети>
+cmd-wgplanet-hint-surface = <ідентифікатор wgPlanetSurface>
+cmd-wgplanet-hint-system = <ідентифікатор starSystem>
 
 # Unsanctioned worlds
-wg-orbit-unsanctioned-title = Unsanctioned world
-wg-orbit-unsanctioned-text = [color=#ff3030][bold]{ $planet } is not a sanctioned world.[/bold][/color]
-    Entering its orbit is a breach of sector law, and nobody is coming for a hull lost there.
-wg-orbit-unsanctioned-proceed = Enter orbit
-wg-orbit-unsanctioned-abort = Abort
-wg-orbit-unsanctioned-unconfirmed = { $planet } is unsanctioned. Confirm the entry at the console.
+wg-orbit-unsanctioned-title = Вхід заборонено
+wg-orbit-unsanctioned-text = [color=#ff3030][bold]Вхід до планети «{ $planet }» заборонено.[/bold][/color]
+    Вихід на її орбіту порушує закон сектора. Якщо судно там зникне, на допомогу ніхто не прийде.
+wg-orbit-unsanctioned-proceed = Вийти на орбіту
+wg-orbit-unsanctioned-abort = Скасувати
+wg-orbit-unsanctioned-unconfirmed = Вхід до планети «{ $planet }» заборонено. Підтвердьте вихід на орбіту на консолі.
 
 # Gravity well
-wg-gravity-well-warning = Warning: { $ship } is adrift inside the gravity well of { $planet }. Restore thrust or be pulled into orbit.
+wg-gravity-well-warning = Увага: судно «{ $ship }» дрейфує в гравітаційній ямі планети «{ $planet }». Відновіть тягу, інакше судно затягне на орбіту.
 
 ## Planet Control admin panel and command
-wg-planet-control-title = Planet Control
-wg-planet-control-refresh = Refresh
-wg-planet-control-none = No worlds in this sector
-wg-planet-control-not-built = Not built yet: nobody has visited. Only the sanction can be set.
-wg-planet-control-status = { $time } local, { $weather } shown as { $wolf } ({ $seconds } s to next change), { $gravity } g
-wg-planet-control-climate = { $season }, { $temperature } outside ({ $left } min of the season left)
-wg-planet-control-climate-none = No seasons, { $temperature } outside
-wg-planet-control-season = Season
-wg-planet-control-time = Time
-wg-planet-control-set = Set
-wg-planet-control-dawn = Dawn
-wg-planet-control-noon = Noon
-wg-planet-control-dusk = Dusk
-wg-planet-control-midnight = Midnight
-wg-planet-control-weather = Weather
-wg-planet-control-weather-clear = Clear
-wg-planet-control-weather-seconds = Seconds the weather holds before the planet's own cycle resumes
-wg-planet-control-gravity = Gravity
-wg-planet-control-sanctioned = Sanctioned world
-cmd-planetcontrol-desc = Lists the sector's worlds, or sets one's time, weather, season, gravity or sanction.
-cmd-planetcontrol-help = Usage: planetcontrol [<planet> time <HH:MM> | weather <id|clear> [seconds] | season <id> | gravity <g> | sanctioned <true|false>]
-cmd-planetcontrol-invalid-args = Unknown planet, field or value.
-cmd-planetcontrol-no-change = Nothing changed.
-cmd-planetcontrol-row = { $planet }: { $time }, { $weather } shown as { $wolf }, season { $season }, { $temperature }, { $gravity }g, sanctioned={ $sanctioned }
-cmd-planetcontrol-season-none = none
-cmd-planetcontrol-row-unbuilt = { $planet }: not built, sanctioned={ $sanctioned }
-cmd-planetcontrol-weather-clear = clear
+wg-planet-control-title = Керування планетами
+wg-planet-control-refresh = Оновити
+wg-planet-control-none = У цьому секторі немає планет
+wg-planet-control-not-built = Планету ще не створено, бо її ніхто не відвідав. Можна змінити лише дозвіл на вхід.
+wg-planet-control-status = Місцевий час { $time }. Погода: { $weather }, показано як «{ $wolf }» ({ $seconds } с до зміни). Гравітація: { $gravity } g
+wg-planet-control-climate = { $season }, надворі { $temperature }. До кінця сезону { $left } хв
+wg-planet-control-climate-none = Сезонів немає, надворі { $temperature }
+wg-planet-control-season = Сезон
+wg-planet-control-time = Час
+wg-planet-control-set = Установити
+wg-planet-control-dawn = Світанок
+wg-planet-control-noon = Полудень
+wg-planet-control-dusk = Сутінки
+wg-planet-control-midnight = Північ
+wg-planet-control-weather = Погода
+wg-planet-control-weather-clear = Ясно
+wg-planet-control-weather-seconds = Скільки секунд триматиметься ця погода, перш ніж відновиться природний цикл
+wg-planet-control-gravity = Гравітація
+wg-planet-control-sanctioned = Вхід дозволено
+cmd-planetcontrol-desc = Виводить список планет сектора або змінює час, погоду, сезон, гравітацію чи дозвіл на вхід для однієї з них.
+cmd-planetcontrol-help = Використання: planetcontrol [<planet> time <HH:MM> | weather <id|clear> [seconds] | season <id> | gravity <g> | sanctioned <true|false>]
+cmd-planetcontrol-invalid-args = Невідома планета, властивість або значення.
+cmd-planetcontrol-no-change = Змін немає.
+cmd-planetcontrol-row = { $planet }: { $time }, погода { $weather } показана як «{ $wolf }», сезон { $season }, { $temperature }, { $gravity } g, дозвіл на вхід: { $sanctioned }
+cmd-planetcontrol-season-none = немає
+cmd-planetcontrol-row-unbuilt = { $planet }: ще не створено, дозвіл на вхід: { $sanctioned }
+cmd-planetcontrol-weather-clear = ясно
 cmd-planetcontrol-applied = { $planet }: { $changes }
 
-tiles-wg-planet-rim = sheer rock
+tiles-wg-planet-rim = стрімка скеля

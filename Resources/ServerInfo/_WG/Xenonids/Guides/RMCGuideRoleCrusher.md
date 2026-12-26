@@ -1,17 +1,17 @@
-  #Crusher, Tier 3
+  # Крушитель, рівень 3
   <GuideEntityEmbed Entity="RMCXenoCrusher"/>
-  ##Playing as a Crusher
-  Make use of your high armor pool and explosion resistance to protect sisters and walk enemies down. Crushers become immune to grenade stuns and get multiple passives.
+  ## Гра за крушителя
+  Міцна броня й стійкість до вибухів допомагають прикривати сестер і тіснити ворогів. Гранати не приголомшують крушителя. Він також має кілька пасивних здібностей.
 
-  Never charge into a horde of hosts with no knowledge, you are very slow and will be vulnerable to explosives as you have no escape abilities, this means you must play crusher with lots of info.
+  Перш ніж іти на таран у натовп носіїв, з’ясуйте, що на вас чекає. Ви рухаєтеся повільно, не маєте здібностей для втечі й лишаєтеся вразливим до вибухів.
 
-  To push in, you should first start with a charge and defensive shield at the start, so that your slashes can regenerate the cooldown. Use stomp to disrupt hosts while you slash them and then disengage.
+  Починайте наступ із тарана й захисного щита. Удари кігтями пришвидшать їхнє відновлення. Поки б’єте кігтями, тупайте, щоб завадити носіям, а потім відступайте.
 
-  Your slashes will slow targets and deal adjacent damage to any targets nearby, they also reduce ability cooldowns.
+  Удари кігтями сповільнюють цілі, завдають шкоди сусіднім ворогам і пришвидшують відновлення здібностей.
 
-  ##Abilities:
-  - **[color=green]PASSIVE[/color]**: Your slashes cleave targets, allowing them to hit multiple enemies at once in its direction for a lessened damage amount.
-  - **[color=green]PASSIVE[/color]**: Your slashes reduce ability cooldowns and slow down enemies.
-  - **Charge**: Click on a tile to charge at. after a delay, you will bash anybody in the way dealing massive damage to them and reduce your charge cooldown.
-  - **Stomp**: Stomp on the ground in a AOE that stuns all targets nearby briefly. When used directly atop a downed target, it will inflict heavy damage.
-  - **Defensive Shield**: Gain a temporary shield that blocks and reduces damage, it also has a short timer of high explosive invulnerability.
+  ## Здібності
+  - **[color=green]ПАСИВНА[/color]**. Удари кігтями зачіпають кількох ворогів у напрямку удару, завдаючи додатковим цілям менше шкоди.
+  - **[color=green]ПАСИВНА[/color]**. Удари кігтями пришвидшують відновлення здібностей і сповільнюють ворогів.
+  - **Таран** після затримки кидає вас до вибраної клітинки. Зіткнення завдає великої шкоди й пришвидшує відновлення тарана.
+  - **Тупнути** ненадовго приголомшує всіх поблизу. Якщо тупнути прямо по поваленій цілі, вона зазнає великої шкоди.
+  - **Захисний щит** тимчасово блокує й зменшує шкоду. На короткий час також дає сильний захист від вибухів.

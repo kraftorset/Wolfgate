@@ -1,47 +1,45 @@
-
-  #So, you've ascended to the throne of the Hive!
+  # Ви зійшли на трон Вулика
   <Box>
     <GuideEntityEmbed Entity="CMXenoQueen"/>
   </Box>
-  - As the matriarch, your duty is to expand, defend, and lead. Without you, the Hive crumbles.
-  - For intermediate players wishing to try out the commanding side of Xenonids, this will start with what should be done at the start.
+  - Як матріархиня, ви маєте розширювати Вулик, захищати його й вести за собою сестер. Без вас Вулик занепаде.
+  - Цей посібник для тих, хто вже знайомий із грою за ксенонідів і хоче спробувати керувати Вуликом.
 
-  #Now what?
-  First we must choose our hive location, this is not that all important and selecting where you spawn as your hive location will do. Once you have found a hive location follow the steps.
+  # З чого почати?
+  Спершу виберіть місце для Вулика. Для початку підійде місце, де ви з’явилися. Вибравши ділянку, виконайте ці кроки.
   <Box>
     <GuideEntityEmbed Entity="RMCGuidebookActionXenoOrderConstruction"/>
     <GuideEntityEmbed Entity="HiveCoreXeno"/>
   </Box>
 
-  - Use your Order Construction ability to create a hive core and then fill it with your plasma.
-  - You can emit recovery pheromones to gain plasma to fill the hivecore, remember your pheromones are the strongest in the hive!
+  - Дією «Звести споруду» позначте ядро Вулика, а потім наповніть його плазмою.
+  - Щоб накопичити плазму для ядра, виділяйте феромони відновлення. Ваші феромони найсильніші у Вулику.
   <Box>
     <GuideEntityEmbed Entity="XenoHiveWeeds"/>
   </Box>
 
-  - Once filled, move on top of the new hive weeds emitted from the hivecore then grow your ovipositor.
+  - Коли ядро наповниться, станьте на свіжі бур’яни, які воно поширило, і виростіть яйцеклад.
 
-  Well done, you have successfully grown your ovipositor to allow for your children to gain evolution and thrive, now you can set hive leaders which will emit the same pheromones you are.
+  З яйцекладом ваші діти отримуватимуть очки еволюції. Тепер можете призначити ватажків, які виділятимуть ті самі феромони, що й ви.
 
+  - Дією «Спостерігати за ксенонідом» виберіть сестру, яку хочете поставити ватажком.
+  - Поки спостерігаєте за нею, скористайтеся дією «Вибрати ватажка». Максимум можна призначити 4 ватажків.
+  - Натисніть клавішу руху, щоб повернутися до звичайного виду, і почніть виділяти феромони для ватажків. На початку підійдуть феромони відновлення.
 
-  - Use the Watch xeno ability to find the xeno you wish to promote to leader.
-  - Once watching them, use the Choose leader ability to promote them to a leader, remember you can only have a max of 4.
-  - Now press a movement key to return back to normal view, and emit a pheromone for your leaders, recovery for now will do.
+  Поки носії не знайшли Вулик, можна оглянути околиці Оком Королеви.
 
-  Now you have some time to relax until hosts find your hive, with this you can enter your Queen eye.
+  ## Око Королеви
+  Ця форма доступна, лише поки ви в яйцекладі. З висоти можна стежити за Вуликом і виділяти смолу всюди, де ростуть ваші бур’яни.
 
-  ##Queen eye
-  This form is only usable while in ovi, during it, you ascend to a plane above, able to monitor and secrete resin anywhere your weeds are.
+  Користуйтеся нею, щоб розвідувати позиції ворога й укріплювати Вулик смолою.
 
-  This can be used to scout enemy locations and build up the hive with resin.
+  ## Коли прийдуть носії
+  - Бойова Королева
 
-  ##What to do when hosts come
-  - War Queen
+  Якщо доведеться підвестися й допомагати в бою, тримайте напоготові нейротоксичний плювок і вереск. На передовій виділяйте феромони люті й ловіть самотніх носіїв нейротоксином, щоб відтягнути їх до Вулика. Якщо носії зібралися докупи, вразьте їх вереском. Стережіться вибухів і тримайте дистанцію між сестрами.
 
-  In the case that you must get up to help aid the battle, make sure to be ready to neurospit and screech at any moment. Fighting at the frontline as a Queen involves the use of your frenzy pheromones and neurospit to drag lone hosts. If there is a big group of hosts, and you can screech onto them, your biggest threat is explosives so make sure to spread out.
+  Ксеноніди найкраще б’ються у вузьких проходах і за укріпленнями. Уникайте відкритої місцевості.
 
-  Remember that Xenonids fight best in choked spaces and fortified ground, do not attempt to fight in open ground.
+  - Королева в яйцекладі
 
-  - Ovi Queen
-
-  This strategy is to stay on ovi for preferably the whole duration of the fight, while on ovi your hive leaders will be able to emit your pheromones the whole way through which are 4x as strong. You can also remotely heal your children to aid them in battle, and you will constantly give evolution and eggs.
+  За цієї тактики залишайтеся в яйцекладі якомога довше. Доки ви там, ватажки передають ваші феромони, які в 4 рази сильніші за звичайні. Ви можете здалеку лікувати дітей, а Вулик постійно отримуватиме очки еволюції та яйця.

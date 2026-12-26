@@ -4,7 +4,6 @@ using Content.Shared.Damage;
 using Content.Shared.Ghost;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.IdentityManagement;
-using Content.Shared.Localizations;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
@@ -74,9 +73,16 @@ public sealed partial class PhotoCaptionSystem : EntitySystem
         if (held.Count == 0)
             return line;
 
+        var items = held.Count switch
+        {
+            1 => held[0],
+            2 => Loc.GetString("wg-photo-caption-items-pair", ("first", held[0]), ("last", held[^1])),
+            _ => Loc.GetString("wg-photo-caption-items-many",
+                ("first", string.Join(", ", held.GetRange(0, held.Count - 1))), ("last", held[^1])),
+        };
         var holding = Loc.GetString("wg-photo-caption-holding",
             ("mob", Identity.Entity(uid, EntityManager)),
-            ("items", ContentLocalizationManager.FormatList(held)));
+            ("items", items));
         return $"{line} {holding}";
     }
 

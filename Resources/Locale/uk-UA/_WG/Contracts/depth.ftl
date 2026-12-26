@@ -1,33 +1,37 @@
 ## Depth inside a contract: bonus objectives, complications, a rival buyer and searches.
 
-wg-contract-bonus-fast = Done inside {$minutes} minutes: +{$percent}%
-wg-contract-bonus-no-deaths = No crew deaths: +{$percent}%
-wg-contract-bonus-intact = Every parcel arrives undamaged: +{$percent}%
-wg-contract-bonuses-met = "{$title}": bonuses met. {$list}.
+wg-contract-bonus-fast = Завершено за {$minutes} хв або швидше: +{$percent}%
+wg-contract-bonus-no-deaths = Ніхто з екіпажу не загинув: +{$percent}%
+wg-contract-bonus-intact = Усі пакунки прибули неушкодженими: +{$percent}%
+wg-contract-bonuses-met = «{$title}». Умови премії виконано. {$list}.
 
-wg-contract-twist-fired = There's been a complication. The job now pays {$percent}% more.
-wg-contract-twist-ambush-dropoff = "{$title}": it's an ambush. Someone was waiting at the drop-off. Get the cargo aboard and the job pays {$percent}% more.
-wg-contract-twist-rival-crew = "{$title}": another crew has come for the same salvage, and they're armed. The job now pays {$percent}% more.
-wg-contract-twist-target-friends = "{$title}": the target has friends, and they're on their way. The job now pays {$percent}% more.
-wg-contract-twist-trapped = "{$title}": the wreck is booby-trapped. Watch your step. The job now pays {$percent}% more.
+wg-contract-twist-fired = Виникло ускладнення. Оплату за завдання збільшено на {$percent}%.
+wg-contract-twist-ambush-dropoff = «{$title}». Це засідка. Хтось чекав на місці здачі. Занесіть вантаж на борт, щоб отримати на {$percent}% більше.
+wg-contract-twist-rival-crew = «{$title}». По ту саму здобич прибула інша команда. Вони озброєні. Оплату за завдання збільшено на {$percent}%.
+wg-contract-twist-target-friends = «{$title}». У цілі є друзі, і вони вже в дорозі. Оплату за завдання збільшено на {$percent}%.
+wg-contract-twist-trapped = «{$title}». В уламках є пастки. Дивіться під ноги. Оплату за завдання збільшено на {$percent}%.
 
-wg-contract-rival-offer = {$buyer} at {$station} would pay {$percent}% more for it. Sell it there instead and you lose {$cost} standing with the client.
-wg-contract-rival-sold = Sold to {$buyer} at {$station} instead, for {$percent}% more.
+wg-contract-rival-offer = {$buyer} у пункті «{$station}» пропонує на {$percent}% більше. Якщо продасте вантаж там, репутація в замовника знизиться на {$cost}.
+wg-contract-rival-sold = Покупець «{$buyer}» у пункті «{$station}» заплатив на {$percent}% більше.
 
-wg-contract-clues-offer = No waypoint at first. New sightings narrow the search area as time passes.
-wg-contract-clues-active = Somewhere within {$km} km of the marked point. New sightings narrow it down as time passes.
-wg-contract-clue-sighting = "{$title}": a new sighting. The target is within {$km} km of the marked point.
-wg-contract-clue-pinned = "{$title}": the target is pinned down. Its waypoint is on your radar.
+wg-contract-clues-offer = Спочатку маршрутної точки немає. Нові повідомлення з часом звужують зону пошуку.
+wg-contract-clues-active = Ціль десь у радіусі {$km} км від позначеної точки. Нові повідомлення з часом звузять зону пошуку.
+wg-contract-clue-sighting = «{$title}». Нове повідомлення. Ціль у радіусі {$km} км від позначеної точки.
+wg-contract-clue-pinned = «{$title}». Місце перебування цілі визначено. Маршрутна точка вже на радарі.
 
-wg-contract-card-stages = Stages
-wg-contract-stage-next = "{$title}": stage {$stage} of {$count}, {$name}. Its waypoint is on your radar.
-wg-contract-stage-paid = "{$title}": stage {$stage} done. {$pay} {$pay ->
-        [one] thaler
-       *[other] thalers
-    } paid to your account.
-wg-contract-stage-paid-owed = "{$title}": stage {$stage} done. You are owed {$pay} {$pay ->
-        [one] thaler
-       *[other] thalers
-    }. It will be paid when you next open a contracts board.
-wg-contract-reason-stage = its next stage could not be set up.
-wg-contract-stage-share = {$percent}% of the pay
+wg-contract-card-stages = Етапи
+wg-contract-stage-next = «{$title}». Етап {$stage} із {$count} — «{$name}». Маршрутна точка вже на радарі.
+wg-contract-stage-paid = «{$title}». Етап {$stage} завершено. На ваш рахунок переказано {$pay} {$pay ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }.
+wg-contract-stage-paid-owed = «{$title}». Етап {$stage} завершено. Вам належить {$pay} {$pay ->
+        [one] талер
+        [few] талери
+        [many] талерів
+       *[other] талера
+    }. Отримаєте гроші, коли наступного разу відкриєте дошку контрактів.
+wg-contract-reason-stage = Не вдалося підготувати наступний етап.
+wg-contract-stage-share = {$percent}% від оплати

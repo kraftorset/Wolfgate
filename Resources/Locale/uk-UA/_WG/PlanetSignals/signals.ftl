@@ -1,46 +1,54 @@
 wg-planet-signals-tag = { $vessels } { $vessels ->
-        [one] vessel
-       *[other] vessels
+        [one] судно
+        [few] судна
+        [many] суден
+       *[other] судна
     }, { $sites } { $sites ->
-        [one] site
-       *[other] sites
+        [one] об’єкт
+        [few] об’єкти
+        [many] об’єктів
+       *[other] об’єкта
     }, { $people } { $people ->
-        [one] person
-       *[other] people
+        [one] людина
+        [few] людини
+        [many] людей
+       *[other] людини
     }
-wg-planet-signals-tag-expedition = Your expedition is here
-wg-planet-signals-tag-depot = {$depot}: land on its berths
-wg-planet-signals-title = Signals from { $planet }
-wg-planet-signals-expedition = Your expedition: { $site } at { $x }, { $y }
-wg-planet-signals-vessels = Vessels
-wg-planet-signals-sites = Sites
-wg-planet-signals-none = Nothing on this world is giving off a signal.
-wg-planet-signals-unknown-vessel = Unknown vessel
-wg-planet-signals-vessel = { $name }, { $layer }, at { $x }, { $y }
-wg-planet-signals-site = { $name } at { $x }, { $y }
-wg-planet-signals-site-claimed = { $name } at { $x }, { $y }, expedition under way
-wg-planet-signals-layer-ground = on the ground
-wg-planet-signals-layer-air = in flight
-wg-planet-signals-layer-orbit = in orbit
+wg-planet-signals-tag-expedition = Тут ваша експедиція
+wg-planet-signals-tag-depot = {$depot}: сідайте на його посадкових майданчиках
+wg-planet-signals-title = Сигнали з планети «{ $planet }»
+wg-planet-signals-expedition = Ваша експедиція: { $site }, координати { $x }, { $y }
+wg-planet-signals-vessels = Судна
+wg-planet-signals-sites = Об’єкти
+wg-planet-signals-none = На цій планеті немає джерел сигналу.
+wg-planet-signals-unknown-vessel = Невідоме судно
+wg-planet-signals-vessel = { $name }, { $layer }, координати { $x }, { $y }
+wg-planet-signals-site = { $name }, координати { $x }, { $y }
+wg-planet-signals-site-claimed = { $name }, координати { $x }, { $y }, триває експедиція
+wg-planet-signals-layer-ground = на поверхні
+wg-planet-signals-layer-air = у польоті
+wg-planet-signals-layer-orbit = на орбіті
 wg-planet-signals-marker-vessel = { $name }, { $layer }
-wg-planet-signals-marker-expedition = Expedition: { $site }
-wg-planet-signals-marker-distance = Expedition { $distance } m
+wg-planet-signals-marker-expedition = Експедиція: { $site }
+wg-planet-signals-marker-distance = Експедиція за { $distance } м
 wg-planet-signals-people = { $count } { $count ->
-        [one] person
-       *[other] people
-    } on this world. Only those with a medical tracker can be named.
-wg-planet-signals-tracked = Medical trackers
-wg-planet-signals-person = { $name }, { $condition }, { $layer }, at { $x }, { $y }
+        [one] людина
+        [few] людини
+        [many] людей
+       *[other] людини
+    } на цій планеті. Імена відомі лише для людей із медичними трекерами.
+wg-planet-signals-tracked = Медичні трекери
+wg-planet-signals-person = { $name }, стан: { $condition }, { $layer }, координати { $x }, { $y }
 wg-planet-signals-marker-person = { $name } ({ $condition })
-wg-planet-signals-revealed = Located by the comms mast
-wg-planet-signals-revealed-row = { $name }, { $layer }, at { $x }, { $y }
+wg-planet-signals-revealed = Виявлено щоглою зв’язку
+wg-planet-signals-revealed-row = { $name }, { $layer }, координати { $x }, { $y }
 wg-planet-signals-marker-revealed = { $name }
-wg-planet-signals-condition-alive = alive
-wg-planet-signals-condition-critical = critical
-wg-planet-signals-condition-dead = dead
-wg-planet-signals-layer-underground = underground
-wg-planet-signals-tag-contract = Your contract is here
-wg-planet-signals-contract = Your contract: { $site } at { $x }, { $y }
-wg-planet-signals-site-contract = { $name } at { $x }, { $y }, your contract
-wg-planet-signals-marker-contract = Contract: { $site }
-wg-planet-signals-marker-contract-distance = Contract { $distance } m
+wg-planet-signals-condition-alive = живий
+wg-planet-signals-condition-critical = критичний
+wg-planet-signals-condition-dead = без ознак життя
+wg-planet-signals-layer-underground = під землею
+wg-planet-signals-tag-contract = Тут ваш контракт
+wg-planet-signals-contract = Ваш контракт: { $site }, координати { $x }, { $y }
+wg-planet-signals-site-contract = { $name }, координати { $x }, { $y }, ваш контракт
+wg-planet-signals-marker-contract = Контракт: { $site }
+wg-planet-signals-marker-contract-distance = Контракт за { $distance } м

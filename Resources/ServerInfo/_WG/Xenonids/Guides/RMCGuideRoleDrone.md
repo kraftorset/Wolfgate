@@ -1,20 +1,19 @@
+  # Ви щойно народилися у Вулику
+  # Що робити далі?
 
-  #So you've just been born into the hive!
-  #Now what?
-
-  - How do we join? Ghosts can use the Join as Xeno action whenever the hive has burrowed larva waiting. Larva are born when a parasite infects a host, or from the hive core.
-  - Rejoice! We've just joined our hive as a larva. We can't do very much right now, but our potential is limitless!
+  - Привиди можуть скористатися дією «Приєднатися як ксенонід», коли під землею чекає личинка. Личинки з’являються, коли паразит заражає носія, або народжуються в ядрі Вулика.
+  - Радіймо! Ми приєдналися до Вулика личинкою. Зараз уміємо небагато, але з часом можемо вирости в кого завгодно.
   <Box>
     <GuideEntityEmbed Entity="CMXenoLarva"/>
   </Box>
-  - It's time to get to work! As soon as we can, we should try to evolve. This will require us to gain some age by waiting however.
-  - For beginners, becoming a drone is recommended. Drones are responsible for building the hive defenses.
+  - Час до роботи. Трохи зачекаймо, щоб личинка підросла й змогла еволюціонувати.
+  - Для початку найкраще стати трутнем. Трутні будують оборону Вулика.
 
   <Box>
     <GuideEntityEmbed Entity="CMXenoDrone"/>
   </Box>
 
-  - Here are a few of the things we can construct!
+  - Ось кілька споруд, які ми можемо звести.
 
   <Box>
     <GuideEntityEmbed Entity="WallXenoResin"/>
@@ -22,18 +21,18 @@
     <GuideEntityEmbed Entity="DoorXenoResin"/>
   </Box>
 
-  - Another important job of the Drone is to plant weeds.
-  - Weeds allow us to rest to regain our health and energy!
-  - We can also only construct the hive on weeds.
+  - Ще одна робота трутня — садити бур’яни.
+  - На бур’янах ми відпочиваємо й відновлюємо здоров’я та енергію.
+  - Споруди Вулика можна зводити лише на бур’янах.
   <Box>
     <GuideEntityEmbed Entity="XenoWeeds"/>
     <GuideEntityEmbed Entity="XenoWeedsSource"/>
     <GuideEntityEmbed Entity="XenoWeeds"/>
   </Box>
 
-  - Our final goal is to protect the Queen and plant her eggs so our hive may grow!
-  - Eggs can be placed on hive weeds, and contain parasites. Humans can also plant eggs anywhere, so watch out for eggs in unexpected places.
-  - Parasites can be extracted from the eggs, but be wary that parasites have short lifespans away from the weeds!
+  - Захищаймо Королеву й саджаймо її яйця, щоб Вулик зростав.
+  - У яйцях є паразити. Ми можемо садити яйця на бур’янах Вулика. Люди можуть садити їх будь-де, тож стережіться яєць у несподіваних місцях.
+  - Паразитів можна діставати з яєць. Поза бур’янами вони живуть недовго.
 
   <Box>
     <GuideEntityEmbed Entity="CMXenoQueen"/>
@@ -42,13 +41,13 @@
     <GuideEntityEmbed Entity="CMXenoParasite"/>
   </Box>
 
-  - We can also devour captures and transport them to the hive for nesting!
-  - Find a tall and tackle them by right clicking on them with harm mode enabled.
-  - Once they are restrained, click and drag their sprite into yours to start devouring them, remember to keep tackling after!
-  - After devouring, walk to the closest hive to infect them on a egg, then to nest them do the same motion onto a wall.
+  - Полонених можна проковтнути й перенести до Вулика, щоб закріпити в гнізді.
+  - Знайдіть високого й клацніть по ньому правою кнопкою миші в режимі бою, щоб повалити.
+  - Коли ціль не зможе діяти, перетягніть її спрайт на свій, щоб почати ковтати. Продовжуйте збивати ціль із ніг, щоб вона не вирвалася.
+  - Проковтнувши носія, йдіть до найближчого Вулика, щоб заразити його біля яйця. Щоб закріпити полоненого в гнізді, перетягніть його на стіну таким самим способом.
 
-  - When a parasite is placed on a living host, a new larva will be born! Rejoice!
-  - Hosts that hold the growing larva are very precious, and should be secured to a resin wall supported by hive weeds as soon as possible. A surgeon can remove a larva from a host, so keep them guarded.
+  - Коли паразит опиниться на живому носієві, з’явиться нова личинка. Радіймо!
+  - Носії з личинками цінні. Якнайшвидше закріпіть їх на смоляній стіні, яку підживлюють бур’яни Вулика. Стережіть їх, бо хірург може видалити личинку.
   <Box>
     <GuideEntityEmbed Entity="CMXenoLarva"/>
   </Box>

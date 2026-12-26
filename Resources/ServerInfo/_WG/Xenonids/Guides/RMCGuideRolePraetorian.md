@@ -1,20 +1,20 @@
-  #Praetorian, Tier 3
+  # Преторіанець, рівень 3
 
   <GuideEntityEmbed Entity="CMXenoPraetorian"/>
 
-  ##Playing as a Praetorian
+  ## Гра за преторіанця
 
-  Base Praetorian is similar to an upgraded Spitter, specializing in consistent ranged attacks and having a dash ability. They can sync up multiple abilities to deal bursts of damage from around corners such as Acid Spit and Acid Ball.
+  Преторіанець без відгалуження нагадує посиленого плювача. Він стабільно завдає шкоди здалеку й має ривок. Поєднуйте кілька здібностей, наприклад кислотний плювок і кислотну кулю, щоб завдати великої шкоди з-за рогу.
 
-  Its passive grants acid-based attacks a stack of acid to targets. Once they reach 5 stacks they will take additional burn damage and sizzle. These stacks can be easily reached by stacking multiple abilities on the same target.
+  Кислотні атаки залишають на цілі заряди кислоти. Коли набереться 5 зарядів, ціль зашипить і дістане додаткові опіки. Для цього зручно поєднувати кілька здібностей проти однієї цілі.
 
-  Recommended to play around corners and quickly disperse burst attacks. Use your range to your advantage to pressure the hosts.
+  Тримайтеся рогів і швидко випускайте серію атак. Використовуйте дальність, щоб тиснути на носіїв.
 
-  ##Abilities:
-  - **[color=green]PASSIVE[/color]**: Acid attacks apply a stack of acid to target. If 5 stacks are reached on a single target then they will take additional burn damage.
-  - **[color=green]PASSIVE[/color]**: Acid spits grant shield upon hit.
-  - **Acid Spit**: Glob acid to deal damage to any targets and grants shield upon hit.
-  - **Dash**: Dash a short distance.
-  - **Spray Acid**: Sprays acid along the ground in a line, covering any barricades and dealing damage to hosts, additionally applying a stack of acid to them.
-  - Will also extinguish any sisters if they are on fire.
-  - **Corrosive Acid**: Secretes a glob of acid on items to be dissolved.
+  ## Здібності
+  - **[color=green]ПАСИВНА[/color]**. Кислотні атаки залишають заряди кислоти. Накопичення 5 зарядів на одній цілі завдає додаткової шкоди від опіків.
+  - **[color=green]ПАСИВНА[/color]**. Влучання кислотним плювком дає щит.
+  - **Кислотний плювок** випускає згусток кислоти, що завдає шкоди й дає щит при влучанні.
+  - **Ривок** швидко переміщує вас на коротку відстань.
+  - **Кислотний струмінь** розпилює кислоту по лінії на підлозі. Вона вкриває барикади та завдає шкоди носіям, додаючи заряд кислоти.
+  - Струмінь також гасить сестер, які горять.
+  - **Їдка кислота** вкриває предмет згустком кислоти, що його розчиняє.

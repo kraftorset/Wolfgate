@@ -1,55 +1,55 @@
 # Thrascias wildlife and plants. The reagents' physical descriptions come from the base game.
 
-ent-WGMobThrasciasPenguin = tundra penguin
-    .desc = A thick-feathered penguin that waddles over the snow as if the cold were nothing. It doesn't mind you.
+ent-WGMobThrasciasPenguin = тундровий пінгвін
+    .desc = Пінгвін із густим пір’ям перевальцем іде снігом, наче холоду й немає. Він не звертає на вас уваги.
 
-ent-WGMobThrasciasSnowFox = snow fox
-    .desc = A white fox with a coat the colour of the drifts. Leave it alone and it will leave you alone.
+ent-WGMobThrasciasSnowFox = снігова лисиця
+    .desc = Біла лисиця з хутром кольору заметів. Лишіть її в спокої, і вона не чіпатиме вас.
 
-ent-WGMobThrasciasFrostBear = frost bear
-    .desc = A huge white bear that hunts across the pack ice. It attacks anything that comes near.
+ent-WGMobThrasciasFrostBear = морозний ведмідь
+    .desc = Величезний білий ведмідь, який полює серед плавучої криги. Нападає на всіх, хто наближається.
 
-ent-WGMobThrasciasYeti = yeti
-    .desc = A towering, shaggy white ape, slow on its feet and far stronger than you. It won't start a fight, but it will finish one.
+ent-WGMobThrasciasYeti = єті
+    .desc = Велетенська кудлата біла мавпа. Рухається повільно й набагато сильніша за вас. Бійки не починає, але якщо почнете ви, вона її закінчить.
 
-ent-WGMobThrasciasCrystalCrab = crystal crab
-    .desc = A crab grown from frozen plasma, pale blue and brittle. Break it open and the crystal inside spills out.
+ent-WGMobThrasciasCrystalCrab = кристалічний краб
+    .desc = Блідо-блакитний крихкий краб із замерзлої плазми. Якщо розколоти панцир, із нього висиплються кристали.
 
-ent-WGMobThrasciasSnowSpider = snow spider
-    .desc = A pale spider the colour of ash and frost. Its bite carries a sedative.
+ent-WGMobThrasciasSnowSpider = сніговий павук
+    .desc = Блідий павук кольору попелу й інею. Його укус діє як заспокійливе.
 
-ent-WGFrostbelleBloom = frostbelle bloom
-    .desc = A pale blue bloom, cold to the touch. Eaten, it dulls pain and slows you for a few seconds.
+ent-WGFrostbelleBloom = квітка морозного дзвоника
+    .desc = Блідо-блакитна квітка, холодна на дотик. Якщо її з’їсти, вона притлумлює біль і на кілька секунд сповільнює рухи.
 
-ent-WGFrozenFungus = frozen fungus
-    .desc = A hard, pale fungus pulled out from under the snow. Cook two with water in a big bowl and you get a warming soup.
+ent-WGFrozenFungus = мерзлий гриб
+    .desc = Твердий блідий гриб, викопаний з-під снігу. З двох таких грибів і води у великій мисці можна зварити зігрівальний суп.
 
-ent-WGFoodSoupFrozenFungus = warming fungus soup
-    .desc = A thick soup of frozen fungus. It warms you from the inside out.
+ent-WGFoodSoupFrozenFungus = зігрівальний грибний суп
+    .desc = Густий суп із мерзлих грибів. Зігріває зсередини.
 
-ent-WGFloraFrostbelle = frostbelle
-    .desc = A hardy blue flower that grows in the snow. Pick the blooms and eat them to numb pain, though they leave you slow.
+ent-WGFloraFrostbelle = морозний дзвоник
+    .desc = Витривала блакитна квітка, що росте в снігу. Зірвіть і з’їжте квітку, щоб притлумити біль. На деякий час рухи сповільняться.
 
-ent-WGFloraIceCrystal = ice crystal
-    .desc = A cluster of clear crystal frozen into the ice. A pickaxe or shovel will chip shards off it, and it grows back.
+ent-WGFloraIceCrystal = крижаний кристал
+    .desc = Гроно прозорих кристалів, вмерзле в кригу. Кайлом або лопатою можна відколоти уламки, і вони відростуть.
 
-ent-WGFloraCrystalBloom = crystal bloom
-    .desc = A plant that grows glowing crystal fruit. You can pick a shard from it.
+ent-WGFloraCrystalBloom = кристалічний цвіт
+    .desc = Рослина зі світними кристалічними плодами. З неї можна зірвати уламок кристала.
 
-ent-WGFloraFrozenFungus = frozen fungus
-    .desc = A pale fungus growing under the snow drifts. It can be picked and cooked.
+ent-WGFloraFrozenFungus = мерзлий гриб
+    .desc = Блідий гриб, що росте під заметами. Його можна зібрати й приготувати.
 
-ent-WGFloraWhipvine = whipvine
-    .desc = A thorny vine that lashes out at anything that walks past, hard enough to knock you down. Cut it with a knife for fibre.
+ent-WGFloraWhipvine = батогова лоза
+    .desc = Колюча лоза, яка шмагає всіх, хто проходить повз. Удар може збити з ніг. Зріжте її ножем, щоб добути волокно.
 
-ent-WGFloraFrostPod = frost pod
-    .desc = A swollen pod, white with rime. Come too close and it bursts into a cloud of freezing mist.
+ent-WGFloraFrostPod = морозний стручок
+    .desc = Набряклий стручок, білий від інею. Якщо підійти надто близько, він лусне й випустить хмару крижаного туману.
 
-reagent-name-wg-frostbelle-chill = frostbelle chill
-reagent-desc-wg-frostbelle-chill = The sap of a frostbelle. It numbs and slows whoever takes it.
+reagent-name-wg-frostbelle-chill = холодний сік дзвоника
+reagent-desc-wg-frostbelle-chill = Сік морозного дзвоника. Притлумлює біль і сповільнює рухи.
 
-reagent-name-wg-warm-broth = warm broth
-reagent-desc-wg-warm-broth = A rich broth that heats the body and eases the damage cold has done.
+reagent-name-wg-warm-broth = зігрівальний бульйон
+reagent-desc-wg-warm-broth = Насичений бульйон, що зігріває тіло й полегшує ушкодження від холоду.
 
-wg-flora-whipvine-lash = { CAPITALIZE(THE($plant)) } whips across your legs!
-wg-flora-frostpod-burst = The frost pod bursts in a cloud of freezing mist!
+wg-flora-whipvine-lash = { CAPITALIZE(THE($plant)) } шмагає вас по ногах!
+wg-flora-frostpod-burst = Морозний стручок лускає, випускаючи хмару крижаного туману!
