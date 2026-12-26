@@ -55,7 +55,7 @@ public sealed class MarketUndergroundTest
                 "The translated name does not reveal private market alerts.");
 
             var open = lawful.Stations.Single(station => station.Name == TradeTestWorld.Name(entMan, map.Grid.Owner));
-            Assert.That(open.Faction, Is.EqualTo("Caelestinus"), "The trade mall chute should group under Caelestinus.");
+            Assert.That(open.Faction, Is.EqualTo(Loc.GetString("wg-market-faction-caelestinus")), "The trade mall chute should group under Caelestinus.");
 
             Assert.That(cartridge.BuildState(Loader("WGUnderground")).Stations.Any(s => s.Underground), Is.False);
             foreach (var company in new[] { "PDV", "PDVCivilian", "PDVHighComm" })
@@ -65,7 +65,7 @@ public sealed class MarketUndergroundTest
                 Assert.That(hidden, Is.Not.Null, $"A {company} holder should see the fence.");
                 Assert.That(hidden!.Underground, Is.True);
                 Assert.That(criminal.Alerts.Any(alert => alert.Text.Contains(fenceName)), Is.True);
-                Assert.That(hidden.Faction, Is.EqualTo("The Filthy Grail"));
+                Assert.That(hidden.Faction, Is.EqualTo(Loc.GetString("wg-market-faction-underground")));
             }
         });
 
