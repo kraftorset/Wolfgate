@@ -137,13 +137,13 @@ wg-contract-ledger-admin = Коригування від адміністрац�
 ## Favours a contractor owes
 
 wg-contract-favour-earned = {$contractor} винен тобі послугу: {$why}. {$count ->
-    [one] It now owes you 1.
-   *[other] It now owes you {$count}.
+    [1] Тепер у запасі одна послуга.
+   *[other] Послуг у запасі: {$count}.
 }
 wg-contract-favour-full = {$contractor} був би винен тобі послугу ({$why}), але вже винен максимально можливу кількість — {$max}. Спершу скористайся однією.
 wg-contract-favour-lost = Твоя репутація в {$contractor} впала нижче нейтральної. {$count ->
-    [one] The favour it owed you is gone.
-   *[other] The {$count} favours it owed you are gone.
+    [1] Замовник більше не винен тобі цю послугу.
+   *[other] Втрачено послуг: {$count}.
 }
 wg-contract-favour-why-rank = ти здобув ранг {$rank}
 wg-contract-favour-why-streak = {$count} завдань поспіль за цю зміну
@@ -199,7 +199,7 @@ wg-contract-locked-held = Послуга резервує цю пропозиц�
 wg-contract-locked-no-site = Усі придатні місця зайняті. Пропозиція залишиться, доки місце не звільниться.
 wg-contract-error-gone = Хтось інший уже підписав цей контракт.
 wg-contract-error-no-board = У секторі немає дошки, що видає цей контракт, тож отримати вантаж неможливо.
-wg-contract-error-deposit = Your account can't cover the deposit of {$deposit} {$deposit ->
+wg-contract-error-deposit = На твоєму рахунку бракує коштів на заставу. Сума застави — {$deposit} {$deposit ->
         [one] талер
         [few] талери
         [many] талерів
@@ -227,7 +227,7 @@ wg-contract-completed = «{$title}» виконано. На ваш рахуно�
         [0] {""}
        *[other] {" "}Ваша компанія отримала {$cut}.
     }
-wg-contract-completed-owed = "{$title}" is done. You are owed {$pay} {$pay ->
+wg-contract-completed-owed = «{$title}» виконано. Тобі належить {$pay} {$pay ->
         [one] талер
         [few] талери
         [many] талерів
@@ -236,10 +236,12 @@ wg-contract-completed-owed = "{$title}" is done. You are owed {$pay} {$pay ->
 wg-contract-failed = «{$title}» провалено: {$reason} Заставу втрачено.
 wg-contract-void = «{$title}» скасовано: {$reason} {$deposit ->
         [0] {""}
-       *[other] Your deposit of {$deposit} {$deposit ->
-            [one] thaler
-           *[other] thalers
-        } was returned.
+       *[other] Заставу повернено. Сума — {$deposit} {$deposit ->
+            [one] талер
+            [few] талери
+            [many] талерів
+           *[other] талера
+        }.
     }
 wg-contract-owed-paid = Виплату ({$pay} {$pay ->
         [one] талер

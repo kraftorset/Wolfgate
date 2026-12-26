@@ -11,10 +11,12 @@ wg-biotype-lost-trait-title = Характеристику видалено
 wg-biotype-lost-trait-ok = OK
 wg-biotype-lost-trait-gone = {$character} більше не має характеристики «{$trait}».
 wg-biotype-lost-trait-uncloneable = Синтетичних персонажів усе одно не можна клонувати, тож ця риса давала їм очки дарма. Тепер вона призначена лише для органічних персонажів.
-wg-biotype-lost-trait-over = Без балів, які вона надала, у вас було б {$points} {$points ->
-        [one] point
-       *[other] points
-    } over the limit in {$category}.
+wg-biotype-lost-trait-over = Без балів за цю рису ви перевищуєте ліміт на {$points} {$points ->
+        [one] бал
+        [few] бали
+        [many] балів
+       *[other] бала
+    } у категорії «{$category}».
 wg-biotype-lost-trait-rebalance = Знімайте позначки з рис на вкладці «Риси», доки не повернетеся в межі ліміту, а потім збережіть. Якщо ви збережете раніше, найдорожчі риси зникнуть самі собою.
 wg-biotype-lost-trait-within = Ви все ще не перевищили ліміт балів рис характеру. Збережіть персонажа, щоб завершити.
 

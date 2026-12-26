@@ -1,18 +1,18 @@
-wg-boarding-ftl-disrupted = Гіперпросторовий двигун пошкоджено.
+wg-boarding-ftl-disrupted = FTL-двигун вимкнено.
 wg-boarding-unknown-ship = Неідентифіковане судно
 wg-boarding-rope-hack-cable = кабель для зламу
-wg-boarding-tech-hack-harpoon = Рубальний гарпун АРАХНИ
+wg-boarding-tech-hack-harpoon = Гарпун для зламу «АРАХНА»
 
-wg-boarding-helm-hack = ВИКОНУЄТЬСЯ ЗЛОМ: {$ships}
-    FTL offline. Cut the cable or pry out the dart.
+wg-boarding-helm-hack = ТРИВАЄ ЗЛАМ: {$ships}
+    FTL-двигун вимкнено. Переріжте кабель або витягніть гарпун.
 wg-boarding-helm-lockdown = КОРАБЕЛЬ ЗЛАМАНО: {$ships}
-    FTL offline, ship parked, guns can't target them. Cut the cable or pry out the dart.
-wg-boarding-helm-cable = ВЗЛАМ КАБЕЛЮ В {$ship}
-    Ship guns locked.
-wg-boarding-helm-release = Трос розблокування
+    FTL-двигун вимкнено, корабель стоїть, зброя не може навестися на нападників. Переріжте кабель або витягніть гарпун.
+wg-boarding-helm-cable = КАБЕЛЬ ЗЛАМУ В СУДНІ {$ship}
+    Корабельну зброю заблоковано.
+wg-boarding-helm-release = Відпустити кабель
 
-wg-boarding-gunner-locked = Гармати корабля заблоковані: витягуємо кабель.
-wg-boarding-gunner-lockout = Гармати заблоковані: ця лінія перетинає корабель, який зламує вас.
+wg-boarding-gunner-locked = Корабельну зброю заблоковано: кабель зламу випущено.
+wg-boarding-gunner-lockout = Корабельну зброю заблоковано: лінія вогню проходить через судно, яке вас зламує.
 wg-boarding-engines-disrupted = ІОННИЙ УДАР: двигуни та гіроскопи виведені з ладу!
 
 ent-WGIonDisruptorBolt = заряд іонного дезінтегратора
