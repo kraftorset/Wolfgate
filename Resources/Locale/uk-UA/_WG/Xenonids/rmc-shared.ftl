@@ -2,113 +2,113 @@
 
 
 
-rmc-acid-gun-second-wind-spent = {CAPITALIZE(THE($target))} can't be cleared of acid; it's already too damaged.
+rmc-acid-gun-second-wind-spent = {CAPITALIZE(THE($target))} уже надто пошкоджено, щоб очистити від кислоти.
 
-rmc-acid-resist = You stop, drop, and roll, getting rid of the acid.
+rmc-acid-resist = Ви падаєте й перекочуєтеся, щоб стерти кислоту.
 
-rmc-acid-resist-partial = You stop, drop, and roll, getting rid of some of the acid... but it's still melting you!
+rmc-acid-resist-partial = Ви падаєте й перекочуєтеся, стираючи частину кислоти… Решта досі вас роз’їдає!
 
-rmc-bloodcough = You cough up blood!
+rmc-bloodcough = Ви кашляєте кров’ю!
 
-rmc-dropship-firemission-warning = A DROPSHIP FIRES TOWARDS THE {$direction}
+rmc-dropship-firemission-warning = ДЕСАНТНИЙ ШАТЛ ВІДКРИВАЄ ВОГОНЬ. НАПРЯМОК: {$direction}
 
-rmc-dropship-firemission-warning-above = A DROPSHIP FIRES RIGHT ON TOP OF YOU!
+rmc-dropship-firemission-warning-above = ДЕСАНТНИЙ ШАТЛ СТРІЛЯЄ ПРЯМО ПО ВАС!
 
-rmc-emote-name-xeno-help = Call for Help
+rmc-emote-name-xeno-help = Покликати на допомогу
 
-rmc-emote-name-xeno-roar = Roar
+rmc-emote-name-xeno-roar = Заревіти
 
-rmc-emote-name-xeno-tail-swipe = Tail Swipe
+rmc-emote-name-xeno-tail-swipe = Махнути хвостом
 
-rmc-emote-xeno-help = needs help!
+rmc-emote-xeno-help = кличе на допомогу!
 
-rmc-emote-xeno-roar = roars!
+rmc-emote-xeno-roar = реве!
 
-rmc-emote-xeno-tail-swipe = swipes {POSS-ADJ($entity)} tail.
+rmc-emote-xeno-tail-swipe = змахує {POSS-ADJ($entity)} хвостом.
 
-rmc-glob-land = A glob of acid lands with a splat and explodes into noxious fumes!
+rmc-glob-land = Згусток кислоти гепається об підлогу й вибухає хмарою їдких випарів!
 
-rmc-glob-shoot-others = {$user} spits at the floor!
+rmc-glob-shoot-others = {$user} плює на підлогу!
 
-rmc-glob-shoot-self = We spit a glob of acid gas at the floor!
+rmc-glob-shoot-self = Плюємо згустком кислотного газу на підлогу!
 
-rmc-glob-start-others = {$user} prepares to spit a massive glob!
+rmc-glob-start-others = {$user} готується виплюнути величезний згусток!
 
-rmc-glob-start-self = We begin to spit a glob of acid gas!
+rmc-glob-start-self = Починаємо випльовувати згусток кислотного газу!
 
-rmc-lifesteal-more-marine = {$xeno} glows as it heals even more from its injuries!
+rmc-lifesteal-more-marine = {$xeno} сяє, відновлюючись після поранень ще швидше!
 
-rmc-lifesteal-more-self = We glow as we heal even more from our injuries!
+rmc-lifesteal-more-self = Ми сяємо, відновлюючись після поранень ще швидше!
 
-rmc-medical-examine-dead-xeno = [color=red]{CAPITALIZE(SUBJECT($victim))} {CONJUGATE-BE($victim)} DEAD. Kicked the bucket. Off to that great hive in the sky.[/color]
+rmc-medical-examine-dead-xeno = [color=red]{CAPITALIZE(SUBJECT($victim))} {CONJUGATE-BE($victim)} серед МЕРТВИХ. Кінець. Уже у великому Вулику на небесах.[/color]
 
-rmc-mortar-shell-impact-warning = A SHELL IS ABOUT TO IMPACT TO YOUR {$direction}
+rmc-mortar-shell-impact-warning = СНАРЯД ОСЬ-ОСЬ УПАДЕ. НАПРЯМОК: {$direction}
 
-rmc-mortar-shell-impact-warning-above = A SHELL IS ABOUT TO IMPACT RIGHT ABOVE YOU
+rmc-mortar-shell-impact-warning-above = СНАРЯД ПАДАЄ ПРЯМО НА ВАС
 
-rmc-nailgun-finish-self = You nail {THE($material)} to {THE($target)}, restoring some of its integrity! 
+rmc-nailgun-finish-self = Ви закріплюєте матеріал «{THE($material)}» на об’єкті «{THE($target)}», частково відновлюючи його міцність!
 
-rmc-nailgun-lost-stack = You seem to have misplaced the repair material!
+rmc-nailgun-lost-stack = Схоже, ремонтний матеріал кудись подівся!
 
-rmc-nailgun-no-material-message = You'll need some adequate repair material in your other hand to patch up {THE($target)}!
+rmc-nailgun-no-material-message = Щоб полагодити «{THE($target)}», візьміть відповідний матеріал у другу руку!
 
-rmc-nailgun-no-nails-message = You require at least 4 nails to complete this task!
+rmc-nailgun-no-nails-message = Для цього потрібно щонайменше 4 цвяхи!
 
-rmc-neuro-agh = EVERYTHING IS HURTING!! AGH!!!
+rmc-neuro-agh = УСЕ БОЛИТЬ!! А-А-А!!!
 
-rmc-neuro-erratic = You notice your movement is erratic!
+rmc-neuro-erratic = Помічаєте, що ваші рухи стають хаотичними!
 
-rmc-neuro-hearing = Your hearing fades away, you can't hear anything!
+rmc-neuro-hearing = Слух зникає. Ви нічого не чуєте!
 
-rmc-neuro-limbs = You can't feel your limbs at all!
+rmc-neuro-limbs = Ви зовсім не відчуваєте кінцівок!
 
-rmc-neuro-numb = Your body starts feeling numb, you can't feel your fingers!
+rmc-neuro-numb = Тіло починає німіти. Ви не відчуваєте пальців!
 
-rmc-neuro-pain = A sharp pain emanates from your abdomen!
+rmc-neuro-pain = Живіт пронизує різкий біль!
 
-rmc-neuro-panic = You panic as numbness takes over your body!
+rmc-neuro-panic = Вас охоплює паніка, поки тіло німіє!
 
-rmc-neuro-so-numb = Your entire body is numb, you can't feel anything!
+rmc-neuro-so-numb = Усе тіло заніміло. Ви нічого не відчуваєте!
 
-rmc-neuro-sting = Your eyes sting, you can't see!
+rmc-neuro-sting = Очі печуть. Ви нічого не бачите!
 
-rmc-neuro-think = Your mind goes blank, you can't think of anything!
+rmc-neuro-think = У голові порожньо. Ви ні про що не можете думати!
 
-rmc-neuro-tired = Your whole body is feeling numb as you quickly tire out!
+rmc-neuro-tired = Усе тіло німіє. Ви швидко втрачаєте сили!
 
-rmc-neuro-very-numb = Your entire body feels numb!
+rmc-neuro-very-numb = Усе тіло заніміло!
 
-rmc-neuro-what = What am I doing?
+rmc-neuro-what = Що я роблю?
 
-rmc-neuro-where = Why am I here?
+rmc-neuro-where = Чому я тут?
 
-rmc-ob-launch-area = [color=red]Launch command informs {$warhead}. Estimated impact area: {$area}[/color]
+rmc-ob-launch-area = [color=red]Команду на запуск передано боєголовці «{$warhead}». Орієнтовна зона влучання: {$area}[/color]
 
-rmc-ob-launch-detected = [font size=16][color=red]Orbital bombardment launch command detected![/color][/font]
-
-
+rmc-ob-launch-detected = [font size=16][color=red]Виявлено команду на орбітальне бомбардування![/color][/font]
 
 
 
 
 
 
-rmc-repairable-finish-others = {$user} repairs {THE($target)}
 
-rmc-repairable-start-others = {$user} begins repairing {THE($target)}
 
-rmc-repairable-start-self = You begin repairing {THE($target)}
+rmc-repairable-finish-others = {$user} ремонтує об’єкт «{THE($target)}»
 
-rmc-species-synth-programming-prevents-use = Your programming prevents you from using {THE($tool)}!
+rmc-repairable-start-others = {$user} починає ремонтувати об’єкт «{THE($target)}»
 
-rmc-stumble = You stumble!
+rmc-repairable-start-self = Ви починаєте ремонтувати об’єкт «{THE($target)}»
 
-rmc-stumble-others = {CAPITALIZE($victim)} misteps in {POSS-ADJ($victim)} confusion!
+rmc-species-synth-programming-prevents-use = Ваша програма забороняє користуватися пристроєм «{THE($tool)}»!
 
-rmc-vent-crawling-devoured = We're too full carrying a host to vent crawl!
+rmc-stumble = Ви спотикаєтеся!
 
-rmc-vent-crawling-primed = We're going to explode!!
+rmc-stumble-others = {CAPITALIZE($victim)} спотикається через {POSS-ADJ($victim)} дезорієнтацію!
 
-roles-lesser-drone-description = Support the hive by plugging gaps where needed, moving hosts, saving the larger castes or charging the enemy to delay their advance.
+rmc-vent-crawling-devoured = Наш живіт надто повний через носія. Не проліземо у вентиляцію!
 
-roles-lesser-drone-name = Lesser Drone
+rmc-vent-crawling-primed = Ми зараз вибухнемо!!
+
+roles-lesser-drone-description = Допомагайте Вулику там, де вас бракує. Переносьте носіїв, рятуйте більші касти або кидайтеся на ворогів, щоб затримати їх.
+
+roles-lesser-drone-name = Менший трутень
