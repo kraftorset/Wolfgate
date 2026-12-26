@@ -8,9 +8,9 @@ wg-contract-map-band = {$band} · {$km} КМ
 wg-contract-map-scale = {$km} КМ
 wg-contract-map-you = ВИ
 wg-contract-map-cluster = {$count ->
-    [one] 1 offer here
-   *[other] {$count} offers here
-} · zoom in
+    [1] Тут одна пропозиція
+   *[other] Пропозицій тут: {$count}
+} · збільште масштаб
 wg-contract-map-kyphrus = КІФРУС
 wg-contract-map-coda = КО́ДА
 wg-contract-map-coda-sub = За {$km} км двигун FTL не працює.
@@ -26,7 +26,7 @@ wg-contract-map-footnote = Світи показано на їхніх спра�
 ## The board window around the chart.
 
 wg-contract-header-title = ДОШКА КОНТРАКТІВ
-wg-contract-header-lattice = ЛАТТИС: ЯКОРІВ {$standing}/{$count}
+wg-contract-header-lattice = РЕШІТКА: ЯКОРІВ {$standing}/{$count}
 wg-contract-header-pda = Застосунок контрактів
 wg-contract-tab-offers-plain = Пропозиції
 wg-contract-tab-accepted-plain = Підписані {$count}/{$max}
@@ -46,7 +46,7 @@ wg-contract-chip-story = Історія
 wg-contract-chip-goal = Ціль сектора
 wg-contract-rail-show = Показати
 wg-contract-rail-bands = Пояси
-wg-contract-rail-careers = Careers
+wg-contract-rail-careers = Напрями роботи
 wg-contract-rail-tiers = Рівень
 wg-contract-rail-tier-foot = Рівень 0 — дрібні завдання, які виконують пішки.
 wg-contract-rail-tier-open = Рівень {$tier} — доступний усім, кого наймає замовник.
@@ -87,7 +87,7 @@ wg-contract-card-pay-each = На кожного, для екіпажу з {$crew
 wg-contract-card-pay-solo = Ваша винагорода за роботу наодинці
 wg-contract-card-pay-crate = Оплата за ящик
 wg-contract-card-pay-pool = Загальна сума: {$pool}.
-wg-contract-card-pay-pool-hazard = Pool {$pool}, with {$world}'s hazard pay ×{$hazard}.
+wg-contract-card-pay-pool-hazard = Спільна сума: {$pool}. Планета «{$world}»: доплата за небезпеку ×{$hazard}.
 wg-contract-card-pay-goal = Після досягнення цілі найактивніші учасники отримають винагороду відповідно до свого внеску.
 wg-contract-card-where-area = Показано приблизну зону. Точне місце буде визначено після підписання.
 wg-contract-card-where-exact = Точку маршруту позначено в точному місці.
@@ -110,12 +110,12 @@ wg-contract-card-join = Приєднатися до цілі
 wg-contract-card-taken = Підписано. Точку маршруту позначено на радарі вашого судна.
 wg-contract-card-abandon = Відмовитися
 wg-contract-card-abandon-confirm = {$deposit ->
-    [0] Press again to abandon
-   *[other] Abandon and lose {$pay}?
+    [0] Натисніть ще раз, щоб відмовитися від контракту
+   *[other] Відмовитися від контракту й втратити {$pay}?
 }
 wg-contract-card-favours = {$count ->
-    [one] A favour owed
-   *[other] {$count} favours owed
+    [1] Вам винні одну послугу
+   *[other] Послуг, які вам винні: {$count}
 }
 wg-contract-card-held = Зарезервовано для вас ще на {$time}.
 wg-contract-card-favour-reroll = Замінити
