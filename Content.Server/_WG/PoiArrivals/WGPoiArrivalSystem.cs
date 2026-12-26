@@ -188,7 +188,7 @@ public sealed partial class WGPoiArrivalSystem : EntitySystem
         {
             var position = _transform.GetWorldPosition(ent);
             var message = Loc.GetString(arrival.Announcement,
-                ("station", Name(ent)),
+                ("station", _shuttle.GetNavigationName(ent)),
                 ("range", WGReaverCampaignSystem.Kilometres(Vector2.Zero, position)),
                 ("bearing", WGReaverCampaignSystem.Bearing(Vector2.Zero, position)));
             _chat.DispatchGlobalAnnouncement(message, Loc.GetString(arrival.Sender), colorOverride: arrival.Color);

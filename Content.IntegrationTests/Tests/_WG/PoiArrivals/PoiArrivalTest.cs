@@ -5,12 +5,14 @@ using System.Numerics;
 using Content.Server._NF.GameRule;
 using Content.Server._WG.Contracts;
 using Content.Server._WG.PoiArrivals;
+using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
 using Content.Shared._WG.PoiArrivals;
 using Content.Shared.Maps;
 using Content.Shared.Shuttles.Components;
 using Robust.Server.Console;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 using Robust.Shared.Map;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
@@ -138,6 +140,10 @@ public sealed class PoiArrivalTest
             Assert.That(station, Is.Not.Null);
             Assert.That(entMan.GetComponent<MetaDataComponent>(station!.Value).EntityName,
                 Is.EqualTo(protos.Index<PointOfInterestPrototype>(Poi).Name));
+
+            var navigationName = entMan.System<ShuttleSystem>().GetNavigationName(grid);
+            Assert.That(navigationName, Is.EqualTo(Loc.GetString("wg-shuttle-poi-sevastopol")),
+                "An arrived point of interest must have the localized navigation name used by its arrival announcement.");
 
             Assert.That(contracts.ContractorHomes().GetValueOrDefault(Contractor), Is.EqualTo(station.Value),
                 "Sevastopol's contractor did not find its station after it arrived.");
