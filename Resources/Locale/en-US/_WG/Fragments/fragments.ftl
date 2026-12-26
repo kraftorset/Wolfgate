@@ -13,8 +13,8 @@ wg-fragment-lost = The Monolith fragment near {$coords} has drifted out of the s
 wg-fragment-participant-paid = The fragment heart is broken. {$amount} thalers have been deposited to your account for taking part.
 
 # Two-tone announcement: the sender in the Monolith's colour, the text in the line's own.
-wg-fragment-announcement-wrap = [font size=14][bold][color={$senderColor}]{$sender} Announcement:[/color][/font][font size=12][color={$textColor}]
-    {$message}[/color][/bold][/font]
+wg-fragment-announcement-wrap = [bold][font size=14][color={$senderColor}]{$sender} Announcement:[/color][/font][font size=12][color={$textColor}]
+    {$message}[/color][/font][/bold]
 # The second voice that follows the worst lines.
 wg-fragment-voice-wrap = [font size=11][italic][color={$color}]{$message}[/color][/italic][/font]
 
