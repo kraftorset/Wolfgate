@@ -1,73 +1,73 @@
-guide-entry-wg-blood-chemistry = Blood Chemistry
+guide-entry-wg-blood-chemistry = Хімія крові
 
-wg-blood-chemistry-haemoglobin-name = Haemoglobin
-wg-blood-chemistry-haemoglobin-desc = Iron-based blood, the most common kind in the galaxy. It runs deep red.
-wg-blood-chemistry-haemoglobin-advice = Eat until you are full; it regenerates faster on a full stomach, at the cost of some hunger.
+wg-blood-chemistry-haemoglobin-name = Гемоглобін
+wg-blood-chemistry-haemoglobin-desc = Темно-червона кров на основі заліза, найпоширеніша в галактиці.
+wg-blood-chemistry-haemoglobin-advice = Поїжте досхочу. На повний шлунок кров відновлюється швидше, а ситість трохи знижується.
 
-wg-blood-chemistry-haemocyanin-name = Haemocyanin
-wg-blood-chemistry-haemocyanin-desc = Copper-based blood that runs a deep blue.
-wg-blood-chemistry-haemocyanin-advice = Drink your fill; it regenerates faster while you are fully hydrated, at the cost of some thirst.
+wg-blood-chemistry-haemocyanin-name = Гемоціанін
+wg-blood-chemistry-haemocyanin-desc = Темно-синя кров на основі міді.
+wg-blood-chemistry-haemocyanin-advice = Напийтеся досхочу. Кров відновлюється швидше, якщо ви цілком втамували спрагу, і трохи посилює її.
 
-wg-blood-chemistry-haemolymph-name = Haemolymph
-wg-blood-chemistry-haemolymph-desc = The thin, olive-green blood of insects and their kin.
-wg-blood-chemistry-haemolymph-advice = Eat something sweet; it regenerates faster while there is sugar in you.
+wg-blood-chemistry-haemolymph-name = Гемолімфа
+wg-blood-chemistry-haemolymph-desc = Водяниста оливково-зелена кров комах і споріднених істот.
+wg-blood-chemistry-haemolymph-advice = З’їжте щось солодке. Гемолімфа відновлюється швидше, доки в організмі є цукор.
 
-wg-blood-chemistry-ammonoglobin-name = Ammonoglobin
-wg-blood-chemistry-ammonoglobin-desc = Blood that carries ammonia where others carry water, with a smell to match. Vox, Resomi and Avali all run on it.
-wg-blood-chemistry-ammonoglobin-advice = Eat meat, eggs or beans; it regenerates faster while there is protein in you. An Avali must also be colder than they usually run for that to work.
+wg-blood-chemistry-ammonoglobin-name = Амоноглобін
+wg-blood-chemistry-ammonoglobin-desc = Кров, у якій замість води аміак. Має відповідний запах. Така кров у воксів, ресомі й авалі.
+wg-blood-chemistry-ammonoglobin-advice = З’їжте м’яса, яєць або квасолі. Кров відновлюється швидше, доки в організмі є білок. Авалі для цього додатково потрібно охолодитися нижче звичної температури тіла.
 
-wg-blood-chemistry-cytoplasm-name = Cytoplasm
-wg-blood-chemistry-cytoplasm-desc = The bright green cytoplasm a slime person is made of. It is their blood and their body both.
-wg-blood-chemistry-cytoplasm-advice = Eat until you are full; cytoplasm regenerates quickly on a full stomach, and burns through hunger to do it.
+wg-blood-chemistry-cytoplasm-name = Цитоплазма
+wg-blood-chemistry-cytoplasm-desc = Яскраво-зелена цитоплазма становить і тіло, і кров слаймолюдини.
+wg-blood-chemistry-cytoplasm-advice = Поїжте досхочу. На повний шлунок цитоплазма відновлюється швидко, витрачаючи запас ситості.
 
-wg-blood-chemistry-phytoglobin-name = Phytoglobin
-wg-blood-chemistry-phytoglobin-desc = A plant's answer to blood: sticky orange sap, sweet to the smell.
-wg-blood-chemistry-phytoglobin-advice = Stand in bright light; it regenerates faster while you are lit.
+wg-blood-chemistry-phytoglobin-name = Фітоглобін
+wg-blood-chemistry-phytoglobin-desc = Рослинний аналог крові: липкий помаранчевий сік із солодким запахом.
+wg-blood-chemistry-phytoglobin-advice = Станьте на яскравому світлі. На світлі кров відновлюється швидше.
 
-wg-blood-chemistry-argentaglobin-name = Argentaglobin
-wg-blood-chemistry-argentaglobin-desc = Silver-based blood of the creatures of The Dark. It runs jet black, the way tarnished silver does.
-wg-blood-chemistry-argentaglobin-advice = Keep to the shadows; it regenerates faster while you are out of the light.
+wg-blood-chemistry-argentaglobin-name = Аргентаглобін
+wg-blood-chemistry-argentaglobin-desc = Кров на основі срібла, притаманна істотам Темряви. Чорна, наче потьмяніле срібло.
+wg-blood-chemistry-argentaglobin-advice = Тримайтеся в тіні. Без світла кров відновлюється швидше.
 
-wg-blood-chemistry-auroglobin-name = Auroglobin
-wg-blood-chemistry-auroglobin-desc = Gold-based blood, a warm orange-red with a nacreous shimmer and a sweet scent.
-wg-blood-chemistry-auroglobin-advice = Eat fruit and vegetables; it regenerates faster while there are vitamins in you.
+wg-blood-chemistry-auroglobin-name = Ауроглобін
+wg-blood-chemistry-auroglobin-desc = Кров на основі золота. Має теплий помаранчево-червоний колір, перламутровий полиск і солодкий запах.
+wg-blood-chemistry-auroglobin-advice = Їжте фрукти й овочі. Кров відновлюється швидше, доки в організмі є вітаміни.
 
-wg-blood-chemistry-sulfoglobin-name = Sulfoglobin
-wg-blood-chemistry-sulfoglobin-desc = Sulfur-based blood, thick and dark olive, that smells of metal and rot.
-wg-blood-chemistry-sulfoglobin-advice = Eat raw meat; it regenerates faster while there is raw meat in you.
+wg-blood-chemistry-sulfoglobin-name = Сульфоглобін
+wg-blood-chemistry-sulfoglobin-desc = Густа темно-оливкова кров на основі сірки. Пахне металом і гниллю.
+wg-blood-chemistry-sulfoglobin-advice = З’їжте сире м’ясо. Кров відновлюється швидше, доки воно в організмі.
 
-wg-blood-chemistry-gluten-name = Gluten
-wg-blood-chemistry-gluten-desc = Not blood at all, but the sugary gluten a gingerbread person is baked from.
-wg-blood-chemistry-gluten-advice = Nothing speeds it up; saline, a universal globin pack or an IV drip will top it up.
+wg-blood-chemistry-gluten-name = Глютен
+wg-blood-chemistry-gluten-desc = Із цього солодкого глютену випечено пряникових людей. Він замінює їм кров.
+wg-blood-chemistry-gluten-advice = Прискорити відновлення неможливо. Запас поповнюють фізрозчином, пакетом універсального глобіну або крапельницею.
 
-wg-blood-chemistry-deep-blue-name = Deep-blue
-wg-blood-chemistry-deep-blue-desc = The viscous deep-blue a Moyo runs on in place of blood. It is toxic to everyone else.
-wg-blood-chemistry-deep-blue-advice = A Moyo makes its own, and copper helps a living one rebuild it. Only deep-blue tops it up: a deep-blue pack, a drip of it, or a syringe of it while the Moyo lives.
+wg-blood-chemistry-deep-blue-name = Рідина Deep-Blue
+wg-blood-chemistry-deep-blue-desc = В’язка темно-синя рідина, що замінює кров у мойо. Для решти видів вона отруйна.
+wg-blood-chemistry-deep-blue-advice = Мойо самі виробляють Deep-Blue. Мідь допомагає живим мойо її відновлювати. Запаси можна поповнити лише рідиною Deep-Blue з пакета, крапельниці або шприца. Це діє, доки мойо живі.
 
-wg-blood-chemistry-chlorocruorin-name = Chlorocruorin
-wg-blood-chemistry-chlorocruorin-desc = Vivid green blood, thin and faintly salty.
-wg-blood-chemistry-chlorocruorin-advice = Eat salty food or take a pinch of salt; it regenerates faster while there is salt in you.
+wg-blood-chemistry-chlorocruorin-name = Хлорокруорин
+wg-blood-chemistry-chlorocruorin-desc = Яскраво-зелена, водяниста й ледь солона кров.
+wg-blood-chemistry-chlorocruorin-advice = З’їжте щось солоне або дрібку солі. Кров відновлюється швидше, доки в організмі є сіль.
 
-wg-blood-chemistry-haemerythrin-name = Haemerythrin
-wg-blood-chemistry-haemerythrin-desc = Pale violet blood that turns clear when starved of oxygen.
-wg-blood-chemistry-haemerythrin-advice = Sleep; it regenerates quickly while you are asleep.
+wg-blood-chemistry-haemerythrin-name = Гемеритрин
+wg-blood-chemistry-haemerythrin-desc = Блідо-фіолетова кров, що стає прозорою за браку кисню.
+wg-blood-chemistry-haemerythrin-advice = Поспіть. Під час сну кров відновлюється швидко.
 
-wg-blood-chemistry-pinnaglobin-name = Pinnaglobin
-wg-blood-chemistry-pinnaglobin-desc = Manganese-based blood of a murky yellow.
-wg-blood-chemistry-pinnaglobin-advice = Rest; it regenerates faster while you are lying down or buckled into a seat.
+wg-blood-chemistry-pinnaglobin-name = Піннаглобін
+wg-blood-chemistry-pinnaglobin-desc = Каламутно-жовта кров на основі марганцю.
+wg-blood-chemistry-pinnaglobin-advice = Відпочиньте. Кров відновлюється швидше, коли ви лежите або пристебнуті до сидіння.
 
-wg-blood-chemistry-melanocruorin-name = Melanocruorin
-wg-blood-chemistry-melanocruorin-desc = Carbon-heavy blood so dark it looks black.
-wg-blood-chemistry-melanocruorin-advice = Get hot; it regenerates faster while your body runs above 42 C.
+wg-blood-chemistry-melanocruorin-name = Меланокруорин
+wg-blood-chemistry-melanocruorin-desc = Багата на вуглець кров, настільки темна, що здається чорною.
+wg-blood-chemistry-melanocruorin-advice = Нагрійтеся. Кров відновлюється швидше за температури тіла понад 42 °C.
 
-wg-blood-chemistry-coboglobin-name = Coboglobin
-wg-blood-chemistry-coboglobin-desc = Cobalt-based blood of a pale pink with a pearly sheen.
-wg-blood-chemistry-coboglobin-advice = Take a little radiation; it regenerates quickly while any reaches you, so keep an eye on your dose.
+wg-blood-chemistry-coboglobin-name = Кобоглобін
+wg-blood-chemistry-coboglobin-desc = Блідо-рожева кров на основі кобальту, з перламутровим полиском.
+wg-blood-chemistry-coboglobin-advice = Легке опромінення прискорює відновлення крові, доки воно триває. Стежте за дозою.
 
-wg-blood-chemistry-haemovanadin-name = Haemovanadin
-wg-blood-chemistry-haemovanadin-desc = Vanadium-based blood of a pale yellow-green, held in an acidic plasma.
-wg-blood-chemistry-haemovanadin-advice = Have something sour, such as vinegar or lemon or lime juice; it regenerates faster while it is in you.
+wg-blood-chemistry-haemovanadin-name = Гемованадин
+wg-blood-chemistry-haemovanadin-desc = Блідо-жовтувато-зелена кров із ванадієм у кислій плазмі.
+wg-blood-chemistry-haemovanadin-advice = Скуштуйте щось кисле: оцет, лимонний або лаймовий сік. Кров відновлюється швидше, доки кисла речовина в організмі.
 
-wg-blood-chemistry-cryoglobin-name = Cryoglobin
-wg-blood-chemistry-cryoglobin-desc = Almost clear blood whose pigment has no colour, at its best in the cold.
-wg-blood-chemistry-cryoglobin-advice = Get cold; it regenerates faster while your body is below 7 C, in a freezer or a chilled room.
+wg-blood-chemistry-cryoglobin-name = Кріоглобін
+wg-blood-chemistry-cryoglobin-desc = Майже прозора кров із безбарвним пігментом, що найкраще працює на холоді.
+wg-blood-chemistry-cryoglobin-advice = Охолодіться в морозилці або холодному приміщенні. Кров відновлюється швидше за температури тіла нижче 7 °C.
