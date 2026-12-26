@@ -1,54 +1,54 @@
 ## The thruster itself
-wg-engines-examine = It is switched on and off from the Engines page of a shuttle console.
-wg-engines-click = Switch it from the Engines page of a shuttle console.
+wg-engines-examine = Його вмикають і вимикають на сторінці «Рушії» консолі шатла.
+wg-engines-click = Перемкніть його на сторінці «Рушії» консолі шатла.
 
 ## Helm tab and cockpit page
-wg-engines-tab = ENGINES
-wg-cockpit-engines = ENGINES
-wg-cockpit-engines-short = ENG
+wg-engines-tab = РУШІЇ
+wg-cockpit-engines = РУШІЇ
+wg-cockpit-engines-short = РУШ
 
 ## Engines page
-wg-engines-title = ENGINES
-wg-engines-none = This console has no engines to switch.
-wg-engines-summary = { $running } of { $total } running, { $power } kW
-wg-engines-all-on = All on
-wg-engines-all-off = All off
+wg-engines-title = РУШІЇ
+wg-engines-none = З цієї консолі неможливо перемкнути жодного рушія.
+wg-engines-summary = Працює: { $running } з { $total }, { $power } кВт
+wg-engines-all-on = Увімкнути всі
+wg-engines-all-off = Вимкнути всі
 
 ## Banks, named for the way they push the ship
-wg-engines-bank-forward = FORWARD
-wg-engines-bank-astern = ASTERN
-wg-engines-bank-port = PORT
-wg-engines-bank-starboard = STARBOARD
-wg-engines-bank-turn = GYROSCOPES
+wg-engines-bank-forward = УПЕРЕД
+wg-engines-bank-astern = НАЗАД
+wg-engines-bank-port = ЛІВОРУЧ
+wg-engines-bank-starboard = ПРАВОРУЧ
+wg-engines-bank-turn = ГІРОСКОПИ
 wg-engines-bank-shown = { $name } -
 wg-engines-bank-folded = { $name } +
-wg-engines-bank-help = Show or hide the engines in this group. Groups are named for the way they push the ship.
-wg-engines-bank-on = On
-wg-engines-bank-off = Off
-wg-engines-bank-reading = { $running } of { $total } running, { $power } kW, thrust { $thrust }
-wg-engines-count-no-power = { $count } without power
-wg-engines-count-stopped = { $count } stopped
-wg-engines-count-off = { $count } off
+wg-engines-bank-help = Показати або приховати рушії цієї групи. Назви груп відповідають напрямку, у якому вони штовхають корабель.
+wg-engines-bank-on = Увімкнути
+wg-engines-bank-off = Вимкнути
+wg-engines-bank-reading = Працює: { $running } з { $total }, { $power } кВт, тяга: { $thrust }
+wg-engines-count-no-power = Без живлення: { $count }
+wg-engines-count-stopped = Зупинено: { $count }
+wg-engines-count-off = Вимкнено: { $count }
 
 ## One engine
-wg-engines-turn-on = Turn on
-wg-engines-turn-off = Turn off
-wg-engines-state-running = Running
-wg-engines-state-off = Off
-wg-engines-state-no-power = No power
-wg-engines-state-overloaded = Overloaded
-wg-engines-state-blocked = Blocked
-wg-engines-state-stopped = Stopped
-wg-engines-detail = { $power } kW, thrust { $thrust }, { $place }
+wg-engines-turn-on = Увімкнути
+wg-engines-turn-off = Вимкнути
+wg-engines-state-running = Працює
+wg-engines-state-off = Вимкнено
+wg-engines-state-no-power = Без живлення
+wg-engines-state-overloaded = Перевантажено
+wg-engines-state-blocked = Заблоковано
+wg-engines-state-stopped = Зупинено
+wg-engines-detail = { $power } кВт, тяга: { $thrust }, { $place }
 wg-engines-row-help = { $name }: { $detail }
-    The position is in tiles from this console.
-    No power: its cable or APC is out.
-    Overloaded: the power grid can't run every engine at once.
-    Blocked: a tile covers the nozzle.
+    Положення вказано у клітинках від цієї консолі.
+    Без живлення: не працює кабель або контролер живлення.
+    Перевантажено: мережа не може живити всі рушії одночасно.
+    Заблоковано: клітинка перекриває сопло.
 
 # Where the engine is from the console
-wg-engines-place-forward = { $tiles } fwd
-wg-engines-place-aft = { $tiles } aft
-wg-engines-place-port = { $tiles } port
-wg-engines-place-starboard = { $tiles } stbd
-wg-engines-place-helm = at the helm
+wg-engines-place-forward = { $tiles } до носа
+wg-engines-place-aft = { $tiles } до корми
+wg-engines-place-port = { $tiles } ліворуч
+wg-engines-place-starboard = { $tiles } праворуч
+wg-engines-place-helm = біля консолі пілота

@@ -1,81 +1,81 @@
-tiles-wg-asteroid-core = asteroid core
+tiles-wg-asteroid-core = ядро астероїда
 
-wg-asteroid-examine-scan = A mining laser on it will show its contents on the gunnery console.
-wg-asteroid-name-metallic = metallic {$name}
-wg-asteroid-examine-metallic = Bare metal shows through the rock. It takes a lot of heat to crack.
+wg-asteroid-examine-scan = Спрямуйте на нього видобувний лазер, і на консолі озброєння з’явиться його склад.
+wg-asteroid-name-metallic = Металевий об’єкт: {$name}
+wg-asteroid-examine-metallic = Крізь породу проступає метал. Щоб розколоти породу, її треба сильно нагріти.
 
-wg-mining-gunnery-title = MINING LASER
-wg-mining-gunnery-power = Power {$power}%
-wg-mining-gunnery-power-help = Sets every mining laser on this ship. Keep the rock's heat in the green band. Yellow wastes ore, red blows it up.
+wg-mining-gunnery-title = ВИДОБУВНИЙ ЛАЗЕР
+wg-mining-gunnery-power = Потужність {$power}%
+wg-mining-gunnery-power-help = Задає потужність усіх видобувних лазерів корабля. Тримайте нагрів породи в зеленій зоні. У жовтій втрачається частина руди, у червоній порода вибухає.
 wg-mining-gunnery-power-up = +{$amount}
 wg-mining-gunnery-power-down = -{$amount}
 wg-mining-gunnery-lasers = {$count ->
-    [one] 1 laser
-    *[other] {$count} lasers
+    [1] 1 лазер
+    *[other] Лазерів: {$count}
 }
-wg-mining-gunnery-cooldown = Overloaded: {$seconds} s
-wg-mining-gunnery-idle = Fire on a rock to scan it.
-wg-mining-gunnery-idle-help = Fire a mining laser at an asteroid to scan it and track its heat.
-wg-mining-gunnery-rock = {CAPITALIZE($name)}, {$mass} veins
+wg-mining-gunnery-cooldown = Перевантаження: {$seconds} с
+wg-mining-gunnery-idle = Вистріліть по породі, щоб просканувати її.
+wg-mining-gunnery-idle-help = Вистріліть по астероїду з видобувного лазера, щоб просканувати його й відстежувати нагрів.
+wg-mining-gunnery-rock = {CAPITALIZE($name)}, жил: {$mass}
 wg-mining-gunnery-ore = {CAPITALIZE($name)} {$percent}%
-wg-mining-gunnery-inert = Plain rock {$percent}%
-wg-mining-gunnery-resistance = Resistance {$percent}%
-wg-mining-gunnery-heat = Heat {$charge}%, window {$low}-{$high}%
-wg-mining-gunnery-meter-help = The needle is the rock's heat. Keep it in the green band to crack the rock. Heat lags behind the power, so adjust in small steps.
-wg-mining-gunnery-progress = Crack progress
-wg-mining-gunnery-yield = Yield {$percent}%
-wg-mining-gunnery-yield-help = How much of the rock's ore you get when it cracks. The yellow band cracks faster but wastes ore.
-wg-mining-gunnery-overcharge = OVERCHARGING!
-wg-mining-gunnery-overcharge-help = Too hot. Lower the power or stop firing before it blows.
+wg-mining-gunnery-inert = Пуста порода {$percent}%
+wg-mining-gunnery-resistance = Стійкість {$percent}%
+wg-mining-gunnery-heat = Нагрів {$charge}%, робочий діапазон {$low}–{$high}%
+wg-mining-gunnery-meter-help = Стрілка показує нагрів породи. Тримайте її в зеленій зоні, щоб розколоти породу. Нагрів реагує на зміну потужності із затримкою, тож регулюйте її малими кроками.
+wg-mining-gunnery-progress = Поступ розколювання
+wg-mining-gunnery-yield = Вихід руди {$percent}%
+wg-mining-gunnery-yield-help = Частка руди, яку ви отримаєте після розколу породи. У жовтій зоні порода розколюється швидше, але частина руди втрачається.
+wg-mining-gunnery-overcharge = КРИТИЧНИЙ ПЕРЕГРІВ!
+wg-mining-gunnery-overcharge-help = Порода перегріта. Зменште потужність або припиніть вогонь, доки вона не вибухнула.
 
-wg-cockpit-mining = MINING
-wg-cockpit-mining-short = MIN
-wg-mining-page-target = TARGET
+wg-cockpit-mining = ВИДОБУТОК
+wg-cockpit-mining-short = РУДА
+wg-mining-page-target = ЦІЛЬ
 wg-mining-page-rock = {CAPITALIZE($name)}
-wg-mining-page-hint = Point at a rock on the ship cam or NAV to scan it.
-wg-mining-page-hint-help = Rocks in view range scan fully. Farther ones only show a signal until you get closer.
-wg-mining-lever-caption = POWER
-wg-mining-lever-help = Drag or scroll to set every mining laser on this ship. Keep the rock's heat in the green band. Yellow wastes ore, red blows it up.
-wg-mining-dial-heat = HEAT
+wg-mining-page-hint = Наведіться на породу через камеру корабля або на екрані навігації, щоб її просканувати.
+wg-mining-page-hint-help = Порода в межах видимості сканується повністю. Далі видно лише сигнал, доки ви не наблизитесь.
+wg-mining-lever-caption = ПОТУЖНІСТЬ
+wg-mining-lever-help = Перетягніть або прокрутіть, щоб задати потужність усіх видобувних лазерів корабля. Тримайте нагрів породи в зеленій зоні. У жовтій втрачається частина руди, у червоній порода вибухає.
+wg-mining-dial-heat = НАГРІВ
 wg-mining-dial-unit = %
 wg-mining-dial-empty = --
-wg-mining-dial-idle = NO TARGET
-wg-mining-dial-overcharge = OVERCHARGE
-wg-mining-figure-window = WINDOW
+wg-mining-dial-idle = ЦІЛІ НЕМАЄ
+wg-mining-dial-overcharge = ПЕРЕГРІВ
+wg-mining-figure-window = ДІАПАЗОН
 wg-mining-figure-window-range = {$low}-{$high}
-wg-mining-figure-crack = CRACK
-wg-mining-figure-yield = YIELD
-wg-mining-figures-help = WINDOW: the heat that cracks the rock cleanly. CRACK: how far the rock is to breaking apart. YIELD: how much of its ore you get when it cracks.
-wg-mining-lamp-window = WINDOW
-wg-mining-lamp-hot = HOT
-wg-mining-lamp-overcharge = OVERCHARGE
-wg-mining-lamp-overload = OVERLOAD
-wg-mining-lamps-help = WINDOW: cracking cleanly. HOT: faster, but wastes ore. OVERCHARGE: about to blow. OVERLOAD: lasers down after a blast.
+wg-mining-figure-crack = РОЗКОЛ
+wg-mining-figure-yield = ВИХІД
+wg-mining-figures-help = ДІАПАЗОН — нагрів, за якого порода розколюється без втрат. РОЗКОЛ — наскільки порода близька до руйнування. ВИХІД — частка руди, яку ви отримаєте після розколу.
+wg-mining-lamp-window = У ДІАПАЗОНІ
+wg-mining-lamp-hot = ГАРЯЧЕ
+wg-mining-lamp-overcharge = ПЕРЕГРІВ
+wg-mining-lamp-overload = ПЕРЕВАНТАЖЕННЯ
+wg-mining-lamps-help = У ДІАПАЗОНІ — розкол без втрат. ГАРЯЧЕ — швидший розкол із втратою руди. ПЕРЕГРІВ — загроза вибуху. ПЕРЕВАНТАЖЕННЯ — лазери не працюють після вибуху.
 
-wg-mining-scan-tag = SCAN
-wg-mining-scan-tag-far = SIGNAL
-wg-mining-scan-range = Range {$range} m
-wg-mining-scan-size = Ø {$size} m
-wg-mining-scan-far = Out of scan range
-wg-mining-scan-veins = {$mass} veins
+wg-mining-scan-tag = СКАН
+wg-mining-scan-tag-far = СИГНАЛ
+wg-mining-scan-range = Відстань {$range} м
+wg-mining-scan-size = Ø {$size} м
+wg-mining-scan-far = Поза дальністю сканування
+wg-mining-scan-veins = Жил: {$mass}
 wg-mining-scan-ore = {CAPITALIZE($name)}
-wg-mining-scan-inert = Plain rock
+wg-mining-scan-inert = Пуста порода
 wg-mining-scan-percent = {$percent}%
-wg-mining-scan-resistance = Resistance
-wg-mining-scan-window = Window
+wg-mining-scan-resistance = Стійкість
+wg-mining-scan-window = Робочий діапазон
 wg-mining-scan-window-range = {$low}-{$high}%
-wg-mining-scan-stability = Heat drift
+wg-mining-scan-stability = Коливання нагріву
 wg-mining-scan-stability-band = {$band ->
-    [steady] Steady
-    [drifting] Drifting
-   *[erratic] Erratic
+    [steady] Стабільні
+    [drifting] Помітні
+   *[erratic] Різкі
 }
-wg-mining-scan-blast = Overcharge blast
+wg-mining-scan-blast = Вибух від перегріву
 wg-mining-scan-blast-band = {$band ->
-    [low] Low
-    [high] High
-   *[severe] Severe
+    [low] Слабкий
+    [high] Потужний
+   *[severe] Руйнівний
 }
-wg-mining-scan-heat = Heat
-wg-mining-scan-crack = Crack
-wg-mining-scan-overcharge = OVERCHARGING
+wg-mining-scan-heat = Нагрів
+wg-mining-scan-crack = Розкол
+wg-mining-scan-overcharge = КРИТИЧНИЙ ПЕРЕГРІВ
