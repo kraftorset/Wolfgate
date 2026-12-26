@@ -24,9 +24,21 @@ public static class WGServerName
         return rest.Length > 0 ? rest : name.Trim();
     }
 
-    /// <summary>Whether a cleaned name is Wolfgate's own, which the lobby draws as its pixel wordmark.</summary>
+    /// <summary>Local display name only. The server still advertises its configured hostname.</summary>
+    public const string Brand = "STNP";
+
+    /// <summary>Recognises only the two exact names after hub tag removal.</summary>
     public static bool IsWolfgate(string name)
     {
-        return string.Equals(name.Trim(), "Wolfgate", StringComparison.OrdinalIgnoreCase);
+        var trimmed = name.Trim();
+        return string.Equals(trimmed, Brand, StringComparison.OrdinalIgnoreCase)
+               || string.Equals(trimmed, "Wolfgate", StringComparison.OrdinalIgnoreCase);
+    }
+
+    /// <summary>The title shared by the lobby, its text fallback and the window.</summary>
+    public static string Display(string hostname)
+    {
+        var name = Clean(hostname);
+        return IsWolfgate(name) ? Brand : name;
     }
 }

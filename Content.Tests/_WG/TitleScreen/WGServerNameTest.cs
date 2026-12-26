@@ -22,7 +22,26 @@ public sealed class WGServerNameTest
         Assert.That(WGServerName.Clean(name), Is.EqualTo(expected));
     }
 
-    /// <summary>Only Wolfgate's own name, in any case, gets the pixel wordmark; a test server keeps its text title.</summary>
+    /// <summary>Both hostnames use the same title, without changing other servers or suffixes.</summary>
+    [TestCase("Wolfgate", "STNP")]
+    [TestCase(" [UA][MRP]  wOLfgate ", "STNP")]
+    [TestCase("STNP", "STNP")]
+    [TestCase("[UA] [18+] stnp", "STNP")]
+    [TestCase("[UA] STNP [Test]", "STNP [Test]")]
+    [TestCase("[UA] Wolfgate Dev", "Wolfgate Dev")]
+    [TestCase("[EN] Інший сервер", "Інший сервер")]
+    [TestCase("[UA][MRP]", "[UA][MRP]")]
+    [TestCase("[UA] [STNP", "[UA] [STNP")]
+    [TestCase("  ", "")]
+    public void Display(string name, string expected)
+    {
+        Assert.That(WGServerName.Display(name), Is.EqualTo(expected));
+    }
+
+    /// <summary>Only the build name and original hostname, in any case, gets the pixel wordmark; a test server keeps its text title.</summary>
+    [TestCase("STNP", true)]
+    [TestCase(" stNp ", true)]
+    [TestCase("STNP East", false)]
     [TestCase("Wolfgate", true)]
     [TestCase(" wolfgate ", true)]
     [TestCase("Wolfgate [Test]", false)]

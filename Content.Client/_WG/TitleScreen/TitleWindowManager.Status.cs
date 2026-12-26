@@ -25,7 +25,7 @@ public sealed partial class TitleWindowManager
         var name = gameTitle;
         if (_cfg.GetCVar(CCVars.GameHostnameInTitlebar))
         {
-            var host = WGServerName.Clean(hostname);
+            var host = WGServerName.Display(hostname);
             if (host.Length > 0)
                 name = host;
         }

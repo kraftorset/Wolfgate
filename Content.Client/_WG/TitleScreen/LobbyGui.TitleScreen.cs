@@ -28,9 +28,10 @@ public sealed partial class LobbyGui
         };
     }
 
-    /// <summary>Sets the lobby title: the pixel wordmark for Wolfgate's own name where the skin has it, else the text.</summary>
+    /// <summary>Sets the lobby title: the pixel wordmark for STNP where the skin has it, else the text.</summary>
     public void SetTitle(string title)
     {
+        title = WGServerName.Display(title);
         ServerName.SetMessage(FormattedMessage.FromUnformatted(title));
         TitleWordmark.Title = title;
     }
