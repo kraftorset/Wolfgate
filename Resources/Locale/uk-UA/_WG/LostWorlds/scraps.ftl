@@ -262,200 +262,200 @@ wg-lost-worlds-scrap-drawing = [italic]Дитячий малюнок будин�
 
     Щовечора вона питає, коли прибуде судно. Я кажу, що скоро. Не знаю, скільки ще вечорів зможу так казати.
 
-wg-lost-worlds-scrap-one-short = [italic]Last entry in a ship's log. The hull's name has been scratched out.[/italic]
+wg-lost-worlds-scrap-one-short = [italic]Останній запис у судновому журналі. Назву судна видряпано.[/italic]
 
-    We have no exotic matter left, and the rift will not take us without it. I can see another sun through the middle of it. That is as near as I am going to get.
+    Екзотичної матерії більше немає, а без неї розлом нас не пропускає. У його осерді видно інше сонце. Ближче мені вже не підійти.
 
-    My mother is on the other side. I came all this way, and I am one piece short. If you find this ship and you have a piece to spare, carry her letters through for me.
+    Моя мати по той бік. Я дістався аж сюди, а бракує одного шматка. Якщо знайдете це судно й маєте зайвий шматок, передайте туди її листи за мене.
 
-wg-lost-worlds-scrap-strangers = [italic]Letter, sealed in a ration tin and wedged behind a bunk.[/italic]
+wg-lost-worlds-scrap-strangers = [italic]Лист запечатано в бляшанці з-під пайка й затиснуто за койкою.[/italic]
 
-    To whoever opens this: we went through, and we found them. They were alive. They did not know us.
+    Тому, хто відкриє. Ми пройшли і знайшли їх. Вони живі. Вони нас не впізнали.
 
-    My sister looked at me as she would at a stranger asking the way. She said she was waiting on a supply tender, and that it was late. We left her there. I do not know what else we could have done.
+    Сестра глянула на мене, як на чужого, що спитав дорогу. Сказала, що чекає судна постачання і що воно спізнюється. Ми її там лишили. Не знаю, що ще могли зробити.
 
-wg-lost-worlds-scrap-humming = [italic]Written on the back of a star chart, in a shaking hand.[/italic]
+wg-lost-worlds-scrap-humming = [italic]Записано на звороті зоряної карти тремтячою рукою.[/italic]
 
-    Nine days out, and the humming has words in it now. Tam says it is singing the names of the outer worlds. I told him to stop listening.
+    Дев’ятий день у дорозі, і в гудінні вже є слова. Тем каже, що воно співає назви зовнішніх світів. Я наказав йому перестати слухати.
 
-    He has begun to sing along. He knows names that are on no chart I own.
+    Він почав підспівувати. Знає назви, яких немає на жодній моїй карті.
 
-wg-lost-worlds-scrap-hiems-letter = [italic]Letter, frozen to a bunk frame. Dynasty relay station, Hiems.[/italic]
+wg-lost-worlds-scrap-hiems-letter = [italic]Лист, примерзлий до рами койки. Станція-ретранслятор Династії, Гіємс.[/italic]
 
-    Mother, the tender is late, and they tell us that it is only the weather. I am well. We have fuel, and the pines will burn if it comes to that.
+    Мамо, судно спізнюється, а нам кажуть, що то лише погода. Зі мною все гаразд. Пальне в нас є, а в разі потреби палитимемо сосни.
 
-    Nasrin sends her love to her family. She says they are to keep her place at the table. We will all be home before the thaw.
+    Насрін передає любов своїм рідним. Просить зберегти її місце за столом. Усі ми будемо вдома до відлиги.
 
-wg-lost-worlds-scrap-hiems-tally = [italic]Roll of the station, chalked on the mess wall.[/italic]
+wg-lost-worlds-scrap-hiems-tally = [italic]Список станції, написаний крейдою на стіні їдальні.[/italic]
 
-    Forty names, with a mark beside each one for every day the tender has not come.
+    Сорок імен. Біля кожного — позначка за кожен день, коли судно не прибуло.
 
-    {"["}italic]The marks run off the board and on along the wall. They go round the room, across the door, and down the corridor outside. The hand grows steadier as it goes.[/italic]
+    {"["}italic]Позначки виходять за межі дошки на стіну. Ідуть навколо всього приміщення, через двері й далі коридором. Що далі, то твердіша рука.[/italic]
 
-wg-lost-worlds-scrap-silva-letter = [italic]Letter to a mother on Earth, United Nations survey party. Never sent.[/italic]
+wg-lost-worlds-scrap-silva-letter = [italic]Лист до матері на Землю, розвідувальна група ООН. Не надіслано.[/italic]
 
-    Mum, they told us this was the one. It has trees and rain and air that we can breathe. We were to mark out the plots, and the families would follow on the next ships.
+    Мамо, нам сказали, що це саме той світ. Тут дерева, дощ і повітря, яким ми можемо дихати. Ми мали розмітити ділянки, а родини мали прилетіти наступними суднами.
 
-    I have marked the same plot fourteen times now. Tell them not to come. Tell them it is not ready yet, and please do not tell them why.
+    Ту саму ділянку вже розмічено чотирнадцять разів. Скажи їм не летіти. Скажи, що тут іще не готово, і прошу, не кажи чому.
 
-wg-lost-worlds-scrap-silva-tree = [italic]Cut into the trunk of a tree beside the river.[/italic]
+wg-lost-worlds-scrap-silva-tree = [italic]Вирізано на стовбурі дерева біля річки.[/italic]
 
-    WE ARE STILL HERE.
+    МИ ВСЕ ЩЕ ТУТ.
 
-    {"["}italic]The same words are cut into every tree along the bank. On the oldest trees they lie a hand's depth under the bark.[/italic]
+    {"["}italic]Ті самі слова вирізано на кожному дереві вздовж берега. У найстаріших дерев вони на глибині долоні під корою.[/italic]
 
-wg-lost-worlds-scrap-vestigia-door = [italic]Letter, pushed under the door of an empty house.[/italic]
+wg-lost-worlds-scrap-vestigia-door = [italic]Лист, просунутий під двері порожнього будинку.[/italic]
 
-    To the family who should live here: I am sorry for coming in. Your table was laid, and nobody has ever sat down at it.
+    Родині, яка мала б тут жити. Пробачте, що ввійшов. Ваш стіл був накритий, і ніхто ніколи за нього не сідав.
 
-    I know this house. I grew up in it, on another world. If you ever come home, I have left your key where my mother always left ours.
+    Я знаю цей дім. Я виріс у ньому на іншому світі. Якщо колись повернетеся, ваш ключ я лишив там, де мати завжди лишала наш.
 
-wg-lost-worlds-scrap-vestigia-rites = [italic]Daybook of a Vanguard priest, a later page.[/italic]
+wg-lost-worlds-scrap-vestigia-rites = [italic]Щоденник священника Авангарду, пізніша сторінка.[/italic]
 
-    The others have gone back to the ship. I have stayed in the chapel. Somebody must say the rites for these people, and nobody of theirs was left to do it.
+    Решта пішла назад на судно. Я залишився в каплиці. Хтось має відправити обряд за цими людьми. Зі своїх у них нікого на це не лишилося.
 
-    There are four hundred names on the wall. I will read every one of them aloud. When I come to my own, I will read that too.
+    На стіні чотириста імен. Я прочитаю кожне вголос. Коли дійду до власного, прочитаю й його.
 
-wg-lost-worlds-scrap-noctis-letter = [italic]Letter to the Sultan from her people on Noctis. Never carried.[/italic]
+wg-lost-worlds-scrap-noctis-letter = [italic]Лист Султанці від її народу на Ноктісі. Не доправлено.[/italic]
 
-    We held for as long as there was light to hold by. When the sun went out, we lit the lamps and held by those.
+    Ми трималися, доки було світло. Коли сонце згасло, ми запалили лампи й трималися при них.
 
-    We do not ask to be fetched. We ask only to be told that you know we are here. A child was born last night who has never seen a sun. We have promised her that there is one.
+    Не просимо, щоб по нас прийшли. Просимо лише сказати, що ви знаєте, що ми тут. Минулої ночі народилася дитина, яка ніколи не бачила сонця. Ми пообіцяли їй, що воно є.
 
-wg-lost-worlds-scrap-noctis-grave = [italic]Grave marker, the last in a long row.[/italic]
+wg-lost-worlds-scrap-noctis-grave = [italic]Надгробок, останній у довгому ряду.[/italic]
 
-    HERE LIES THE LAST OF US WHO SAW THE SUN.
-    WE WILL REMEMBER IT FOR HER.
+    ТУТ ЛЕЖИТЬ ОСТАННЯ З НАС, ХТО БАЧИВ СОНЦЕ.
+    МИ ПАМ’ЯТАТИМЕМО ЙОГО ЗАРАДИ НЕЇ.
 
-wg-lost-worlds-scrap-fracta-letter = [italic]Miner's letter, folded into the housing of a lamp.[/italic]
+wg-lost-worlds-scrap-fracta-letter = [italic]Лист шахтаря, складений усередині кожуха лампи.[/italic]
 
-    Sara, the ground opened under the lower camp today and took sixty men. The guild has docked their wages for the tools they were carrying.
+    Саро, сьогодні земля розкрилася під нижнім табором і забрала шістдесятьох. Гільдія відрахувала з їхньої платні за інструменти, які вони несли із собою.
 
-    I would come home if there were a boat. There has been no boat since the sky changed. Sell the house if you must, and do not wait on my pay.
+    Я б повернувся додому, якби був човен. Відколи змінилося небо, човна не було. Якщо мусиш, продай дім. На мої гроші не чекай.
 
-wg-lost-worlds-scrap-fracta-notice = [italic]Notice of the foundry guilds, nailed to a lift cage.[/italic]
+wg-lost-worlds-scrap-fracta-notice = [italic]Оголошення ливарних гільдій, прибите до кліті підйомника.[/italic]
 
-    Work continues. The Dynasty endures, and so does this guild. Any miner heard saying that the world is breaking will be fined a day's wage.
+    Робота триває. Династія стоїть, і ця гільдія теж. Кожного шахтаря, якого почують за розмовами про те, що світ розколюється, оштрафують на денну платню.
 
-    {"["}italic]Beneath it, in chalk: Fine us, then. Look down.[/italic]
+    {"["}italic]Нижче крейдою: то штрафуйте. Подивіться вниз.[/italic]
 
-wg-lost-worlds-scrap-amoena-kitchen = [italic]Letter, left on a kitchen table under a clean cup.[/italic]
+wg-lost-worlds-scrap-amoena-kitchen = [italic]Лист на кухонному столі під чистою чашкою.[/italic]
 
-    Peter, I have gone down to the boat. I know that you will not come. You have not been angry, or sad, or anything at all since the second week.
+    Пітере, я пішла до човна. Знаю, що ти не прийдеш. Із другого тижня ти ні разу не сердився, не сумував і взагалі нічого не відчував.
 
-    I would rather be frightened at home than content here. If you ever wake up, come and find me. I will wait at the boat for as long as I still want to.
+    Краще мені боятися вдома, ніж бути задоволеною тут. Якщо колись прокинешся, прийди по мене. Я чекатиму біля човна, доки ще хотітиму чекати.
 
-wg-lost-worlds-scrap-amoena-diary = [italic]Settler's diary, the last written page.[/italic]
+wg-lost-worlds-scrap-amoena-diary = [italic]Щоденник поселенця, остання списана сторінка.[/italic]
 
-    I tried to weep for my mother today, and I could not. I know that she is dead. I know that I loved her. Nothing came.
+    Сьогодні намагався заплакати за мамою й не зміг. Я знаю, що вона померла. Знаю, що любив її. Нічого не прийшло.
 
-    It is a beautiful evening. I am writing this down quickly, while I still mind.
+    Гарний вечір. Записую це швидко, поки мені ще не байдуже.
 
-wg-lost-worlds-scrap-vallum-return = [italic]Quartermaster's return, United Nations Third Line Battalion.[/italic]
+wg-lost-worlds-scrap-vallum-return = [italic]Звіт інтенданта третього лінійного батальйону ООН.[/italic]
 
-    Rifle ammunition: at strength. Shells: at strength. Rations: at strength. Replacements: at strength. Source of supply:
+    Набої до гвинтівок: за нормою. Снаряди: за нормою. Пайки: за нормою. Поповнення: за нормою. Джерело постачання:
 
-    {"["}italic]The last line is blank in every return in the ledger. The crates are found stacked behind the support line each morning. Nobody in either army has ever seen them arrive.[/italic]
+    {"["}italic]Останній рядок порожній у кожному звіті реєстру. Щоранку за лінією підтримки знаходять складені ящики. Ніхто в жодній з армій не бачив, як вони прибувають.[/italic]
 
-wg-lost-worlds-scrap-vallum-parcels = [italic]Marine's letter to his wife, written in a dugout.[/italic]
+wg-lost-worlds-scrap-vallum-parcels = [italic]Лист морського піхотинця дружині, написаний у бліндажі.[/italic]
 
-    Anna, do not send parcels. We want for nothing here. There is always bread, always tinned beef, and always more shells than the guns can fire.
+    Анно, не надсилай пакунків. Нам тут нічого не бракує. Завжди є хліб, завжди є консервована яловичина й завжди більше снарядів, ніж гармати можуть випустити.
 
-    I would give all of it for one morning when the crates did not come. A morning like that would mean somebody had decided we could stop.
+    Я віддав би все це за один ранок, коли ящики не прийшли б. Такий ранок означав би, що хтось вирішив: ми можемо припинити.
 
-wg-lost-worlds-scrap-vallum-surgeon = [italic]Letter of a Jarrah, a Vanguard field surgeon. Unsent.[/italic]
+wg-lost-worlds-scrap-vallum-surgeon = [italic]Лист джарраха, польового хірурга Авангарду. Не надіслано.[/italic]
 
-    Father, we are sent everything that we need. Bandages, morphia, bone saws, and new boys come up the line every morning, as surely as the rain.
+    Батьку, нам надсилають усе, що треба. Бинти, морфій, кісткові пилки й нові хлопці прибувають на передову щоранку, так само певно, як і дощ.
 
-    Nobody has ever sent us a burial party, and we have never needed one. Leave a man where he fell, and when you look again the mud has taken him, and his rifle with him.
+    По мертвих ніколи нікого не надсилали, та й не було потреби. Залишиш людину, де вона впала, а глянеш знову — багно вже забрало її і гвинтівку.
 
-wg-lost-worlds-scrap-vallum-crate = [italic]Stencilled on the lid of an ammunition crate.[/italic]
+wg-lost-worlds-scrap-vallum-crate = [italic]Надруковано трафаретом на кришці ящика з боєприпасами.[/italic]
 
-    SHELLS, HIGH EXPLOSIVE. KEEP DRY. ISSUE FREELY.
+    СНАРЯДИ ФУГАСНІ. БЕРЕГТИ ВІД ВОЛОГИ. ВИДАВАТИ БЕЗ ОБМЕЖЕНЬ.
 
-    {"["}italic]The crate carries the marks of both armies, one stencilled over the other. Neither has been scratched out.[/italic]
+    {"["}italic]На ящику знаки обох армій, нанесені один поверх іншого. Жодного не зішкрябано.[/italic]
 
-wg-lost-worlds-scrap-vallum-grandson = [italic]Letter to a child, found in a breast pocket.[/italic]
+wg-lost-worlds-scrap-vallum-grandson = [italic]Лист до дитини, знайдений у нагрудній кишені.[/italic]
 
-    My little one, your father is well and thinks of you every night. A boy came up the line with the replacements last week. He carries our name, and he says that you were his grandmother.
+    Маленька моя, твій тато здоровий і думає про тебе щоночі. Минулого тижня з поповненням прийшов хлопець. У нього наше прізвище, і він каже, що ти була його бабусею.
 
-    I have been here sixty-one days by the notches on my rifle. I do not understand it, and I have stopped trying to. Be good for your mother.
+    За зарубками на гвинтівці я тут шістдесят один день. Не розумію цього й уже перестав намагатися. Слухайся мами.
 
-wg-lost-worlds-scrap-answer-fracta = [italic]Written on the back of the same letter, in a miner's hand.[/italic]
+wg-lost-worlds-scrap-answer-fracta = [italic]Написано рукою шахтаря на звороті того самого листа.[/italic]
 
-    Mother, it came. I don't know how. It was lying on the basalt by the lift cage, and the stamp on it is from home.
+    Мамо, лист прийшов. Не знаю як. Лежав на базальті біля кліті підйомника, і марка на ньому з дому.
 
-    I'm alive. The ground is going, and the guild still has us digging. Keep my coat by the door. If there is ever a boat, I'm on it.
+    Я живий. Земля провалюється, а гільдія й далі змушує нас копати. Лиши моє пальто біля дверей. Якщо колись прийде човен, я сяду на нього.
 
-    Tell my brother he's still the short one. I love you.
+    Скажи братові, що він усе одно нижчий. Люблю тебе.
 
-wg-lost-worlds-scrap-answer-vallum = [italic]Written across the same letter, in trench pencil.[/italic]
+wg-lost-worlds-scrap-answer-vallum = [italic]Написано окопним олівцем упоперек того самого листа.[/italic]
 
-    It's me. Don't come. Whatever you paid for the bearing, get it back.
+    Це я. Не лети. Скільки б ти не заплатив за пеленг, забери гроші назад.
 
-    There's bread here, and shells, and a boy who says he's my grandson. Nobody leaves. If you love me, stay where there's a sky.
+    Тут є хліб, снаряди й хлопець, який каже, що він мій онук. Ніхто не йде. Якщо любиш мене, лишайся там, де є небо.
 
-    I love you. Don't come.
+    Люблю тебе. Не лети.
 
-wg-lost-worlds-scrap-answer-hiems = [italic]The same card, turned over. The writing is small and very neat.[/italic]
+wg-lost-worlds-scrap-answer-hiems = [italic]Той самий аркуш, зворотний бік. Почерк дрібний і дуже охайний.[/italic]
 
-    Keep the place. The tender is late, that's all, and they tell us it's only the weather.
+    Збережіть місце. Просто судно спізнюється. Нам кажуть, що то тільки погода.
 
-    I don't know who carried this here, or how it got so worn. It's been forty days. Tell them I'm warm, and I'll be home before the thaw.
+    Не знаю, хто приніс сюди цю картку і чому вона така затерта. Минуло сорок днів. Скажіть, що мені тепло і я буду вдома до відлиги.
 
-wg-lost-worlds-scrap-vallum-paper-two = [italic]Trench newspaper, The Duckboard. Another page.[/italic]
+wg-lost-worlds-scrap-vallum-paper-two = [italic]Окопна газета «Настил». Ще одна сторінка.[/italic]
 
-    NOTICE: the quartermaster wishes it known that he has never once run short of anything. He asks that the men stop thanking him.
+    ОГОЛОШЕННЯ: інтендант просить довести до відома, що йому жодного разу нічого не бракувало. Просить більше йому не дякувати.
 
-    WANTED: the name of whoever sends the shells. REWARD: the shells.
+    ШУКАЄМО: ім’я того, хто надсилає снаряди. ВИНАГОРОДА: снаряди.
 
-wg-lost-worlds-scrap-fallowstone-charter = [italic]Founding notice of Fallowstone colony, Astraeus Star Federation. Printed, and nailed to a door.[/italic]
+wg-lost-worlds-scrap-fallowstone-charter = [italic]Оголошення про заснування колонії Феллоустоун, Зоряна Федерація Астрея. Надруковано й прибито до дверей.[/italic]
 
-    The council grants this ground to the settlers named in the colony roll, and to their children after them. The soil is thin, and the survey said so plainly. They chose it all the same, because nobody else had.
+    Рада надає цю землю поселенцям, записаним у реєстрі колонії, та їхнім нащадкам. Шар ґрунту тонкий, і в звіті це сказано прямо. Вони все одно обрали цю землю, бо більше ніхто її не обрав.
 
-    Every household is to keep a lamp in its window through the first season, so that the landing ground can be found from the hills. The council's ship will call when the season turns.
+    Перший сезон кожна родина триматиме у вікні запалену лампу, щоб місце посадки було видно з пагорбів. Корабель Ради прибуде, коли зміниться сезон.
 
-wg-lost-worlds-scrap-fallowstone-register = [italic]Class register, Fallowstone schoolhouse. The last page that was filled in.[/italic]
+wg-lost-worlds-scrap-fallowstone-register = [italic]Класний журнал школи Феллоустоуна. Остання заповнена сторінка.[/italic]
 
-    Nineteen names, with a tick beside each one. The teacher has ruled the same column for every morning of the term, and has written "all present" at the foot of each.
+    Дев’ятнадцять імен, біля кожного галочка. Учитель розкреслив однакову колонку для кожного ранку семестру. Унизу в кожній написав «усі присутні».
 
-    The last column is ruled and ticked like the rest. Beneath it, in the same careful hand: "All present. The hills are not where they were yesterday. Lessons as usual."
+    Остання колонка розкреслена й заповнена так само. Під нею тим самим охайним почерком: «Усі присутні. Пагорби не там, де були вчора. Уроки за розкладом».
 
-wg-lost-worlds-scrap-fallowstone-lesson = [italic]Child's exercise, pinned to a schoolroom wall. The title is "Where I am from".[/italic]
+wg-lost-worlds-scrap-fallowstone-lesson = [italic]Учнівська робота, прикріплена до стіни класу. Заголовок «Звідки я».[/italic]
 
-    I am from Fallowstone. Before that my mother was from a ship, and my father was from a place with a sea. I have not seen a sea. We have a well, and he says it is nearly the same.
+    Я з Феллоустоуна. Раніше мама була з корабля, а тато з місця, де є море. Я моря не бачив. У нас є криниця, і тато каже, що це майже те саме.
 
-    When the council's ship comes I am going to show them my beans. Teacher says that it will come soon, and that I must not dig the beans up to look at them.
+    Коли прибуде корабель Ради, я покажу їм свою квасолю. Учитель каже, що він скоро прибуде, а квасолю викопувати, щоб поглянути на неї, не можна.
 
-wg-lost-worlds-scrap-fallowstone-transponder = [italic]Log of the landing ground, Fallowstone. The controller's last entry.[/italic]
+wg-lost-worlds-scrap-fallowstone-transponder = [italic]Журнал посадкового майданчика, Феллоустоун. Останній запис диспетчера.[/italic]
 
-    The season has turned, and the council's ship has not called. I can raise nobody on any band. The stars over the hills are the wrong ones tonight. I have checked them against the almanac three times.
+    Сезон змінився, а корабель Ради не прибув. Не можу ні з ким зв’язатися на жодному каналі. Сьогодні над пагорбами не ті зорі. Я тричі звірив їх з альманахом.
 
-    I have set the transponder to repeat. It knows only one message, and the message is that all is well. I would change it if I knew how. Whoever hears it, please come regardless.
+    Налаштував транспондер на повтор. Він знає лише одне повідомлення: усе гаразд. Змінив би його, якби знав як. Хто почує, будь ласка, прилітайте попри це.
 
-wg-lost-worlds-scrap-fallowstone-letter = [italic]Letter, never sent. It was in a drawer, with an envelope already addressed.[/italic]
+wg-lost-worlds-scrap-fallowstone-letter = [italic]Ненадісланий лист із шухляди. На конверті вже була адреса.[/italic]
 
-    Mother, you were right about the soil, and I will never hear the end of it. The beans came up all the same. Ilsa has started at the school, and she corrects my spelling now.
+    Мамо, ти мала рацію щодо ґрунту, і мені про це ще не раз нагадають. Та квасоля все-таки зійшла. Ільза пішла до школи й тепер виправляє мої помилки.
 
-    They say the ship is late because of the season. I have kept your room the way you would want it. Come on the next one, and bring your own blankets. I love you.
+    Кажуть, корабель спізнюється через сезон. Я лишила твою кімнату такою, як ти любиш. Прилітай наступним рейсом і візьми свої ковдри. Люблю тебе.
 
-wg-lost-worlds-scrap-fallowstone-table = [italic]Note, left on a kitchen table under a salt cellar.[/italic]
+wg-lost-worlds-scrap-fallowstone-table = [italic]Записка на кухонному столі під сільничкою.[/italic]
 
-    Gone up to the hall. Everyone has been called. Supper is in the oven and wants another hour. Don't let the lamp go out, it is our turn for the window.
+    Пішли до зали. Скликали всіх. Вечеря в печі, їй ще треба годину. Не дай згаснути лампі. Тепер наша черга тримати її у вікні.
 
-    Back before dark.
+    Повернемося до темряви.
 
-wg-lost-worlds-scrap-fallowstone-minute = [italic]Minute of the Fallowstone colony council. The clerk's copy.[/italic]
+wg-lost-worlds-scrap-fallowstone-minute = [italic]Протокол Ради колонії Феллоустоун. Примірник секретаря.[/italic]
 
-    Item one. The landing ground reports that the sky has changed, and that the council's ship is overdue. Item two. It was moved that the colony stay where it is and keep its lamps lit, so that it may be found.
+    Пункт перший. На посадковому майданчику повідомили, що небо змінилося, а корабель Ради спізнюється. Пункт другий. Запропоновано лишитися на місці й не гасити ламп, щоб колонію можна було знайти.
 
-    The motion carried, and nobody voted against it. The clerk records that the hall was full, and that every lamp in Fallowstone was burning when the meeting closed.
+    Пропозицію ухвалено. Проти ніхто не голосував. Секретар зазначає, що зала була повна й на завершення зборів у Феллоустоуні горіли всі лампи.
 
-wg-lost-worlds-scrap-fallowstone-search = [italic]Survey slate, Astraeus Star Federation. Left on a doorstep by an earlier search.[/italic]
+wg-lost-worlds-scrap-fallowstone-search = [italic]Польовий планшет Зоряної Федерації Астрея. Лишився на порозі після попередніх пошуків.[/italic]
 
-    We have found one piece of Fallowstone: a few buildings, and the ground they stand on, with nothing else of the colony within a day's flying. The tables are laid. There is no dust on anything.
+    Ми знайшли один шматок Феллоустоуна: кілька будівель і землю під ними. За день польоту довкола — більше нічого від колонії. Столи накриті. Ніде немає пилу.
 
-    The colony roll gives four hundred and six settlers. We have found none of them, and no graves. The transponder still says that all is well. I have recommended that the search go on.
+    У реєстрі колонії чотириста шість поселенців. Ми не знайшли нікого з них і жодної могили. Транспондер досі каже, що все гаразд. Я рекомендував продовжити пошуки.
 
 # A variant doesn't take its parent's name from here, so each names it.
 ent-WGLostWorldsScrapCharts = { ent-WGLostWorldsScrap }
