@@ -1,95 +1,95 @@
-hail-console-button = HAIL
-hail-console-button-tooltip = Hail another ship.
-hail-window-title = Hailing
+hail-console-button = ВИКЛИК
+hail-console-button-tooltip = Викликати інше судно.
+hail-window-title = Виклик
 
-hail-unknown-vessel = Unknown vessel
+hail-unknown-vessel = Невідоме судно
 
-hail-pa-sender = { $ship } comms
-hail-pa-incoming = Incoming hail from { $ship }. Helm, respond.
+hail-pa-sender = Зв’язок судна «{ $ship }»
+hail-pa-incoming = Вхідний виклик від «{ $ship }». Керманичу, відповідайте.
 
-hail-key-incoming = INCOMING
-hail-key-calling = HAILING
-hail-key-open = ON CALL
-hail-key-closed = CLOSED
-hail-key-declined = DECLINED
-hail-key-no-answer = NO ANSWER
-hail-key-busy = BUSY
-hail-key-lost = LOST
-hail-key-no-link = NO LINK
-hail-key-reply = REPLY
+hail-key-incoming = ВХІДНИЙ
+hail-key-calling = ВИКЛИК
+hail-key-open = НА ЗВ’ЯЗКУ
+hail-key-closed = ЗАКРИТО
+hail-key-declined = ВІДХИЛЕНО
+hail-key-no-answer = НЕ ВІДПОВІДАЄ
+hail-key-busy = ЗАЙНЯТО
+hail-key-lost = ВТРАЧЕНО
+hail-key-no-link = НЕМАЄ ЗВ’ЯЗКУ
+hail-key-reply = ВІДПОВІДЬ
 
-hail-strip-incoming = INCOMING: { $ship }
-hail-strip-calling = HAILING: { $ship }
-hail-strip-open = OPEN: { $ship }
-hail-strip-reply = REPLY: { $ship }
-hail-strip-hail = HAIL
-hail-strip-answer = ANSWER
-hail-strip-decline = DECLINE
-hail-strip-cancel = CANCEL
-hail-strip-view = VIEW
-hail-strip-end = END
+hail-strip-incoming = ВХІДНИЙ ВИКЛИК: { $ship }
+hail-strip-calling = ВИКЛИК: { $ship }
+hail-strip-open = ВІДКРИТО: { $ship }
+hail-strip-reply = ВІДПОВІДЬ: { $ship }
+hail-strip-hail = ВИКЛИК
+hail-strip-answer = ВІДПОВІСТИ
+hail-strip-decline = ВІДХИЛИТИ
+hail-strip-cancel = СКАСУВАТИ
+hail-strip-view = ПЕРЕГЛЯНУТИ
+hail-strip-end = ЗАВЕРШИТИ
 
-hail-banner-incoming = INCOMING HAIL: { $ship }
-hail-banner-calling = HAILING: { $ship }
-hail-banner-open = CHANNEL OPEN: { $ship }
+hail-banner-incoming = ВХІДНИЙ ВИКЛИК: { $ship }
+hail-banner-calling = ВИКЛИК: { $ship }
+hail-banner-open = КАНАЛ ВІДКРИТО: { $ship }
 
-hail-answer = Answer
-hail-decline = Decline
-hail-cancel = Cancel
-hail-close-channel = Close channel
-hail-back = Back to contacts
+hail-answer = Відповісти
+hail-decline = Відхилити
+hail-cancel = Скасувати
+hail-close-channel = Закрити канал
+hail-back = До списку контактів
 
-hail-contacts-heading = Ships in range
-hail-no-contacts = No ships in range.
-hail-contact-hail = Hail
-hail-contact-busy = Busy
+hail-contacts-heading = Судна в радіусі
+hail-no-contacts = У радіусі немає суден.
+hail-contact-hail = Викликати
+hail-contact-busy = Зайнято
 hail-contact-distance = { $distance } m
 
-hail-screen-no-signal = NO SIGNAL
-hail-screen-calling = HAILING
-hail-screen-incoming = INCOMING HAIL
-hail-screen-closed = CHANNEL CLOSED
-hail-screen-no-visual = NO VISUAL
+hail-screen-no-signal = НЕМАЄ СИГНАЛУ
+hail-screen-calling = ВИКЛИК
+hail-screen-incoming = ВХІДНИЙ ВИКЛИК
+hail-screen-closed = КАНАЛ ЗАКРИТО
+hail-screen-no-visual = НЕМАЄ ЗОБРАЖЕННЯ
 
-hail-chat-placeholder = Transmit...
-hail-chat-listening = Only the person who took the call can transmit.
-hail-chat-send = Send
+hail-chat-placeholder = Передати...
+hail-chat-listening = Передавати може лише той, хто прийняв виклик.
+hail-chat-send = Надіслати
 hail-chat-sender = { $name }:{ " " }
-hail-log-open = Channel open with { $ship }.
+hail-log-open = Зв’язок із «{ $ship }» відкрито.
 
-hail-ended-closed = Channel closed.
-hail-ended-peer-closed = { $ship } closed the channel.
-hail-ended-declined = { $ship } declined the hail.
-hail-ended-no-answer = No answer from { $ship }.
-hail-ended-ringing = The hail from { $ship } ended.
-hail-ended-unavailable = That ship can't be reached.
-hail-ended-busy = That ship is on another channel.
-hail-ended-lost = Signal lost.
-hail-ended-cooldown = The hailing array is resetting. Try again shortly.
+hail-ended-closed = Канал закрито.
+hail-ended-peer-closed = «{ $ship }» закрило канал.
+hail-ended-declined = «{ $ship }» відхилило виклик.
+hail-ended-no-answer = «{ $ship }» не відповідає.
+hail-ended-ringing = Виклик від «{ $ship }» завершився.
+hail-ended-unavailable = Не вдалося зв’язатися з цим судном.
+hail-ended-busy = Це судно вже на іншому каналі.
+hail-ended-lost = Зв’язок втрачено.
+hail-ended-cooldown = Система виклику перезапускається. Спробуйте трохи згодом.
 
-hail-god-name = God
-hail-pa-god = God is hailing { $ship }. Helm, respond.
-hail-admin-verb = Hail as God
-hail-admin-verb-description = Ring this ship's helm as God and talk to whoever answers. Nobody sees who you are.
-hail-admin-no-console = That ship has no powered shuttle console free to ring.
+hail-god-name = Бог
+hail-pa-god = Бог викликає «{ $ship }». Керманичу, відповідайте.
+hail-admin-verb = Викликати як Бог
+hail-admin-verb-description = Викликати керманича цього судна від імені Бога й поговорити з тим, хто відповість. Ніхто не дізнається, хто ви.
+hail-admin-no-console = На цьому судні немає вільної увімкненої консолі шатла для виклику.
 
-hail-test-ship-name = Hail Test Vessel
-hail-test-greeting = This is a test vessel. Anything you send comes straight back.
-hail-test-reply = Receiving you: "{ $text }"
-hail-test-options-prompt = Test vessel here. Pick an answer.
-hail-test-option-a = Option A
-hail-test-option-b = Option B
-hail-test-option-c = Option C
-hail-test-picked = You picked "{ $choice }". Go on, type something.
+hail-test-ship-name = Тестове судно зв’язку
+hail-test-greeting = Це тестове судно. Усе, що ви передасте, повернеться до вас.
+hail-test-reply = Приймаю: «{ $text }»
+hail-test-options-prompt = На зв’язку тестове судно. Оберіть відповідь.
+hail-test-option-a = Варіант А
+hail-test-option-b = Варіант Б
+hail-test-option-c = Варіант В
+hail-test-picked = Ви обрали «{ $choice }». Тепер напишіть щось.
 
 cmd-hailtest-desc = Brings in a test ship near the one you are on and has its pilot hail you. It also answers your hails, echoes what you send and removes itself after a few idle minutes. With "options" the pilot offers three answers to pick from before it echoes.
-cmd-hailtest-help = Usage: hailtest [options|clear]
-cmd-hailtest-no-grid = Stand on the ship you want hailed.
+cmd-hailtest-help = Використання: hailtest [options|clear]
+cmd-hailtest-no-grid = Станьте на судні, яке хочете викликати.
 cmd-hailtest-no-console = This ship has no powered shuttle console free to ring.
-cmd-hailtest-started = A test ship is hailing { $ship }. You can hail it back from the HAIL list.
-cmd-hailtest-started-options = A test ship is hailing { $ship } and will offer you three answers. You can hail it back from the HAIL list.
+cmd-hailtest-started = Тестове судно викликає «{ $ship }». Ви можете відповісти йому зі списку ВИКЛИК.
+cmd-hailtest-started-options = Тестове судно викликає «{ $ship }» і запропонує три відповіді. Ви можете відповісти йому зі списку ВИКЛИК.
 cmd-hailtest-cleared = Removed { $count } test { $count ->
     [one] ship
    *[other] ships
 }.
-hail-offer-service = Offer the caller: { $service }
+hail-offer-service = Запропонувати абоненту: { $service }

@@ -1,17 +1,17 @@
-ent-WGMassTransceiver = mass transceiver
-    .desc = A planetary uplink mast. Wolfgate's pull drags space-time around every world in the sector and scrambles ordinary radio below orbit, so this rig rides a world's signals on a mass-modulated carrier instead. With none running, nothing gets on or off the planet but handheld and crew radios.
-ent-WGMassTransceiverBroken = wrecked mass transceiver
-    .desc = { ent-WGMassTransceiver.desc } This one is torn open and dead. Five steel sheets, a screwdriver and a welder will get it back up.
+ent-WGMassTransceiver = масовий трансивер
+    .desc = Планетарна щогла зв’язку. Гравітація Вулфґейта викривлює простір-час навколо кожного світу сектора й глушить звичайний радіозв’язок нижче орбіти. Ця установка передає сигнали світу на масово-модульованій несучій. Якщо жодна установка не працює, з планети й на планету доступні лише портативний і корабельний радіозв’язок.
+ent-WGMassTransceiverBroken = зруйнований масовий трансивер
+    .desc = { ent-WGMassTransceiver.desc } Цю установку розірвало, і вона не працює. Для ремонту потрібні п’ять сталевих листів, викрутка й зварювач.
 
-wg-mass-transceiver-examine-up = [color=#3fe05a]It is transmitting.[/color] This world's comms are up.
-wg-mass-transceiver-examine-down = [color=#ff3030]It is not transmitting.[/color] It has no power, so this world is cut off unless another transceiver is running.
-wg-mass-transceiver-examine-broken = [color=#ff3030]It is wrecked and not transmitting.[/color] Patch it with five steel sheets, screw the panels shut, then weld the seams.
-wg-mass-transceiver-examine-offworld = [color=#ffd23f]It is not on a planet[/color], so it has nothing to carry here.
+wg-mass-transceiver-examine-up = [color=#3fe05a]Передає сигнал.[/color] Зв’язок на цьому світі працює.
+wg-mass-transceiver-examine-down = [color=#ff3030]Не передає сигнал.[/color] Немає живлення, тож світ ізольований, якщо не працює інший трансивер.
+wg-mass-transceiver-examine-broken = [color=#ff3030]Зруйнований і не передає сигнал.[/color] Полагодьте його п’ятьма сталевими листами, закрутіть панелі й заваріть шви.
+wg-mass-transceiver-examine-offworld = [color=#ffd23f]Він розташований не на планеті[/color], тож тут йому нічого передавати.
 
-wg-planet-comms-no-signal = No signal. This world's mass transceiver is down.
-wg-planet-comms-no-uplink = No uplink. This world's mass transceiver is down, so a global announcement can't leave it.
+wg-planet-comms-no-signal = Немає сигналу. Масовий трансивер цього світу не працює.
+wg-planet-comms-no-uplink = Немає каналу зв’язку. Масовий трансивер цього світу не працює, тому загальне оголошення не вийде за його межі.
 
 guide-entry-wg-planet-comms = Планетарний зв’язок
 
 # The outpost every world has, where its mass transceiver stands.
-wg-poi-comms-outpost = Comms outpost
+wg-poi-comms-outpost = Вузол зв’язку

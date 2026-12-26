@@ -69,22 +69,22 @@ wg-contract-details-coordinates = Координати — {$x}, {$y}. Введ�
 wg-contract-details-terms = УМОВИ
 wg-contract-details-deposit = Застава
 
-wg-contract-standing-help = Standing carries over, and bad standing drifts back toward neutral each shift. Finish jobs to earn it. Failed or abandoned jobs and working against a contractor lower it. Hostile contractors won't hire you. Distrusted limits you to tier 1. Tier 2 requires Applicant, then each tier needs a higher rank.
-wg-contract-standing-absent = {$description} (not in the sector this shift)
-wg-contract-standing-progress = {$points} / {$next} to the next rank
-wg-contract-standing-max = {$points}: the highest rank
-wg-contract-standing-next = Next, {$rank}: {$perks}.
-wg-contract-standing-next-plain = Next, {$rank}.
-wg-contract-standing-recent = Recent
+wg-contract-standing-help = Репутація зберігається між змінами, а низька поступово повертається до нейтральної. Виконуй завдання, щоб її підвищити. Провалені й покинуті завдання та робота проти замовника її знижують. Ворожі замовники не наймають. За недовіри доступний лише рівень 1. Для рівня 2 потрібен ранг «Заявник», а кожен наступний рівень потребує вищого рангу.
+wg-contract-standing-absent = {$description} (цього раунду немає в секторі)
+wg-contract-standing-progress = {$points} / {$next} до наступного рангу
+wg-contract-standing-max = {$points}: найвищий ранг
+wg-contract-standing-next = Далі, {$rank}: {$perks}.
+wg-contract-standing-next-plain = Далі, {$rank}.
+wg-contract-standing-recent = Нещодавні зміни
 wg-contract-standing-streak = {$count} in a row · +{$percent}% standing{$regular ->
     [true] {" "}· regular's rate
    *[false] {""}
 }
-wg-contract-standing-favours = Favours owed
-wg-contract-standing-word = Put in a word
-wg-contract-standing-word-tip = Costs 1 favour. They vouch for you with the contractor you pick, for some standing there.
-wg-contract-standing-surcharge = Charged {$percent}% more at {$station}
-wg-contract-standing-refused = Refused service at {$station}
+wg-contract-standing-favours = Борги за послуги
+wg-contract-standing-word = Замовити слово
+wg-contract-standing-word-tip = Коштує 1 послугу. Цей замовник поручиться за тебе перед обраним тобою замовником і підвищить там твою репутацію.
+wg-contract-standing-surcharge = У {$station} з тебе беруть на {$percent}% більше
+wg-contract-standing-refused = У {$station} відмовили в обслуговуванні
 
 ## What a rank opens
 
@@ -93,84 +93,84 @@ wg-contract-perk-tier = {$tier ->
         [1] Tier 1
        *[other] Tiers 1 to {$tier}
     }
-wg-contract-perk-pay = +{$percent}% pay
-wg-contract-perk-no-deposit = No deposits
-wg-contract-perk-deposit-waived = Deposit waived
-wg-contract-perk-first-look = First look at new work
+wg-contract-perk-pay = Оплата +{$percent}%
+wg-contract-perk-no-deposit = Без застави
+wg-contract-perk-deposit-waived = Заставу скасовано
+wg-contract-perk-first-look = Першим бачиш нові завдання
 wg-contract-perk-retainer = {$pay} retainer each shift{$count ->
     [1] {""}, if it is your largest
    *[other] {""}, if it is among your {$count} largest
 }
-wg-contract-perk-regular = Regular's rate +{$percent}%
-wg-contract-perk-discount-home = {$percent}% off at {$station}
-wg-contract-perk-discount-trade = {$percent}% off {$service}
+wg-contract-perk-regular = Тариф постійного клієнта: +{$percent}%
+wg-contract-perk-discount-home = Знижка {$percent}% у закладі «{$station}»
+wg-contract-perk-discount-trade = Знижка {$percent}% на послугу «{$service}»
 
-wg-contract-service-vending = vending machines
-wg-contract-service-counter = traders' counters
-wg-contract-service-drydock = drydock work
-wg-contract-service-vehicles = vehicles
-wg-contract-service-medical = medical care
-wg-contract-service-deposit = deposit boxes
-wg-contract-service-shipyard = ships
+wg-contract-service-vending = торговельні автомати
+wg-contract-service-counter = прилавки торговців
+wg-contract-service-drydock = роботи в сухому доку
+wg-contract-service-vehicles = транспорт
+wg-contract-service-medical = медична допомога
+wg-contract-service-deposit = депозитні скриньки
+wg-contract-service-shipyard = судна
 wg-contract-details-standing = Твій ранг
 
 ## Why standing changed, as each contractor's card lists it
 
-wg-contract-ledger-finished = {$title}: finished
-wg-contract-ledger-beneath = {$title}: finished, beneath your rank
-wg-contract-ledger-failed = {$title}: failed
-wg-contract-ledger-abandoned = {$title}: abandoned
-wg-contract-ledger-bought = {$title}: cargo sold to them
-wg-contract-ledger-sold = {$title}: cargo sold to {$buyer}
-wg-contract-ledger-harmed = {$title}: worked against them
-wg-contract-ledger-mended = Recovered a little since your last shift
-wg-contract-ledger-other = Other work for them
+wg-contract-ledger-finished = {$title}: виконано
+wg-contract-ledger-beneath = {$title}: виконано, але нижче твого рангу
+wg-contract-ledger-failed = {$title}: провалено
+wg-contract-ledger-abandoned = {$title}: покинуто
+wg-contract-ledger-bought = {$title}: вантаж продано їм
+wg-contract-ledger-sold = {$title}: вантаж продано замовнику {$buyer}
+wg-contract-ledger-harmed = {$title}: робота проти них
+wg-contract-ledger-mended = Репутація трохи відновилася з твоєї останньої зміни
+wg-contract-ledger-other = Інша робота для них
 wg-contract-ledger-streak = {$title}: finished, {$count} in a row{$beneath ->
     [true] , beneath your rank
    *[false] {""}
 }
-wg-contract-ledger-mentor = {$title}: brought {$name} along
-wg-contract-ledger-word = A word from {$contractor}
-wg-contract-ledger-story = {$story}: your part in it
-wg-contract-ledger-admin = An adjustment from the board's office
+wg-contract-ledger-mentor = {$title}: привів із собою {$name}
+wg-contract-ledger-word = Рекомендація від {$contractor}
+wg-contract-ledger-story = {$story}: твоя участь
+wg-contract-ledger-admin = Коригування від адміністрації дошки
 
 ## Favours a contractor owes
 
-wg-contract-favour-earned = {$contractor} owes you a favour: {$why}. {$count ->
+wg-contract-favour-earned = {$contractor} винен тобі послугу: {$why}. {$count ->
     [one] It now owes you 1.
    *[other] It now owes you {$count}.
 }
-wg-contract-favour-full = {$contractor} would owe you a favour ({$why}), but it already owes you the maximum of {$max}. Call one in first.
-wg-contract-favour-lost = Your standing with {$contractor} fell below neutral. {$count ->
+wg-contract-favour-full = {$contractor} був би винен тобі послугу ({$why}), але вже винен максимально можливу кількість — {$max}. Спершу скористайся однією.
+wg-contract-favour-lost = Твоя репутація в {$contractor} впала нижче нейтральної. {$count ->
     [one] The favour it owed you is gone.
    *[other] The {$count} favours it owed you are gone.
 }
-wg-contract-favour-why-rank = you reached {$rank}
-wg-contract-favour-why-streak = {$count} jobs in a row this shift
-wg-contract-favour-why-owed = you took "{$title}" for little pay
-wg-contract-favour-why-story = your part in {$story}
-wg-contract-favour-none = {$contractor} owes you no favours.
-wg-contract-favour-not-open = That offer is already held for someone else. A favour won't change that.
-wg-contract-favour-no-reroll = The contractor has nothing else to post right now.
-wg-contract-favour-held-already = That offer is already held for you.
-wg-contract-favour-hold-rank = A favour can only hold a job you could sign yourself.
-wg-contract-favour-reroll-rank = A favour can only swap a job you could sign yourself.
-wg-contract-record-loading = Your record is still loading. Try again in a moment.
-wg-contract-favour-extended-already = This contract has already been extended with a favour.
-wg-contract-favour-no-word = Pick the contractor they should put in a word with.
-wg-contract-favour-rival = {$contractor} won't put in a word with {$rival}.
-wg-contract-favour-spent-reroll = You called in a favour. "{$old}" came off the board, and "{$title}" went up in its place.
-wg-contract-favour-spent-hold = You called in a favour. "{$title}" is held for you alone for {$minutes} minutes.
-wg-contract-favour-spent-extend = You called in a favour. "{$title}" has {$minutes} more minutes.
-wg-contract-favour-spent-letoff = Your standing with them is unchanged.
-wg-contract-favour-spent-word = You called in a favour. {$contractor} put in a word with {$target}: {$points} standing.
-wg-contract-reason-let-off = you called in a favour.
+wg-contract-favour-why-rank = ти здобув ранг {$rank}
+wg-contract-favour-why-streak = {$count} завдань поспіль за цю зміну
+wg-contract-favour-why-owed = ти взяв «{$title}» за малу оплату
+wg-contract-favour-why-story = твоя участь в історії «{$story}»
+wg-contract-favour-none = {$contractor} тобі нічого не винен.
+wg-contract-favour-not-open = Цю пропозицію вже зарезервовано за кимось іншим. Послуга цього не змінить.
+wg-contract-favour-no-reroll = У замовника зараз немає інших пропозицій.
+wg-contract-favour-held-already = Цю пропозицію вже зарезервовано за тобою.
+wg-contract-favour-hold-rank = Послугою можна зарезервувати лише завдання, яке ти можеш підписати сам.
+wg-contract-favour-reroll-rank = Послугою можна замінити лише завдання, яке ти можеш підписати сам.
+wg-contract-record-loading = Твій запис ще завантажується. Спробуй трохи згодом.
+wg-contract-favour-extended-already = Цей контракт уже продовжено за послугу.
+wg-contract-favour-no-word = Обери замовника, перед яким вони мають за тебе поручитися.
+wg-contract-favour-rival = {$contractor} не буде поручатися за тебе перед {$rival}.
+wg-contract-favour-spent-reroll = Ти скористався послугою. «{$old}» знято з дошки, натомість додано «{$title}».
+wg-contract-favour-spent-hold = Ти скористався послугою. «{$title}» зарезервовано лише за тобою на {$minutes} хв.
+wg-contract-favour-spent-extend = Ти скористався послугою. До строку «{$title}» додано {$minutes} хв.
+wg-contract-favour-spent-letoff = Твоя репутація в них не змінилася.
+wg-contract-favour-spent-word = Ти скористався послугою. {$contractor} поручився за тебе перед {$target}: репутація +{$points}.
+wg-contract-reason-let-off = ти скористався послугою.
 
 ## Prices by standing
 
-wg-contract-price-rule = {$rank} rate with {$contractor}
-wg-contract-price-surcharge = {$rank} with {$contractor}
-wg-contract-price-refused = {$contractor} won't serve you here until your standing with it improves.
+wg-contract-price-rule = Тариф рангу {$rank} у {$contractor}
+wg-contract-price-surcharge = Ранг {$rank} у {$contractor}
+wg-contract-price-refused = {$contractor} не обслуговуватиме тебе тут, доки твоя репутація не покращиться.
 
 wg-contract-pda-title = Контракти
 wg-contract-pda-back = ‹ До списку
@@ -184,37 +184,37 @@ wg-contract-pda-hint = {$offers ->
 
 ## Why an offer cannot be taken
 
-wg-contract-locked-no-character = You need to be playing a character to sign contracts.
-wg-contract-locked-rank = You need to be {$rank} or higher with this contractor.
+wg-contract-locked-no-character = Щоб підписувати контракти, потрібно грати персонажем.
+wg-contract-locked-rank = У цього замовника потрібен ранг {$rank} або вище.
 wg-contract-locked-full = Your crew already holds {$max ->
     [one] its one contract. A bigger crew can hold more.
    *[other] all {$max} of its contracts. A bigger crew can hold more.
 }
-wg-contract-locked-requires = You need to be carrying {$items}.
-wg-contract-locked-crew = Needs a crew of {$needed} in the sector, and yours has {$size}. Form a crew in Crew Setup.
-wg-contract-locked-company = {$contractor} only hires its own people.
-wg-contract-locked-hostile = {$contractor} won't deal with you while your standing with it is Hostile.
-wg-contract-locked-first-look = {$rank} and above see new work from {$contractor} first. It opens to everyone else shortly.
-wg-contract-locked-held = A favour holds this offer for {$name} for a few minutes more.
-wg-contract-locked-no-site = All suitable sites are occupied. This offer will stay up until a site is free.
-wg-contract-error-gone = Someone else signed that contract first.
-wg-contract-error-no-board = No board that posts this contract is in the sector to hand out its cargo.
+wg-contract-locked-requires = При собі потрібно мати: {$items}.
+wg-contract-locked-crew = У секторі потрібен екіпаж із {$needed} осіб; у вас {$size}. Зберіть екіпаж у налаштуваннях екіпажу.
+wg-contract-locked-company = {$contractor} наймає лише своїх.
+wg-contract-locked-hostile = {$contractor} не матиме з тобою справ, поки твоя репутація в нього ворожа.
+wg-contract-locked-first-look = Власники рангу {$rank} і вище першими бачать нові завдання від {$contractor}. Незабаром вони стануть доступні всім.
+wg-contract-locked-held = Послуга резервує цю пропозицію за {$name} ще на кілька хвилин.
+wg-contract-locked-no-site = Усі придатні місця зайняті. Пропозиція залишиться, доки місце не звільниться.
+wg-contract-error-gone = Хтось інший уже підписав цей контракт.
+wg-contract-error-no-board = У секторі немає дошки, що видає цей контракт, тож отримати вантаж неможливо.
 wg-contract-error-deposit = Your account can't cover the deposit of {$deposit} {$deposit ->
         [one] талер
         [few] талери
         [many] талерів
        *[other] талера
     }.
-wg-contract-error-start = The contract couldn't be started. Your deposit was returned.
-wg-contract-error-no-site = Couldn't reserve a site. Your deposit has been refunded and the job is still available.
+wg-contract-error-start = Не вдалося розпочати контракт. Заставу повернено.
+wg-contract-error-no-site = Не вдалося зарезервувати місце. Заставу повернено, завдання досі доступне.
 
 ## Messages to the holder
 
 wg-contract-message-wrap = [color=#9fd3e0][bold]Contracts:[/bold] {$message}[/color]
-wg-contract-accepted = You signed the contract "{$title}". You have {$deadline} minutes. Track it in the Contracts app on your PDA.
-wg-contract-cargo-spot = The cargo is waiting at {$station}. Its coordinates are {$x}, {$y}.
-wg-contract-cargo-spot-bearing = The cargo is waiting at {$station}, {$bearing}. Its coordinates are {$x}, {$y}.
-wg-contract-abandoned = You abandoned "{$title}". Any deposit is forfeit.
+wg-contract-accepted = Ти підписав контракт «{$title}». Маєш {$deadline} хв. Стеж за ним у застосунку «Контракти» на КПК.
+wg-contract-cargo-spot = Вантаж чекає на станції {$station}. Координати: {$x}, {$y}.
+wg-contract-cargo-spot-bearing = Вантаж чекає на станції {$station}, курс {$bearing}. Координати: {$x}, {$y}.
+wg-contract-abandoned = Ти відмовився від контракту «{$title}». Заставу втрачено.
 wg-contract-completed = "{$title}" is done. {$pay} {$pay ->
         [one] thaler has
        *[other] thalers have
@@ -231,8 +231,8 @@ wg-contract-completed-owed = "{$title}" is done. You are owed {$pay} {$pay ->
         [many] талерів
        *[other] талера
     }. Оплату отримаєш, коли наступного разу відкриєш дошку контрактів.
-wg-contract-failed = "{$title}" failed: {$reason} Any deposit is forfeit.
-wg-contract-void = "{$title}" was called off: {$reason} {$deposit ->
+wg-contract-failed = «{$title}» провалено: {$reason} Заставу втрачено.
+wg-contract-void = «{$title}» скасовано: {$reason} {$deposit ->
         [0] {""}
        *[other] Your deposit of {$deposit} {$deposit ->
             [one] thaler
@@ -251,46 +251,46 @@ wg-contract-cash-held = {$pay} {$pay ->
         [one] thaler is
        *[other] thalers are
     } waiting for you in cash at any contracts board.
-wg-contract-owed-items = The items you earned while you were away have been handed to you.
-wg-contract-package-delivered = "{$title}": {$done} of {$count} delivered.
-wg-contract-anomaly-surveyed = "{$title}": {$done} of {$count} anomalies surveyed.
+wg-contract-owed-items = Тобі видали предмети, зароблені за твоєї відсутності.
+wg-contract-package-delivered = «{$title}»: доставлено {$done} із {$count}.
+wg-contract-anomaly-surveyed = «{$title}»: досліджено аномалій {$done} із {$count}.
 
-wg-contract-reason-expired = the deadline passed.
-wg-contract-reason-lost = the cargo was lost or destroyed.
-wg-contract-reason-escaped = the target got away.
-wg-contract-reason-target-gone = the target is gone.
-wg-contract-reason-escort-lost = the ship you were escorting was lost.
-wg-contract-reason-escort-surrendered = the ship you were escorting surrendered.
-wg-contract-reason-anomaly-collapsed = an anomaly collapsed before it was surveyed.
-wg-contract-reason-hull-lost = the hull was destroyed.
+wg-contract-reason-expired = минув строк виконання.
+wg-contract-reason-lost = вантаж утрачено або знищено.
+wg-contract-reason-escaped = ціль утекла.
+wg-contract-reason-target-gone = ціль зникла.
+wg-contract-reason-escort-lost = судно, яке ти супроводжував, утрачено.
+wg-contract-reason-escort-surrendered = судно, яке ти супроводжував, здалося.
+wg-contract-reason-anomaly-collapsed = аномалія зруйнувалася до дослідження.
+wg-contract-reason-hull-lost = корпус знищено.
 
 
 ## Contract cargo
 
-wg-contract-package-name = {$name} for {$destination}
-wg-contract-crate-name = contract parcel #{$id} for {$destination}
-wg-contract-crate-void-name = empty contract crate
-wg-contract-wreck-name = Wreck (contract #{$id})
-wg-contract-item-examine = [color=#9fd3e0]Contract #{$id}, "{$title}", held by {$holder}. Deliver to {$destination}.[/color]
-wg-contract-item-examine-site = [color=#9fd3e0]Contract #{$id}, "{$title}", held by {$holder}. Set down at {$site} on {$world}.[/color]
+wg-contract-package-name = {$name} для {$destination}
+wg-contract-crate-name = контрактний пакунок №{$id} для {$destination}
+wg-contract-crate-void-name = порожній контрактний ящик
+wg-contract-wreck-name = Уламки (контракт №{$id})
+wg-contract-item-examine = [color=#9fd3e0]Контракт №{$id}, «{$title}», власник — {$holder}. Доставити до {$destination}.[/color]
+wg-contract-item-examine-site = [color=#9fd3e0]Контракт №{$id}, «{$title}», власник — {$holder}. Залишити в місці {$site} на світі {$world}.[/color]
 wg-contract-crate-line = {$done ->
     [true] [color=#7fd18b]{$name}: {$have}/{$count}[/color]
    *[false] {$name}: {$have}/{$count}
 }
 wg-contract-crate-missing-line = {$count} {$name}
-wg-contract-crate-short = The manifest is short: {$missing}.
-wg-contract-parcel-took = Took {$count}. Still needed: {$missing}.
-wg-contract-parcel-full = Took {$count}. The manifest is complete. Carry the parcel aboard the contractor's station.
-wg-contract-parcel-nothing = Nothing here is on the manifest. Still needed: {$missing}.
-wg-contract-parcel-hands-full = Your hands are full, so the contract parcel was set at your feet.
-wg-contract-parcel-on-pad = Your contract parcel is waiting on the contract pad beside the board.
+wg-contract-crate-short = У маніфесті бракує: {$missing}.
+wg-contract-parcel-took = Взято: {$count}. Ще потрібно: {$missing}.
+wg-contract-parcel-full = Взято: {$count}. Маніфест укомплектовано. Достав пакунок на станцію замовника.
+wg-contract-parcel-nothing = Тут немає нічого з маніфесту. Ще потрібно: {$missing}.
+wg-contract-parcel-hands-full = Твої руки зайняті, тому контрактний пакунок покладено біля ніг.
+wg-contract-parcel-on-pad = Твій пакунок чекає на майданчику контрактів біля дошки.
 
 ## Where to go, and what to do
 
-wg-contract-location-courier = Pick up at {$origin} and deliver to {$destination} ({$km} km).
-wg-contract-location-supply = Fill the manifest parcel by using goods on it, then bring it to {$destination} ({$km} km).
-wg-contract-location-supply-outpost = Use each item on the manifest parcel to pack it. Drop it at the outpost or a cargo depot on {$world}.
-wg-contract-location-supply-planet = Gather what grows on {$world}. Fill the manifest parcel by using goods on it.
+wg-contract-location-courier = Забрати в {$origin} і доставити до {$destination} ({$km} км).
+wg-contract-location-supply = Поклади потрібні товари в пакунок за маніфестом і достав його до {$destination} ({$km} км).
+wg-contract-location-supply-outpost = Додавай товари до пакунка за маніфестом. Залиш його на форпості або вантажному складі світу {$world}.
+wg-contract-location-supply-planet = Збери те, що росте на {$world}. Поклади товари в пакунок за маніфестом.
 wg-contract-location-bounty = {$active ->
     [true] Target last seen about {$km} km out from {$home}. It shows on the sector radar.
    *[false] Target reported about {$km} km out from {$home}. Exact position once you sign.
@@ -300,14 +300,14 @@ wg-contract-location-recovery = {$active ->
    *[false] Wreck reported about {$km} km out from {$home}. Exact position once you sign. Bring the find to {$destination}.
 }
 
-wg-contract-objective-courier = Deliver the cargo to {$destination} ({$done}/{$count})
+wg-contract-objective-courier = Доставити вантаж до {$destination} ({$done}/{$count})
 wg-contract-objective-goods = {$active ->
     [true] Pack {$name} ({$have}/{$count})
    *[false] Pack {$count} {$name}
 }
-wg-contract-objective-crate = Bring the full parcel aboard {$destination}
-wg-contract-objective-crate-planet = Set the full parcel down at a cargo depot or outpost on {$world}, or bring it aboard {$destination}
-wg-contract-objective-bounty = Destroy {$target}
+wg-contract-objective-crate = Доставити повний пакунок на борт {$destination}
+wg-contract-objective-crate-planet = Залишити повний пакунок на вантажному складі чи форпості світу {$world} або доставити на борт {$destination}
+wg-contract-objective-bounty = Знищити {$target}
 wg-contract-objective-recover = Recover the {$item} from the {$planet ->
     [true] site
    *[false] wreck
@@ -316,7 +316,7 @@ wg-contract-objective-recover-many = Bring all {$count} {$item}s from the {$plan
     [true] site
    *[false] wreck
 } to {$destination} ({$done}/{$count})
-wg-contract-objective-return = Bring the {$item} to {$destination}
+wg-contract-objective-return = Доставити {$item} до {$destination}
 wg-contract-location-survey = {$active ->
     [true] Derelict about {$km} km out from {$home}. Expect hostiles aboard.
    *[false] Derelict reported about {$km} km out from {$home}. Exact position once you sign.
@@ -333,8 +333,8 @@ wg-contract-objective-survey = Scan every anomaly {$planet ->
     [true] at the site
    *[false] aboard
 } with an anomaly scanner ({$done}/{$count})
-wg-contract-objective-escort-meet = Meet {$target} at the rendezvous
-wg-contract-objective-escort = Escort {$target} to {$destination}
+wg-contract-objective-escort-meet = Зустріти {$target} у місці зустрічі
+wg-contract-objective-escort = Супроводити {$target} до {$destination}
 wg-contract-location-escort = {$active ->
     [true] Rendezvous about 1–2 km out from {$home}, then escort to {$destination} ({$km} km). The ship waits for you there.
    *[false] Rendezvous near {$home}, then escort to {$destination} ({$km} km). Exact position once you sign.
@@ -351,27 +351,27 @@ wg-contract-briefing-depth = {$depth ->
         [cavern] The site is underground. The way down is the cavern gate.
        *[surface] The site is on the surface.
     }
-wg-contract-row-holder = held by {$holder}
-wg-contract-harms = -{$points} with {$contractor}
+wg-contract-row-holder = зарезервовано за {$holder}
+wg-contract-harms = {$contractor}: репутація −{$points}
 wg-contract-credits = {$amount} {$credit}
 wg-contract-details-bonus = Бонус
 wg-contract-details-holder = Зарезервовано за
 wg-contract-details-harms = Репутація
-wg-contract-employer = Working for {$contractor}, on behalf of {$employer}.
-wg-contract-requires-rope = a coil of load-bearing rope or tow cable
-wg-contract-requires-tether-installer = a tether installer
-wg-contract-row-crew = crew of {$crew}+
-wg-contract-crew-bonus = +{$percent}% for each crewmate past {$past}, up to {$most} more
-wg-contract-share = {$pool} thalers for a crew of {$size}, {$each} each
+wg-contract-employer = Працюєш на {$contractor} від імені {$employer}.
+wg-contract-requires-rope = бухта вантажного троса або буксирувальний трос
+wg-contract-requires-tether-installer = монтажник тросів
+wg-contract-row-crew = екіпаж: {$crew}+
+wg-contract-crew-bonus = +{$percent}% за кожного члена екіпажу понад {$past}, ще до {$most} осіб
+wg-contract-share = {$pool} талерів на екіпаж із {$size} осіб, по {$each} кожному
 
 wg-contract-goods-entry = {$count} {$name}
 
 ## Admin commands
 
-cmd-contractpost-desc = Posts an offer on the contract board from a contract template.
-cmd-contractpost-help = Usage: contractpost <wgContract id> [<player> <character|->]. With a player, the offer is kept for that character alone.
-cmd-contractpost-hint = wgContract id
-cmd-contractpost-invalid = Expected one wgContract prototype id.
+cmd-contractpost-desc = Публікує на дошці пропозицію на основі шаблону контракту.
+cmd-contractpost-help = Використання: contractpost <wgContract id> [<player> <character|->]. Якщо вказати гравця, пропозицію буде зарезервовано лише за його персонажем.
+cmd-contractpost-hint = Ідентифікатор wgContract
+cmd-contractpost-invalid = Очікувався один ідентифікатор прототипу wgContract.
 cmd-contractpost-failed = Could not post {$template}: there is no board, its contractor's station is not in the round, or it has no valid destination.
 cmd-contractpost-done = Posted #{$id} "{$title}" for {$reward} {$reward ->
         [one] талер
@@ -379,9 +379,9 @@ cmd-contractpost-done = Posted #{$id} "{$title}" for {$reward} {$reward ->
         [many] талерів
        *[other] талера
     }.
-cmd-contractlist-desc = Lists every offer and live contract on the contract board.
-cmd-contractlist-help = Usage: contractlist
-cmd-contractlist-none = Nothing on the contract board.
+cmd-contractlist-desc = Показує всі пропозиції та активні контракти на дошці.
+cmd-contractlist-help = Використання: contractlist
+cmd-contractlist-none = На дошці контрактів нічого немає.
 cmd-contractlist-entry = #{$id} [{$status}] {$title}: {$reward} {$reward ->
         [one] талер
         [few] талери
@@ -395,14 +395,14 @@ guide-entry-wg-contracts = Контракти
 
 ## The second set of objectives.
 
-wg-contract-location-mail = Collect the parcels at the board and deliver each to the station on its label. The route covers about {$km} km with {$count} stops.
-wg-contract-objective-mail = Deliver the parcel for {$destination}
+wg-contract-location-mail = Забери пакунки на дошці й достав кожен на станцію, зазначену на ньому. Маршрут охоплює близько {$km} км і має {$count} зупинок.
+wg-contract-objective-mail = Доставити пакунок для {$destination}
 wg-contract-location-sweep = {$active ->
     [true] {$count} points out from {$home}, up to about {$km} km. The next one is on your waypoints.
    *[false] {$count} points out from {$home}, up to about {$km} km. Positions once you sign.
 }
-wg-contract-objective-sweep-count = Log {$count} points in open space
-wg-contract-objective-sweep = Log the point at {$x}, {$y}
+wg-contract-objective-sweep-count = Зареєструвати {$count} точок у відкритому космосі
+wg-contract-objective-sweep = Зареєструвати точку в координатах {$x}, {$y}
 wg-contract-location-derelict = {$active ->
     [true] Derelict about {$km} km out from {$home}.
    *[false] Derelict reported about {$km} km out from {$home}. Exact position once you sign.
@@ -411,31 +411,31 @@ wg-contract-location-deploy = {$active ->
     [true] {$count} points out from {$home}, up to about {$km} km. The next one is on your waypoints.
    *[false] {$count} points out from {$home}, up to about {$km} km. Collect the buoys at the board. Positions once you sign.
 }
-wg-contract-objective-deploy-count = Set {$count} {$item}s adrift in open space
-wg-contract-objective-deploy = Set a buoy adrift within {$range} m of {$x}, {$y}
+wg-contract-objective-deploy-count = Відпустити у відкритий космос: {$count} × {$item}
+wg-contract-objective-deploy = Відпустити буй не далі ніж за {$range} м від координат {$x}, {$y}
 wg-contract-location-picket = {$active ->
     [true] Picket point about {$km} km out from {$home}.
    *[false] Picket point about {$km} km out from {$home}. Exact position once you sign.
 }
-wg-contract-objective-picket = Hold within {$range} m of the point ({$percent}%, {$minutes} min in all), or destroy the raiders
+wg-contract-objective-picket = Утримувати позицію в радіусі {$range} м (прогрес {$percent}%, загалом {$minutes} хв) або знищити рейдерів
 wg-contract-objective-clear = Destroy every {$planet ->
     [true] den at the site
    *[false] nest aboard
 } ({$done}/{$count})
-wg-contract-objective-repair-weld = Weld the beacon back together
-wg-contract-objective-repair-cell = Fit a power cell
-wg-contract-objective-download = Stay by the terminal until the download completes ({$percent}%, {$minutes} min in all)
-wg-contract-objective-inspect = Find the suspect cargo crate and examine it up close
+wg-contract-objective-repair-weld = Зварити маяк
+wg-contract-objective-repair-cell = Установити елемент живлення
+wg-contract-objective-download = Залишайся біля термінала до завершення завантаження ({$percent}%, усього {$minutes} хв)
+wg-contract-objective-inspect = Знайди підозрілий вантажний ящик і ретельно його оглянь
 
-wg-contract-point-logged = "{$title}": {$done} of {$count} points logged.
-wg-contract-buoy-set = "{$title}": {$done} of {$count} buoys set.
-wg-contract-picket-started = "{$title}": you're in position. Hold the point for {$minutes} minutes. Raiders are inbound.
-wg-contract-recovered-one = "{$title}": {$done} of {$count} brought in.
-wg-contract-download-started = "{$title}": the download has started. Stay by the terminal. It stops if nobody is near.
-wg-contract-follow-up = A new lead: "{$title}" is on the board for your crew alone for the next {$minutes} minutes.
-wg-contract-inspect-verb = Inspect cargo
-wg-contract-inspect-done = You check the crate against its manifest and log what is really inside.
-wg-contract-reason-device-lost = the objective aboard the derelict was destroyed.
+wg-contract-point-logged = «{$title}»: зареєстровано точок {$done} із {$count}.
+wg-contract-buoy-set = «{$title}»: виставлено буїв {$done} із {$count}.
+wg-contract-picket-started = «{$title}»: ви на позиції. Утримуйте точку {$minutes} хв. Рейдери наближаються.
+wg-contract-recovered-one = «{$title}»: доставлено {$done} із {$count}.
+wg-contract-download-started = «{$title}»: завантаження почалося. Залишайтеся біля термінала — без людей поруч воно зупиниться.
+wg-contract-follow-up = Нова зачіпка: «{$title}» з’явилася на дошці лише для вашого екіпажу на наступні {$minutes} хв.
+wg-contract-inspect-verb = Оглянути вантаж
+wg-contract-inspect-done = Ти звіряєш ящик із маніфестом і записуєш його справжній вміст.
+wg-contract-reason-device-lost = ціль на покинутому судні знищено.
 
 ## Planetside contracts.
 
@@ -447,20 +447,20 @@ wg-contract-location-hunt = {$active ->
     [true] In the {$place}. It is marked on your ships.
    *[false] In the {$place}. Marked once you sign.
 }
-wg-contract-world-unknown = an unknown world
-wg-contract-site-unknown = a site
-wg-contract-objective-construct = Set every kit down on the site, where it unfolds ({$done}/{$count})
-wg-contract-kit-unfolded = "{$title}": {$done} of {$count} kits set up.
-wg-contract-kit-blocked = Something is in the way. The kit needs a clear tile to unfold.
-wg-contract-kit-noresale = Contract property, sealed to its site. No buyer will touch it, and it can't be taken apart.
-wg-contract-receiving-locked = This receiving crate is sealed for the station's own faction.
+wg-contract-world-unknown = невідомий світ
+wg-contract-site-unknown = об’єкт
+wg-contract-objective-construct = Розмістити всі комплекти на ділянці для розгортання ({$done}/{$count})
+wg-contract-kit-unfolded = «{$title}»: розгорнуто комплектів {$done} із {$count}.
+wg-contract-kit-blocked = Щось заважає. Для розгортання комплекту потрібна вільна клітинка.
+wg-contract-kit-noresale = Власність за контрактом, закріплена за місцем. Її не прийме покупець і її не можна розібрати.
+wg-contract-receiving-locked = Цей приймальний ящик запечатано для фракції станції.
 
-wg-contract-drop-pod-landed = "{$title}": a supply pod with your kits has landed by the site, at {$x}, {$y}.
-wg-contract-beacon-stale = This beacon's contract is over. It powers down.
-wg-contract-beacon-not-surface = The balloon needs open sky. Use it out on the surface of the find's world.
+wg-contract-drop-pod-landed = «{$title}»: капсула з вашими комплектами приземлилася біля об’єкта в точці {$x}, {$y}.
+wg-contract-beacon-stale = Контракт на цей маяк завершено. Він вимикається.
+wg-contract-beacon-not-surface = Для кулі потрібне відкрите небо. Використовуй її на поверхні світу, де знайдено об’єкт.
 wg-contract-beacon-not-near = {$count ->
         [0] There is nothing left for this beacon to send up.
         [one] The find has to be here, within two metres, to go up.
        *[other] All {$count} finds have to be here, within two metres, to go up.
     }
-wg-contract-extracted = "{$title}": the finds are on their way up. The contractor pays {$percent}% of the fee, and the rest covers the lift.
+wg-contract-extracted = «{$title}»: знахідки підіймають. Замовник сплатить {$percent}% винагороди, решта покриє підйом.
