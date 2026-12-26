@@ -1,11 +1,11 @@
 ## ExamineSystem
 
-examine-system-entity-does-not-exist = That entity doesn't exist
+examine-system-entity-does-not-exist = Цього об'єкта не існує
 
-examine-system-cant-see-entity = You can't make out whatever that is.
+examine-system-cant-see-entity = Не вдається розгледіти, що це таке.
 
-examine-verb-name = Basic
+examine-verb-name = Основне
 
-examinable-anchored = It is [color=darkgreen]anchored[/color] to the floor.
+examinable-anchored = Воно [color=darkgreen]закріплене[/color] до підлоги.
 
-examinable-unanchored = It is [color=darkred]unanchored[/color] from the floor.
+examinable-unanchored = Воно [color=darkred]відкріплене[/color] від підлоги.

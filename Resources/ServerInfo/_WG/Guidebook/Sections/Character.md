@@ -1,4 +1,4 @@
-# Your Character
-Making a character, and the choices that change how they play. [Creating Characters](CharacterCreation) covers the settings that matter in a shift, [Species](Species) describes each species you can pick, and [Character size](WGCharacterSize) explains how tall and wide you can make them.
+# Ваш персонаж
+Створення персонажа та вибір, який впливає на гру. [Створення персонажа](CharacterCreation) описує важливі для зміни налаштування, [Види](Species) — доступні для вибору види, а [Розмір персонажа](WGCharacterSize) — зріст і статуру персонажа.
 
-If this is your first character, read [Your First Character](YourFirstCharacter), then check the [Starting Equipment](StartingGear) you spawn with.
+Якщо це ваш перший персонаж, прочитайте [Ваш перший персонаж](YourFirstCharacter), а тоді перегляньте [Початкове спорядження](StartingGear), з яким ви з’явитеся.

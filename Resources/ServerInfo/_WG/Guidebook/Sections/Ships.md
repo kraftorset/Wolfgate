@@ -1,4 +1,4 @@
-# Ships and Flight
-Flying a ship, getting one and finding a crew for it. [Piloting](Piloting) starts at the shuttle console, the [Shipyard](Shipyard) lists the shuttles you can rent, and [Hiring Crew](Hiring) covers taking on hands.
+# Кораблі та польоти
+Керування кораблем, його придбання та пошук екіпажу. [Пілотування](Piloting) починається з консолі шатла, [Верф](Shipyard) містить перелік шатлів для оренди, а [Найм екіпажу](Hiring) пояснює, як набрати команду.
 
-The further you fly from Caelestinus Central, the more the sector changes around you. [Sector Topology](SectorTopology) and [The Lattice and Drift](WGLatticeGuide) explain how.
+Що далі ви відлітаєте від Центрального Целестінуса, то сильніше змінюється сектор навколо. [Топологія сектора](SectorTopology) та [Решітка й дрейф](WGLatticeGuide) пояснюють, як саме.
