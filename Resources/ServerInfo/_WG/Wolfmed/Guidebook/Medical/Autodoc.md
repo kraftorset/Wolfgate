@@ -1,23 +1,22 @@
+# Автодок
 
-# Autodoc
-
-A one-tile surgical pod running S.A.M., the Surgical Automation Module. It performs the same surgeries a doctor performs, with the same steps, tools and consequences, and it will keep going whether or not you gave it anaesthetic.
+Одноклітинний хірургічний автодок під керуванням S.A.M. — модуля автоматизації хірургії. Він виконує ті самі операції, що й лікар, з тими самими етапами, інструментами й наслідками. Автодок продовжить роботу, навіть якщо ви не завантажили анестетик.
 
   <Box>
     <GuideEntityEmbed Entity="WGMachineAutodoc"/>
   </Box>
 
-## What It Can and Cannot Do
+## Можливості й обмеження
 
-S.A.M. only performs surgery and pushes reagents out of its own reservoir. It never bandages a wound, never applies a topical and never heals damage that a surgery would not have healed. If a procedure would have left you open on the table, it leaves you open in the pod.
+S.A.M. виконує лише хірургічні процедури й подає реагенти зі свого резервуара. Він не перев’язує рани, не наносить мазі й не лікує ушкоджень, які не можна вилікувати хірургічною операцією. Якщо процедура залишила б вас із відкритою раною на столі, то так само буде й в автодоку.
 
-It is slower than a surgeon: a fresh pod takes about a quarter longer per step, and a fully upgraded one is slightly faster than a human. Every step carries a small chance of a slip, which opens a shallow bleeding cut on the part it is working on and nothing worse. A damaged pod slips far more often.
+Автодок працює повільніше за хірурга: без поліпшень кожен етап триває приблизно на чверть довше, а повністю поліпшений пристрій працює трохи швидше за людину. На кожному етапі є невеликий шанс помилки: на ділянці, яку він обробляє, з’явиться неглибокий поріз із кровотечею, але серйозніших наслідків не буде. Пошкоджений автодок помиляється значно частіше.
 
-## Getting In
+## Як лягти в автодок
 
-Climb in from the verb menu, or drag a patient onto it. A crewman who is down but conscious can still crawl in by themselves; somebody who is unconscious has to be put in. The lid locks while a procedure is running and unlocks when the queue finishes, when the procedure is aborted, or when somebody pries it open with a crowbar.
+Скористайтеся відповідною дією в меню дієслів або перетягніть пацієнта на автодок. Член екіпажу, який упав, але ще при свідомості, може самостійно заповзти всередину. Непритомного пацієнта треба покласти туди. Поки триває процедура, кришка замкнена. Вона відмикається після завершення черги, скасування процедури або якщо хтось підважить її ломом.
 
-## Running It
+## Запуск процедури
 
   <Box>
     <GuideEntityEmbed Entity="WGAutodocProgramDiskTransplant"/>
@@ -26,34 +25,34 @@ Climb in from the verb menu, or drag a patient onto it. A crewman who is down bu
     <GuideEntityEmbed Entity="WGAutodocProgramDiskCavity"/>
   </Box>
 
-The window shows the patient's body doll and wound findings on the left, exactly as a health analyzer would. Clicking a limb filters the procedure list on the right to that limb. Add procedures to the queue, reorder them, and press Start.
+Ліворуч у вікні показано тіло пацієнта й виявлені рани — так само, як на аналізаторі здоров’я. Натисніть на кінцівку, щоб відфільтрувати перелік процедур праворуч за цією ділянкою тіла. Додавайте процедури до черги, змінюйте їхній порядок і натисніть «Почати».
 
-The base library covers tending, bleeding and arterial repair, internal bleeding, fractures, closing an incision, closing an evisceration, welding and rewiring a chassis and repairing its breaches and servos, and amputating a limb that is past saving. Four program disks unlock the rest: **transplant** for organ removal and insertion, **limb** for attaching limbs, **neuro** for brain, eye and head surgery, and **cavity** for cavity implants. Without the disk S.A.M. says so and refuses.
+Базова бібліотека дає змогу обробляти рани, зупиняти кровотечі й артеріальну кровотечу, лікувати внутрішню кровотечу та переломи, закривати розрізи й евісцерації, зварювати й перепід’єднувати проводку шасі, ремонтувати пробоїни та сервоприводи, а також ампутувати кінцівки, які вже неможливо врятувати. Решту процедур відкривають чотири диски програм: **пересадка** — видалення й пересадка органів, **кінцівки** — приєднання кінцівок, **нейрохірургія** — операції на мозку, очах і голові, **порожнина тіла** — імплантація в порожнину тіла. Без потрібного диска S.A.M. повідомить про це й відмовиться виконувати процедуру.
 
-An occupant with nobody at the console gets a cut-down window: one procedure, an anaesthesia toggle, and no queue.
+Якщо за пультом нікого немає, пацієнт бачить скорочене вікно: одну процедуру, перемикач анестезії та жодної черги.
 
-## Triage, and Letting It Decide
+## Сортування пацієнта й автоматичний план
 
-**PLAN** fills the queue with what S.A.M. would do, in the order it would do it: a shock first if the heart has stopped and the cardiac module is fitted, then arterial and internal bleeding, then the rest of the bleeding, an open abdomen, organ repair, bones, deep wounds, shallow ones, chassis repair, and finally closing anything somebody else left open. It skips whatever needs a limb or an organ handing to it, unless the right one is already in the tray, and whatever its disks do not unlock. You still press Start. In self-service the two collapse into one **FIX ME** button.
+Кнопка **«План»** заповнює чергу процедурами, які S.A.M. вважає потрібними, у відповідному порядку: спершу дефібриляція, якщо зупинилося серце й установлено модуль дефібрилятора; потім артеріальна та внутрішня кровотечі, інші кровотечі, відкрита черевна порожнина, лікування органів, кісток і глибоких ран, поверхневі рани, ремонт шасі й закриття ран, залишених відкритими. Автодок пропускає процедури, для яких треба подати кінцівку або орган, якщо потрібної деталі ще немає в лотку, а також процедури, доступ до яких не відкрито дисками. Натиснути «Почати» все одно треба. У режимі самолікування ці дві дії об’єднані в одну кнопку **«Вилікувати мене»**.
 
   <Box>
     <GuideEntityEmbed Entity="WGAutodocAutofixModule"/>
   </Box>
 
-The **autofix module** adds an **AUTO** toggle. With it on, the pod plans and starts by itself whenever somebody is lying in it, re-plans when the queue runs out in case something started bleeding on the table, and says so when there is nothing left it can do. It never queues anything you could not have queued yourself; it only saves the scheduling. An emagged pod in AUTO plans amputations.
+**Модуль автоматичного лікування** додає перемикач **«Авто»**. Якщо його ввімкнено, автодок сам складає план і починає лікування, щойно в нього лягає пацієнт. Коли черга спорожніє, він перевіряє пацієнта знову — раптом на столі почалася кровотеча — і повідомляє, якщо більше нічого не може зробити. Він не додає процедур, які ви самі не змогли б поставити в чергу; модуль лише заощаджує час на плануванні. Після злому автодок в автоматичному режимі плануватиме ампутації.
 
-## The Alarm
+## Тривога
 
-The pod beeps over a patient who is losing ground: every four seconds while they are unconscious or their brain is running out of oxygen, every two once the heart has stopped, with a line the first time. When the brain is gone it sounds one long flat tone and then nothing, because there is nothing left to call anybody for.
+Автодок подає звуковий сигнал, коли стан пацієнта погіршується: раз на чотири секунди, якщо пацієнт непритомний або мозку бракує кисню; раз на дві секунди після зупинки серця. Перший сигнал містить повідомлення. Коли мозок гине, автодок подає один довгий рівний сигнал і замовкає: повідомляти вже нема про що.
 
-## The Tray and the Reservoir
+## Лоток і резервуар
 
-When a step needs a limb, an organ or an implant, the pod stops, opens its parts tray (the slot on its side) and asks for exactly that item. Put the wrong thing in and it hands it straight back. The queue shows every requirement and whether it is loaded.
+Якщо для етапу потрібна кінцівка, орган або імплант, автодок зупиняється, відчиняє лоток для деталей збоку й просить подати конкретний предмет. Покладіть не те — він відразу поверне предмет. У черзі показано кожну потрібну деталь і чи завантажена вона.
 
-Three beaker slots feed the reservoir. S.A.M. will only draw from a short list of reagents: the Wolfmed painkillers, spaceacillin, ethanol, saline, blood and the dexalin family. Anything else in a beaker is ignored and it will tell you so. A procedure that opens the body takes 15 units of anaesthetic before the first incision and 10 units of antibiotic after it closes, unless the procedure says otherwise. With no anaesthetic loaded it operates anyway, and the patient feels all of it.
+До резервуара подають реагенти з трьох слотів для мензурок. S.A.M. використовує лише обмежений перелік реагентів: знеболювальні Wolfmed, спейсацилін, етанол, фізіологічний розчин, кров і реагенти групи дексаліну. Інші речовини в мензурках він ігнорує та повідомляє про це. Перед першим розрізом процедури, яка відкриває тіло, потрібно 15 одиниць анестетика, а після закриття — 10 одиниць антибіотика, якщо для процедури не вказано інше. Якщо анестетика немає, автодок усе одно працюватиме, а пацієнт відчує біль.
 
-## When It Goes Wrong
+## Несправності
 
-Losing power mid-step stops the pod where it stands, with the patient still open; restoring power resumes from the same step. If the patient dies the pod holds and calls for an operator on the medical channel. With a defibrillator module in its slot the pod shocks an occupant whose heart has stopped, on the same rule a medic's paddles follow: before the first procedure of a queue and again once the queue is done.
+Якщо живлення зникне посеред етапу, автодок зупиниться на місці, залишивши пацієнта з відкритою раною. Коли живлення відновиться, робота продовжиться з того самого етапу. Якщо пацієнт помре, автодок призупинить роботу й запросить оператора медичним каналом. Якщо встановлено модуль дефібрилятора, автодок спробує дефібрилювати пацієнта із зупинкою серця за тими самими правилами, що й фельдшер із дефібриляційними електродами: перед першою процедурою в черзі й після її завершення.
 
-A pod that has been emagged locks its lid and starts amputating. Cut the power or pry it open.
+Після злому автодок замикає кришку й починає ампутацію. Вимкніть живлення або підважте кришку.

@@ -4,7 +4,7 @@ device-frequency-prototype-name-surveillance-camera-vanguard = Vanguard Survey C
 # device-frequency-prototype-name-surveillance-camera-solarian =  Solarian Survey Cameras
 device-frequency-prototype-name-surveillance-camera-solarian =  UN Survey Cameras
 # WOLFGATE END
-#not implemented possible mmc
+# not implemented possible mmc
 device-frequency-prototype-name-surveillance-camera-mieyo = Mieyo Survey Cameras
 
 ## drone control

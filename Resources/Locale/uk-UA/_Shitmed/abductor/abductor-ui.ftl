@@ -27,9 +27,6 @@ abductors-ghost-role-rules = Ти — [color=red][bold]Викрадач[/bold][/
                             Тобі дозволено пам'ятати загальні знання про гру, наприклад, як готувати, користуватися предметами тощо.
                             Тобі абсолютно [color=red]НЕ[/color] дозволено пам'ятати, наприклад, ім'я, зовнішність тощо свого попереднього персонажа.
 
-                            You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                            You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                            You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
 
 abductor-round-end-agent-name = викрадач
 
