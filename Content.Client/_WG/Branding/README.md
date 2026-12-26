@@ -1,14 +1,15 @@
 # Branding
 
-Wolfgate's logo, window icons and the title of the Wolfgate changelog tab. `logo.png` (splash and main menu) is drawn
-by hand. `Tools/_WG/Branding/WolfgateLogo/generate_icons.py` builds the icon PNGs and `icon.ico` from the source mark
-next to it (needs Pillow), and `Resources/manifest.yml` points the client at them. The splash background stays black:
-the engine hard-codes it. Its marked edits also rebrand the repository README, the MOTD and the strings that named
-the server Monolith. `Resources/Changelog/Monolith.yml` stays as history but is `AdminOnly`, so players no longer
-see its tab.
+The STNP splash and menu stamp, window badges, icons and changelog tab. Run
+`python Tools/_WG/TitleScreen/wordmark.py` to rebuild `logo.png` and `wordmark.png` from the lobby stencil.
+`Tools/_WG/Branding/WolfgateLogo/generate_icons.py` builds the original six-bar icons from the source mark
+next to it. `Resources/manifest.yml` selects the icons, stamp and initial window title. All generators use Pillow.
+The splash background stays black because the engine hard-codes it. The module also tracks the earlier rebrand
+from Monolith in the repository README, the MOTD and localized strings. `Resources/Changelog/Monolith.yml`
+stays as history but is `AdminOnly`, so players no longer see its tab.
 
-`WGWindowBranding.Apply(window)` brands a window's title bar: the logo's lettering (`wordmark.png`, cut from
-`logo.png` by the same script) and six-bar mark beside the header buttons (they step aside on narrow windows) and the
+`WGWindowBranding.Apply(window)` brands a window's title bar: the clean lettering (`wordmark.png`) and six-bar mark beside
+the header buttons (they step aside on narrow windows) and the
 logo's spectrum as a 2 px rule under the header. `WGBrandBars` draws the bars in code so they stay crisp at any UI
 scale. Windows opt in with one call after `InitializeComponent`.
 
@@ -16,7 +17,7 @@ scale. Windows opt in with one call after `InitializeComponent`.
 frame (popped-out ones too) and restores its marks if anything removed, hid or faded them: `WGBrandingHeader` draws
 the full logo in the middle of the title bar from over the window, so the header layout is untouched (skipped where
 the badge above is already there), and `WGBrandingFooter` adds a logo strip as the last row of the window.
-`Tools/_WG/Branding/UiBranding/generate_branding.py` cuts its textures from `logo.png` into
+`Tools/_WG/Branding/UiBranding/generate_branding.py` combines `wordmark.png` with the bars into
 `Resources/Textures/_WG/Branding/UiBranding`.
 
 <!-- WOLFGATE-GENERATED START -->

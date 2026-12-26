@@ -1,1 +1,1 @@
-changelog-tab-title-Wolfgate = Wolfgate
+changelog-tab-title-Wolfgate = STNP

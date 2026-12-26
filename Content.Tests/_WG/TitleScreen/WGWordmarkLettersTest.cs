@@ -14,15 +14,42 @@ public sealed class WGWordmarkLettersTest
     [Test]
     public void LettersSitSideBySide()
     {
+        Assert.That(WGWordmarkLetters.Word, Is.EqualTo("STNP"));
         Assert.That(WGWordmarkLetters.Count, Is.EqualTo(WGLetterReactions.Letters), "the panel counts the letters the same");
-        Assert.That(WGWordmarkLetters.Width, Is.EqualTo(94));
-        Assert.That(WGWordmarkLetters.BloomWidth, Is.EqualTo(144));
+        Assert.That(WGWordmarkLetters.Width, Is.EqualTo(55));
+        Assert.That(WGWordmarkLetters.BloomWidth, Is.EqualTo(80));
+        var starts = new[] { 0, 14, 28, 43 };
         for (var i = 1; i < WGWordmarkLetters.Count; i++)
         {
-            Assert.That(WGWordmarkLetters.StartOf(i),
-                Is.EqualTo(WGWordmarkLetters.StartOf(i - 1) + WGWordmarkLetters.WidthOf(i - 1) + WGWordmarkLetters.Gap));
+            Assert.That(WGWordmarkLetters.StartOf(i), Is.EqualTo(starts[i]));
+            var boundary = (starts[i] + starts[i - 1] + WGWordmarkLetters.WidthOf(i - 1)) / 2f;
+            Assert.That(WGWordmarkLetters.At(boundary - 0.01f), Is.EqualTo(i - 1));
+            Assert.That(WGWordmarkLetters.At(boundary), Is.EqualTo(i));
             Assert.That(WGWordmarkLetters.BloomCell(i).Left, Is.EqualTo(WGWordmarkLetters.BloomCell(i - 1).Right));
         }
+    }
+
+    /// <summary>Include the offset and both halos, even in the narrow column next to a docked chat.</summary>
+    [TestCase(1f, 396f, 4)]
+    [TestCase(1f, 176f, 2)]
+    [TestCase(1.25f, 240f, 4)]
+    [TestCase(1.5f, 396f, 6)]
+    [TestCase(2f, 256f, 8)]
+    public void FitsColumn(float uiScale, float width, int expected)
+    {
+        var scale = WGTitleWordmark.FitScale(uiScale, width);
+        Assert.That(scale, Is.EqualTo(expected));
+        Assert.That((WGWordmarkLetters.Width + 2 * WGWordmarkLetters.Pad + 1) * scale, Is.LessThanOrEqualTo(width * uiScale));
+    }
+
+    /// <summary>The extra half-pixel centres the ink over the rule.</summary>
+    [Test]
+    public void OpticalCentre()
+    {
+        var pixels = Enumerable.Range(0, WGWordmarkLetters.Count)
+            .SelectMany(i => WGWordmarkLetters.Runs(i).SelectMany(run =>
+                Enumerable.Range(WGWordmarkLetters.StartOf(i) + run.X, run.Length)));
+        Assert.That(pixels.Average() + 0.5 + 0.5, Is.EqualTo(WGWordmarkLetters.Width / 2.0).Within(0.1));
     }
 
     /// <summary>Every letter's pixels stay inside its own box and reach its top and bottom.</summary>

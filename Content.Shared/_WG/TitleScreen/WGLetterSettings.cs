@@ -8,10 +8,10 @@ public enum WGLetterReaction : byte
     /// <summary>It jumps, and its neighbours bob after it.</summary>
     Hop,
 
-    /// <summary>It flickers out like a bad tube until clicked again; all eight out restarts the sign.</summary>
+    /// <summary>It flickers out like a bad tube until clicked again; all letters out restarts the sign.</summary>
     DeadTube,
 
-    /// <summary>It steps through the logo's colours; all eight matching flashes the neon rule.</summary>
+    /// <summary>It steps through the logo's colours; all letters matching flashes the neon rule.</summary>
     ColourSwap,
 
     /// <summary>It swings from a corner, then drops onto the neon rule and climbs back.</summary>
@@ -103,7 +103,7 @@ public sealed class WGLetterPressEvent : EntityEventArgs
 public static class WGLetterReactions
 {
     /// <summary>How many letters the title has.</summary>
-    public const int Letters = 8;
+    public const int Letters = 4;
 
     /// <summary>Every reaction, in the panel's order.</summary>
     public static readonly WGLetterReaction[] All =

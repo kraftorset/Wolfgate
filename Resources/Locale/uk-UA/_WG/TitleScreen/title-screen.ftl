@@ -1,5 +1,6 @@
 ## The window title: the server's name, then the shift details.
 
+wg-title-screen-connecting = STNP // ПІДКЛЮЧЕННЯ
 wg-title-screen-window = { $name } — { $details }
 wg-title-screen-separator = {" · "}
 wg-title-screen-shift = Зміна №{ $round }
@@ -33,21 +34,21 @@ wg-title-screen-test-merge-notes-cut = Ця збірка містить лише
 wg-title-screen-letters-hop = Стрибок
 wg-title-screen-letters-hop-description = Літера підстрибує, а сусідні літери підскакують слідом.
 wg-title-screen-letters-deadtube = Згасла трубка
-wg-title-screen-letters-deadtube-description = Літера блимає й гасне до наступного натискання. Коли згаснуть усі вісім, вивіска ввімкнеться знову.
+wg-title-screen-letters-deadtube-description = Літера блимає й гасне до наступного натискання. Коли згаснуть усі чотири, вивіска ввімкнеться знову.
 wg-title-screen-letters-colourswap = Зміна кольору
-wg-title-screen-letters-colourswap-description = Літера по черзі набуває кольорів логотипа. Коли всі вісім стануть одного кольору, неонова смуга спалахне.
+wg-title-screen-letters-colourswap-description = Літера по черзі набуває кольорів логотипа. Коли всі чотири стануть одного кольору, неонова смуга спалахне.
 wg-title-screen-letters-knockedloose = Розхитана літера
 wg-title-screen-letters-knockedloose-description = Після першого натискання літера гойдається, тримаючись одним кутом. Після другого падає на неонову смугу й видирається назад.
 wg-title-screen-letters-sparks = Іскри
 wg-title-screen-letters-sparks-description = Від літери летять іскри. Вони відскакують від неонової смуги й підсвічують її.
-wg-title-screen-letters-eightkeys = Вісім клавіш
+wg-title-screen-letters-eightkeys = Чотири клавіші
 wg-title-screen-letters-eightkeys-description = Кожна літера грає свою ноту з гучністю, заданою для інтерфейсу.
 wg-title-screen-letters-relay = Естафета
 wg-title-screen-letters-relay-description = Світло біжить від літери до сусідніх літер і вздовж неонової смуги.
 wg-title-screen-letters-splitflap = Перекидне табло
 wg-title-screen-letters-splitflap-description = На місці літери з гуркотом змінюються інші літери, наче на табло відправлень, доки не повернеться початкова.
 wg-title-screen-letters-gageach = Свій трюк у кожної
-wg-title-screen-letters-gageach-description = W виє, O котиться, L падає, F скидає перекладину, G тягне, A злітає, T обертається, а E висуває шухляди.
+wg-title-screen-letters-gageach-description = S вигинається хвилею, T обертається, N перекидається, а P злітає.
 wg-title-screen-letters-pixelscatter = Розсип пікселів
 wg-title-screen-letters-pixelscatter-description = Літера розсипається на пікселі та збирається знову.
 

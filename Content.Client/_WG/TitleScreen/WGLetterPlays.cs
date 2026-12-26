@@ -33,7 +33,7 @@ public sealed class WGHopPlay(Func<float> roll) : WGLetterPlay(roll)
     }
 }
 
-/// <summary>The letter flickers and goes dark until it is clicked again; all eight out restarts the sign.</summary>
+/// <summary>The letter flickers and goes dark until it is clicked again; all four out restarts the sign.</summary>
 public sealed class WGDeadTubePlay(Func<float> roll) : WGLetterPlay(roll)
 {
     private const float Flicker = 0.5f;
@@ -78,11 +78,11 @@ public sealed class WGDeadTubePlay(Func<float> roll) : WGLetterPlay(roll)
     }
 }
 
-/// <summary>The letter steps through the logo's six colours; all eight matching flashes the neon rule.</summary>
+/// <summary>The letter steps through the logo's six colours; all four matching flashes the neon rule.</summary>
 public sealed class WGColourSwapPlay(Func<float> roll) : WGLetterPlay(roll)
 {
     /// <summary>The bar each letter's own colour is nearest to.</summary>
-    private static readonly int[] Home = { 0, 1, 1, 2, 3, 4, 4, 5 };
+    private static readonly int[] Home = { 0, 2, 3, 5 };
 
     private readonly int[] _steps = new int[WGWordmarkLetters.Count];
 
@@ -90,7 +90,7 @@ public sealed class WGColourSwapPlay(Func<float> roll) : WGLetterPlay(roll)
 
     private int Band(int letter) => (Home[letter] + _steps[letter]) % WGWordmarkLetters.Spectrum.Length;
 
-    /// <summary>Whether all eight letters show the same bar's colour.</summary>
+    /// <summary>Whether all letters show the same bar's colour.</summary>
     public bool Matched => Enumerable.Range(0, WGWordmarkLetters.Count).All(i => Band(i) == Band(0));
 
     public override void Press(int letter)
@@ -101,7 +101,7 @@ public sealed class WGColourSwapPlay(Func<float> roll) : WGLetterPlay(roll)
             return;
 
         for (var i = 0; i < WGWordmarkLetters.Count; i++)
-            Start(i, 0.35f, 0.1f * MathF.Abs(i - 3.5f));
+            Start(i, 0.35f, 0.1f * MathF.Abs(i - (WGWordmarkLetters.Count - 1) / 2f));
         for (var i = 0; i < 4; i++)
             Glint(WGWordmarkLetters.Width / 2f, WGWordmarkLetters.Spectrum[Band(0)], i * 0.18f);
     }
@@ -217,8 +217,8 @@ public sealed class WGSparksPlay(Func<float> roll) : WGLetterPlay(roll)
 /// <summary>The title is a small keyboard: each letter dips and plays its note.</summary>
 public sealed class WGEightKeysPlay(Func<float> roll) : WGLetterPlay(roll)
 {
-    /// <summary>Each letter's pitch against the recorded note: a major pentatonic from the W up.</summary>
-    public static readonly float[] Pitches = { 1f, 1.1225f, 1.2599f, 1.4983f, 1.6818f, 2f, 2.2449f, 2.5198f };
+    /// <summary>Each letter's pitch against the recorded note: a major pentatonic from the S up.</summary>
+    public static readonly float[] Pitches = { 1f, 1.1225f, 1.2599f, 1.4983f };
 
     public override WGLetterReaction Reaction => WGLetterReaction.EightKeys;
 
@@ -237,8 +237,8 @@ public sealed class WGEightKeysPlay(Func<float> roll) : WGLetterPlay(roll)
 
     public override IEnumerable<(float At, int Letter)> Show(int letter)
     {
-        for (var i = 0; i < 4; i++)
-            yield return (i * 0.22f, (letter + i * 2) % WGWordmarkLetters.Count);
+        for (var i = 0; i < WGWordmarkLetters.Count; i++)
+            yield return (i * 0.22f, (letter + i) % WGWordmarkLetters.Count);
     }
 }
 
@@ -286,7 +286,7 @@ public sealed class WGSplitFlapPlay(Func<float> roll) : WGLetterPlay(roll)
 
     public override void Press(int letter)
     {
-        _stride[letter] = 1 + Math.Min(6, (int) (Roll() * 7f));
+        _stride[letter] = Roll() < 0.5f ? 1 : WGWordmarkLetters.Count - 1;
         Start(letter, FlapSeconds * Flaps);
     }
 
@@ -340,15 +340,12 @@ public sealed class WGPixelScatterPlay(Func<float> roll) : WGLetterPlay(roll)
 /// <summary>Every letter has a trick of its own.</summary>
 public sealed class WGGagEachPlay(Func<float> roll) : WGLetterPlay(roll)
 {
-    private const int W = 0, O = 1, L = 2, F = 3, G = 4, A = 5, T = 6, E = 7;
+    private const int S = 0, T = 1, N = 2, P = 3;
 
-    /// <summary>How long each letter's trick lasts.</summary>
-    private static readonly float[] Lengths = { 1.5f, 1.9f, 2.3f, 1.6f, 1.4f, 1.7f, 1.5f, 1.6f };
-
-    private static readonly Color Howl = Color.FromHex("#ece5d8");
+    private static readonly float[] Lengths = { 1.3f, 1.5f, 2.3f, 1.7f };
     private static readonly Color Flame = Color.FromHex("#ffc86e");
 
-    /// <summary>When the L lands, stops bouncing, starts to get up and is back.</summary>
+    /// <summary>When the N lands, stops bouncing and starts to get up.</summary>
     private const float Landed = 0.35f;
     private const float Still = 0.65f;
     private const float Rises = 1.4f;
@@ -365,48 +362,18 @@ public sealed class WGGagEachPlay(Func<float> roll) : WGLetterPlay(roll)
 
     protected override void OnAdvance()
     {
-        // What drops onto the neon rule lights it there.
-        if (Passed(L, Landed))
-            Glint(WGWordmarkLetters.StartOf(L) - WGWordmarkLetters.Cap / 2f, WGWordmarkLetters.ColourOf(L));
-        if (Passed(F, 0.35f * Lengths[F]))
-            Glint(WGWordmarkLetters.MiddleOf(F), WGWordmarkLetters.ColourOf(F));
+        if (Passed(N, Landed))
+            Glint(WGWordmarkLetters.StartOf(N) - WGWordmarkLetters.Cap / 2f, WGWordmarkLetters.ColourOf(N));
 
-        if (Playing(W))
-        {
-            for (var ring = 0; ring < 3; ring++)
-            {
-                var radius = Age(W) * 22f - ring * 5f;
-                if (radius is < 3f or > 24f)
-                    continue;
-                var colour = Howl.WithAlpha(0.8f * (1f - radius / 24f));
-                for (var angle = -2.5f; angle < -0.64f; angle += 0.8f / radius)
-                    Specks.Add(new WGLetterSpeck(new Vector2(WGWordmarkLetters.MiddleOf(W) + MathF.Cos(angle) * radius, MathF.Sin(angle) * radius - 1f), colour));
-            }
-        }
-
-        var climb = Age(A) / Lengths[A];
+        var climb = Age(P) / Lengths[P];
         if (climb is > 0.08f and < 0.5f && Roll() < 40f * Step)
         {
-            Throw(new Vector2(WGWordmarkLetters.StartOf(A) + 2f + 6f * Roll(), WGWordmarkLetters.Cap + Pose(A).Offset.Y),
+            Throw(new Vector2(WGWordmarkLetters.StartOf(P) + 2f * Roll(), WGWordmarkLetters.Cap + Pose(P).Offset.Y),
                 new Vector2((Roll() - 0.5f) * 14f, 30f), Flame, 0.4f, 20f, false);
         }
     }
 
     public override WGLetterPose Pose(int letter)
-    {
-        var pose = Trick(letter);
-        // The G draws the others in, whatever they are doing.
-        var pull = letter != G && Playing(G) ? Age(G) / Lengths[G] : 0f;
-        if (pull > 0f)
-        {
-            var drawn = pull < 0.7f ? Ease(pull / 0.7f) : 1f - Ease((pull - 0.7f) / 0.3f);
-            pose.Offset.X += (WGWordmarkLetters.MiddleOf(G) - WGWordmarkLetters.MiddleOf(letter)) * 0.2f * drawn;
-        }
-
-        return pose;
-    }
-
-    private WGLetterPose Trick(int letter)
     {
         if (!Playing(letter))
             return default;
@@ -415,28 +382,14 @@ public sealed class WGGagEachPlay(Func<float> roll) : WGLetterPlay(roll)
         var t = age / Lengths[letter];
         switch (letter)
         {
-            // Throws its head back and howls.
-            case W:
-                return new WGLetterPose { Turn = -0.16f * Bump(t), Pivot = new Vector2(6, 12), Light = 0.3f * Bump(t) };
-
-            // Drops onto the rule, rolls off to the right and comes back.
-            case O:
-                var rolled = t < 0.5f ? Ease(t * 2f) : 1f - Ease(t * 2f - 1f);
-                var turn = rolled * 5f;
-                // Its corners would go through the rule as it turns, so it rides up on them.
-                var radius = MathF.Abs(6f * MathF.Cos(turn)) + MathF.Abs(5f * MathF.Sin(turn));
-                var down = MathF.Min(1f, MathF.Min(t, 1f - t) * 8f);
-                return new WGLetterPose
-                {
-                    Turn = turn,
-                    Pivot = new Vector2(5, 6),
-                    Offset = new Vector2(30f * rolled, (Floor - 6f - radius) * down),
-                    Front = true,
-                };
+            case S:
+                return new WGLetterPose { Loose = true, Front = true, Light = 0.3f * Bump(t) };
+            case T:
+                return new WGLetterPose { Narrow = 1f - MathF.Cos(t * MathF.PI * 6f) };
 
             // Tips over to the left and lands on its back on the rule, then picks itself up.
-            case L:
-                var fallen = age < Landed ? age / Landed * (age / Landed) : 1f - Ease((age - Rises) / (Lengths[L] - Rises));
+            case N:
+                var fallen = age < Landed ? age / Landed * (age / Landed) : 1f - Ease((age - Rises) / (Lengths[N] - Rises));
                 return new WGLetterPose
                 {
                     Turn = -MathF.PI / 2f * fallen,
@@ -445,51 +398,30 @@ public sealed class WGGagEachPlay(Func<float> roll) : WGLetterPlay(roll)
                     Front = true,
                 };
 
-            // Its middle bar falls out.
-            case F:
-                return new WGLetterPose { Loose = true, Front = true };
-
-            case G:
-                return new WGLetterPose { Light = 0.6f * Bump(t) };
-
             // Shakes, lifts off and comes back down.
-            case A:
+            case P:
                 var height = t < 0.12f ? 0f
                     : t < 0.55f ? (t - 0.12f) / 0.43f * ((t - 0.12f) / 0.43f)
                     : t < 0.7f ? 1f
                     : 1f - Ease((t - 0.7f) / 0.3f);
                 return new WGLetterPose
                 {
-                    Offset = new Vector2(t < 0.12f ? (int) (age * 30f) % 2 : 0f, -30f * height),
+                    Offset = new Vector2(t < 0.12f ? (int) (age * 30f) % 2 : 0f, -16f * height),
                     Front = true,
                 };
 
-            case T:
-                return new WGLetterPose { Narrow = 1f - MathF.Cos(t * MathF.PI * 6f) };
-
-            // Slides its three bars out like drawers.
             default:
-                return new WGLetterPose { Loose = true, Front = true };
+                return default;
         }
     }
 
+    /// <summary>A ripple travels down the S, tapering off before it reaches the T.</summary>
     public override Vector2 Shift(int letter, int x, int y)
     {
-        var t = Age(letter) / Lengths[letter];
-        if (letter == F && x > 1 && y is 5 or 6)
-        {
-            // From its place, whose bottom is 7 down, to the rule.
-            var drop = t < 0.35f ? t / 0.35f * (t / 0.35f) : 1f - Ease((t - 0.6f) / 0.4f);
-            return new Vector2(0, (Floor - 7f) * drop - 3f * Bump((t - 0.35f) / 0.25f));
-        }
+        if (letter != S)
+            return Vector2.Zero;
 
-        if (letter == E && x > 1)
-        {
-            var drawer = y < 2 ? 0 : y is 5 or 6 ? 1 : y > 9 ? 2 : -1;
-            if (drawer >= 0)
-                return new Vector2(5f * Bump(t * 1.5f - drawer * 0.2f), 0);
-        }
-
-        return Vector2.Zero;
+        var t = Age(S) / Lengths[S];
+        return new Vector2(2f * Bump(t) * MathF.Sin(MathF.Tau * (2f * t - (float) y / WGWordmarkLetters.Cap)), 0);
     }
 }

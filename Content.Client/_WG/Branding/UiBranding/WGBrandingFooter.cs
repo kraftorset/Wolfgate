@@ -4,7 +4,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._WG.Branding.UiBranding;
 
-/// <summary>A footer strip at the bottom of a window: the Wolfgate logo centred between two thin rules.</summary>
+/// <summary>A footer strip at the bottom of a window: the STNP wordmark centred between two thin rules.</summary>
 public sealed class WGBrandingFooter : Control
 {
     public const string ControlName = "WGBrandingFooter";

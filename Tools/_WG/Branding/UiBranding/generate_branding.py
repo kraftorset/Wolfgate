@@ -1,15 +1,15 @@
-"""Generates the window branding textures from the Wolfgate logo.
+"""Generates the window branding textures from the STNP wordmark.
 
 Run from the repository root:  python Tools/_WG/Branding/UiBranding/generate_branding.py
-Requires Pillow. Reads Resources/Textures/_WG/Branding/Logo/logo.png and writes the full logo (lettering and bars),
-trimmed and pre-shrunk, into Resources/Textures/_WG/Branding/UiBranding: branding_header.png for title bars and
+Requires Pillow. Reads Resources/Textures/_WG/Branding/Logo/wordmark.png and writes the lettering and six bars
+into Resources/Textures/_WG/Branding/UiBranding: branding_header.png for title bars and
 branding_footer.png for window footers. Both are drawn at half their pixel height, so they stay sharp at 200% UI.
 """
 import os
 from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
-LOGO = os.path.join(ROOT, "Resources", "Textures", "_WG", "Branding", "Logo", "logo.png")
+LOGO = os.path.join(ROOT, "Resources", "Textures", "_WG", "Branding", "Logo", "wordmark.png")
 OUT = os.path.join(ROOT, "Resources", "Textures", "_WG", "Branding", "UiBranding")
 
 SIZES = {
@@ -20,7 +20,14 @@ SIZES = {
 
 def main():
     logo = Image.open(LOGO).convert("RGBA")
-    logo = logo.crop(logo.getchannel("A").getbbox())
+    # At nine UI pixels the paper and border would obscure the letters.
+    colours = ("#56d4dc", "#7bc86f", "#e5c25b", "#e0863f", "#d95f4c", "#c06bb4")
+    full = Image.new("RGBA", (logo.width + 46, logo.height))
+    full.paste(logo)
+    for i, colour in enumerate(colours):
+        x = logo.width + 8 + 6 * i
+        full.paste(colour, (x, 0, x + 4, logo.height))
+    logo = full
     os.makedirs(OUT, exist_ok=True)
     for name, height in SIZES.items():
         width = round(logo.width * height / logo.height)

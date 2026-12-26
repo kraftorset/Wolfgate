@@ -87,7 +87,7 @@ public sealed partial class LauncherConnectingGui
         hazard.SetPositionInParent(2);
 
         JoinConsoleBox.MinHeight = JoinConsoleMinHeight;
-        JoinConsoleTitle.Text = Loc.GetString("join-console-title");
+        JoinConsoleTitle.Text = Loc.GetString("wg-title-screen-connecting");
 
         // The display font draws past its line height, so the title needs room around it.
         JoinConsoleTitle.Margin = new Thickness(8, 5, 0, 5);

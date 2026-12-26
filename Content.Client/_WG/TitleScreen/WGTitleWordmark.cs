@@ -17,7 +17,7 @@ namespace Content.Client._WG.TitleScreen;
 
 /// <summary>The lobby title as pixel art, drawn at whole-pixel scales, with every letter its own button.</summary>
 /// <remarks>
-/// Its style box's texture is the letters' bloom; it shows only for Wolfgate's own name on a skin that has one, and hides
+/// Its style box's texture is the letters' bloom; it shows only for STNP on a skin that has one, and hides
 /// the text title while it does. Each visit to the lobby picks one reaction at random from the pool for clicks, unless the
 /// SSymphony panel has chosen one (<see cref="WGLetterSettings"/>). The panel can also play one for everyone, click single
 /// letters for everyone, and have letters play by themselves. Under reduced motion the letters only brighten.
@@ -25,7 +25,7 @@ namespace Content.Client._WG.TitleScreen;
 public sealed partial class WGTitleWordmark : PanelContainer
 {
     /// <summary>Screen pixels per pixel of the art at 100% UI scale.</summary>
-    public const int BaseScale = 3;
+    public const int BaseScale = 4;
 
     /// <summary>Seconds a clicked letter takes to fade back when it has no reaction to play.</summary>
     private const float FlareSeconds = 0.6f;
@@ -106,7 +106,18 @@ public sealed partial class WGTitleWordmark : PanelContainer
     private Texture? Bloom => GetStyleBox() is StyleBoxTexture { Texture: { } texture } ? texture : null;
 
     /// <summary>Whole screen pixels per pixel of the art at the current UI scale.</summary>
-    private int PixelScale => Math.Max(1, (int) MathF.Round(BaseScale * UIScale));
+    private int PixelScale { get; set; } = BaseScale;
+
+    // The centre of ink is half a pixel left of centre. Reserve that column on the left.
+    private static int ArtWidth => WGWordmarkLetters.Width + 2 * Pad + 1;
+
+    /// <summary>Keep both halos in the menu column even when chat leaves a narrow strip.</summary>
+    public static int FitScale(float uiScale, float availableWidth)
+    {
+        var ideal = MathF.Round(BaseScale * uiScale);
+        var fits = MathF.Floor(availableWidth * uiScale / ArtWidth);
+        return Math.Max(1, (int) MathF.Min(ideal, fits));
+    }
 
     /// <summary>A title that takes the pointer, since its letters are buttons.</summary>
     public WGTitleWordmark()
@@ -213,6 +224,9 @@ public sealed partial class WGTitleWordmark : PanelContainer
     /// <summary>Plays a letter's click and tells whoever is listening.</summary>
     public void Press(int letter)
     {
+        if (letter < 0 || letter >= WGWordmarkLetters.Count)
+            return;
+
         OnLetterPressed?.Invoke(letter);
         if (_play == null || WGGlow.Still(_cfg))
         {
@@ -383,7 +397,8 @@ public sealed partial class WGTitleWordmark : PanelContainer
         if (!Showing)
             return Vector2.Zero;
 
-        return new Vector2(WGWordmarkLetters.Width + 2 * Pad, WGWordmarkLetters.Cap + 2 * Pad) * (PixelScale / UIScale);
+        PixelScale = FitScale(UIScale, availableSize.X);
+        return new Vector2(ArtWidth, WGWordmarkLetters.Cap + 2 * Pad) * (PixelScale / UIScale);
     }
 
     protected override Vector2 ArrangeOverride(Vector2 finalSize)
@@ -394,6 +409,18 @@ public sealed partial class WGTitleWordmark : PanelContainer
     protected override void Draw(DrawingHandleScreen handle)
     {
         // Not base.Draw: the style box holds the bloom, not a panel to stretch.
+        if (!Showing)
+            return;
+
+        // The stamp stays on the panel when a moving letter lifts into the overlay.
+        var scale = PixelScale;
+        var origin = Origin(scale);
+        var size = new Vector2(WGWordmarkLetters.Width + 2 * Pad, WGWordmarkLetters.Cap + 2 * Pad) * scale;
+        var ink = WGWordmarkLetters.Spectrum[4];
+        handle.DrawRect(UIBox2.FromDimensions(origin, size), ink.WithAlpha(0.85f), false);
+        var inset = new Vector2(scale);
+        handle.DrawRect(UIBox2.FromDimensions(origin + inset, size - 2 * inset), ink.WithAlpha(0.6f), false);
+
         if (!Lifted)
             DrawLetters(handle, Vector2.Zero);
     }
@@ -508,7 +535,7 @@ public sealed partial class WGTitleWordmark : PanelContainer
     {
         var box = PixelSizeBox;
         return new Vector2(
-            MathF.Round(box.Left + (box.Width - (WGWordmarkLetters.Width + 2 * Pad) * scale) / 2f),
+            MathF.Round(box.Left + scale + (box.Width - ArtWidth * scale) / 2f),
             MathF.Round(box.Top + (box.Height - (WGWordmarkLetters.Cap + 2 * Pad) * scale) / 2f));
     }
 

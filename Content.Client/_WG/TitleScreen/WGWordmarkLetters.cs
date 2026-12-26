@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Content.Shared._WG.TitleScreen;
 
 namespace Content.Client._WG.TitleScreen;
 
@@ -7,17 +8,15 @@ public readonly record struct WGLetterRun(int X, int Y, int Length, bool Lit);
 
 /// <summary>The pixel wordmark's letters: their shapes, places and colours, and their cells in the bloom texture.</summary>
 /// <remarks>
-/// Distances are in the art's own pixels, from the top left of the W. Tools/_WG/TitleScreen/wordmark.py draws the bloom
-/// from the same shapes, and SSymphony's preview (src/web/public/lobby-letters.js) has them too, so change all three.
+/// Coordinates start at the S. Tools/_WG/TitleScreen/wordmark.py reads the same stencil for the splash and bloom.
 /// </remarks>
 public static class WGWordmarkLetters
 {
     /// <summary>The word, one letter per glyph.</summary>
-    public const string Word = "WOLFGATE";
+    public const string Word = WGServerName.Brand;
 
-    /// <summary>The height of the letters, the gap between two, and the bloom's room round each.</summary>
+    /// <summary>The height of the letters and the bloom's room round each.</summary>
     public const int Cap = 12;
-    public const int Gap = 2;
     public const int Pad = 4;
 
     /// <summary>The logo's six bars.</summary>
@@ -27,19 +26,25 @@ public static class WGWordmarkLetters
         Color.FromHex("#e0863f"), Color.FromHex("#d95f4c"), Color.FromHex("#c06bb4"),
     };
 
-    private static readonly string[][] Glyphs =
+    // Keep the T close to its neighbours. The facing stems of N and P need another column of air.
+    private static readonly string[] Stencil =
     {
-        Rows("##...##...##", 10, "############", 1, ".##########.", 1),
-        Rows(".########.", 1, "##########", 1, "##......##", 8, "##########", 1, ".########.", 1),
-        Rows("##.......", 10, "#########", 1, ".########", 1),
-        Rows(".########", 1, "#########", 1, "##.......", 3, "########.", 2, "##.......", 5),
-        Rows(".#########", 1, "##########", 1, "##........", 3, "##...#####", 2, "##......##", 3, "##########", 1, ".########.", 1),
-        Rows(".########.", 1, "##########", 1, "##......##", 3, "##########", 2, "##......##", 5),
-        Rows("##########", 2, "....##....", 10),
-        Rows(".#########", 1, "##########", 1, "##........", 3, "########..", 2, "##........", 3, "##########", 1, ".#########", 1),
+        ".###########  ############  ###.......##   ###########.",
+        "############  ############  ####......##   ############",
+        "##..........  .....##.....  #####.....##   ##........##",
+        "##..........  .....##.....  ##.###....##   ##........##",
+        "##..........  .....##.....  ##..###...##   ##........##",
+        "###########.  .....##.....  ##...###..##   ##........##",
+        ".###########  .....##.....  ##....###.##   ############",
+        "..........##  .....##.....  ##.....#####   ###########.",
+        "..........##  .....##.....  ##......####   ##..........",
+        "..........##  .....##.....  ##.......###   ##..........",
+        "############  .....##.....  ##........##   ##..........",
+        "###########.  .....##.....  ##........##   ##..........",
     };
 
     private static readonly int[] Starts = new int[Word.Length];
+    private static readonly int[] Widths = new int[Word.Length];
     private static readonly int[] Cells = new int[Word.Length];
     private static readonly WGLetterRun[][] AllRuns = new WGLetterRun[Word.Length][];
     private static readonly Color[] Colours = new Color[Word.Length];
@@ -48,7 +53,7 @@ public static class WGWordmarkLetters
     public static int Count => Word.Length;
 
     /// <summary>The word's width, and the bloom texture's.</summary>
-    public static readonly int Width;
+    public static int Width => Stencil[0].Length;
     public static readonly int BloomWidth;
 
     static WGWordmarkLetters()
@@ -57,11 +62,15 @@ public static class WGWordmarkLetters
         var cell = 0;
         for (var i = 0; i < Count; i++)
         {
+            while (Stencil[0][x] == ' ')
+                x++;
             Starts[i] = x;
+            while (x < Width && Stencil[0][x] != ' ')
+                x++;
+            Widths[i] = x - Starts[i];
             Cells[i] = cell;
-            x += WidthOf(i) + Gap;
             cell += WidthOf(i) + 2 * Pad;
-            AllRuns[i] = RunsOf(Glyphs[i]);
+            AllRuns[i] = RunsOf(i);
 
             // The spectrum at the letter's place in the word, so each is one flat colour.
             var at = (float) i / (Count - 1) * (Spectrum.Length - 1);
@@ -69,7 +78,6 @@ public static class WGWordmarkLetters
             Colours[i] = Color.InterpolateBetween(Spectrum[band], Spectrum[band + 1], at - band);
         }
 
-        Width = x - Gap;
         BloomWidth = cell;
     }
 
@@ -77,7 +85,7 @@ public static class WGWordmarkLetters
     public static int StartOf(int letter) => Starts[letter];
 
     /// <summary>How wide a letter is.</summary>
-    public static int WidthOf(int letter) => Glyphs[letter][0].Length;
+    public static int WidthOf(int letter) => Widths[letter];
 
     /// <summary>The middle of a letter along the word.</summary>
     public static float MiddleOf(int letter) => Starts[letter] + WidthOf(letter) / 2f;
@@ -103,28 +111,19 @@ public static class WGWordmarkLetters
 
         for (var i = 0; i < Count - 1; i++)
         {
-            if (x < Starts[i + 1] - Gap / 2f)
+            if (x < (Starts[i] + WidthOf(i) + Starts[i + 1]) / 2f)
                 return i;
         }
 
         return Count - 1;
     }
 
-    /// <summary>A glyph's rows from pairs of a row and how often it repeats.</summary>
-    private static string[] Rows(params object[] pairs)
+    private static WGLetterRun[] RunsOf(int letter)
     {
-        var rows = new List<string>();
-        for (var i = 0; i < pairs.Length; i += 2)
-        {
-            for (var k = 0; k < (int) pairs[i + 1]; k++)
-                rows.Add((string) pairs[i]);
-        }
+        var rows = new string[Cap];
+        for (var y = 0; y < Cap; y++)
+            rows[y] = Stencil[y].Substring(Starts[letter], WidthOf(letter));
 
-        return rows.ToArray();
-    }
-
-    private static WGLetterRun[] RunsOf(string[] rows)
-    {
         var runs = new List<WGLetterRun>();
         for (var y = 0; y < rows.Length; y++)
         {

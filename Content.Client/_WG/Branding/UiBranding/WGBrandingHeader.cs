@@ -6,7 +6,7 @@ using Robust.Client.UserInterface.Controls;
 namespace Content.Client._WG.Branding.UiBranding;
 
 /// <summary>
-/// Draws the Wolfgate logo in the middle of a window's title bar. It sits over the whole window as its last child
+/// Draws the STNP wordmark in the middle of a window's title bar. It sits over the whole window as its last child
 /// rather than inside the header, so it never changes the header's layout; it steps aside for the title and buttons.
 /// </summary>
 public sealed class WGBrandingHeader : Control

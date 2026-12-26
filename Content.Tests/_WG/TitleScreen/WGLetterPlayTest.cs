@@ -27,7 +27,7 @@ public sealed class WGLetterPlayTest
             play.Advance(Frame);
     }
 
-    /// <summary>Every reaction, shown from every letter, moves something and ends with all eight letters at rest.</summary>
+    /// <summary>Every reaction, shown from every letter, moves something and ends with all four letters at rest.</summary>
     [Test]
     public void ShowsEndAtRest([ValueSource(typeof(WGLetterReactions), nameof(WGLetterReactions.All))] WGLetterReaction reaction)
     {
@@ -53,30 +53,30 @@ public sealed class WGLetterPlayTest
         }
     }
 
-    /// <summary>In One Gag Each the L falls to its left and lies along the neon rule.</summary>
+    /// <summary>In One Gag Each the N falls to its left and lies along the neon rule.</summary>
     [Test]
-    public void TheLFallsLeftOntoTheRule()
+    public void TheNFallsLeftOntoTheRule()
     {
-        const int l = 2;
+        const int n = 2;
         var play = Play(WGLetterReaction.GagEach);
         play.Floor = 18.5f;
         var glints = 0;
         play.OnGlint += (x, _) =>
         {
             glints++;
-            Assert.That(x, Is.LessThan(WGWordmarkLetters.StartOf(l)), "the light starts where it landed, on the left");
+            Assert.That(x, Is.LessThan(WGWordmarkLetters.StartOf(n)), "the light starts where it landed, on the left");
         };
-        play.Press(l);
+        play.Press(n);
         Run(play, 1f);
 
-        var corners = Corners(play.Pose(l), l);
+        var corners = Corners(play.Pose(n), n);
         Assert.That(corners.Max(c => c.X), Is.LessThanOrEqualTo(0.01f), "all of it lies left of where it stood");
         Assert.That(corners.Min(c => c.X), Is.EqualTo(-WGWordmarkLetters.Cap).Within(0.01f));
         Assert.That(corners.Max(c => c.Y), Is.EqualTo(play.Floor).Within(0.01f), "and rests on the rule");
         Assert.That(glints, Is.EqualTo(1));
 
         Run(play, 2f);
-        Assert.That(AtRest(play.Pose(l)), Is.True, "and gets back up");
+        Assert.That(AtRest(play.Pose(n)), Is.True, "and gets back up");
     }
 
     /// <summary>A letter knocked off lies flat on the neon rule, under its own place.</summary>
@@ -84,17 +84,17 @@ public sealed class WGLetterPlayTest
     public void KnockedLooseLandsOnTheRule()
     {
         var play = Play(WGLetterReaction.KnockedLoose);
-        play.Press(4);
+        play.Press(3);
         Run(play, 1f);
-        Assert.That(play.Pose(4).Turn, Is.Not.Zero, "the first click leaves it hanging");
-        play.Press(4);
+        Assert.That(play.Pose(3).Turn, Is.Not.Zero, "the first click leaves it hanging");
+        play.Press(3);
         Run(play, 1.2f);
-        var corners = Corners(play.Pose(4), 4);
+        var corners = Corners(play.Pose(3), 3);
         Assert.That(corners.Max(c => c.Y), Is.EqualTo(play.Floor).Within(0.01f));
-        Assert.That((corners.Max(c => c.X) + corners.Min(c => c.X)) / 2f, Is.EqualTo(WGWordmarkLetters.WidthOf(4) / 2f).Within(0.01f));
+        Assert.That((corners.Max(c => c.X) + corners.Min(c => c.X)) / 2f, Is.EqualTo(WGWordmarkLetters.WidthOf(3) / 2f).Within(0.01f));
     }
 
-    /// <summary>With every tube out, the sign restarts and all eight light again.</summary>
+    /// <summary>With every tube out, the sign restarts and all four light again.</summary>
     [Test]
     public void DeadTubesRestart()
     {
@@ -103,21 +103,21 @@ public sealed class WGLetterPlayTest
             play.Press(i);
         Run(play, 1f);
         Assert.That(play.Pose(0).Fade, Is.GreaterThan(0.5f), "a clicked letter stays out");
-        Assert.That(play.Pose(7).Fade, Is.Zero);
-        play.Press(7);
+        Assert.That(play.Pose(3).Fade, Is.Zero);
+        play.Press(3);
         Run(play, 3f);
         for (var i = 0; i < WGWordmarkLetters.Count; i++)
             Assert.That(play.Pose(i).Fade, Is.Zero);
     }
 
-    /// <summary>All eight letters brought to one colour flash the neon rule.</summary>
+    /// <summary>All four letters brought to one colour flash the neon rule.</summary>
     [Test]
     public void MatchedColoursFlash()
     {
         var play = (WGColourSwapPlay) Play(WGLetterReaction.ColourSwap);
         var glints = 0;
         play.OnGlint += (_, _) => glints++;
-        var steps = new[] { 0, 5, 5, 4, 3, 2, 2, 1 };
+        var steps = new[] { 0, 4, 3, 1 };
         for (var i = 0; i < steps.Length; i++)
         {
             Assert.That(play.Matched, Is.False);
@@ -137,6 +137,7 @@ public sealed class WGLetterPlayTest
     public void KeysPlayTheirNotes()
     {
         var play = Play(WGLetterReaction.EightKeys);
+        Assert.That(play.Show(2).Select(key => key.Letter), Is.EqualTo(new[] { 2, 3, 0, 1 }));
         var notes = new List<int>();
         play.OnNote += notes.Add;
         for (var i = 0; i < WGWordmarkLetters.Count; i++)

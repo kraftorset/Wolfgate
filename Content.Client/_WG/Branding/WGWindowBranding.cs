@@ -21,7 +21,7 @@ public static class WGWindowBranding
     public const string RuleName = "WGBrandRule";
 
     private const string LowDividerClass = "LowDivider";
-    // Pre-shrunk from logo.png by generate_icons.py, drawn at half its pixel height.
+    // Clean stencil from wordmark.py, without the paper or stamp border.
     private const string WordmarkPath = "/Textures/_WG/Branding/Logo/wordmark.png";
     private const float WordmarkHeight = 9f;
     private const int SearchDepth = 6;
@@ -29,10 +29,10 @@ public static class WGWindowBranding
     private const float RuleAlpha = 0.7f;
 
     // The badge gives way before it can crowd the title.
-    private const float BadgeWidth = 112f;
+    private const float BadgeWidth = 81f;
     private const float ButtonsWidth = 72f;
     private const float TitleCharWidth = 10f;
-    private const float NameOnlyWidth = 26f;
+    private const float BarsOnlyWidth = 33f;
 
     /// <summary>Adds the badge and rule once; later calls do nothing.</summary>
     public static void Apply(BaseWindow window)
@@ -54,7 +54,7 @@ public static class WGWindowBranding
         {
             var titleWidth = (title?.Text?.Length ?? 0) * TitleCharWidth;
             var free = row.Width - titleWidth - ButtonsWidth;
-            badge.Visible = free >= NameOnlyWidth;
+            badge.Visible = free >= BarsOnlyWidth;
             name.Visible = free >= BadgeWidth;
         }
 
