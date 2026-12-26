@@ -10,7 +10,9 @@ wg-chat-help-text =
 
     { "" }[bold]Start a message with a prefix to pick its channel[/bold]
     { $prefixes }
-    { "" }[color=#a0a0a0]Radio: type a colon and the channel's key, like :e for Engineering. A lone ; uses your headset's main channel.[/color]
+    { "" }[color=#a0a0a0]Radio: type a colon or period, then the channel key. Engineering uses :і or :e.[/color]
+    { "" }[color=#a0a0a0]Use :в or :h for your headset's default channel and ; for Broadband.[/color]
+    { "" }[color=#a0a0a0]Letter keys work in either case. Examine your headset to see its available channels.[/color]
 
     { "" }[bold]Formatting[/bold]
     |italic|  +bold+  ^small^
@@ -46,7 +48,7 @@ wg-chat-compose-preview-empty = Your message will show here the way it will look
 wg-chat-compose-send = Send
 wg-chat-compose-remaining = { $remaining } characters left
 
-wg-chat-selector-radio-row = { "  " }:{ $key }  { $name }
+wg-chat-selector-radio-row = { "  " }{ $prefix }  { $name }
 wg-chat-selector-radio-row-tooltip = Send on { $name } until you pick another channel.
 wg-chat-selector-override = → { $name }
 wg-chat-selector-override-tooltip = The prefix you typed sends this message here instead of { $selected }.
@@ -67,7 +69,7 @@ wg-chat-channel-desc-Local = Speak out loud. Everyone in earshot hears you.
 wg-chat-channel-desc-Whisper = Speak quietly. Only people right next to you hear it clearly.
 wg-chat-channel-desc-Emotes = Describe what your character does. Words in "quotes" are said aloud.
 wg-chat-channel-desc-Subtle = An emote for the people right next to you. It opens the composer, where you pick who sees it.
-wg-chat-channel-desc-Radio = Talk over your headset. Pick a channel below, or start your message with its key.
+wg-chat-channel-desc-Radio = Use your headset. Pick a channel below or start with its shortcut. Use :в or :h for the default channel and ; for Broadband.
 wg-chat-channel-desc-CollectiveMind = Speak to your collective mind.
 wg-chat-channel-desc-LOOC = Out-of-character chat with players nearby.
 wg-chat-channel-desc-SubtleOOC = Out-of-character chat with the players right next to you. Admins see it too.
@@ -75,3 +77,5 @@ wg-chat-channel-desc-OOC = Out-of-character chat with everyone on the server.
 wg-chat-channel-desc-Dead = Talk with other ghosts.
 wg-chat-channel-desc-Admin = Talk with the other admins.
 wg-chat-channel-desc-Event = Talk with event staff.
+
+wg-examine-radio-channel-without-key = [color={$color}]{$id} ({NATURALFIXED($freq, 1)})[/color]

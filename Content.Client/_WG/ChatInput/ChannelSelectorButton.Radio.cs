@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Client.UserInterface.Systems.Chat.Widgets;
+using Content.Shared._WG.ChatInput;
 using Content.Shared.Chat;
 using Content.Shared.Radio;
 using Robust.Client.UserInterface;
@@ -11,7 +12,7 @@ public sealed partial class ChannelSelectorButton
     /// <summary>The radio channel picked under Radio; messages on Radio go to it until another channel is chosen.</summary>
     public RadioChannelPrototype? WgSelectedRadio { get; private set; }
 
-    /// <summary>Selects Radio, sending on <paramref name="channel"/>, or on the headset's main channel for null.</summary>
+    /// <summary>Selects Radio, sending on <paramref name="channel"/>, or on Broadband for null.</summary>
     public void WgSelectRadio(RadioChannelPrototype? channel)
     {
         WgSelectedRadio = channel;
@@ -26,16 +27,16 @@ public sealed partial class ChannelSelectorButton
         Select(ChatSelectChannel.Radio);
     }
 
-    /// <summary>The key to put before a message sent on Radio with no prefix: the picked channel's, or the headset's main one.</summary>
+    /// <summary>The key to put before a message sent on Radio with no prefix: the picked channel's, or Broadband.</summary>
     public string WgRadioPrefix()
     {
         return WgRadioPrefix(WgSelectedRadio);
     }
 
-    /// <summary>The key that sends a message on <paramref name="picked"/>, or on the headset's main channel for null.</summary>
+    /// <summary>The key that sends a message on <paramref name="picked"/>, or on Broadband for null.</summary>
     public static string WgRadioPrefix(RadioChannelPrototype? picked)
     {
-        return picked != null ? $":{picked.KeyCode} " : ";";
+        return WGRadioPrefixes.GetSendPrefix(picked);
     }
 
     /// <summary>

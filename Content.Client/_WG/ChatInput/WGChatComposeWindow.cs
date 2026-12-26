@@ -108,7 +108,7 @@ public sealed partial class WGChatComposeWindow : DefaultWindow
     /// <summary>The channel picked in the channel list; a prefix typed at the start of the message still wins over it.</summary>
     public ChatSelectChannel PickedChannel => _picked;
 
-    /// <summary>The radio channel picked under Radio; null for the headset's main channel, or off Radio.</summary>
+    /// <summary>The radio channel picked under Radio; null for Broadband, or off Radio.</summary>
     public RadioChannelPrototype? PickedRadio => _pickedRadio;
 
     /// <summary>The channel list's entries, in order, for tests.</summary>
@@ -310,7 +310,7 @@ public sealed partial class WGChatComposeWindow : DefaultWindow
             radioIds.Add(radio.ID);
         }
 
-        // A radio channel the headset no longer has falls back to its main one.
+        // A radio channel the headset no longer has falls back to Broadband.
         if (_pickedRadio != null && !_radios.ContainsKey(_pickedRadio.ID))
             _pickedRadio = null;
 
@@ -322,7 +322,7 @@ public sealed partial class WGChatComposeWindow : DefaultWindow
             {
                 var radioName = Loc.GetString(radio.Name);
                 _channelPicker.AddItem(
-                    Loc.GetString("wg-chat-selector-radio-row", ("key", radio.KeyCode), ("name", radioName)),
+                    Loc.GetString("wg-chat-selector-radio-row", ("prefix", WGRadioPrefixes.GetDisplay(radio) ?? string.Empty), ("name", radioName)),
                     _channels.Count,
                     new WGOptionLook(
                         Loc.GetString("wg-chat-selector-radio-row-tooltip", ("name", radioName)),

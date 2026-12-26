@@ -1,5 +1,5 @@
 using System.Linq;
-using Content.Shared.Chat;
+using Content.Shared._WG.ChatInput; // WOLFGATE(ChatInput)
 using Content.Shared.DoAfter;
 using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
@@ -228,15 +228,23 @@ public sealed partial class EncryptionKeySystem : EntitySystem
         {
             proto = _protoManager.Index<RadioChannelPrototype>(id);
 
-            var key = id == SharedChatSystem.CommonChannel
-                ? SharedChatSystem.RadioCommonPrefix.ToString()
-                : $"{SharedChatSystem.RadioChannelPrefix}{proto.KeyCode}";
+            // WOLFGATE(ChatInput) START: show Ukrainian and legacy shortcuts on the equipment that grants them
+            var key = WGRadioPrefixes.GetDisplay(proto);
+            if (key == null)
+            {
+                examineEvent.PushMarkup(Loc.GetString("wg-examine-radio-channel-without-key",
+                    ("color", proto.Color),
+                    ("id", proto.LocalizedName),
+                    ("freq", proto.Frequency / 10f)));
+                continue;
+            }
 
             examineEvent.PushMarkup(Loc.GetString(channelFTLPattern,
                 ("color", proto.Color),
                 ("key", key),
                 ("id", proto.LocalizedName),
                 ("freq", proto.Frequency / 10f)));
+            // WOLFGATE END
         }
 
         if (defaultChannel != null && _protoManager.TryIndex(defaultChannel, out proto))
@@ -244,7 +252,7 @@ public sealed partial class EncryptionKeySystem : EntitySystem
             if (HasComp<HeadsetComponent>(examineEvent.Examined))
             {
                 var msg = Loc.GetString("examine-headset-default-channel",
-                ("prefix", SharedChatSystem.DefaultChannelPrefix),
+                ("prefix", WGRadioPrefixes.DefaultDisplay), // WOLFGATE(ChatInput): both default shortcuts
                 ("channel", proto.LocalizedName),
                 ("color", proto.Color));
                 examineEvent.PushMarkup(msg);
