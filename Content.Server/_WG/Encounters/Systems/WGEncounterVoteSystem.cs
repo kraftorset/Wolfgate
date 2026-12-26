@@ -1,11 +1,10 @@
 using System.Linq;
-using Content.Server.GameTicking;
+using Content.Server.AutoVote;
 using Content.Server.Voting;
 using Content.Server.Voting.Managers;
 using Content.Shared._WG.CCVar;
 using Content.Shared.CCVar;
 using Content.Shared._WG.Encounters;
-using Content.Shared.GameTicking;
 using Robust.Server.Player;
 using Robust.Shared.Configuration;
 using Robust.Shared.Prototypes;
@@ -22,22 +21,10 @@ public sealed partial class WGEncounterVoteSystem : EntitySystem
     [Dependency] private IPrototypeManager _prototypes = default!;
     [Dependency] private IRobustRandom _random = default!;
 
-    private bool _voteOnNextJoin;
-
     public override void Initialize()
     {
         base.Initialize();
-        SubscribeLocalEvent<RoundRestartCleanupEvent>(_ => CallVote());
-        SubscribeLocalEvent<PlayerJoinedLobbyEvent>(OnPlayerJoinedLobby);
-    }
-
-    private void OnPlayerJoinedLobby(PlayerJoinedLobbyEvent args)
-    {
-        if (!_voteOnNextJoin)
-            return;
-
-        _voteOnNextJoin = false;
-        CallVote();
+        SubscribeLocalEvent<LobbyAutoVoteReadyEvent>(_ => CallVote());
     }
 
     /// <summary>Starts the preset vote, if encounters and the vote are on and there is more than one choice.</summary>
@@ -54,10 +41,7 @@ public sealed partial class WGEncounterVoteSystem : EntitySystem
             return false;
 
         if (_players.PlayerCount == 0)
-        {
-            _voteOnNextJoin = true;
             return false;
-        }
 
         var options = new VoteOptions
         {

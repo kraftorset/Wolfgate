@@ -5,6 +5,7 @@ using Content.Shared.Voting;
 using Content.Shared.CCVar;
 using Robust.Server.Player;
 using Content.Server.GameTicking;
+using Robust.Shared.Timing;
 
 namespace Content.Server.AutoVote;
 
@@ -14,7 +15,12 @@ public sealed partial class AutoVoteSystem : EntitySystem
     [Dependency] public IVoteManager _voteManager = default!;
     [Dependency] public IPlayerManager _playerManager = default!;
 
-    public bool _shouldVoteNextJoin = false;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private GameTicker _ticker = default!;
+
+    private static readonly TimeSpan VoteDelay = TimeSpan.FromSeconds(60);
+    private TimeSpan? _voteAt;
+    private bool _pending;
 
     public override void Initialize()
     {
@@ -24,31 +30,52 @@ public sealed partial class AutoVoteSystem : EntitySystem
         SubscribeLocalEvent<PlayerJoinedLobbyEvent>(OnPlayerJoinedLobby);
     }
 
-    public void OnReturnedToLobby(RoundRestartCleanupEvent ev) => CallAutovote();
-
-    public void OnPlayerJoinedLobby(PlayerJoinedLobbyEvent ev)
+    private void OnReturnedToLobby(RoundRestartCleanupEvent ev)
     {
-        if (!_shouldVoteNextJoin)
-            return;
-
-        CallAutovote();
-        _shouldVoteNextJoin = false;
+        _pending = true;
+        _voteAt = _playerManager.PlayerCount > 0 ? _timing.RealTime + VoteDelay : null;
     }
 
-    private void CallAutovote()
+    private void OnPlayerJoinedLobby(PlayerJoinedLobbyEvent ev)
     {
-        if (!_cfg.GetCVar(CCVars.AutoVoteEnabled))
+        if (_pending && _ticker.RunLevel == GameRunLevel.PreRoundLobby)
+            _voteAt ??= _timing.RealTime + VoteDelay;
+    }
+
+    public override void Update(float frameTime)
+    {
+        base.Update(frameTime);
+        if (!_pending)
             return;
 
-        if (_playerManager.PlayerCount == 0)
+        if (_ticker.RunLevel != GameRunLevel.PreRoundLobby)
         {
-            _shouldVoteNextJoin = true;
+            _pending = false;
+            _voteAt = null;
             return;
         }
 
-        if (_cfg.GetCVar(CCVars.MapAutoVoteEnabled))
-            _voteManager.CreateStandardVote(null, StandardVoteType.Map);
-        if (_cfg.GetCVar(CCVars.PresetAutoVoteEnabled))
-            _voteManager.CreateStandardVote(null, StandardVoteType.Preset);
+        if (_playerManager.PlayerCount == 0)
+        {
+            _voteAt = null;
+            return;
+        }
+
+        if (_voteAt is not { } voteAt || _timing.RealTime < voteAt)
+            return;
+
+        _pending = false;
+        _voteAt = null;
+        if (_cfg.GetCVar(CCVars.AutoVoteEnabled))
+        {
+            if (_cfg.GetCVar(CCVars.MapAutoVoteEnabled))
+                _voteManager.CreateStandardVote(null, StandardVoteType.Map);
+            if (_cfg.GetCVar(CCVars.PresetAutoVoteEnabled))
+                _voteManager.CreateStandardVote(null, StandardVoteType.Preset);
+        }
+
+        RaiseLocalEvent(new LobbyAutoVoteReadyEvent());
     }
 }
+
+public sealed class LobbyAutoVoteReadyEvent { }
