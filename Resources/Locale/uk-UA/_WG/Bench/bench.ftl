@@ -1,121 +1,121 @@
 ## The Bench app and terminal
 
-wg-bench-program-name = Bench
-wg-bench-terminal-title = Bench Terminal
-wg-bench-stamp = Bench of Caelestinus
+wg-bench-program-name = Суд
+wg-bench-terminal-title = Термінал Суду
+wg-bench-stamp = Суд Целестінуса
 
-wg-bench-tab-ticket = Ticket
-wg-bench-tab-ledger = Ledger
-wg-bench-tab-laws = Laws
-wg-bench-tab-dispatch = Dispatch
-wg-bench-dispatch-count = Dispatch ({ $count })
-wg-bench-dispatch-title = Bench dispatch
-wg-bench-dispatch-alert = { $title }. Open Dispatch in the Bench app.
-wg-bench-dispatch-clear = No active calls.
-wg-bench-dispatch-fix = Last signal ({ $x }, { $y }) m
-wg-bench-dispatch-taken = Response assigned
-wg-bench-dispatch-take = Accept Response (Player Opposition)
-wg-bench-dispatch-accepted = Response accepted. Open Contracts for objectives.
-wg-bench-priority = Judges only for { $seconds } s.
+wg-bench-tab-ticket = Постанова
+wg-bench-tab-ledger = Реєстр
+wg-bench-tab-laws = Закони
+wg-bench-tab-dispatch = Диспетчерська
+wg-bench-dispatch-count = Диспетчерська ({ $count })
+wg-bench-dispatch-title = Диспетчерська Суду
+wg-bench-dispatch-alert = { $title }. Відкрийте «Диспетчерську» в застосунку «Суд».
+wg-bench-dispatch-clear = Активних викликів немає.
+wg-bench-dispatch-fix = Останній сигнал ({ $x }, { $y }) м
+wg-bench-dispatch-taken = Виконавця призначено
+wg-bench-dispatch-take = Прийняти виклик (протидія гравців)
+wg-bench-dispatch-accepted = Виклик прийнято. Перегляньте цілі в застосунку «Контракти».
+wg-bench-priority = Лише для суддів упродовж { $seconds } с.
 
-wg-bench-field-offender = Offender
-wg-bench-field-ship = Vessel
-wg-bench-field-ship-placeholder = Optional
-wg-bench-field-notes = Notes
-wg-bench-field-notes-placeholder = Optional
-wg-bench-no-one-near = No one close enough
-wg-bench-heading-ordinances = Posted ordinances
-wg-bench-heading-custom = Other charges
-wg-bench-none = None.
-wg-bench-custom-title = Charge
-wg-bench-custom-fine = Fine
-wg-bench-custom-add = Add
-wg-bench-remove = Remove
-wg-bench-law-range = { $level }, { $min }-{ $max }
+wg-bench-field-offender = Порушник
+wg-bench-field-ship = Судно
+wg-bench-field-ship-placeholder = Необов’язково
+wg-bench-field-notes = Примітки
+wg-bench-field-notes-placeholder = Необов’язково
+wg-bench-no-one-near = Поруч нікого немає
+wg-bench-heading-ordinances = Оприлюднені розпорядження
+wg-bench-heading-custom = Інші обвинувачення
+wg-bench-none = Немає.
+wg-bench-custom-title = Обвинувачення
+wg-bench-custom-fine = Штраф
+wg-bench-custom-add = Додати
+wg-bench-remove = Вилучити
+wg-bench-law-range = { $level }, { $min }–{ $max }
 wg-bench-charge-line = { $title } ({ $level }): { $fine }
-wg-bench-summary-empty = Tick the charges.
+wg-bench-summary-empty = Позначте обвинувачення.
 wg-bench-summary = { $count ->
-    [one] 1 charge
-   *[other] { $count } charges
-}: { $total } thlr, { $level }
-wg-bench-summary-capped = {" "}(capped)
-wg-bench-issue = Issue ticket
-wg-bench-issued = Ticket #{ $number } issued.
+    [1] Одне обвинувачення
+   *[other] Обвинувачень: { $count }
+}: { $total } тал., { $level }
+wg-bench-summary-capped = {" "}(діє обмеження)
+wg-bench-issue = Видати постанову
+wg-bench-issued = Постанову №{ $number } видано.
 
-wg-bench-ledger-empty = No tickets this round.
-wg-bench-ledger-pick = Pick a ticket.
-wg-bench-ledger-row = #{ $number } { $name }: { $total } thlr, { $status }{ $owed ->
+wg-bench-ledger-empty = Цього раунду постанов немає.
+wg-bench-ledger-pick = Виберіть постанову.
+wg-bench-ledger-row = №{ $number } { $name }: { $total } тал., { $status }{ $owed ->
     [0] {""}
-   *[other] , { $owed } owed
+   *[other] , борг { $owed }
 }
-wg-bench-ledger-head = [bold]Ticket #{ $number }[/bold], { $name }, by { $judge }
-wg-bench-ledger-ship = Vessel: { $ship }
-wg-bench-ledger-money = Fine { $total }, taken { $paid }, owed { $owed }. { $status }.
-wg-bench-ledger-deadline = Wanted in { $minutes } min if still owed.
-wg-bench-ledger-notes = Notes: { $notes }
-wg-bench-pardon = Pardon
-wg-bench-pardon-confirm = Confirm pardon
-wg-bench-pardon-done = Ticket #{ $number } pardoned.
+wg-bench-ledger-head = [bold]Постанова №{ $number }[/bold], порушник: { $name }, суддя: { $judge }
+wg-bench-ledger-ship = Судно: { $ship }
+wg-bench-ledger-money = Штраф { $total }, сплачено { $paid }, борг { $owed }. { $status }.
+wg-bench-ledger-deadline = У разі несплати розшук почнеться за { $minutes } хв.
+wg-bench-ledger-notes = Примітки: { $notes }
+wg-bench-pardon = Помилувати
+wg-bench-pardon-confirm = Підтвердити помилування
+wg-bench-pardon-done = За постановою №{ $number } оголошено помилування.
 
-wg-bench-status-paid = Paid
-wg-bench-status-owing = Owing
-wg-bench-status-overdue = Overdue
-wg-bench-status-outlawed = Outlawed
-wg-bench-status-pardoned = Pardoned
+wg-bench-status-paid = Сплачено
+wg-bench-status-owing = Є борг
+wg-bench-status-overdue = Прострочено
+wg-bench-status-outlawed = Поза законом
+wg-bench-status-pardoned = Помилування
 
-wg-bench-laws-preamble = [bold]The Common Writ of the Bench[/bold]
-wg-bench-laws-preamble-text = [italic]By the hand of the Bench of Caelestinus. Binding on every soul within the anchors and beyond them. Ignorance of the Writ is no defence.[/italic]
+wg-bench-laws-preamble = [bold]Загальний статут Суду[/bold]
+wg-bench-laws-preamble-text = [italic]Видано Судом Целестінуса. Чинний для всіх, у межах якорів і за ними. Незнання Статуту не звільняє від відповідальності.[/italic]
 wg-bench-law-entry = [bold]{ $name }[/bold] ({ $penalty }): { $text }
-wg-bench-ordinance-entry = [bold]{ $name }[/bold] ({ $penalty }): { $text } [color=gray]Posted by { $by }.[/color]
+wg-bench-ordinance-entry = [bold]{ $name }[/bold] ({ $penalty }): { $text } [color=gray]Оприлюднив суддя { $by }.[/color]
 wg-bench-penalty-fine = { $level }, { $fine }
-wg-bench-post-heading = Post an ordinance
-wg-bench-post-title = Title
-wg-bench-post-text = What it forbids
-wg-bench-post = Post
+wg-bench-post-heading = Оприлюднити розпорядження
+wg-bench-post-title = Назва
+wg-bench-post-text = Що забороняє
+wg-bench-post = Оприлюднити
 
-wg-bench-pay = Pay fines
-wg-bench-pay-owed = You owe the Bench { $owed } thlr.
-wg-bench-pay-done = You paid { $amount } thlr in fines. { $owed ->
-    [0] Your debt is cleared.
-   *[other] { $owed } thlr still owed.
+wg-bench-pay = Сплатити штрафи
+wg-bench-pay-owed = Ви винні Суду { $owed } тал.
+wg-bench-pay-done = Ви сплатили { $amount } тал. штрафу. { $owed ->
+    [0] Борг погашено.
+   *[other] Лишилося сплатити { $owed } тал.
 }
-wg-bench-pay-nothing = You have no money to pay with.
+wg-bench-pay-nothing = У вас немає грошей для сплати.
 
-wg-bench-error-not-judge = Only the Bench can do that.
-wg-bench-error-range = They need to be right in front of you.
-wg-bench-error-self = You can't ticket yourself.
-wg-bench-error-no-account = They have no account to fine.
-wg-bench-error-no-charges = Tick at least one charge.
+wg-bench-error-not-judge = Це можуть робити лише судді.
+wg-bench-error-range = Порушник має стояти просто перед вами.
+wg-bench-error-self = Ви не можете видати постанову щодо себе.
+wg-bench-error-no-account = У порушника немає рахунку, з якого можна стягнути штраф.
+wg-bench-error-no-charges = Позначте хоча б одне обвинувачення.
 
 ## The ticket and what the offender is told
 
-wg-bench-ticket-head = [head=2]Bench of Caelestinus[/head]
-wg-bench-ticket-number = [bold]Ticket #{ $number }[/bold]
-wg-bench-ticket-offender = Offender: { $name }
-wg-bench-ticket-ship = Vessel: { $ship }
-wg-bench-ticket-judge = Judge: { $name }, at { $time }
-wg-bench-ticket-charge = - { $title } ({ $level }): { $fine } thlr
-wg-bench-ticket-total = [bold]Fine: { $total } thlr. Penalty: { $level }.[/bold]
-wg-bench-ticket-capped = The charges add up to { $uncapped } thlr. The Bench's limit applies.
-wg-bench-ticket-paid = Taken from your account: { $paid } thlr. Owed: { $owed } thlr.
-wg-bench-ticket-debt = What you owe is taken from your earnings, or pay it at the Bench terminal by Central's security office. Still owed after { $minutes } minutes, or over the Bench's limit, you are Wanted.
-wg-bench-ticket-outlawry = You are outlawed. Any citizen may bring you before the Bench.
-wg-bench-ticket-notes = Notes: { $notes }
+wg-bench-ticket-head = [head=2]Суд Целестінуса[/head]
+wg-bench-ticket-number = [bold]Постанова №{ $number }[/bold]
+wg-bench-ticket-offender = Порушник: { $name }
+wg-bench-ticket-ship = Судно: { $ship }
+wg-bench-ticket-judge = Суддя: { $name }, час: { $time }
+wg-bench-ticket-charge = - { $title } ({ $level }): { $fine } тал.
+wg-bench-ticket-total = [bold]Штраф: { $total } тал. Покарання: { $level }.[/bold]
+wg-bench-ticket-capped = Загальна сума за обвинуваченнями — { $uncapped } тал. Застосовано обмеження Суду.
+wg-bench-ticket-paid = Стягнуто з рахунку: { $paid } тал. Борг: { $owed } тал.
+wg-bench-ticket-debt = Борг стягуватимуть із заробітку. Його також можна сплатити через термінал Суду біля відділу безпеки на Центральній. Якщо борг лишиться за { $minutes } хв або перевищить межу Суду, вас оголосять у розшук.
+wg-bench-ticket-outlawry = Вас оголошено поза законом. Будь-який громадянин може доставити вас до Суду.
+wg-bench-ticket-notes = Примітки: { $notes }
 
-wg-bench-notify = Bench ticket #{ $number }: { $paid } thlr taken from your account, { $owed } owed.
-wg-bench-notify-outlawry = Bench ticket #{ $number }: you are outlawed.
-wg-bench-garnished = { $amount } thlr of your earnings went to your Bench debt. { $owed } still owed.
-wg-bench-now-wanted = The Bench has marked you Wanted.
-wg-bench-pardoned = Bench ticket #{ $number } pardoned. { $amount } thlr returned to you.
+wg-bench-notify = Постанова Суду №{ $number }. Стягнуто з рахунку: { $paid } тал., борг: { $owed } тал.
+wg-bench-notify-outlawry = Постанова Суду №{ $number }. Вас оголошено поза законом.
+wg-bench-garnished = На погашення боргу перед Судом пішло { $amount } тал. із вашого заробітку. Лишилося сплатити { $owed } тал.
+wg-bench-now-wanted = Суд оголосив вас у розшук.
+wg-bench-pardoned = За постановою Суду №{ $number } оголошено помилування. Вам повернуто { $amount } тал.
 
-wg-bench-history-ticket = Bench ticket #{ $number }: { $charges }. Fine { $total }, { $paid } taken.
-wg-bench-history-pardon = Bench ticket #{ $number } pardoned.
-wg-bench-wanted-debt = Owes the Bench { $owed } thlr.
-wg-bench-wanted-outlaw = Outlawed by Bench ticket #{ $number }.
+wg-bench-history-ticket = Постанова Суду №{ $number }: { $charges }. Штраф { $total }, стягнуто { $paid }.
+wg-bench-history-pardon = За постановою Суду №{ $number } оголошено помилування.
+wg-bench-wanted-debt = Має борг перед Судом у { $owed } тал.
+wg-bench-wanted-outlaw = Оголошено поза законом за постановою Суду №{ $number }.
 
-wg-bench-warrant-author = Bench of Caelestinus
-wg-bench-warrant-description = { $name } is outlawed by the Bench: { $charges }.
-wg-bench-warrant-paid = Bench warrant on { $name } claimed. { $amount } thlr paid to you.
+wg-bench-warrant-author = Суд Целестінуса
+wg-bench-warrant-description = Суд оголосив персонажа «{ $name }» поза законом. Обвинувачення: { $charges }.
+wg-bench-warrant-paid = Ордер Суду на ціль «{ $name }» виконано. Вам виплачено { $amount } тал.
 
-guide-entry-wg-common-writ = The Common Writ
-guide-entry-wg-judge-procedure = Bench Procedure
+guide-entry-wg-common-writ = Загальний статут
+guide-entry-wg-judge-procedure = Порядок дій судді
