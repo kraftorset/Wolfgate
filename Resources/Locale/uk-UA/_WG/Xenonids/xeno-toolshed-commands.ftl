@@ -1,8 +1,8 @@
-command-description-evolutionpoints-get = Gets the evolution points of a xeno.
-command-description-evolutionpoints-set = Sets the evolution points of a xeno.
-command-description-evolutionpoints-max = Maxes out the evolution points of a xeno if they are lower than the max.
-command-description-hive-alldefault = Sets the hive of all xenos to the default hive (the first one created).
-command-description-hive-set = Sets the hive of a xeno or group of xenos.
-command-description-removeinvalidweeds = Removes any weeds that should not have normally spread to where they are from the map.
-command-description-xenomature = Instantly matures a xeno. Applicable to the Queen, at which point she gets more health and abilities.
-command-description-withxenotier = Filters entities or entity prototypes to those of a specific xenonid tier.
+command-description-evolutionpoints-get = Показує очки еволюції ксеноніда.
+command-description-evolutionpoints-set = Установлює очки еволюції ксеноніда.
+command-description-evolutionpoints-max = Поповнює запас очок еволюції ксеноніда до максимуму.
+command-description-hive-alldefault = Переводить усіх ксенонідів до початкового Вулика, створеного першим.
+command-description-hive-set = Призначає Вулик одному або кільком ксенонідам.
+command-description-removeinvalidweeds = Прибирає з мапи бур’яни, що опинилися там, куди зазвичай не можуть поширитися.
+command-description-xenomature = Миттєво переводить ксеноніда до наступної стадії зрілості. Діє й на Королеву, підвищуючи її здоров’я та відкриваючи здібності.
+command-description-withxenotier = Фільтрує сутності або прототипи сутностей за рівнем ксеноніда.
