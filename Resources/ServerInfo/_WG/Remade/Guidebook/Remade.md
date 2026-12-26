@@ -1,11 +1,11 @@
-  # The Monolith and the Remade
+  # Моноліт і Перероблені
 
-  A Monolith is a black stone that gives power for free. The more you draw on it, the louder it gets. Loud enough and it turns the dead into the Remade and hunts the crew with them.
+  Моноліт — чорний камінь, що дає енергію задарма. Що більше енергії ви берете, то голосніше він гуде. Коли гудіння стає досить гучним, він піднімає мертвих як Перероблених і полює на екіпаж їхніми руками.
 
-  - [The Monolith and Its Gifts](WGRemadeMonolith): what it gives, and what it costs.
-  - [Fighting the Remade](WGRemadeFighting): what kills them, and what stops a corpse getting up.
-  - [Ending an Outbreak](WGRemadeEnding): what destroying a Monolith takes, and what happens if nobody does.
+  - [Моноліт і його дари](WGRemadeMonolith) — що він дає і якою ціною.
+  - [Бій із Переробленими](WGRemadeFighting) — що їх убиває і як завадити трупу підвестися.
+  - [Як зупинити спалах](WGRemadeEnding) — як знищити Моноліт і що станеться, якщо цього не зробити.
 
-  What the stones are, as far as anyone knows: [The Monolith](lore:WGLoreMonolith).
+  Що відомо про походження каменів, описано в розділі [«Моноліт»](lore:WGLoreMonolith).
 
-  Frontier Outpost is safe. No corruption grows on it or within 500 m of it, and a Monolith there can't be drawn on. Every other station can be taken.
+  Форпост «Фронтир» захищений. На ньому й у межах 500 м від нього скверна не росте, а Моноліт там не дає енергії. Будь-яку іншу станцію може захопити скверна.
