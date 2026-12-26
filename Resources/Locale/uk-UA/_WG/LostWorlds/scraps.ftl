@@ -1,266 +1,266 @@
 # What is written on the lost worlds' found records (LostWorlds).
 
-ent-WGLostWorldsScrap = weathered record
-    .desc = A page or a slate that somebody meant to be found. It speaks of a world that no ship can fly to.
-wg-lore-entry-lost-worlds = The Lost Worlds
+ent-WGLostWorldsScrap = вивітрений запис
+    .desc = Аркуш чи планшет, який хтось залишив, щоб його знайшли. У ньому йдеться про світ, до якого не долітає жодне судно.
+wg-lore-entry-lost-worlds = Загублені світи
 
-wg-lost-worlds-scrap-charts = [italic]Navigator's note, written in the margin of a Dynasty star chart.[/italic]
+wg-lost-worlds-scrap-charts = [italic]Запис навігатора на полях зоряної карти Династії.[/italic]
 
-    This chart was drawn before Kyphrus fell. I have checked it against the scope on every watch since. Each inner world is exactly where the chart puts it.
+    Цю карту накреслили ще до падіння Кіфруса. Відтоді на кожній вахті я звіряю її з радаром. Усі внутрішні світи саме там, де їх позначено.
 
-    The outer worlds are not, and the chart has never been wrong about anything else. We tell every newcomer that nothing leaves Colossus. I have begun to wonder whether that goes for worlds.
+    Зовнішніх там немає. А в усьому іншому карта жодного разу не помилилася. Ми кажемо кожному новачкові, що ніщо не залишає Колосс. Я починаю замислюватися, чи стосується це й світів.
 
-wg-lost-worlds-scrap-rhyme = [italic]Skipping rhyme, heard from children on the docks of Caelestinus Central.[/italic]
+wg-lost-worlds-scrap-rhyme = [italic]Лічилка, підслухана в дітей на причалах Центрального Целестінуса.[/italic]
 
-    One for the cold and one for the green,
-    One for the war that nobody's seen,
-    One for the dark and one that broke,
-    One for the garden. Don't wake the folk.
+    Раз — за мороз, два — за зелені краї,
+    Три — за війну, що не бачили й свої.
+    Чотири — за пітьму, п’ять — за світ, що розбився,
+    Шість — за сад. Тихо, щоб ніхто не збудився.
 
-    {"["}italic]The rhyme counts six worlds. Crews who have been through the rifts say that seven can be walked on. The children say the seventh is the one that looks like home, and that it is bad luck to count it.[/italic]
+    {"["}italic]У лічилці шість світів. Екіпажі, що пройшли крізь розломи, кажуть, що ходити можна на сімох. Діти кажуть, що сьомий схожий на дім і що лічити його — погана прикмета.[/italic]
 
-wg-lost-worlds-scrap-notice = [italic]Notice of the Bench, posted at every dock on Caelestinus Central.[/italic]
+wg-lost-worlds-scrap-notice = [italic]Оголошення Суду, вивішене на кожному причалі Центрального Целестінуса.[/italic]
 
-    Anything brought back from beyond the anchors is surrendered at the dock. This includes charts, logs, slates, and samples. It also includes any record that names a world not found on the sector chart.
+    Усе, що привезено з-за якорів, належить здати на причалі. Це стосується карт, журналів, планшетів і зразків, а також усіх записів, де названо світ, якого немає на карті сектора.
 
-    The Bench holds that a world no ship can reach has no standing under the Writ. It will take the records all the same, and it will answer no questions about them.
+    Суд вважає, що світ, до якого не може дістатися жодне судно, не має статусу за Статутом. Записи про нього Суд усе одно вилучає й на запитання про них не відповідає.
 
-wg-lost-worlds-scrap-beacon = [italic]Note in a traffic controller's hand, folded into a duty roster. Caelestinus Central.[/italic]
+wg-lost-worlds-scrap-beacon = [italic]Запис диспетчера руху, вкладений у графік чергувань. Центральний Целестінус.[/italic]
 
-    They have struck my entry from the log and moved me to the day watch. I asked for the day watch. I did not ask for the other.
+    Вони викреслили мій запис із журналу й перевели мене на денну вахту. Про денну вахту я просив. Про друге я не просив.
 
-    It was the Dynasty relay station on Hiems, calling on the old outer band, and it gave the hour correctly. It wanted to know where its supply tender was. I told it the tender was on its way. I would like somebody to know that I lied to it.
+    То була станція-ретранслятор Династії на Гіємсі. Вона викликала на старому каналі зовнішніх світів і назвала точний час. Питала, де її судно постачання. Я сказав, що воно в дорозі. Хочу, щоб хоч хтось знав, що я їй збрехав.
 
-wg-lost-worlds-scrap-shrine = [italic]Card from a Vanguard household shrine, worn soft at the corners.[/italic]
+wg-lost-worlds-scrap-shrine = [italic]Картка з домашнього вівтаря Авангарду, із затертими кутиками.[/italic]
 
-    Nasrin, artificer, posted to the relay station on Hiems before the sun fell. She is not listed among the dead, and she has not come home. We keep her place at the table.
+    Насрін, майстриня. Її відрядили на станцію-ретранслятор на Гіємсі ще до падіння сонця. Серед мертвих її немає, і додому вона не повернулася. Ми досі тримаємо її місце за столом.
 
-    The priests say the Sultan held every world she could, and that she still keeps count of the ones she could not. So do we.
+    Священники кажуть, що Султанка втримала всі світи, які змогла, і досі рахує ті, яких не змогла. Ми теж.
 
-wg-lost-worlds-scrap-survey = [italic]United Nations survey abstract, Luna probe programme. Filed aboard the Halcyon.[/italic]
+wg-lost-worlds-scrap-survey = [italic]Витяг зі звіту розвідки ООН, програма зондів «Луна». Долучено до архіву на «Гальсіоні».[/italic]
 
-    Candidate world, designation Amoena. The seasons are mild, the grassland is open, and the water is clear. Nothing native to it is larger than a deer. Recommended for settlement without reservation.
+    Можливий світ для поселення, позначення «Амоена». Сезони м’які, луки відкриті, вода чиста. Серед місцевої фауни немає нічого більшого за оленя. Рекомендовано до заселення без застережень.
 
-    {"["}italic]Every other world on the probe's list was found where the probe said it would be, and found already spoken for. This one is on no chart of Colossus. The marines say the probe was mistaken. The probe's own log says it was in orbit when it wrote this.[/italic]
+    {"["}italic]Усі інші світи зі списку виявили саме там, де їх позначив зонд. На всі вже заявили права. Цього світу немає на жодній карті Колосса. Морські піхотинці кажуть, що зонд помилився. У власному журналі зонд зазначив, що записав це з орбіти.[/italic]
 
-wg-lost-worlds-scrap-envoy = [italic]Working notes of an envoy at Lantern Post, Astraeus Star Federation.[/italic]
+wg-lost-worlds-scrap-envoy = [italic]Робочі записи посланця Зоряної Федерації Астрея на посту «Ліхтар».[/italic]
 
-    Our charts of Colossus were drawn from outside, a long time ago. They show more worlds than the sector has now. I asked the Bench what became of the rest, and I was told that the question had no standing.
+    Наші карти Колосса складали ззовні, дуже давно. На них більше світів, ніж тепер у секторі. Я спитав Суд, що сталося з рештою. Мені відповіли, що це питання не належить до його компетенції.
 
-    I put the same question to a Vanguard officer. She looked out at the small suns round the hole for a while. Then she said, "We know where they are. We cannot reach them."
+    Те саме запитання я поставив офіцерці Авангарду. Вона трохи подивилася на малі сонця довкола діри. А тоді сказала: «Ми знаємо, де вони. Ми не можемо до них дістатися».
 
-wg-lost-worlds-scrap-hymn = [italic]Scrap of a Choir hymn sheet, folded very small.[/italic]
+wg-lost-worlds-scrap-hymn = [italic]Клаптик аркуша з гімном Хору, складений багато разів.[/italic]
 
-    Nothing the song has heard is ever lost. It keeps each world on a held note of its own, in the quiet between the bars. They will wait there until the last bar is sung.
+    Ніщо з того, що почула пісня, не губиться. Кожен світ вона тримає на окремій довгій ноті, в тиші між тактами. Там вони чекатимуть, доки проспівають останній такт.
 
-    {"["}italic]Beneath it, in another hand: Then why did it keep the war?[/italic]
+    {"["}italic]Нижче, іншою рукою: то навіщо вона зберегла війну?[/italic]
 
-wg-lost-worlds-scrap-inquiry = [italic]Inquiry of the Bench into the world called Vallum. Sealed, and found unsealed.[/italic]
+wg-lost-worlds-scrap-inquiry = [italic]Розслідування Суду щодо світу на ім’я Валлум. Було запечатано, знайдено розпечатаним.[/italic]
 
-    The United Nations lists these battalions as lost at the edge with its line ships. The Dynasty counts these regiments among the missing of its outer worlds. Both were shown the insignia taken from the dead, and both knew them at once.
+    ООН вважає ці батальйони зниклими на межі разом зі своїми лінійними кораблями. Династія зараховує ці полки до зниклих на зовнішніх світах. Обом показали знаки розрізнення, зняті з мертвих. Обидві сторони одразу їх упізнали.
 
-    Neither navy has asked for its people back. To ask would be to admit that the war was never set aside on Vallum. Nobody there has been told that it stopped.
+    Жоден флот не попросив повернути своїх людей. Попросити означало б визнати, що на Валлумі війну так і не припинили. Там нікому не сказали, що вона скінчилася.
 
-wg-lost-worlds-scrap-still-water = [italic]Pilot's log, hull unnamed. Recovered from a wreck in the last band.[/italic]
+wg-lost-worlds-scrap-still-water = [italic]Журнал пілота, назву судна не вказано. Знайдено на уламках в останньому поясі.[/italic]
 
-    Day nine past the anchors. The scope had been solid static for a week, and then there was a clean round hole in it. We flew in. The clocks agree again. Tam checked all four of them twice, and then he sat down on the deck.
+    Дев’ятий день за якорями. На радарі тиждень був суцільний шум, а тоді в ньому з’явилась чиста кругла діра. Ми залетіли в неї. Тепер годинники знову показують однаково. Тем двічі звірив усі чотири й тоді сів на палубу.
 
-    There is something at the middle that looks like the hole at home, only small. It is holding a note. We have agreed not to go near it.
+    У центрі є щось схоже на нашу діру, тільки мале. Воно тягне одну ноту. Ми домовилися не наближатися.
 
-    {"["}italic]The next entry is a single line: We are going near it.[/italic]
+    {"["}italic]Наступний запис — один рядок: ми наближаємося.[/italic]
 
-wg-lost-worlds-scrap-toll = [italic]Scratched into a bulkhead beside an airlock.[/italic]
+wg-lost-worlds-scrap-toll = [italic]Видряпано на перебірці біля шлюзу.[/italic]
 
-    IT TAKES ONE PIECE OF EXOTIC MATTER OUT OF THE HOLD AND NOTHING ELSE. IT WOULD NOT TAKE US THE FIRST TIME BECAUSE WE CARRIED NONE.
+    ВОНО БЕРЕ З ТРЮМУ ОДИН ШМАТОК ЕКЗОТИЧНОЇ МАТЕРІЇ. БІЛЬШЕ НІЧОГО. ПЕРШОГО РАЗУ ВОНО НАС НЕ ПРОПУСТИЛО, БО МИ НІЧОГО НЕ ВЕЗЛИ.
 
-    THE WAY HOME COSTS NOTHING. REMEMBER THAT. THE WAY HOME COSTS NOTHING.
+    ШЛЯХ ДОДОМУ БЕЗПЛАТНИЙ. ЗАПАМ’ЯТАЙТЕ. ШЛЯХ ДОДОМУ БЕЗПЛАТНИЙ.
 
-wg-lost-worlds-scrap-receipt = [italic]Receipt, unsigned.[/italic]
+wg-lost-worlds-scrap-receipt = [italic]Квитанція без підпису.[/italic]
 
-    Received, two hundred thousand, for one survey logger run for three minutes on the far side of a rift. No names were asked, and none were given.
+    Отримано двісті тисяч за три хвилини роботи одного реєстратора даних по той бік розлому. Імен не питали й не називали.
 
-    The buyer had one question. He asked whether the lights were still on over there. I said I had not looked. He paid in full, and he asked me to look next time.
+    Покупець поставив одне запитання. Спитав, чи там іще горіло світло. Я сказав, що не дивився. Він сплатив усе й попросив наступного разу глянути.
 
-wg-lost-worlds-scrap-chart = [italic]Salvage log, MSV Corrigan.[/italic]
+wg-lost-worlds-scrap-chart = [italic]Журнал збирачів брухту, MSV «Корріґан».[/italic]
 
-    We came out on the far side under a white sun. The nav computer loaded a chart without being asked. It is a Dynasty chart, complete with lanes, beacons, port fees, and a harbourmaster's name.
+    Ми вийшли з іншого боку під білим сонцем. Навігаційний комп’ютер сам завантажив карту. Карта Династії, з маршрутами, маяками, портовими зборами й іменем капітана порту.
 
-    Its last correction is dated to the week Kyphrus fell. Everything on it is exactly where the chart says. Nothing on it has moved since.
+    Останню правку датовано тижнем, коли впав Кіфрус. Усе саме там, де позначено. Відтоді ніщо не зрушило з місця.
 
-wg-lost-worlds-scrap-hiems-post = [italic]Wintering log, Dynasty relay station, Hiems.[/italic]
+wg-lost-worlds-scrap-hiems-post = [italic]Журнал зимівлі станції-ретранслятора Династії, Гіємс.[/italic]
 
-    The supply tender is forty days overdue. The lane beacon still answers us, and so does Caelestinus Central. It sends the same message every hour, and the message is about docking fees.
+    Судно постачання спізнюється на сорок днів. Маршрутний маяк досі відповідає, як і Центральний Целестінус. Щогодини він передає те саме повідомлення про плату за стикування.
 
-    The snow is over the lower windows now. We have moved into the pine hollow, where it is warmer.
+    Сніг уже засипав нижні вікна. Ми перебралися в соснову улоговину, там тепліше.
 
-    {"["}italic]A later entry, undated: A ship passed over us today and did not land. Someone aboard it was writing us down.[/italic]
+    {"["}italic]Пізніший запис без дати: сьогодні над нами пролетіло судно й не сіло. Хтось на борту заносив нас у записи.[/italic]
 
-wg-lost-worlds-scrap-hiems-door = [italic]Painted on the door of a hut, under the snow.[/italic]
+wg-lost-worlds-scrap-hiems-door = [italic]Напис фарбою на дверях хатини, під снігом.[/italic]
 
-    GONE TO THE THAW. FOLLOW THE PINES.
-    IF YOU ARE THE TENDER, YOU ARE LATE.
+    ПІШЛИ ТУДИ, ДЕ ВІДЛИГА. ІДІТЬ ЗА СОСНАМИ.
+    ЯКЩО ВИ ІЗ СУДНА ПОСТАЧАННЯ, ВИ СПІЗНИЛИСЯ.
 
-wg-lost-worlds-scrap-vorago-manifest = [italic]Manifest of a Union fuel tender, Vorago roads.[/italic]
+wg-lost-worlds-scrap-vorago-manifest = [italic]Маніфест танкера Спілки, рейд Вораго.[/italic]
 
-    Gas taken on: full load. Crew paid: in full. Next port: Freeport Camelot. Departure cleared by:
+    Газ завантажено: повний трюм. Екіпажу сплачено: повністю. Наступний порт: Вільний порт «Камелот». Дозвіл на вихід видав:
 
-    {"["}italic]There are hundreds of pages like this one, a page for each day, all in the same hand. The last line is blank on every one of them. The ink on the newest page is not yet dry.[/italic]
+    {"["}italic]Є сотні таких сторінок, по одній на кожен день, усі одним почерком. Останній рядок на кожній порожній. На найновішій сторінці чорнило ще не висохло.[/italic]
 
-wg-lost-worlds-scrap-silva-lane = [italic]Field notes, United Nations survey party, Silva.[/italic]
+wg-lost-worlds-scrap-silva-lane = [italic]Польові записи розвідувальної групи ООН, Сільва.[/italic]
 
-    Yesterday we cut a lane down to the river with the saws. This morning the lane had grown over again.
+    Учора ми пропиляли просіку до річки. Сьогодні вранці вона вже заросла.
 
-    What troubles me is that the new growth carries our blaze marks, and the paint on them has already weathered.
+    Мене турбує, що на нових деревах є наші мітки, і фарба на них уже вивітрилася.
 
-wg-lost-worlds-scrap-silva-stake = [italic]Tin tag, wired to a survey stake.[/italic]
+wg-lost-worlds-scrap-silva-stake = [italic]Бляшана бирка, прикручена дротом до межового кілка.[/italic]
 
-    PLOT 14. CLEARED FOR SETTLEMENT.
+    ДІЛЯНКА 14. ДОЗВОЛЕНО ЗАСЕЛЕННЯ.
 
-    {"["}italic]The stake stands inside the trunk of a tree. The tree is far older than the survey.[/italic]
+    {"["}italic]Кілок стоїть усередині стовбура. Дерево набагато старіше за розвідку.[/italic]
 
-wg-lost-worlds-scrap-pallor-storms = [italic]Spoken record, transcribed. The speaker is not named.[/italic]
+wg-lost-worlds-scrap-pallor-storms = [italic]Розшифровано з голосового запису. Ім’я мовця не вказано.[/italic]
 
-    The pale giant has two storms, and they have not moved since we began to watch. Storms move. I have watched weather all my life, and I have never known one to stay.
+    На блідому гіганті дві бурі. Від початку наших спостережень вони не зрушили. Бурі рухаються. Я все життя спостерігаю за погодою й іще не бачив бурі, що стояла б на місці.
 
-    I think they are the two places where something is leaning on that world from the other side.
+    Думаю, це два місця, де щось тисне на цей світ з іншого боку.
 
-wg-lost-worlds-scrap-vestigia-coast = [italic]Surveyor's slate.[/italic]
+wg-lost-worlds-scrap-vestigia-coast = [italic]Планшет геодезиста.[/italic]
 
-    The coastlines match Verda to the metre. I laid one chart over the other, and every bay and river agrees. Where Crocus stands at home, there are streets here as well. Nobody has ever lived in them.
+    Берегові лінії збігаються з Вердою до метра. Я наклав одну карту на іншу, і збіглися всі затоки й річки. Там, де вдома стоїть Крокус, тут теж є вулиці. Ніхто ніколи на них не жив.
 
-    I walked to the place where my own house should be. There was a door. I did not open it.
+    Я дійшов туди, де мав би бути мій дім. Там були двері. Я їх не відчинив.
 
-wg-lost-worlds-scrap-vestigia-sky = [italic]Written on the back of a ration label.[/italic]
+wg-lost-worlds-scrap-vestigia-sky = [italic]Напис на звороті етикетки пайка.[/italic]
 
-    We turned the scope on the part of the sky where the six pillars stand. They are there, and they are dark. Whatever woke them at home did not wake them here.
+    Навели радар на ту частину неба, де стоять шість стовпів. Вони там, і вони темні. Що б не розбудило їх удома, тут воно їх не розбудило.
 
-    Nobody aboard has said much since. We all know what forty days would have cost us at home, with nobody there to hold.
+    Відтоді на борту мало хто говорить. Ми всі знаємо, чого б нам коштували сорок днів удома, якби нікому було втримати оборону.
 
-wg-lost-worlds-scrap-vestigia-priest = [italic]Daybook of a Vanguard priest.[/italic]
+wg-lost-worlds-scrap-vestigia-priest = [italic]Щоденник священника Авангарду.[/italic]
 
-    We came to see whether it was true, and it is. This is our fortress. I knew the chapel by its door before I had stepped through it.
+    Ми прийшли перевірити, чи це правда. Це правда. Це наша фортеця. Каплицю я впізнав за дверима, ще не переступивши порога.
 
-    There is a wall of names inside. Some of them I do not know, and some I buried myself. My own name is among them. I have read the date beside it four times, and I will not write it here.
+    Усередині стіна з іменами. Деяких я не знаю, а декого ховав сам. Серед них і моє ім’я. Я чотири рази прочитав дату біля нього. Тут її не запишу.
 
-wg-lost-worlds-scrap-oculus-log = [italic]Observation log, kept from orbit over Vestigia.[/italic]
+wg-lost-worlds-scrap-oculus-log = [italic]Журнал спостережень з орбіти Вестігії.[/italic]
 
-    The far world does not turn. It keeps one face to its star, burnt black at the centre, with a ring of desert around that and ice behind. From here it looks like an eye, and it is watching its sun.
+    Далекий світ не обертається. Він повернений до своєї зорі одним боком. У центрі випалений до чорноти, довкола кільце пустелі, за ним крига. Звідси він схожий на око й дивиться на своє сонце.
 
-    {"["}italic]Third week: The dark centre no longer faces the star. I have checked the mount twice. It faces us.[/italic]
+    {"["}italic]Третій тиждень. Темний центр уже не повернений до зорі. Я двічі перевірив кріплення приладу. Він повернений до нас.[/italic]
 
-wg-lost-worlds-scrap-oculus-mast = [italic]Stencilled on a sensor mast.[/italic]
+wg-lost-worlds-scrap-oculus-mast = [italic]Нанесено трафаретом на щоглу датчиків.[/italic]
 
-    DO NOT POINT THE DISH AT IT.
-    IT POINTS BACK.
+    НЕ НАВОДЬТЕ НА НЬОГО АНТЕНУ.
+    ВІН НАВОДИТЬСЯ У ВІДПОВІДЬ.
 
-wg-lost-worlds-scrap-noctis-tally = [italic]Lamp-keeper's tally, Noctis.[/italic]
+wg-lost-worlds-scrap-noctis-tally = [italic]Записи доглядача ламп, Ноктіс.[/italic]
 
-    The sun went out in my grandmother's time. Nobody left, because there was nowhere left to go. The groves give light enough to read by, and we count our years by them now.
+    Сонце згасло ще за моєї бабусі. Ніхто не пішов, бо йти було нікуди. Гаї дають досить світла, щоб читати. Тепер ми рахуємо за ними роки.
 
-    If anyone finds this, I would like it known that we were not unhappy. We kept the lamps, and we kept each other.
+    Якщо хтось знайде це, хочу, щоб знали: ми не були нещасними. Ми берегли лампи й одне одного.
 
-wg-lost-worlds-scrap-noctis-fire = [italic]Cut into shadow-stone at the edge of a grove.[/italic]
+wg-lost-worlds-scrap-noctis-fire = [italic]Вирізано на тіньовому камені на краю гаю.[/italic]
 
-    CARRY NO FIRE AMONG THE TREES.
-    THEY TURN TO LOOK AT IT.
+    НЕ НЕСІТЬ ВОГОНЬ МІЖ ДЕРЕВА.
+    ВОНИ ПОВЕРТАЮТЬСЯ, ЩОБ ПОДИВИТИСЯ НА НЬОГО.
 
-wg-lost-worlds-scrap-fracta-grant = [italic]Grant of the Grand Vizier to the foundry guilds of Fracta. Final page.[/italic]
+wg-lost-worlds-scrap-fracta-grant = [italic]Грамота великого візира ливарним гільдіям Фракти. Остання сторінка.[/italic]
 
-    {"."}..and the guilds shall hold, for as long as the Dynasty endures, all rights to the ore beneath the surface, to any depth.
+    {"."}..і доки стоятиме Династія, гільдії матимуть усі права на руду під поверхнею, на будь-якій глибині.
 
-    {"["}italic]Added below, in another hand: Depth reached: all of it. See what is left of the map.[/italic]
+    {"["}italic]Дописано внизу іншою рукою: дісталися всієї глибини. Погляньте, що лишилося від карти.[/italic]
 
-wg-lost-worlds-scrap-fracta-shift = [italic]Shift log, number nine shaft.[/italic]
+wg-lost-worlds-scrap-fracta-shift = [italic]Журнал зміни, шахта номер дев’ять.[/italic]
 
-    The core sample came up warm. The geologist says the readings can only mean one thing. We are drilling toward something that is drilling back.
+    Керн витягли теплим. Геологиня каже, що покази означають тільки одне. Ми буримо до чогось, що бурить нам назустріч.
 
-    The shift boss reminded her that we are paid by the metre.
+    Начальник зміни нагадав їй, що нам платять за метр.
 
-wg-lost-worlds-scrap-ignis-note = [italic]Prospector's note, left for whoever comes next.[/italic]
+wg-lost-worlds-scrap-ignis-note = [italic]Запис розвідника, залишений для наступних прибулих.[/italic]
 
-    Do not land there. The plates move. I watched one go under with our lander on it, in the time it takes to light a pipe.
+    Не сідайте там. Плити рухаються. Я бачив, як одна пішла під поверхню з нашим посадковим апаратом. Приблизно за той час, що потрібен, аби розпалити люльку.
 
-    From orbit, the bright seams look narrow enough to step across. They are the places where it opens.
+    З орбіти світлі шви здаються такими вузькими, що їх можна переступити. Саме там воно й розкривається.
 
-wg-lost-worlds-scrap-amoena-letter = [italic]Settler's letter, never sent.[/italic]
+wg-lost-worlds-scrap-amoena-letter = [italic]Ненадісланий лист поселенця.[/italic]
 
-    It is day nine, and nothing has gone wrong. The water is clean, and the deer come up to the fence. Nobody has had a bad dream since we landed.
+    День дев’ятий, і досі нічого не пішло шкереберть. Вода чиста, олені підходять до паркану. Нікому не снилися кошмари відтоді, як ми сіли.
 
-    I want it written down that this frightens me more than anything I saw in the Unmooring. A place that asks nothing of you is waiting for something.
+    Хочу, щоб лишився запис: це лякає мене більше за все, що я бачив під час Роз’єднання. Місце, яке нічого від тебе не просить, чогось чекає.
 
-wg-lost-worlds-scrap-amoena-door = [italic]Notice on the meeting-house door.[/italic]
+wg-lost-worlds-scrap-amoena-door = [italic]Оголошення на дверях будинку зборів.[/italic]
 
-    The boat lifts at noon for anyone who still wishes to go home.
+    Човен злітає опівдні. Може сісти кожен, хто ще хоче додому.
 
-    {"["}italic]Nobody came. The boat still stands on the green, and somebody keeps the grass short around it.[/italic]
+    {"["}italic]Ніхто не прийшов. Човен стоїть на вигоні, й хтось довкола нього підстригає траву.[/italic]
 
-wg-lost-worlds-scrap-pelagus-line = [italic]Sounding record, survey cutter.[/italic]
+wg-lost-worlds-scrap-pelagus-line = [italic]Запис проміру глибини, розвідувальний катер.[/italic]
 
-    We paid out eleven kilometres of line, and it was still running when we cut it.
+    Ми випустили одинадцять кілометрів ліня. Коли його перерізали, він і далі розмотувався.
 
-    Something had taken the weight off it at nine.
+    На дев’ятому кілометрі щось зняло з нього грузило.
 
-wg-lost-worlds-scrap-vallum-dispatch = [italic]United Nations field dispatch, addressed to the UNS Mandate.[/italic]
+wg-lost-worlds-scrap-vallum-dispatch = [italic]Польова депеша ООН, адресована UNS «Мандат».[/italic]
 
-    We request relief. We have requested it before. The Mandate has not answered since before I was commissioned.
+    Просимо заміни. Ми вже просили. «Мандат» не відповідає ще з часів, коли мене не було в офіцерах.
 
-    My commission was signed in this trench, by an officer who had been commissioned here too.
+    Мій офіцерський патент підписали в цьому окопі. Підписав офіцер, який теж отримав звання тут.
 
-    We are sent shells, bread, and replacements without end. We have never once been sent an order to stop.
+    Нам без кінця шлють снаряди, хліб і поповнення. Нам жодного разу не надіслали наказу припинити.
 
-wg-lost-worlds-scrap-vallum-letter = [italic]Letter of a Rahkshan, to be carried to Helios if anyone is ever sent.[/italic]
+wg-lost-worlds-scrap-vallum-letter = [italic]Лист рахшана. Доправити на «Геліос», якщо когось колись пошлють.[/italic]
 
-    To my son, if there are still sons at Helios. They tell us the fortress stands. I have never seen it, and neither had my father.
+    Синові, якщо на «Геліосі» ще є сини. Кажуть, фортеця стоїть. Я її ніколи не бачив. І батько мій не бачив.
 
-    The Sultan's last word to us was to hold. Nobody has come to tell us that we may stop. We will be here when they do.
+    Останній наказ Султанки був триматися. Ніхто не прийшов сказати, що можна припинити. Коли прийдуть, ми будемо тут.
 
-wg-lost-worlds-scrap-vallum-paper = [italic]Trench newspaper, The Duckboard. One page survives.[/italic]
+wg-lost-worlds-scrap-vallum-paper = [italic]Окопна газета «Настил». Збереглася одна сторінка.[/italic]
 
-    WEATHER: rain. TOMORROW: rain. ADVANCE: eleven metres, given back on Tuesday.
+    ПОГОДА: дощ. ЗАВТРА: дощ. ПРОСУНУЛИСЯ: на одинадцять метрів, віддали їх у вівторок.
 
-    LOST: one sky, grey, last seen by a man now dead. The finder need not return it. We would not know what to do with it.
+    ЗАГУБЛЕНО: одне сіре небо. Востаннє його бачив чоловік, нині мертвий. Хто знайде, може не повертати. Ми не знатимемо, що з ним робити.
 
-wg-lost-worlds-scrap-vallum-shield = [italic]Chalked on a dugout beam, in two hands.[/italic]
+wg-lost-worlds-scrap-vallum-shield = [italic]Написано крейдою на балці бліндажа двома почерками.[/italic]
 
-    The shield is there to keep us in.
+    Щит стоїть, щоб нас не випустити.
 
-    {"["}italic]Beneath it, in the other army's script: The shield is there to keep it in.[/italic]
+    {"["}italic]Нижче, почерком з іншої армії: щит стоїть, щоб його не випустити.[/italic]
 
-wg-lost-worlds-scrap-returned = [italic]Letter addressed to the mines on Fracta. Taken from the outer ports drawer of the post office in Crocus.[/italic]
+wg-lost-worlds-scrap-returned = [italic]Лист до шахт Фракти. Взято із шухляди зовнішніх портів у поштовому відділенні Крокуса.[/italic]
 
-    Leyla, this is the ninth letter I have sent to the mines. The clerk takes each one, stamps it, and puts it in the drawer. We both know that no ship calls there. I write them all the same.
+    Лейло, це дев’ятий лист, який я шлю на шахти. Поштар бере кожен, ставить печатку й кладе в шухляду. Ми обоє знаємо, що туди не заходить жодне судно. А я все одно пишу.
 
-    Your brother has grown taller than you. Your coat is still by the door, where you left it. Come home, or send me one word, and I will ask for nothing else.
+    Твій брат уже вищий за тебе. Твоє пальто досі біля дверей, де ти його залишила. Повертайся додому або напиши мені хоч слово, й більше я нічого не проситиму.
 
-wg-lost-worlds-scrap-petition = [italic]Petition to the Grand Vizier, signed by forty households of Crocus. Unanswered.[/italic]
+wg-lost-worlds-scrap-petition = [italic]Прохання до великого візира, підписане сорока родинами Крокуса. Без відповіді.[/italic]
 
-    We ask leave to hire a ship and go past the anchors to look for our own. We know the danger, and we do not ask the Vanguard to come with us.
+    Просимо дозволу найняти судно й вирушити за якорі шукати своїх. Ми знаємо про небезпеку й не просимо Авангард летіти з нами.
 
-    We ask only that it not be forbidden. We waited for as long as we were told to wait, and then we waited that long again.
+    Просимо лише не забороняти нам цього. Ми чекали стільки, скільки нам наказали. А тоді чекали ще стільки ж.
 
-wg-lost-worlds-scrap-marine = [italic]Marine's letter, written aboard the Halcyon and never posted.[/italic]
+wg-lost-worlds-scrap-marine = [italic]Лист морського піхотинця, написаний на «Гальсіоні» й так і не надісланий.[/italic]
 
-    Danny, they read the roll of the edge fleet again at muster. Your ship is still on it, and the word beside her is still overdue. Everyone on that deck hears the word differently. I hear it the way it is written.
+    Денні, на шикуванні знову зачитали список прикордонного флоту. Твоє судно досі там, а поруч досі написано «спізнюється». Кожен на тій палубі чує це слово по-своєму. Я чую його так, як воно написане.
 
-    A salvager says there is a world past the anchors where marines are still fighting. I gave him a month's pay for the bearing. If that is you, keep your head down. I am coming.
+    Збирач брухту каже, що за якорями є світ, де морська піхота досі воює. Я віддав йому місячну платню за пеленг. Якщо то ви, не висовуйся. Я вже йду.
 
-wg-lost-worlds-scrap-board = [italic]Note pinned to a board on the docks of Caelestinus Central.[/italic]
+wg-lost-worlds-scrap-board = [italic]Записка, пришпилена до дошки на причалах Центрального Целестінуса.[/italic]
 
-    Wanted: any chart, log, slate, or scrap that names the outer worlds. I pay well, and I will not ask where it came from. The Bench need not hear of it.
+    ШУКАЮ карти, журнали, планшети й клаптики записів, де згадано зовнішні світи. Плачу добре й не питаю, звідки це взялося. Суду знати не треба.
 
-    I am not a collector. My wife was on Noctis when the sun fell. Leave word with the cook at the Union canteen.
+    Я не колекціонер. Моя дружина була на Ноктісі, коли впало сонце. Залиште повідомлення кухареві в їдальні Спілки.
 
-wg-lost-worlds-scrap-casualty = [italic]Vanguard casualty form, filled in and never filed.[/italic]
+wg-lost-worlds-scrap-casualty = [italic]Бланк втрат Авангарду, заповнений і так і не поданий.[/italic]
 
-    Name: Darius, Rahkshan. Posting: the outer garrison. Status:
+    Ім’я: Дарій, рахшан. Місце служби: зовнішній гарнізон. Статус:
 
-    {"["}italic]The clerk has written "fallen" and struck it out, and then "missing" and struck that out too. The last word on the line is "posted". Nobody has struck it out, and his pay is still entered.[/italic]
+    {"["}italic]Писар написав «полеглий» і викреслив. Тоді написав «зниклий» і теж викреслив. Останнє слово в рядку — «відряджений». Його ніхто не закреслив. Платню йому досі нараховують.[/italic]
 
-wg-lost-worlds-scrap-drawing = [italic]Child's drawing of a house, with a note on the back in an adult's hand.[/italic]
+wg-lost-worlds-scrap-drawing = [italic]Дитячий малюнок будинку. На звороті запис дорослим почерком.[/italic]
 
-    She has drawn the house, the dog, and the four of us. I have not yet told her that her father's convoy was on the outer lanes when the sun fell.
+    Вона намалювала будинок, собаку й нас чотирьох. Я ще не сказала їй, що батьків конвой був на зовнішніх маршрутах, коли впало сонце.
 
-    She asks every evening when the ship comes in. I tell her that it will be soon. I do not know how many more evenings I can say it.
+    Щовечора вона питає, коли прибуде судно. Я кажу, що скоро. Не знаю, скільки ще вечорів зможу так казати.
 
 wg-lost-worlds-scrap-one-short = [italic]Last entry in a ship's log. The hull's name has been scratched out.[/italic]
 
