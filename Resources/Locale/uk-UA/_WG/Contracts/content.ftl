@@ -1,353 +1,353 @@
 ## Contractors
 
-wg-contractor-cael-port = Caelestinus Port Authority
-wg-contractor-cael-port-desc = Moves the sector's mail and freight out of Caelestinus Central and pays on time.
-wg-contractor-cael-marshals = The Bench
-wg-contractor-cael-marshals-desc = Keeps the lanes around Central clear of raiders, smugglers and bail jumpers.
-wg-contractor-mmc = Mieyo Manufacturing Concern
-wg-contractor-mmc-desc = MMC Hokkaido buys ore by the crate and pays crews to keep claim jumpers away.
-wg-contractor-sevastopol = Sevastopol Data Storage
-wg-contractor-sevastopol-desc = Keeps the sector's records. It wants its data moved by hand and never read.
-wg-contractor-stellar-blessing = Stellar Blessing Colony Board
-wg-contractor-stellar-blessing-desc = A colony ship of UN civilians building a new settlement from nothing.
-wg-contractor-halcyon = TSFMC Logistics Command
-wg-contractor-halcyon-desc = Supplies the Marine Corps aboard the Halcyon and pays crews to hunt pirates.
-wg-contractor-camelot = Camelot Harbourmaster
-wg-contractor-camelot-desc = Keeps distant Freeport Camelot fed, fuelled and trading.
-wg-contractor-anomalous-lab = Anomalous Lab Directorate
-wg-contractor-anomalous-lab-desc = An independent research station that pays well for anything strange, as long as it arrives intact.
+wg-contractor-cael-port = Портова адміністрація Целестінуса
+wg-contractor-cael-port-desc = Розвозить пошту й вантажі з Центрального Целестінуса по всьому сектору. Платить вчасно.
+wg-contractor-cael-marshals = Суд
+wg-contractor-cael-marshals-desc = Захищає маршрути довкола Центральної від рейдерів, контрабандистів і втікачів з-під застави.
+wg-contractor-mmc = Виробничий концерн Mieyo
+wg-contractor-mmc-desc = ММК на Хоккайдо купує руду ящиками й платить екіпажам за охорону видобувних ділянок.
+wg-contractor-sevastopol = Центр зберігання даних «Севастополь»
+wg-contractor-sevastopol-desc = Зберігає записи сектора. Вимагає, щоб дані переносили в руках і не читали.
+wg-contractor-stellar-blessing = Рада колонії «Зоряне благословення»
+wg-contractor-stellar-blessing-desc = Колоніальний корабель із цивільними ООН. Вони будують поселення з нуля.
+wg-contractor-halcyon = Командування постачання морської піхоти ТСФ
+wg-contractor-halcyon-desc = Постачає припаси морпіхам на «Гальсіоні» й платить екіпажам за полювання на піратів.
+wg-contractor-camelot = Начальник порту Камелота
+wg-contractor-camelot-desc = Забезпечує далекий Вільний порт Камелот харчами й пальним та підтримує торгівлю.
+wg-contractor-anomalous-lab = Дирекція Аномальної лабораторії
+wg-contractor-anomalous-lab-desc = Незалежна дослідницька станція. Добре платить за дивні знахідки, якщо ті прибувають цілими.
 
 ## Bounty targets
 
-wg-contract-target-skip = Bail jumper {$designation}
-wg-contract-target-data-thief = Data thief {$designation}
-wg-contract-target-claim-jumper = Claim jumpers {$designation}
-wg-contract-target-smuggler = Smuggler {$designation}
-wg-contract-target-lone-raider = Lone raider {$designation}
-wg-contract-target-raider-pair = Raider pair {$designation}
-wg-contract-target-gunship = Raider gunship {$designation}
-wg-contract-target-warlord = Warlord {$designation}
+wg-contract-target-skip = Втікач з-під застави {$designation}
+wg-contract-target-data-thief = Крадій даних {$designation}
+wg-contract-target-claim-jumper = Загарбники ділянки {$designation}
+wg-contract-target-smuggler = Контрабандист {$designation}
+wg-contract-target-lone-raider = Самотній рейдер {$designation}
+wg-contract-target-raider-pair = Пара рейдерів {$designation}
+wg-contract-target-gunship = Рейдерська канонерка {$designation}
+wg-contract-target-warlord = Ватажок рейдерів {$designation}
 
-wg-contract-goods-anomaly-core = anomaly cores
+wg-contract-goods-anomaly-core = ядра аномалій
 
 ## Caelestinus Port Authority
 
-wg-contract-cael-parcel-run = Parcel run to {$destination}
+wg-contract-cael-parcel-run = Пакунки для «{$destination}»
 wg-contract-cael-parcel-run-brief = {$count ->
-    [one] A sealed parcel is waiting at the board for {$destination}.
-   *[other] {$count} sealed parcels are waiting at the board for {$destination}.
-} Any shuttle can carry this order. {$count ->
-    [one] Carry the parcel onto the station to complete delivery.
-   *[other] Carry the parcels onto the station to complete delivery.
+    [1] Біля дошки чекає запечатаний пакунок для «{$destination}».
+   *[other] Біля дошки чекають запечатані пакунки ({$count} шт.) для «{$destination}».
+} Підійде будь-який шатл. {$count ->
+    [1] Щоб завершити доставку, занесіть пакунок на станцію.
+   *[other] Щоб завершити доставку, занесіть пакунки на станцію.
 }
 
-wg-contract-cael-priority-mail = Priority mail for {$destination}
-wg-contract-cael-priority-mail-brief = Rush delivery to {$destination}, {$km} km away. There are {$count} parcels and a tight deadline. A small, fast shuttle will do.
+wg-contract-cael-priority-mail = Термінова пошта для «{$destination}»
+wg-contract-cael-priority-mail-brief = Термінова доставка до «{$destination}», за {$km} км. Пакунків — {$count}, часу обмаль. Підійде невеликий швидкий шатл.
 
-wg-contract-cael-fragile = Fragile goods to {$destination}
+wg-contract-cael-fragile = Крихкий вантаж для «{$destination}»
 wg-contract-cael-fragile-brief = {$count ->
-    [one] A fragile parcel goes
-   *[other] {$count} fragile parcels go
-} to {$destination}. {$count ->
-    [one] You'll need to leave a deposit for the insured parcel. Keep it out of harm's way.
-   *[other] You'll need to leave a deposit for the insured parcels. Keep them out of harm's way.
+    [1] Крихкий пакунок
+   *[other] Крихкі пакунки ({$count} шт.)
+} для «{$destination}». {$count ->
+    [1] За застрахований пакунок треба внести заставу. Бережіть його від пошкоджень.
+   *[other] За застраховані пакунки треба внести заставу. Бережіть їх від пошкоджень.
 }
 
-wg-contract-cael-general-freight = General freight to {$destination}
-wg-contract-cael-general-freight-brief = Load {$count} crates of supplies at the board and unload them aboard {$destination}, {$km} km away. Allow room in your hold.
+wg-contract-cael-general-freight = Вантаж для «{$destination}»
+wg-contract-cael-general-freight-brief = Завантажте біля дошки {$count} ящ. припасів та розвантажте їх на станції «{$destination}», за {$km} км. Передбачте місце в трюмі.
 
-wg-contract-cael-inbound-freight = Freight pickup at {$origin}
-wg-contract-cael-inbound-freight-brief = Central's machine parts are ready at {$origin}. Make room for {$count} crates and bring them back to Caelestinus Central.
+wg-contract-cael-inbound-freight = Забрати вантаж із «{$origin}»
+wg-contract-cael-inbound-freight-brief = Запчастини для Центральної готові на станції «{$origin}». Звільніть місце під {$count} ящ. і привезіть їх на Центральний Целестінус.
 
-wg-contract-cael-bulk-freight = Bulk freight to {$destination}
-wg-contract-cael-bulk-freight-brief = Haul {$count} crates of heavy equipment to {$destination}, {$km} km away. We recommend a freighter. Cargo deposit required.
+wg-contract-cael-bulk-freight = Велика партія вантажу для «{$destination}»
+wg-contract-cael-bulk-freight-brief = Доставте {$count} ящ. важкого обладнання до «{$destination}», за {$km} км. Радимо вантажне судно. За вантаж треба внести заставу.
 
-wg-contract-cael-luxury-convoy = Insured convoy to {$destination}
-wg-contract-cael-luxury-convoy-brief = Deliver {$count} crates of luxury goods to {$destination}. The insurer requires a large deposit. Consider bringing an escort.
+wg-contract-cael-luxury-convoy = Застрахований вантаж для «{$destination}»
+wg-contract-cael-luxury-convoy-brief = Доставте {$count} ящ. предметів розкоші до «{$destination}». Страховик вимагає великої застави. Подумайте про супровід.
 
-wg-contract-cael-station-stores = Station stores for Central
-wg-contract-cael-station-stores-brief = Maintenance needs {$goods}. Fill the manifest parcel from the board and carry it aboard Central.
+wg-contract-cael-station-stores = Припаси для Центральної
+wg-contract-cael-station-stores-brief = Службі обслуговування потрібні {$goods}. Наповніть пакунок із маніфестом, який видають біля дошки, і привезіть його на Центральну.
 
-wg-contract-cael-medical-stock = Medical stock for Central
-wg-contract-cael-medical-stock-brief = Central's infirmary is running low on {$goods}. Fill the manifest parcel and carry it aboard Central.
+wg-contract-cael-medical-stock = Медичні припаси для Центральної
+wg-contract-cael-medical-stock-brief = У медпункті Центральної закінчуються {$goods}. Наповніть пакунок із маніфестом і доставте його на Центральну.
 
 ## The Bench
 
-wg-contract-marshal-skip = Bail jumper near {$home}
-wg-contract-marshal-skip-brief = {$target} skipped a hearing. Their unarmed shuttle was last seen about {$km} km from {$home}. Disable or destroy it. Expect them to run.
+wg-contract-marshal-skip = Втікач з-під застави поблизу «{$home}»
+wg-contract-marshal-skip-brief = «{$target}» не з’явився на слухання. Неозброєний шатл востаннє бачили приблизно за {$km} км від «{$home}». Виведіть шатл із ладу або знищіть його. Імовірна спроба втечі.
 
-wg-contract-marshal-smuggler = Smuggler run near {$home}
-wg-contract-marshal-smuggler-brief = {$target} is moving contraband through the lanes around {$home} in a lightly armed runner. Expect them to run and to shoot back. Destroy the ship.
+wg-contract-marshal-smuggler = Контрабанда поблизу «{$home}»
+wg-contract-marshal-smuggler-brief = «{$target}» перевозить контрабанду маршрутами довкола «{$home}» на легкому озброєному судні. Очікуйте втечі й вогню у відповідь. Знищіть судно.
 
-wg-contract-marshal-raiders = Raider pair near {$home}
-wg-contract-marshal-raiders-brief = Two raiders are firing on passing ships about {$km} km from {$home}. Destroy both ships to reopen the lane.
+wg-contract-marshal-raiders = Пара рейдерів поблизу «{$home}»
+wg-contract-marshal-raiders-brief = Два рейдери обстрілюють судна приблизно за {$km} км від «{$home}». Знищіть обидва кораблі, щоб відкрити маршрут.
 
-wg-contract-marshal-gunship = Raider gunship near {$home}
-wg-contract-marshal-gunship-brief = A Reaver gunship is boarding traffic about {$km} km from {$home}. The Bench needs an armed crew to clear the lane. Deposit required.
+wg-contract-marshal-gunship = Рейдерська канонерка поблизу «{$home}»
+wg-contract-marshal-gunship-brief = Канонерка рейверів бере судна на абордаж приблизно за {$km} км від «{$home}». Суду потрібен озброєний екіпаж, щоб очистити маршрут. Потрібна застава.
 
-wg-contract-marshal-warlord = Warlord sighted near {$home}
-wg-contract-marshal-warlord-brief = Last sighting of {$target} was about {$km} km from {$home}. Expect a heavy warship with a veteran crew. Bring a crewed warship of your own. You can keep the wreck.
+wg-contract-marshal-warlord = Помічено ватажка біля «{$home}»
+wg-contract-marshal-warlord-brief = «{$target}» востаннє бачили приблизно за {$km} км від «{$home}». Очікуйте важкий бойовий корабель із досвідченим екіпажем. Беріть власний бойовий корабель з екіпажем. Уламки можете залишити собі.
 
-wg-contract-marshal-evidence = Evidence recovery
-wg-contract-marshal-evidence-brief = Recover the cargo manifest from a smuggler's wreck about {$km} km from {$home}. Bring it to the board as evidence for the Bench. There may still be people aboard.
+wg-contract-marshal-evidence = Вилучення доказів
+wg-contract-marshal-evidence-brief = Заберіть вантажний маніфест з уламків судна контрабандиста, приблизно за {$km} км від «{$home}». Привезіть маніфест до дошки як доказ для Суду. На борту ще можуть бути люди.
 
 ## Mieyo Manufacturing Concern
 
-wg-contract-mmc-iron-quota = Iron quota for Hokkaido
-wg-contract-mmc-iron-quota-brief = MMC's smelters want {$goods}. Mine it, fill the manifest parcel from the board and carry it aboard Hokkaido. Any mining shuttle can do this.
+wg-contract-mmc-iron-quota = Квота заліза для Хоккайдо
+wg-contract-mmc-iron-quota-brief = Ливарням ММК потрібні {$goods}. Видобудьте руду, наповніть пакунок із маніфестом, виданий біля дошки, і привезіть його на Хоккайдо. Підійде будь-який видобувний шатл.
 
-wg-contract-mmc-bulk-minerals = Bulk minerals for Hokkaido
-wg-contract-mmc-bulk-minerals-brief = Hokkaido's process lines need {$goods}. Fill the manifest parcel and carry it aboard Hokkaido.
+wg-contract-mmc-bulk-minerals = Партія мінералів для Хоккайдо
+wg-contract-mmc-bulk-minerals-brief = Переробним лініям Хоккайдо потрібні {$goods}. Наповніть пакунок із маніфестом і доставте його на станцію.
 
-wg-contract-mmc-precious-ore = Precious ore for Hokkaido
-wg-contract-mmc-precious-ore-brief = MMC is buying {$goods} above market. The metallic rocks further out hold the most. Fill the manifest parcel and carry it aboard Hokkaido.
+wg-contract-mmc-precious-ore = Коштовна руда для Хоккайдо
+wg-contract-mmc-precious-ore-brief = ММК купує {$goods} за ціною вище ринкової. Найбільше руди в металевих астероїдах далі від центру. Наповніть пакунок із маніфестом і доставте його на Хоккайдо.
 
-wg-contract-mmc-plasma-ore = Plasma ore for Hokkaido
-wg-contract-mmc-plasma-ore-brief = Hokkaido's refinery is short of {$goods}. Fill the manifest parcel and carry it aboard the station.
+wg-contract-mmc-plasma-ore = Плазмова руда для Хоккайдо
+wg-contract-mmc-plasma-ore-brief = Переробному заводу Хоккайдо бракує {$goods}. Наповніть пакунок із маніфестом і привезіть його на станцію.
 
-wg-contract-mmc-lithium = Lithium contract
-wg-contract-mmc-lithium-brief = MMC needs {$goods} for cell production, and lithium is scarce. Look for it in chromite asteroids. Fill the manifest parcel and carry it aboard Hokkaido.
+wg-contract-mmc-lithium = Контракт на літій
+wg-contract-mmc-lithium-brief = Для виробництва елементів живлення ММК потрібні {$goods}, а літію мало. Шукайте його в хромітових астероїдах. Наповніть пакунок із маніфестом і привезіть його на Хоккайдо.
 
-wg-contract-mmc-rare-ore = Rare ore order
-wg-contract-mmc-rare-ore-brief = MMC has a special order for {$goods}. Allow extra time to find the materials. Carry the filled manifest parcel aboard Hokkaido.
+wg-contract-mmc-rare-ore = Замовлення рідкісної руди
+wg-contract-mmc-rare-ore-brief = ММК має спеціальне замовлення на {$goods}. Закладіть більше часу на пошуки матеріалів. Привезіть наповнений пакунок із маніфестом на Хоккайдо.
 
-wg-contract-mmc-refined = Refined stock for Hokkaido
-wg-contract-mmc-refined-brief = MMC's fabricators want finished stock: {$goods}. Smelt it, buy it or print it. Fill the manifest parcel and carry it aboard Hokkaido.
+wg-contract-mmc-refined = Перероблені матеріали для Хоккайдо
+wg-contract-mmc-refined-brief = Виробництву ММК потрібні готові матеріали: {$goods}. Виплавте, купіть або надрукуйте їх. Наповніть пакунок із маніфестом і доставте його на Хоккайдо.
 
-wg-contract-mmc-machine-parts = Machine parts for Hokkaido
-wg-contract-mmc-machine-parts-brief = Load {$count} crates of drill and conveyor parts at the board. You'll need cargo space for the trip to Hokkaido, {$km} km away.
+wg-contract-mmc-machine-parts = Запчастини для Хоккайдо
+wg-contract-mmc-machine-parts-brief = Завантажте біля дошки {$count} ящ. деталей для бурів і конвеєрів. Передбачте місце в трюмі. До Хоккайдо {$km} км.
 
-wg-contract-mmc-claim-jumpers = Claim jumpers near Hokkaido
-wg-contract-mmc-claim-jumpers-brief = {$target} have parked a gun-fitted hull on an MMC claim about {$km} km from Hokkaido, and they warn off anyone who comes near. Remove them. A lightly armed civilian ship can manage it if it keeps moving.
+wg-contract-mmc-claim-jumpers = Загарбники ділянки біля Хоккайдо
+wg-contract-mmc-claim-jumpers-brief = «{$target}» поставили озброєне судно на ділянці ММК приблизно за {$km} км від Хоккайдо й відганяють усіх, хто наближається. Виженіть їх. Легкоозброєне цивільне судно впорається, якщо не стоятиме на місці.
 
-wg-contract-mmc-survey-recorder = Lost survey craft
-wg-contract-mmc-survey-recorder-brief = MMC lost contact with a survey craft about {$km} km out from Hokkaido. Recover the flight recorder from its wreck and bring it to Hokkaido.
+wg-contract-mmc-survey-recorder = Втрачене дослідницьке судно
+wg-contract-mmc-survey-recorder-brief = ММК втратила зв’язок із дослідницьким судном приблизно за {$km} км від Хоккайдо. Заберіть з уламків бортовий самописець і привезіть його на Хоккайдо.
 
 ## Sevastopol Data Storage
 
-wg-contract-sev-data-courier = Data courier to {$destination}
+wg-contract-sev-data-courier = Доставка даних до «{$destination}»
 wg-contract-sev-data-courier-brief = {$count ->
-    [one] An encrypted data case is
-   *[other] {$count} encrypted data cases are
-} ready at Sevastopol for {$destination}. Collect the cargo there, carry it by hand and walk it aboard {$destination}.
+    [1] У Севастополі підготували зашифрований кейс із даними
+   *[other] У Севастополі підготували зашифровані кейси з даними ({$count} шт.)
+} для «{$destination}». Заберіть вантаж у Севастополі й доставте в руках на борт станції «{$destination}».
 
-wg-contract-sev-data-inbound = Archive transfer to Sevastopol
+wg-contract-sev-data-inbound = Дані для архіву Севастополя
 wg-contract-sev-data-inbound-brief = {$count ->
-    [one] A data case at the board is
-   *[other] {$count} data cases at the board are
-} bound for Sevastopol's archive, {$km} km out. The cargo travels by hand, so any shuttle will do.
+    [1] Біля дошки чекає кейс із даними
+   *[other] Біля дошки чекають кейси з даними ({$count} шт.)
+} для архіву Севастополя, за {$km} км. Вантаж переносять у руках. Підійде будь-який шатл.
 
-wg-contract-sev-secure-transfer = Secure transfer to {$destination}
-wg-contract-sev-secure-transfer-brief = Courier needed for {$count} encrypted cases from Sevastopol to {$destination}. The archive requires a deposit and a fast delivery.
+wg-contract-sev-secure-transfer = Захищена доставка до «{$destination}»
+wg-contract-sev-secure-transfer-brief = Потрібен кур’єр, щоб доставити {$count} зашифрованих кейсів із Севастополя до «{$destination}». Архів вимагає застави й швидкої доставки.
 
-wg-contract-sev-server-racks = Server racks for Sevastopol
-wg-contract-sev-server-racks-brief = Sevastopol is installing new racks. Load {$count} crates of hardware at the board and haul them {$km} km to the station.
+wg-contract-sev-server-racks = Серверні стійки для Севастополя
+wg-contract-sev-server-racks-brief = Севастополь установлює нові стійки. Завантажте {$count} ящ. обладнання біля дошки й доставте їх на станцію за {$km} км.
 
-wg-contract-sev-hardware = Hardware for Sevastopol
-wg-contract-sev-hardware-brief = Sevastopol's technicians need {$goods}. Fill the manifest parcel from the board and carry it aboard Sevastopol.
+wg-contract-sev-hardware = Обладнання для Севастополя
+wg-contract-sev-hardware-brief = Технікам Севастополя потрібні {$goods}. Наповніть пакунок із маніфестом, виданий біля дошки, й привезіть його на станцію.
 
-wg-contract-sev-core-recovery = Data core recovery
-wg-contract-sev-core-recovery-brief = A ship carrying Sevastopol storage cores broke up about {$km} km out from the station. Its telemetry says one core survived. Find it in the wreck and bring it home before someone else reads it.
+wg-contract-sev-core-recovery = Повернути ядро даних
+wg-contract-sev-core-recovery-brief = Корабель із ядрами даних Севастополя розпався приблизно за {$km} км від станції. За телеметрією, одне ядро вціліло. Знайдіть його серед уламків і привезіть на станцію, поки хтось інший не прочитав дані.
 
-wg-contract-sev-data-thief = Data thief near Sevastopol
-wg-contract-sev-data-thief-brief = {$target} walked out of Sevastopol with an archive and is running in an unarmed shuttle with one hired gun. Stop the ship. The data is not to leave the sector.
+wg-contract-sev-data-thief = Крадіжка даних біля Севастополя
+wg-contract-sev-data-thief-brief = «{$target}» викрав архів Севастополя й тікає на неозброєному шатлі з одним найманцем. Зупиніть шатл. Дані мають залишитися в секторі.
 
 ## Stellar Blessing Colony Board
 
-wg-contract-sb-colony-stores = Colony stores
-wg-contract-sb-colony-stores-brief = The Stellar Blessing needs {$goods}. Pick up a manifest parcel at the board, fill it and carry it aboard the colony. It's a short trip from Central.
+wg-contract-sb-colony-stores = Припаси для колонії
+wg-contract-sb-colony-stores-brief = «Зоряному благословенню» потрібні {$goods}. Заберіть пакунок із маніфестом біля дошки, наповніть його й привезіть на корабель колонії. Від Центральної летіти недалеко.
 
-wg-contract-sb-construction = Building stock for the colony
-wg-contract-sb-construction-brief = The colony is building out and needs {$goods}. Fill the manifest parcel and carry it aboard the Stellar Blessing.
+wg-contract-sb-construction = Будматеріали для колонії
+wg-contract-sb-construction-brief = Колонія розбудовується й потребує {$goods}. Наповніть пакунок із маніфестом і привезіть його на «Зоряне благословення».
 
-wg-contract-sb-settler-mail = Settlers' mail to {$destination}
+wg-contract-sb-settler-mail = Пошта поселенців до «{$destination}»
 wg-contract-sb-settler-mail-brief = {$count ->
-    [one] A parcel from the colonists is
-   *[other] {$count} parcels from the colonists are
-} waiting aboard the Stellar Blessing for {$destination}. The post travels by hand, so any shuttle will do.
+    [1] На «Зоряному благословенні» чекає пакунок від поселенців
+   *[other] На «Зоряному благословенні» чекають пакунки від поселенців ({$count} шт.)
+} для «{$destination}». Пошту переносять у руках. Підійде будь-який шатл.
 
-wg-contract-sb-inbound-supplies = Supplies for the colony
-wg-contract-sb-inbound-supplies-brief = Load {$count} crates at the board and deliver them to the Stellar Blessing. It's a short run, but you'll need cargo space.
+wg-contract-sb-inbound-supplies = Постачання колонії
+wg-contract-sb-inbound-supplies-brief = Завантажте біля дошки {$count} ящ. і доставте їх на «Зоряне благословення». Рейс короткий, але в трюмі має бути місце.
 
-wg-contract-sb-medical-relief = Medical relief from {$origin}
-wg-contract-sb-medical-relief-brief = {$origin} has set aside {$count} crates of medical supplies for the colony. Collect them there and bring them to the Stellar Blessing.
+wg-contract-sb-medical-relief = Медична допомога зі станції «{$origin}»
+wg-contract-sb-medical-relief-brief = На станції «{$origin}» відклали {$count} ящ. медичних припасів для колонії. Заберіть їх там і привезіть на «Зоряне благословення».
 
-wg-contract-sb-ore-quota = Ore for the colony foundry
-wg-contract-sb-ore-quota-brief = The colony foundry wants {$goods}. Fill the manifest parcel and carry it aboard the Stellar Blessing.
+wg-contract-sb-ore-quota = Руда для ливарні колонії
+wg-contract-sb-ore-quota-brief = Ливарні колонії потрібні {$goods}. Наповніть пакунок із маніфестом і привезіть його на «Зоряне благословення».
 
-wg-contract-sb-lost-shuttle = Missing colony shuttle
-wg-contract-sb-lost-shuttle-brief = A colonists' shuttle went missing about {$km} km from the Stellar Blessing. Their families want to know what happened. Bring back its flight recorder.
+wg-contract-sb-lost-shuttle = Зниклий шатл колонії
+wg-contract-sb-lost-shuttle-brief = Шатл поселенців зник приблизно за {$km} км від «Зоряного благословення». Родини хочуть знати, що сталося. Поверніть його бортовий самописець.
 
 ## TSFMC Logistics Command
 
-wg-contract-tsf-munitions = Munitions run to the Halcyon
-wg-contract-tsf-munitions-brief = {$count} crates of munitions for the Halcyon, {$km} km out. They're heavy, and they make you a target. A deposit is held against the load.
+wg-contract-tsf-munitions = Боєприпаси для «Гальсіона»
+wg-contract-tsf-munitions-brief = {$count} ящ. боєприпасів потрібно відвезти на «Гальсіон», за {$km} км. Ящики важкі, і з таким вантажем ви станете мішенню. За вантаж утримують заставу.
 
-wg-contract-tsf-reactor-parts = Reactor parts for the Halcyon
-wg-contract-tsf-reactor-parts-brief = The Halcyon's engineers are waiting for {$count} crates of reactor components. This bulk load calls for a freighter and an escort.
+wg-contract-tsf-reactor-parts = Деталі реактора для «Гальсіона»
+wg-contract-tsf-reactor-parts-brief = Інженери «Гальсіона» чекають на {$count} ящ. деталей реактора. Для такої партії потрібні вантажне судно й супровід.
 
-wg-contract-tsf-dispatches = Sealed dispatches to {$destination}
+wg-contract-tsf-dispatches = Запечатані депеші до «{$destination}»
 wg-contract-tsf-dispatches-brief = {$count ->
-    [one] A sealed dispatch
-   *[other] {$count} sealed dispatches
-} from the Halcyon for {$destination}. The deadline is tight. Collect {$count ->
-    [one] it
-   *[other] them
-} aboard the Halcyon and carry {$count ->
-    [one] it
-   *[other] them
-} by hand.
+    [1] Запечатана депеша
+   *[other] Запечатані депеші ({$count} шт.)
+} з «Гальсіона» для «{$destination}». Часу обмаль. Заберіть {$count ->
+    [1] її
+   *[other] їх
+} на «Гальсіоні» та доставте {$count ->
+    [1] її
+   *[other] їх
+} у руках.
 
-wg-contract-tsf-med-supply = Field medical supply
-wg-contract-tsf-med-supply-brief = The Corps' medics need {$goods}. Fill the manifest parcel from the board and carry it aboard the Halcyon.
+wg-contract-tsf-med-supply = Медичні припаси для загону
+wg-contract-tsf-med-supply-brief = Медикам Корпусу потрібні {$goods}. Наповніть пакунок із маніфестом, виданий біля дошки, і доставте його на «Гальсіон».
 
-wg-contract-tsf-armour-stock = Armour stock for the Halcyon
-wg-contract-tsf-armour-stock-brief = The Halcyon's fabricators want {$goods} for plating and munitions. Fill the manifest parcel and carry it aboard the Halcyon.
+wg-contract-tsf-armour-stock = Матеріали для броні «Гальсіона»
+wg-contract-tsf-armour-stock-brief = Виробничим лініям «Гальсіона» потрібні {$goods} для обшивки й боєприпасів. Наповніть пакунок із маніфестом і доставте його на корабель.
 
-wg-contract-tsf-raiders = Pirate sweep
-wg-contract-tsf-raiders-brief = Two raiders are attacking traffic about {$km} km from the Halcyon. The Corps is paying for both ships.
+wg-contract-tsf-raiders = Зачистка від піратів
+wg-contract-tsf-raiders-brief = Два рейдери нападають на судна приблизно за {$km} км від «Гальсіона». Корпус платить за обидва кораблі.
 
-wg-contract-tsf-gunship = Gunship interdiction
-wg-contract-tsf-gunship-brief = A Reaver gunship with a boarding crew is about {$km} km out from the Halcyon. Take this only in an armed ship with a crew aboard. Destroy it.
+wg-contract-tsf-gunship = Перехоплення канонерки
+wg-contract-tsf-gunship-brief = Канонерка рейверів з абордажним загоном приблизно за {$km} км від «Гальсіона». Беріться за завдання лише з озброєним кораблем та екіпажем на борту. Знищіть канонерку.
 
-wg-contract-tsf-recorder = Downed patrol recorder
-wg-contract-tsf-recorder-brief = A patrol craft was lost about {$km} km out from the Halcyon. Command wants its flight recorder back before anyone else listens to it. Expect the wreck to be dangerous.
+wg-contract-tsf-recorder = Самописець збитого патруля
+wg-contract-tsf-recorder-brief = Патрульне судно втрачено приблизно за {$km} км від «Гальсіона». Командування хоче повернути самописець, поки хтось не прослухав записи. В уламках може бути небезпечно.
 
 ## Camelot Harbourmaster
 
-wg-contract-camelot-provisions = Provisions for Camelot
-wg-contract-camelot-provisions-brief = The freeport's galleys need {$goods}. Fill the manifest parcel from the board and carry it aboard Camelot, {$km} km out.
+wg-contract-camelot-provisions = Провізія для Камелота
+wg-contract-camelot-provisions-brief = Камбузам Вільного порту потрібні {$goods}. Наповніть пакунок із маніфестом, виданий біля дошки, і привезіть його на Камелот, за {$km} км.
 
-wg-contract-camelot-fuel = Reactor fuel for Camelot
-wg-contract-camelot-fuel-brief = Camelot's reactors are running thin. Bring {$goods} in the manifest parcel and carry it aboard Camelot, {$km} km out.
+wg-contract-camelot-fuel = Реакторне пальне для Камелота
+wg-contract-camelot-fuel-brief = У реакторів Камелота закінчується пальне. Покладіть {$goods} у пакунок із маніфестом і доставте його на Камелот, за {$km} км.
 
-wg-contract-camelot-scrap-stock = Repair stock for Camelot
-wg-contract-camelot-scrap-stock-brief = Freeport maintenance needs {$goods}. Fill the manifest parcel and carry it aboard Camelot.
+wg-contract-camelot-scrap-stock = Ремонтні матеріали для Камелота
+wg-contract-camelot-scrap-stock-brief = Службі обслуговування Вільного порту потрібні {$goods}. Наповніть пакунок із маніфестом і привезіть його на Камелот.
 
-wg-contract-camelot-long-haul = Long haul to Camelot
-wg-contract-camelot-long-haul-brief = Haul {$count} crates of supplies to Freeport Camelot. Allow fuel and cargo space for a {$km} km trip.
+wg-contract-camelot-long-haul = Далекий рейс до Камелота
+wg-contract-camelot-long-haul-brief = Відвезіть {$count} ящ. припасів до Вільного порту Камелот. Запасіться пальним на {$km} км і звільніть місце в трюмі.
 
-wg-contract-camelot-exports = Camelot exports to {$destination}
-wg-contract-camelot-exports-brief = {$count} crates of the freeport's finest exports are waiting at Camelot for {$destination}. Collect them at Camelot and deliver them with the seals intact.
+wg-contract-camelot-exports = Експорт із Камелота до «{$destination}»
+wg-contract-camelot-exports-brief = На Камелоті чекають {$count} ящ. найкращих експортних товарів Вільного порту для «{$destination}». Заберіть їх із Камелота й доставте з цілими пломбами.
 
-wg-contract-camelot-parcel = Freeport mail to {$destination}
+wg-contract-camelot-parcel = Пошта Вільного порту до «{$destination}»
 wg-contract-camelot-parcel-brief = {$count ->
-    [one] A parcel at Camelot is
-   *[other] {$count} parcels at Camelot are
-} addressed to {$destination}. The post travels by hand.
+    [1] Пакунок на Камелоті адресовано станції
+   *[other] Пакунки на Камелоті ({$count} шт.) адресовано станції
+} «{$destination}». Пошту переносять у руках.
 
-wg-contract-camelot-smuggler = Smuggler near Camelot
-wg-contract-camelot-smuggler-brief = {$target} has been undercutting the freeport's traders with stolen goods. They fly a light runner near Camelot and will shoot back. Destroy the ship.
+wg-contract-camelot-smuggler = Контрабандист поблизу Камелота
+wg-contract-camelot-smuggler-brief = «{$target}» збиває ціни торговців Вільного порту краденим крамом. Поблизу Камелота літає на легкому судні й відкриє вогонь у відповідь. Знищіть судно.
 
-wg-contract-camelot-manifest = Lost freighter's manifest
-wg-contract-camelot-manifest-brief = A freighter bound for Camelot never arrived. Its wreck is about {$km} km out. Recover the cargo manifest for the insurers and bring it to Camelot.
+wg-contract-camelot-manifest = Маніфест зниклого вантажного судна
+wg-contract-camelot-manifest-brief = Вантажне судно, що прямувало до Камелота, не прибуло. Його уламки приблизно за {$km} км. Заберіть вантажний маніфест для страховиків і привезіть на Камелот.
 
 ## Anomalous Lab Directorate
 
-wg-contract-lab-samples = Sample courier to {$destination}
+wg-contract-lab-samples = Доставка зразків до «{$destination}»
 wg-contract-lab-samples-brief = {$count ->
-    [one] A sealed sample case
-   *[other] {$count} sealed sample cases
-} from the Anomalous Lab for {$destination}. Collect the cargo at the Lab and carry it by hand. {$count ->
-    [one] It hums.
-   *[other] They hum.
-} That's normal.
+    [1] Запечатаний кейс зі зразком
+   *[other] Запечатані кейси зі зразками ({$count} шт.)
+} з Аномальної лабораторії для «{$destination}». Заберіть вантаж у лабораторії та несіть у руках. {$count ->
+    [1] Кейс гуде.
+   *[other] Кейси гудуть.
+} Так і має бути.
 
-wg-contract-lab-instruments = Instruments for the Lab
-wg-contract-lab-instruments-brief = Load {$count} crates of instruments and reagents at the board. Reserve space in your hold for the {$km} km trip to the Anomalous Lab.
+wg-contract-lab-instruments = Прилади для лабораторії
+wg-contract-lab-instruments-brief = Завантажте біля дошки {$count} ящ. із приладами й реагентами. Звільніть місце в трюмі. До Аномальної лабораторії {$km} км.
 
-wg-contract-lab-cores = Anomaly cores wanted
-wg-contract-lab-cores-brief = The Lab wants {$goods}, of any kind, as long as they are intact. Fill the manifest parcel from the board and carry it aboard the Anomalous Lab.
+wg-contract-lab-cores = Потрібні ядра аномалій
+wg-contract-lab-cores-brief = Лабораторії потрібні {$goods} будь-якого типу, аби цілі. Наповніть пакунок із маніфестом, виданий біля дошки, та привезіть його в Аномальну лабораторію.
 
-wg-contract-lab-fragments = Artifact fragments wanted
-wg-contract-lab-fragments-brief = The Lab is piecing an artifact back together and needs {$goods}. Salvage turns them up. Fill the manifest parcel and carry it aboard the Anomalous Lab.
+wg-contract-lab-fragments = Потрібні фрагменти артефактів
+wg-contract-lab-fragments-brief = Лабораторія збирає артефакт і потребує {$goods}. Їх можна знайти серед уламків. Наповніть пакунок із маніфестом та привезіть його в Аномальну лабораторію.
 
-wg-contract-lab-materials = Lab materials
-wg-contract-lab-materials-brief = The Lab's fabricators need {$goods}. Fill the manifest parcel and carry it aboard the Anomalous Lab.
+wg-contract-lab-materials = Матеріали для лабораторії
+wg-contract-lab-materials-brief = Виробничим лініям лабораторії потрібні {$goods}. Наповніть пакунок із маніфестом та привезіть його в Аномальну лабораторію.
 
-wg-contract-lab-exotic-ore = Exotic ore for the Lab
-wg-contract-lab-exotic-ore-brief = The Lab is paying for {$goods}. The far belts are the place to look. Fill the manifest parcel and carry it aboard the Anomalous Lab.
+wg-contract-lab-exotic-ore = Екзотична руда для лабораторії
+wg-contract-lab-exotic-ore-brief = Лабораторія платить за {$goods}. Шукайте їх у далеких астероїдних поясах. Наповніть пакунок із маніфестом і привезіть його в Аномальну лабораторію.
 
-wg-contract-lab-anomaly-sample = Anomalous wreck
-wg-contract-lab-anomaly-sample-brief = A wreck about {$km} km from the Lab is giving off readings the Lab can't explain. Recover the sample canister aboard and bring it to the Lab. Handle it with care.
+wg-contract-lab-anomaly-sample = Аномальні уламки
+wg-contract-lab-anomaly-sample-brief = Від уламків приблизно за {$km} км надходять показання, яких лабораторія не може пояснити. Заберіть із борту контейнер зі зразком і привезіть його в лабораторію. Поводьтеся з ним обережно.
 
 ## Escort runs
 
-wg-contract-escort-quiet = Trader {$designation}
-wg-contract-escort-light = Freighter {$designation}
-wg-contract-escort-heavy = Convoy freighter {$designation}
+wg-contract-escort-quiet = Торгове судно {$designation}
+wg-contract-escort-light = Вантажне судно {$designation}
+wg-contract-escort-heavy = Вантажне судно конвою {$designation}
 
-wg-contract-cael-escort-trader = Shepherd a trader to {$destination}
-wg-contract-cael-escort-trader-brief = Meet {$target} near {$home} and escort the trader to {$destination}, {$km} km away. Stay until they dock. No known threats. Any ship will do.
+wg-contract-cael-escort-trader = Супровід торгового судна до «{$destination}»
+wg-contract-cael-escort-trader-brief = Зустріньте «{$target}» біля «{$home}» і супроводьте до станції «{$destination}», за {$km} км. Залишайтеся поряд до стикування. Відомих загроз немає. Підійде будь-який корабель.
 
-wg-contract-cael-escort-freighter = Freighter escort to {$destination}
-wg-contract-cael-escort-freighter-brief = Meet {$target} at the rendezvous and escort the Port Authority shipment to {$destination}, {$km} km away. The pilot will wait for you. A raider was spotted on the route.
+wg-contract-cael-escort-freighter = Супровід вантажного судна до «{$destination}»
+wg-contract-cael-escort-freighter-brief = Зустріньте «{$target}» у точці збору й супроводьте вантаж Портової адміністрації до станції «{$destination}», за {$km} км. Пілот вас зачекає. На маршруті помітили рейдера.
 
-wg-contract-cael-escort-convoy = Convoy escort to {$destination}
-wg-contract-cael-escort-convoy-brief = Escort a heavy freighter to {$destination}. Expect a raider early in the run and a gunship later. Payment depends on the freighter arriving safely.
+wg-contract-cael-escort-convoy = Супровід конвою до «{$destination}»
+wg-contract-cael-escort-convoy-brief = Супроводьте важке вантажне судно до станції «{$destination}». На початку рейсу чекайте на рейдера, далі — на канонерку. Оплата залежить від того, чи вантажне судно дістанеться станції.
 
-wg-contract-mmc-escort-ore-hauler = Ore hauler escort to {$destination}
-wg-contract-mmc-escort-ore-hauler-brief = An MMC ore hauler is taking a load to {$destination}, and the pirates know it. Meet {$target} near Hokkaido and keep it alive until it docks.
+wg-contract-mmc-escort-ore-hauler = Супровід рудовоза до «{$destination}»
+wg-contract-mmc-escort-ore-hauler-brief = Рудовоз ММК везе вантаж до станції «{$destination}», і пірати про це знають. Зустріньте «{$target}» біля Хоккайдо й захищайте його до стикування.
 
-wg-contract-camelot-escort-trader = Freeport trader escort to {$destination}
-wg-contract-camelot-escort-trader-brief = A Camelot trader is making the long run to {$destination} ({$km} km) with a raider on its tail. Meet it near the freeport and bring it in.
+wg-contract-camelot-escort-trader = Супровід торгового судна Вільного порту до «{$destination}»
+wg-contract-camelot-escort-trader-brief = Торгове судно Камелота вирушає в далекий рейс до «{$destination}» ({$km} км). За ним іде рейдер. Зустріньте судно біля Вільного порту й доведіть до станції.
 
-wg-contract-tsf-escort-supply = Corps supply convoy to {$destination}
-wg-contract-tsf-escort-supply-brief = Two raiders are after a Marine Corps supply freighter bound for {$destination}. The Corps needs a crewed gunship to escort it.
+wg-contract-tsf-escort-supply = Конвой постачання Корпусу до «{$destination}»
+wg-contract-tsf-escort-supply-brief = Два рейдери переслідують судно постачання морської піхоти, що прямує до «{$destination}». Корпусу потрібна канонерка з екіпажем для супроводу.
 
 ## Faction boards
 
-wg-contractor-tsf-requisitions = TSF Naval Requisitions
-wg-contractor-tsf-requisitions-desc = Posts work for the UN fleet and its people, paid in thalers and UN military credits.
-wg-contractor-ussp-commissariat = USSP Commissariat
-wg-contractor-ussp-commissariat-desc = Posts the freeport's own needs for its citizens, at good rates.
-wg-contractor-pdv-quartermaster = PDV Quartermaster
-wg-contractor-pdv-quartermaster-desc = Wants prizes and stores brought to Helios and pays in thalers and data chits.
+wg-contractor-tsf-requisitions = Служба постачання флоту ТСФ
+wg-contractor-tsf-requisitions-desc = Публікує завдання для флоту ООН та його людей. Оплата талерами й військовими кредитами ООН.
+wg-contractor-ussp-commissariat = Комісаріат ССП
+wg-contractor-ussp-commissariat-desc = Публікує завдання для громадян Вільного порту й добре платить.
+wg-contractor-pdv-quartermaster = Квартирмейстер ПДВ
+wg-contractor-pdv-quartermaster-desc = Приймає трофеї та припаси на Геліосі. Платить талерами й жетонами даних.
 
-wg-contract-tsf-faction-patrol = Lane patrol near the Halcyon
-wg-contract-tsf-faction-patrol-brief = Naval Requisitions wants {$target} cleared off a UN patrol lane about {$km} km from the Halcyon. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-patrol = Патрулювання маршруту біля «Гальсіона»
+wg-contract-tsf-faction-patrol-brief = Служба постачання флоту хоче прибрати «{$target}» із патрульного маршруту ООН приблизно за {$km} км від «Гальсіона». Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
-wg-contract-tsf-faction-sweep = Pirate sweep for the Navy
-wg-contract-tsf-faction-sweep-brief = Two raiders have been hitting UN traffic about {$km} km out. Destroy both. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-sweep = Зачистка маршруту для флоту
+wg-contract-tsf-faction-sweep-brief = Два рейдери нападають на судна ООН приблизно за {$km} км звідси. Знищіть обидва кораблі. Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
-wg-contract-tsf-faction-materiel = War materiel for the Halcyon
-wg-contract-tsf-faction-materiel-brief = The Corps needs {$goods}. Fill the manifest parcel and carry it aboard the Halcyon. UN personnel and civilians only. Paid in thalers and UN military credits. The Dynasty and the Commissariat will hear who supplied it.
+wg-contract-tsf-faction-materiel = Військове спорядження для «Гальсіона»
+wg-contract-tsf-faction-materiel-brief = Корпусу потрібні {$goods}. Наповніть пакунок із маніфестом і привезіть його на «Гальсіон». Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН. Династія й Комісаріат дізнаються, хто доставив вантаж.
 
-wg-contract-tsf-faction-colony-run = Navy stores to the colony
-wg-contract-tsf-faction-colony-run-brief = {$count} crates of Navy stores are waiting aboard the Halcyon for the Stellar Blessing colony. Collect them there and haul them over. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-colony-run = Припаси флоту для колонії
+wg-contract-tsf-faction-colony-run-brief = На «Гальсіоні» чекають {$count} ящ. припасів флоту для колонії «Зоряне благословення». Заберіть їх і доставте на борт колонії. Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
-wg-contract-tsf-faction-convoy = UN convoy escort
-wg-contract-tsf-faction-convoy-brief = A UN freighter is bound for {$destination}, and a raider is waiting for it. Meet it near the Halcyon and escort it there. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-convoy = Супровід конвою ООН
+wg-contract-tsf-faction-convoy-brief = Вантажне судно ООН прямує до «{$destination}», і на нього чатує рейдер. Зустріньте судно біля «Гальсіона» й супроводьте до станції. Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
-wg-contract-tsf-faction-recorder = Lost patrol recorder
-wg-contract-tsf-faction-recorder-brief = A UN patrol craft went down about {$km} km from the Halcyon. Bring its flight recorder back before the Dynasty finds it. UN personnel and civilians only. Paid in thalers and UN military credits.
+wg-contract-tsf-faction-recorder = Самописець втраченого патруля
+wg-contract-tsf-faction-recorder-brief = Патрульне судно ООН підбили приблизно за {$km} км від «Гальсіона». Поверніть його бортовий самописець, поки його не знайшла Династія. Лише для персоналу й цивільних ООН. Оплата талерами й військовими кредитами ООН.
 
-wg-contract-ussp-faction-rations = Rations for the freeport
-wg-contract-ussp-faction-rations-brief = The Commissariat needs {$goods} for the freeport's canteens. Fill the manifest parcel and carry it aboard Camelot. For USSP citizens only.
+wg-contract-ussp-faction-rations = Пайки для Вільного порту
+wg-contract-ussp-faction-rations-brief = Комісаріатові потрібні {$goods} для їдалень Вільного порту. Наповніть пакунок із маніфестом і привезіть його на Камелот. Лише для громадян ССП.
 
-wg-contract-ussp-faction-reactor = Reactor fuel for the freeport
-wg-contract-ussp-faction-reactor-brief = Camelot's reactors run on what its citizens bring, and they need {$goods}. Fill the manifest parcel and carry it aboard Camelot. For USSP citizens only. The UN won't like it.
+wg-contract-ussp-faction-reactor = Реакторне пальне для Вільного порту
+wg-contract-ussp-faction-reactor-brief = Реактори Камелота працюють на тому, що привозять громадяни. Зараз потрібні {$goods}. Наповніть пакунок із маніфестом і привезіть його на Камелот. Лише для громадян ССП. ООН це не сподобається.
 
-wg-contract-ussp-faction-defence = Defend the freeport lanes
-wg-contract-ussp-faction-defence-brief = Two raiders are attacking ships bound for Camelot, about {$km} km out. Destroy both. The Commissariat pays its own well. For USSP citizens only.
+wg-contract-ussp-faction-defence = Захистити маршрути Вільного порту
+wg-contract-ussp-faction-defence-brief = Два рейдери нападають на судна, що прямують до Камелота, приблизно за {$km} км звідси. Знищіть обидва кораблі. Комісаріат добре платить своїм. Лише для громадян ССП.
 
-wg-contract-ussp-faction-smugglers = Smuggler undercutting the freeport
-wg-contract-ussp-faction-smugglers-brief = {$target} is undercutting the freeport's traders. Destroy the ship. For USSP citizens only.
+wg-contract-ussp-faction-smugglers = Контрабандист на ринку Вільного порту
+wg-contract-ussp-faction-smugglers-brief = «{$target}» збиває ціни торговців Вільного порту. Знищіть судно. Лише для громадян ССП.
 
-wg-contract-ussp-faction-convoy = Freeport convoy escort
-wg-contract-ussp-faction-convoy-brief = A freeport freighter is making the long run to {$destination} ({$km} km), and a raider is waiting for it. Meet it near Camelot and bring it through. For USSP citizens only.
+wg-contract-ussp-faction-convoy = Супровід конвою Вільного порту
+wg-contract-ussp-faction-convoy-brief = Вантажне судно Вільного порту вирушає в далекий рейс до «{$destination}» ({$km} км). На нього чекає рейдер. Зустріньте судно біля Камелота й доведіть до станції. Лише для громадян ССП.
 
-wg-contract-pdv-faction-prize = Prize near Helios
-wg-contract-pdv-faction-prize-brief = {$target} is sitting about {$km} km from Helios with a hold worth taking. Take the ship. Dynasty crews only. Paid in thalers and data chits.
+wg-contract-pdv-faction-prize = Трофей біля Геліоса
+wg-contract-pdv-faction-prize-brief = «{$target}» стоїть приблизно за {$km} км від Геліоса з цінним вантажем у трюмі. Захопіть судно. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
 
-wg-contract-pdv-faction-rivals = Rival raiders on Dynasty ground
-wg-contract-pdv-faction-rivals-brief = Two independent raiders are hunting about {$km} km from Helios. Drive them out of Dynasty space. PDV members only. Paid in thalers and data chits.
+wg-contract-pdv-faction-rivals = Сторонні рейдери в просторі Династії
+wg-contract-pdv-faction-rivals-brief = Два незалежні рейдери полюють приблизно за {$km} км від Геліоса. Виженіть їх із простору Династії. Лише для членів ПДВ. Оплата талерами й жетонами даних.
 
-wg-contract-pdv-faction-armoury = Stores for the Helios armoury
-wg-contract-pdv-faction-armoury-brief = The Quartermaster wants {$goods}. Fill the manifest parcel and carry it aboard Helios. Dynasty crews only. Paid in thalers and data chits.
+wg-contract-pdv-faction-armoury = Припаси для зброярні Геліоса
+wg-contract-pdv-faction-armoury-brief = Квартирмейстерові потрібні {$goods}. Наповніть пакунок із маніфестом і привезіть його на Геліос. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
 
-wg-contract-pdv-faction-salvage = Plunder recovery
-wg-contract-pdv-faction-salvage-brief = A freighter's wreck is drifting about {$km} km from Helios. Its cargo manifest says where the rest of the convoy went. Bring it to Helios. Dynasty crews only. Paid in thalers and data chits.
+wg-contract-pdv-faction-salvage = Повернути здобич
+wg-contract-pdv-faction-salvage-brief = Уламки вантажного судна дрейфують приблизно за {$km} км від Геліоса. У вантажному маніфесті вказано, куди пішла решта конвою. Привезіть маніфест на Геліос. Лише для екіпажів Династії. Оплата талерами й жетонами даних.
 
 ## Crew work: quotas too big for one shuttle, priced for a crew.
 
