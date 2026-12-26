@@ -564,14 +564,17 @@ Only files under the Starlight License or MPL-2.0 must mark every edit, so for o
 - [`Resources/Audio/_Mono/Weapons/Guns/Gunshots/attributions.yml`](../../Resources/Audio/_Mono/Weapons/Guns/Gunshots/attributions.yml): restore the licence header removed by Kill Spdx
 - [`Resources/Audio/Effects/Gasp/attributions.yml`](../../Resources/Audio/Effects/Gasp/attributions.yml): Goon-sourced audio is CC-BY-NC-SA-3.0, not the label it was imported with
 - [`Resources/keybinds.yml`](../../Resources/keybinds.yml): camera focus toggle unbound by default; players hit it with Space by accident
+- [`Resources/Locale/en-US/_Crescent/devices/device-network.ftl`](../../Resources/Locale/en-US/_Crescent/devices/device-network.ftl): make the disabled entry a valid Fluent comment
 - [`Resources/Locale/en-US/_EinsteinEngines/chat/managers/chat-language.ftl`](../../Resources/Locale/en-US/_EinsteinEngines/chat/managers/chat-language.ftl): dropped a removed language
 - [`Resources/Locale/en-US/_Everdream/accessories/hair.ftl`](../../Resources/Locale/en-US/_Everdream/accessories/hair.ftl): Everdream hair port
 - [`Resources/Locale/en-US/_Goobstation/guidebook/guides.ftl`](../../Resources/Locale/en-US/_Goobstation/guidebook/guides.ftl): restore the licence header removed by Kill Spdx
+- [`Resources/Locale/en-US/_Mono/chat/highlights.ftl`](../../Resources/Locale/en-US/_Mono/chat/highlights.ftl): make the disabled entry a valid Fluent comment
 - [`Resources/Locale/en-US/_Mono/guidebook/guides.ftl`](../../Resources/Locale/en-US/_Mono/guidebook/guides.ftl): was Monolith Rules
 - [`Resources/Locale/en-US/_Mono/job/job-description.ftl`](../../Resources/Locale/en-US/_Mono/job/job-description.ftl): fugitives are wanted for arrest, not kill on sight
 - [`Resources/Locale/en-US/_Mono/metabolizer-types.ftl`](../../Resources/Locale/en-US/_Mono/metabolizer-types.ftl): dropped a removed species
 - [`Resources/Locale/en-US/_Mono/poi/stations.ftl`](../../Resources/Locale/en-US/_Mono/poi/stations.ftl): keeps [bold]; upstream's [color=bold] tag is unbalanced
 - [`Resources/Locale/en-US/_Mono/prototypes/access/accesses.ftl`](../../Resources/Locale/en-US/_Mono/prototypes/access/accesses.ftl): Monolith#4816 shipped the Underground access levels without names
+- [`Resources/Locale/en-US/_Mono/rank/ranks.ftl`](../../Resources/Locale/en-US/_Mono/rank/ranks.ftl): make the disabled entry a valid Fluent comment
 - [`Resources/Locale/en-US/_Mono/reagents/medicine.ftl`](../../Resources/Locale/en-US/_Mono/reagents/medicine.ftl): dropped a removed species from the description
 - [`Resources/Locale/en-US/_Mono/store/currency-injection.ftl`](../../Resources/Locale/en-US/_Mono/store/currency-injection.ftl): the UN fleet's credit is UNMC; the faction rewrite never calls the TSF the Federation
 - [`Resources/Locale/en-US/_Mono/store/pdv-uplink-catalog.ftl`](../../Resources/Locale/en-US/_Mono/store/pdv-uplink-catalog.ftl): the uplink had no 5.56 for the Vympel it sells
