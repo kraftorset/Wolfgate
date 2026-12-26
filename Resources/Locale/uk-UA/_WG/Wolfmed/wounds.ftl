@@ -2,13 +2,13 @@
 
 wolfmed-wound-name-graze = дотичне поранення
 wolfmed-wound-name-gunshot = кульове поранення
-wolfmed-wound-name-lodged-round = застряглий раунд
+wolfmed-wound-name-lodged-round = застрягла куля
 wolfmed-wound-name-shrapnel = рана від уламків
 
-wolfmed-embedded-removal-start = { CAPITALIZE(THE($user)) } починає викопувати щось з { THE($target) }.
-wolfmed-embedded-removal-start-self = { CAPITALIZE(THE($user)) } починає викопувати щось зі свого власного тіла.
-wolfmed-embedded-removal-success = Щось звільнилося.
-wolfmed-embedded-removal-partial = Щось звільнилося. { $count } залишилося там.
+wolfmed-embedded-removal-start = { CAPITALIZE(THE($user)) } починає витягати щось із { THE($target) }.
+wolfmed-embedded-removal-start-self = { CAPITALIZE(THE($user)) } починає витягати щось із { POSS-ADJ($user) } власного тіла.
+wolfmed-embedded-removal-success = Предмет витягнуто.
+wolfmed-embedded-removal-partial = Предмет витягнуто. Залишилося ще: { $count }.
 
 health-analyzer-wound-embedded-short = застряглі предмети: { $count }
 
@@ -23,14 +23,14 @@ wolfmed-tourniquet-nowhere-to-tie = Тут нічого зав'язати джг
 
 # Тупі травми і вправлення вивихнутого суглоба (W3).
 
-wolfmed-wound-name-crush-injury = роздавлююча травма
+wolfmed-wound-name-crush-injury = розчавлена тканина
 wolfmed-wound-name-concussion = струс
-wolfmed-wound-name-dislocation = вивихнутий суглоб
-wolfmed-wound-name-organ-contusion = забитий орган
+wolfmed-wound-name-dislocation = вивих суглоба
+wolfmed-wound-name-organ-contusion = забій органа
 
 wolfmed-relocate-verb = Вправити суглоб
 wolfmed-relocate-start = { CAPITALIZE(THE($user)) } починає вправляти суглоб { THE($target) } на місце.
-wolfmed-relocate-start-self = { CAPITALIZE(THE($user)) } стискає зуби і хапає власний суглоб.
+wolfmed-relocate-start-self = { CAPITALIZE(THE($user)) } стискає { POSS-ADJ($user) } зуби й хапається за { POSS-ADJ($user) } суглоб.
 wolfmed-relocate-success = Суглоб повертається з огидним хрускотом.
 
 # Опіки, припікання і змивання їдкого (W4).
@@ -43,8 +43,8 @@ wolfmed-wound-name-internal-burn = внутрішні опіки
 wolfmed-cauterize-verb = Припекти рану
 wolfmed-cauterize-start = { CAPITALIZE(THE($user)) } притискає { THE($tool) } до рани { THE($target) }.
 wolfmed-cauterize-start-self = { CAPITALIZE(THE($user)) } притискає { THE($tool) } до власної рани.
-wolfmed-cauterize-success = Рана герметизується з шипінням і запахом приготування.
-wolfmed-cauterize-nothing = Там нічого кровоточивого для герметизації.
+wolfmed-cauterize-success = Рана запікається з шипінням і запахом паленого.
+wolfmed-cauterize-nothing = Тут немає рани, яку можна припекти.
 
 wolfmed-chemical-burn-washed = Залишок змивається.
 
@@ -79,7 +79,7 @@ health-analyzer-wound-infection-local = інфекція: локальна
 health-analyzer-wound-infection-spreading = інфекція: поширюється
 health-analyzer-wound-infection-septic = інфекція: септична
 health-analyzer-wound-necrotic-short = НЕКРОТИЧНА
-health-analyzer-wound-necrosis-risk-short = кровообіг відмовляє
+health-analyzer-wound-necrosis-risk-short = порушено кровообіг
 health-analyzer-wound-sepsis = [color=#d63c2c]СЕПСИС[/color] - системна інфекція на { $percent }%
 # INFECTION: AlertControl передає серйозність сповіщення обом рядкам; 1 — септичний шок.
 alerts-wolfmed-sepsis-name = { $severity ->
@@ -95,16 +95,16 @@ alerts-wolfmed-sepsis-desc = { $severity ->
 wolfmed-cause-septicshock = септичний шок
 wolfmed-cause-septicshock-title-out = Без свідомості: септичний шок
 wolfmed-cause-septicshock-symptom = Сірий, липкий і палаючий. Інфекція в крові.
-wolfmed-cause-septicshock-help-out = Ви прокинетеся, коли антибіотики (спейсацилін) відтягнуть сепсис. Залишений сам з'їсть ваші органи.
+wolfmed-cause-septicshock-help-out = Ви прокинетеся, коли антибіотики (спейсацилін) зменшать сепсис. Без лікування він пошкодить ваші органи.
 wolfmed-cause-septicshock-help-out-blocked = Антибіотики і лікування решти повернуть вас.
 wolfmed-cause-septicshock-out = Хвиля холодного поту, і кімната зникає.
-wolfmed-cause-septicshock-wake = Ви приходите до тями, тремтячи і промоклі.
+wolfmed-cause-septicshock-wake = Ви приходите до тями, тремтячи й промоклі від поту.
 wolfmed-vitals-cause-septicshock = септичний шок
 alerts-wolfmed-out-septicshock-name = Без свідомості: септичний шок
 alerts-wolfmed-out-septicshock-desc = Інфекція в крові. Ви прокинетеся, коли антибіотики відтягнуть її; залишена сама з'їсть ваші органи.
 
 reagent-name-spaceacillin = спейсацилін
-reagent-desc-spaceacillin = Антибіотик широкого спектру. Очищує заражену рану і відтягує септичного пацієнта; велика доза сама по собі отруйна.
+reagent-desc-spaceacillin = Антибіотик широкого спектра дії. Очищує інфіковану рану й виводить пацієнта із септичного стану; велика доза сама по собі отруйна.
 reagent-effect-guidebook-clean-wounds =
     { $chance ->
         [1] Очищує
@@ -186,10 +186,10 @@ health-analyzer-wound-no-findings-filtered = На цьому пацієнті н
 # Випотошення (EVISC): тулуб, відкритий ударом, який його межа не витримала.
 
 wolfmed-wound-name-evisceration = випотошення
-wolfmed-wound-name-chassis-breach = розірване шасі
+wolfmed-wound-name-chassis-breach = пробоїна шасі
 
-wolfmed-evisceration-popup = Живіт { CAPITALIZE(THE($target)) } розірвано і вміст виходить назовні!
-wolfmed-chassis-breach-popup = Обшивка тулуба { CAPITALIZE(THE($target)) } розривається і внутрішності висипаються!
+wolfmed-evisceration-popup = Живіт { CAPITALIZE(THE($target)) } розірвано, внутрішні органи випадають назовні!
+wolfmed-chassis-breach-popup = Обшивка тулуба { CAPITALIZE(THE($target)) } розривається, і нутрощі висипаються назовні!
 
 # BRAIN: життєві показники рівня тіла. Усе інше на цій вкладці виживане; ці два — ні.
 health-analyzer-wound-cardiac-arrest = [color=#d63c2c]ЗУПИНКА СЕРЦЯ[/color] - пульс: немає
@@ -197,13 +197,13 @@ health-analyzer-wound-cardiac-arrest-timed = [color=#d63c2c]ЗУПИНКА СЕ�
 health-analyzer-wound-brain-dead = [color=#d63c2c]МОЗОК ЗНИЩЕНИЙ[/color] - немає активності мозку, немає пульсу. Шок повертає з великим пошкодженням мозку; відремонтуйте мозок після.
 health-analyzer-wound-brain-activity = активність мозку { $activity }%, оксигенація { $oxygen }%
 # Playtest 5: додається до рядка мозку, поки відремонтований мозок несе травму.
-health-analyzer-wound-brain-trauma = Травма мозку від ремонту, залишилося близько { $minutes } хв: затуманений зір і заїкання. Нічого не скорочує.
+health-analyzer-wound-brain-trauma = Після відновлення мозку лишається травма приблизно на { $minutes } хв: затуманений зір і заїкання. Скоротити її неможливо.
 health-analyzer-wound-brain-damage = пошкодження мозку, { $activity }% тканини залишилося, оксигенація { $oxygen }%. Хірургія мозку, коли пацієнт дихає.
 health-analyzer-wound-brain-damage-critical = КРИТИЧНЕ пошкодження мозку, { $activity }% тканини залишилося, оксигенація { $oxygen }%. Хірургія мозку зараз.
 health-analyzer-wound-brain-activity-core = цілісність ядра { $activity }%
 health-analyzer-wound-brain-damage-core = пошкодження ядра, { $activity }% цілісності залишилося. Хірургія ядра.
 health-analyzer-wound-brain-damage-critical-core = КРИТИЧНЕ пошкодження ядра, { $activity }% цілісності залишилося. Хірургія ядра зараз, потім кнопка перезапуску.
-health-analyzer-wound-shutdown = [color=#d63c2c]ВИМКНЕНО[/color] - немає живлення або немає помпи
+health-analyzer-wound-shutdown = [color=#d63c2c]ВИМКНЕНО[/color] — немає живлення або насоса
 
 # Перегрів на носії ран спалює шасі, а не вбиває напряму.
 wolfmed-overheat-popup = Схеми {$name} перегріваються!
@@ -225,5 +225,5 @@ health-analyzer-part-infection-septic = інфекція тканини: сеп�
 
 wolfmed-fracture-grip-arm = рука
 wolfmed-fracture-grip-hand = кисть
-wolfmed-fracture-grip-self = Ваша зламана {$limb} підкошується і ви роняєте {THE($item)}!
-wolfmed-fracture-grip-others = {CAPITALIZE(THE($user))} морщиться і роняє {THE($item)}.
+wolfmed-fracture-grip-self = Ваша зламана {$limb} підкошується, і ви впускаєте {THE($item)}!
+wolfmed-fracture-grip-others = {CAPITALIZE(THE($user))} кривиться від болю й упускає {THE($item)}.

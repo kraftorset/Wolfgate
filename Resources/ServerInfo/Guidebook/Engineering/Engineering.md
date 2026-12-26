@@ -1,17 +1,17 @@
-  # Engineering
-  [color=#f39f27]Engineering[/color] is a combination of [construction](Construction) work, [repair](ExpandingRepairingStation) work, maintaining a death machine that happens to produce [power](Power), and making sure the station contains [breathable air](Atmospherics).
+  # Інженерія
+  [color=#f39f27]Інженерія[/color] охоплює [будівництво](Construction), [ремонт](ExpandingRepairingStation), обслуговування небезпечних машин, що виробляють [електроенергію](Power), і підтримання на станції [повітря, придатного для дихання](Atmospherics).
 
-  ## Personnel
-  [color=#f39f27]Engineering[/color]'s staff is made up of Technical Assistants, Station Engineers and Atmospheric Technicians.
-  Engineering is run by the Chief Engineer.
+  ## Персонал
+  До [color=#f39f27]інженерного відділу[/color] входять технічні асистенти, станційні інженери та атмосферні техніки.
+  Відділом керує головний інженер.
 
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineEngineer" Caption="Engineer"/>
-    <GuideEntityEmbed Entity="ToyFigurineAtmosTech" Caption="Atmosian"/>
+    <GuideEntityEmbed Entity="ToyFigurineEngineer" Caption="Інженер"/>
+    <GuideEntityEmbed Entity="ToyFigurineAtmosTech" Caption="Атмосферник"/>
     <GuideEntityEmbed Entity="ToyFigurineChiefEngineer" Caption="CE"/>
   </Box>
 
-  ## Tools
+  ## Інструменти
   <Box>
     <GuideEntityEmbed Entity="Wrench"/>
     <GuideEntityEmbed Entity="Crowbar"/>
@@ -23,7 +23,7 @@
     <GuideEntityEmbed Entity="Multitool"/>
     <GuideEntityEmbed Entity="NetworkConfigurator"/>
   </Box>
-  Your core toolset is a small variety of tools.
-  If you're an engineer, then you should have a belt on your waist containing one of each; if not, you can likely find them in maintenance shafts and in tool storage within assorted toolboxes and vending machines.
+  Основний набір складається з кількох інструментів.
+  Якщо ви інженер, у поясі має бути по одному кожному інструменту. Інакше їх можна знайти в технічних тунелях, коморах з інструментами, ящиках і торгових автоматах.
 
-  Most tasks will have explainers for how to perform them on examination; for example, if you're [constructing](Construction) a wall, it'll tell you the next step if you look at it a bit closer.
+  Більшість завдань мають пояснення під час огляду. Наприклад, якщо ви [будуєте](Construction) стіну, уважний огляд підкаже наступний крок.

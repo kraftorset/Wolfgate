@@ -485,7 +485,9 @@ public sealed partial class WGContractDetails : BoxContainer
         Gap(12);
 
         var titleText = WGContractTheme.Title(contract, Context);
-        var titleFont = $"[font=\"WGIceberg\" size={WGContractTheme.Pt(21)}]";
+        var hasCyrillic = titleText.Any(character => character is >= '\u0400' and <= '\u052F');
+        var titleFace = hasCyrillic ? string.Empty : "=\"WGIceberg\"";
+        var titleFont = $"[font{titleFace} size={WGContractTheme.Pt(21)}]";
         // A title already garbled by its band keeps that; otherwise its mentions of the Coda garble.
         if (titleText == contract.Title && WGContractCoda.In(titleText))
             _body.AddChild(new WGContractCodaText(titleFont, FormattedMessage.EscapeText(titleText), "[/font]", WGContractTheme.White));

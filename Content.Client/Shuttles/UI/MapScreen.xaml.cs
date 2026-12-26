@@ -405,7 +405,7 @@ public sealed partial class MapScreen : BoxContainer
                     detectionLevel == DetectionLevel.PartialDetected ?
                         Loc.GetString($"shuttle-console-signature-infrared")
                         : _detection.HandleUnknownMassLabel(grid.Owner)
-                    : _entManager.GetComponent<MetaDataComponent>(grid.Owner).EntityName;
+                    : _shuttles.GetNavigationName(grid.Owner); // WOLFGATE(Shuttles): use the same landmark name as the radar
 
                 var gridObj = new GridMapObject()
                 {

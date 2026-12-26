@@ -1,29 +1,29 @@
-wg-hollow-fixer = Ellis Rook
-wg-hollow-hull-progress = Rook requires {$rank} · Your standing {$current} / {$needed}
-wg-hollow-hull-locked = Locked
-wg-hollow-fixer-desc = Sign in person at the Filthy Grail. Your rank with Rook determines which jobs and night window stock you can take.
-wg-hollow-employer = the Round Table factors
-wg-hollow-last-order = Mara Vale
-wg-hollow-last-order-desc = Mara runs the bar at the Filthy Grail in the Outer Cloud.
-wg-hollow-bar = the Filthy Grail
-wg-hollow-intro = Last Orders
-wg-hollow-intro-brief = Could you bring my menus over to the Filthy Grail? I paid the printer at Central a week ago. Once you leave with the parcel, check your PDA for coordinates.
-wg-hollow-vagrants = Only Vagrants and Mercenaries can take this work.
-wg-hollow-in-person = Sign in person at Rook's ledger in the Filthy Grail.
-wg-hollow-busy = You already have a job with Rook.
+wg-hollow-fixer = Елліс Рук
+wg-hollow-hull-progress = Потрібне звання «{$rank}» · Ваша репутація {$current} / {$needed}
+wg-hollow-hull-locked = Заблоковано
+wg-hollow-fixer-desc = Підпишіть угоду особисто в «Брудному Граалі». Ваша репутація в Рука визначає доступні завдання й асортимент нічного прилавка.
+wg-hollow-employer = торгові агенти Круглого столу
+wg-hollow-last-order = Мара Вейл
+wg-hollow-last-order-desc = Мара керує баром «Брудний Грааль» у Зовнішній хмарі.
+wg-hollow-bar = Брудний Грааль
+wg-hollow-intro = Останні замовлення
+wg-hollow-intro-brief = Привезете мої меню до «Брудного Грааля»? За друк у Центральному я заплатила ще тиждень тому. Коли вирушите з пакунком, перевірте координати в КПК.
+wg-hollow-vagrants = Це завдання доступне лише волоцюгам і найманцям.
+wg-hollow-in-person = Підпишіть угоду особисто через реєстр Рука в «Брудному Граалі».
+wg-hollow-busy = У вас уже є завдання від Рука.
 wg-hollow-crew-terms = { $count ->
-    [1] You'd be on this job alone.
-   *[other] Signing puts your whole crew on this job: { $names }. Everyone gets a share of the pay, the standing and the heat.
-} Anyone who joins the crew later isn't part of it.
-wg-hollow-crew-left-out = Not included: { $names }. Rook only takes Vagrants and Mercenaries who are connected, have no other job with him and haven't done this one in the last 20 minutes.
-wg-hollow-crew-signed = { $lead } signed "{ $title }" with Rook for the whole crew. When it's done you get a share of the pay, standing with Rook and about { $heat } heat. If you want no part of it, leave the crew before you help with the job.
-wg-hollow-crew-dropped = You left the crew, so you're off "{ $title }". You get no pay, standing or heat from it.
-wg-hollow-risk-low = Low heat for everyone in your crew.
-wg-hollow-risk = Moderate heat for everyone in your crew.
-wg-hollow-risk-high = High heat for everyone in your crew. Recent work may put any of you over the warrant threshold.
-wg-hollow-prize = { $amount } TC + { $item } (lead only)
+    [1] Це завдання ви виконаєте самостійно.
+   *[other] Підпис поширює угоду на всіх у вашому екіпажі ({ $names }). Кожен отримає свою частку платні, репутації та уваги митниці.
+} Угода не поширюється на тих, хто приєднається до екіпажу пізніше.
+wg-hollow-crew-left-out = Поза угодою — { $names }. Рук бере лише волоцюг і найманців, які зараз у грі, не мають іншого його завдання й не виконували цього завдання протягом останніх 20 хвилин.
+wg-hollow-crew-signed = Екіпаж узяв у Рука завдання «{ $title }». Підпис — { $lead }. Після виконання ви отримаєте частку платні, репутацію в Рука й приблизно { $heat } уваги митниці. Щоб відмовитися від завдання, вийдіть з екіпажу, перш ніж долучитися до його виконання.
+wg-hollow-crew-dropped = Ви залишили екіпаж і вибули із завдання «{ $title }». Ця угода більше не впливає на вашу платню, репутацію й увагу митниці.
+wg-hollow-risk-low = Низький рівень уваги митниці до всього екіпажу.
+wg-hollow-risk = Помірний рівень уваги митниці до всього екіпажу.
+wg-hollow-risk-high = Високий рівень уваги митниці до всього екіпажу. Тих, хто нещодавно виконував інші завдання, можуть оголосити в розшук.
+wg-hollow-prize = { $amount } TC + { $item } (лише керівнику)
 wg-hollow-prize-chameleon = chameleon { $item }
-wg-hollow-credits = { $amount } TC (lead only)
+wg-hollow-credits = { $amount } TC (лише керівнику)
 wg-hollow-fence = Sell sealed crates from NPC haulers to the fence at the Filthy Grail ({ $done }/{ $count })
 wg-hollow-evidence = unmarked credits
 wg-hollow-freight = stolen freight
@@ -33,11 +33,11 @@ wg-hollow-fenced = { $wanted ->
    *[false] Selling stolen freight raised your heat.
 }
 wg-hollow-fence-warrant = Fenced stolen freight at { $place }.
-wg-hollow-wanted-rate = Anyone in the crew whose heat is high and who has a Customs warrant when you sign earns an extra 10% on their share of the final payment and { $tc } TC.
-wg-hollow-wanted-signed = Rook marked you down for an extra 10% on your share and { $tc } TC when the job pays out.
+wg-hollow-wanted-rate = Кожен член екіпажу, який на момент підписання має високий рівень уваги митниці й чинний ордер, отримає надбавку 10% до своєї частки остаточної виплати та { $tc } TC.
+wg-hollow-wanted-signed = Після виконання завдання Рук додасть 10% до вашої частки та виплатить { $tc } TC.
 wg-hollow-heat = { $wanted ->
-    [true] Customs has a warrant out for you.
-   *[false] Your work for Rook has raised your heat.
+    [true] Митниця видала ордер на ваш арешт.
+   *[false] Робота на Рука привернула до вас увагу митниці.
 }
 wg-hollow-warrant = Accepted payment for illegal work at { $place }.
 wg-hollow-bounty-location = NPC target last reported about { $km } km from { $home }. { $active ->
@@ -101,9 +101,9 @@ wg-hollow-trusted = Trusted
 wg-hollow-operator = Operator
 wg-hollow-inner = Inner Circle
 wg-hollow-hull = { $ship } ? { $rank } ({ $points } standing)
-wg-hollow-lead = Sign for the crew
-wg-hollow-lead-help = Your signature covers your whole crew. All of you share the pay and the standing, and all of you take the heat.
-wg-hollow-estimate = Estimated share before fees and extras is { $share } thalers. Rook standing +{ $points }. Base heat { $heat } each.
+wg-hollow-lead = Підписати за екіпаж
+wg-hollow-lead-help = Ваш підпис поширюється на весь екіпаж. Усі розділять платню й репутацію та привернуть увагу митниці.
+wg-hollow-estimate = Орієнтовна частка до зборів і надбавок — { $share } тал. Репутація в Рука +{ $points }. Базова увага митниці — { $heat } на кожного.
 wg-hollow-roster = On this job: { $names }.
 wg-hollow-response-protect = Keep the target alive
 wg-hollow-response-protect-brief = An NPC captain has a price on their head. Shadow the ship within 450 metres for three minutes. The captain knows you're coming and won't fire on you or run from you. If your crew fires on the ship, you lose the contract.
@@ -122,7 +122,7 @@ wg-hollow-return = Return marked evidence in hand to { $home }.
 wg-hollow-identified = If identified, you lose { $points } standing with { $client }.
 wg-hollow-evidence-ledger = Identified on { $job }.
 wg-hollow-witness = A witness saw the operation. Customs has new evidence.
-wg-hollow-loud = A hit this public can trigger a warrant on its own.
+wg-hollow-loud = Такий гучний напад сам по собі може призвести до видачі ордера.
 wg-hollow-friendly-fire = Your crew fired on the vessel you were hired to protect.
 wg-hollow-inner-only = Rook only trusts the Inner Circle with this commission.
 wg-hollow-dead-letter = Dead letter
@@ -133,12 +133,12 @@ wg-hollow-partner = Inner Circle partner
 wg-hollow-posted = The Bench posted a response. Another player crew can take it and finish first. Normal escalation rules apply.
 wg-hollow-contested = Another player crew has taken the opposing assignment. Only the first side to finish gets paid. Normal escalation rules apply.
 wg-hollow-response-risk = You are competing against another player crew. The first side to finish wins. Normal escalation rules apply.
-wg-hollow-tipped = Customs radioed security. { $tip }
-wg-hollow-customs = Heat { $heat } / { $hot }{ $cooling } | Customs warrant { $wanted ->
-    [true] active
-   *[false] none
+wg-hollow-tipped = Митниця повідомила службу безпеки рацією. { $tip }
+wg-hollow-customs = Увага митниці { $heat } / { $hot }{ $cooling } | Ордер митниці — { $wanted ->
+    [true] чинний
+   *[false] відсутній
     }
-wg-hollow-cooling = { " " }| Clear in { $minutes } min without new heat
+wg-hollow-cooling = { " " }| Спаде за { $minutes } хв без нових порушень
 
 wg-hollow-drop-point = Alternate drop at { $port } (X { $x }, Y { $y }).
 wg-hollow-drop-freight = Sell the marked freight at this cargo chute instead of the Grail fence.

@@ -1,4 +1,4 @@
-# Combat and Threats
-How to fight and what you will be up against. [Ship Gunnery](WeaponsSystems) and [Melee Combat](WGMeleeCombat) cover the weapons, while [Armor Mechanics](ArmorExplanation) and [MODsuits](WGModsuits) cover staying alive under fire.
+# Бій і загрози
+Як битися і з якими загрозами ви зіткнетеся. [Корабельне озброєння](WeaponsSystems) та [Ближній бій](WGMeleeCombat) розповідають про зброю, а [Броня](ArmorExplanation) і [МОД-костюми](WGModsuits) — про те, як вижити під обстрілом.
 
-[Creatures of the Sector](Creatures) and [The Monolith and the Remade](WGRemadeGuide) describe what hunts you, and [Defusal](Defusal) tells you what to do about a ticking bomb.
+[Істоти сектора](Creatures) та [Моноліт і Перероджені](WGRemadeGuide) описують тих, хто на вас полює, а [Знешкодження](Defusal) пояснює, що робити з бомбою, яка ось-ось вибухне.

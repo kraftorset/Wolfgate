@@ -121,7 +121,7 @@ public sealed partial class ChatUIController
     /// <summary>
     /// Sends what the composer holds: on <paramref name="picked"/> unless a prefix names another channel, or as a
     /// subtle emote with the reach in <paramref name="subtle"/>. On Radio it goes to <paramref name="radio"/>, the
-    /// channel picked in the composer, or the headset's main one for null. False when the client can tell it wouldn't
+    /// channel picked in the composer, or Broadband for null. False when the client can tell it wouldn't
     /// go out, with the reason; the composer keeps the text.
     /// </summary>
     public bool WgSendComposed(ChatInputBox box, string raw, ChatSelectChannel picked, WGSubtleChoice? subtle, out string refusal,

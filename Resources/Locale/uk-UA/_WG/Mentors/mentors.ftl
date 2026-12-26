@@ -350,15 +350,17 @@ wg-mentor-review-concerns = { $count ->
    *[other] { $count } зауважень
     }
 wg-mentor-review-clean = Чистий послужний список
--wg-mentor-review-waiting = { $days ->
+wg-mentor-review-waiting = { $days ->
     [0] менше дня
-    [one] 1 день
+    [one] { $days } день
+    [few] { $days } дні
    *[other] { $days } днів
     }
 wg-mentor-review-summary = { $hours ->
-    [one] 1 година
+    [one] { $hours } година
+    [few] { $hours } години
    *[other] { $hours } годин
-    } зіграно · подано { $date } · чекає { -wg-mentor-review-waiting(days: $days) }
+    } зіграно · подано { $date } · чекає { wg-mentor-review-waiting }
 wg-mentor-review-open = Розглянути
 wg-mentor-review-title = Розгляд заявки #{ $id }
 wg-mentor-review-decision = Рішення

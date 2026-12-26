@@ -56,7 +56,7 @@ pdv-asvaran = Asv.
 pdv-vizier = Великий візир
 pdv-tarkhan = Тархан PDRV
 
-#PDV Adminroles
+# PDV Adminroles
 pdv-ambassador = Посол
 pdv-prince = Принц
 

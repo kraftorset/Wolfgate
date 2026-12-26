@@ -1,88 +1,88 @@
 ## The Favours tab: what contractors will do, for favours they owe, standing, or both.
 
 wg-contract-tab-favours = Послуги
-wg-contract-favours-help = A contractor owes you a favour each time you reach a new rank with it, on every 4th job in a row, when you finish most stories and for low-paid jobs that say so. Favours pay for the bigger things on this tab. The rest costs standing or thalers. Standing can't be spent below neutral, and most things are once a shift.
-wg-contract-favours-empty = No contractor has anything for you yet.
-wg-contract-favours-usable-only = Only what I can use now
-wg-contract-favours-fold-all = Collapse all
-wg-contract-favours-open-all = Expand all
-wg-contract-favours-ready = {$open} of {$count} open
+wg-contract-favours-help = Замовник винен вам послугу за кожен новий ранг у нього, кожне четверте завдання поспіль, завершення більшості сюжетів і низькооплачувані завдання, де це вказано. За послуги можна отримати найцінніші пропозиції на цій вкладці. Решта коштує балів репутації або талерів. Витрачати репутацію можна до нейтрального рівня. Більшість пропозицій діють раз на зміну.
+wg-contract-favours-empty = Поки що замовники не мають для вас пропозицій.
+wg-contract-favours-usable-only = Лише доступні зараз
+wg-contract-favours-fold-all = Згорнути все
+wg-contract-favours-open-all = Розгорнути все
+wg-contract-favours-ready = Відкрито {$open} із {$count}
 wg-contract-favours-hidden = {$count ->
-    [one] 1 more is locked.
-   *[other] {$count} more are locked.
+    [1] Є ще одна закрита пропозиція.
+   *[other] Решта закритих пропозицій — {$count}.
 }
-wg-contract-favours-standing = {$rank} · {$points} standing
+wg-contract-favours-standing = {$rank} · Репутація {$points}
 wg-contract-callin-cost-favours = {$count ->
-    [one] 1 favour
-   *[other] {$count} favours
+    [1] 1 послуга
+   *[other] Послуги — {$count}
 }
-wg-contract-callin-cost-standing = {$points} standing
-wg-contract-callin-cost-thalers = {$pay} thalers
+wg-contract-callin-cost-standing = Репутація — {$points}
+wg-contract-callin-cost-thalers = Талери — {$pay}
 wg-contract-callin-per-shift = {$count ->
-    [one] Once a shift
-   *[other] {$count} a shift
+    [1] Раз на зміну
+   *[other] До {$count} разів за зміну
 }{$used ->
     [0] {""}
-   *[other] , {$used} used
+   *[other] , використано {$used}
 }
-wg-contract-callin-needs = Needs {$rank}
-wg-contract-callin-button = Call it in
-wg-contract-callin-button-confirm = Press again to confirm
-wg-contract-standing-word-button = Vouch for me
+wg-contract-callin-needs = Потрібний ранг — {$rank}
+wg-contract-callin-button = Попросити послугу
+wg-contract-callin-button-confirm = Натисніть ще раз для підтвердження
+wg-contract-standing-word-button = Попросити поручитися
 
-wg-contract-callin-locked-rank = You need to be {$rank} or higher with them.
+wg-contract-callin-locked-rank = Потрібен ранг «{$rank}» або вищий у цього замовника.
 wg-contract-callin-locked-used = {$count ->
-    [one] Already used this shift.
-   *[other] Already used {$count} times this shift.
+    [1] Цією послугою вже скористалися в цій зміні.
+   *[other] За цю зміну використано послуг цього виду — {$count}.
 }
 wg-contract-callin-locked-favours = {$count ->
-    [one] They need to owe you a favour first.
-   *[other] They need to owe you {$count} favours first.
+    [1] Замовник має заборгувати вам одну послугу.
+   *[other] Потрібна кількість послуг, які замовник вам винен — {$count}.
 }
-wg-contract-callin-locked-standing = Costs {$points} standing, more than you have above neutral.
-wg-contract-callin-locked-sees-hidden = You can already see the hidden markets.
-wg-contract-callin-locked-thalers = Costs {$pay} thalers, more than your account holds.
-wg-contract-callin-locked-story = Unlocks when you finish {$story}.
-wg-contract-callin-no-account = You have no account to pay it into.
+wg-contract-callin-locked-standing = Потрібно {$points} балів репутації понад нейтральний рівень. У вас менше.
+wg-contract-callin-locked-sees-hidden = Ви вже бачите приховані ринки.
+wg-contract-callin-locked-thalers = Вартість у талерах — {$pay}. На вашому рахунку менше.
+wg-contract-callin-locked-story = Відкриється після завершення «{$story}».
+wg-contract-callin-no-account = У вас немає рахунку для виплати.
 wg-contract-callin-done = {$contractor}: {$name}.
-wg-contract-callin-not-on-world = A supply drop can only land on a world. Call it in while you're on the surface.
-wg-contract-callin-no-room = There's no clear ground nearby for the pod to land on.
-wg-contract-callin-pod-landing = The pod is landing close to you, at {$x}, {$y}.
-wg-contract-callin-no-work = They have no other work to post right now.
-wg-contract-callin-posted = "{$title}" is up on the board, held for you for {$minutes} minutes.
-wg-contract-callin-no-live = You have no live contract with them that hasn't already had a raise.
-wg-contract-callin-raised = "{$title}" now pays {$percent}% more.
-wg-contract-callin-hidden-market-granted = The hidden markets now show in your Market app's Underground tab {$minutes ->
-    [0] until the shift ends.
-   *[other] for {$minutes} minutes.
+wg-contract-callin-not-on-world = Капсула постачання може сісти лише на планеті. Викличте її з поверхні.
+wg-contract-callin-no-room = Поблизу немає вільного місця для посадки капсули.
+wg-contract-callin-pod-landing = Капсула сідає поблизу, на координатах {$x}, {$y}.
+wg-contract-callin-no-work = У замовника зараз немає нових завдань.
+wg-contract-callin-posted = «{$title}» з’явився на дошці контрактів. Його зарезервовано для вас на {$minutes} хв.
+wg-contract-callin-no-live = У вас немає чинного контракту з цим замовником, для якого ще можна підвищити оплату.
+wg-contract-callin-raised = Оплату за «{$title}» підвищено на {$percent}%.
+wg-contract-callin-hidden-market-granted = Приховані ринки доступні у вкладці «Підпілля» застосунку «Ринок» {$minutes ->
+    [0] до кінця зміни.
+   *[other] протягом {$minutes} хв.
 }
-wg-contract-callin-commend-radio = {$contractor} commends {$name} for good work on its behalf.
-wg-contract-ledger-call-in = Called in: {$name}
+wg-contract-callin-commend-radio = {$contractor} оголошує подяку за добре виконану роботу. Подяку отримує {$name}.
+wg-contract-ledger-call-in = Отримано послугу «{$name}»
 
-wg-contract-loan-name = {$name} (on loan)
-wg-contract-loan-examine = On loan. It's due back in {$minutes ->
-    [one] a minute
-   *[other] {$minutes} minutes
+wg-contract-loan-name = {$name} (позичено)
+wg-contract-loan-examine = Позичено. Повернути {$minutes ->
+    [1] через хвилину
+   *[other] через {$minutes} хв
 }.
 
 ## What contractors will do
 
-wg-contract-callin-chit = Shop chit
-wg-contract-callin-chit-desc = 20% off one purchase at their station's vending machines or traders' counters, up to 5,000 thalers off. Anyone can use it, so you can give it away or sell it.
-wg-contract-callin-first-pick = First pick
-wg-contract-callin-first-pick-desc = They post a new job straight away and hold it for you for 10 minutes.
-wg-contract-callin-tow-gear = Tow gear
-wg-contract-callin-tow-gear-desc = 30 m of tow cable to keep, plus a tether installer on loan for 45 minutes.
-wg-contract-callin-advance = Pay advance
-wg-contract-callin-advance-desc = 20,000 thalers paid into your account now.
-wg-contract-callin-jetpack = Jetpack loan
-wg-contract-callin-jetpack-desc = A filled jetpack on loan for 30 minutes.
-wg-contract-callin-danger-money = Danger money
-wg-contract-callin-danger-money-desc = 20% more pay on one contract you're running for them.
-wg-contract-callin-commend = Commendation
-wg-contract-callin-commend-desc = They commend you by name on the cargo channel.
-wg-contract-callin-drill = Mining drill loan
-wg-contract-callin-drill-desc = A mining drill on loan for 45 minutes.
+wg-contract-callin-chit = Купон на знижку
+wg-contract-callin-chit-desc = Знижка 20% на одну покупку в торговельному автоматі або в торговця на станції замовника. Максимальна знижка — 5 000 талерів. Купон може використати будь-хто, тож його можна подарувати або продати.
+wg-contract-callin-first-pick = Перший вибір
+wg-contract-callin-first-pick-desc = Замовник одразу опублікує нове завдання й зарезервує його для вас на 10 хвилин.
+wg-contract-callin-tow-gear = Буксирне спорядження
+wg-contract-callin-tow-gear-desc = 30 м буксирного троса залишаються у вас. Пристрій для кріплення троса позичають на 45 хвилин.
+wg-contract-callin-advance = Аванс
+wg-contract-callin-advance-desc = На ваш рахунок одразу надійде 20 000 талерів.
+wg-contract-callin-jetpack = Реактивний ранець напрокат
+wg-contract-callin-jetpack-desc = Заправлений реактивний ранець позичають на 30 хвилин.
+wg-contract-callin-danger-money = Доплата за ризик
+wg-contract-callin-danger-money-desc = Оплата за один із ваших чинних контрактів із цим замовником зросте на 20%.
+wg-contract-callin-commend = Подяка
+wg-contract-callin-commend-desc = Замовник назве ваше ім’я й оголосить подяку в каналі логістики.
+wg-contract-callin-drill = Видобувний бур напрокат
+wg-contract-callin-drill-desc = Видобувний бур позичають на 45 хвилин.
 wg-contract-callin-voucher = Drydock voucher
 wg-contract-callin-voucher-desc = Pays for one full repair of any ship at the Anvilhold Drydock.
 wg-contract-callin-meal = Rations and a medkit

@@ -32,7 +32,7 @@ public sealed class WGChannelSelectorTest
             var engineering = client.ProtoMan.Index<RadioChannelPrototype>("Engineering");
             var button = new ChannelSelectorButton();
 
-            Assert.That(button.WgRadioPrefix(), Is.EqualTo(";"), "With no channel picked, Radio uses the main channel.");
+            Assert.That(button.WgRadioPrefix(), Is.EqualTo(";"), "With no channel picked, Radio uses Broadband.");
 
             button.WgSelectRadio(engineering);
             Assert.Multiple(() =>
@@ -124,8 +124,11 @@ public sealed class WGChannelSelectorTest
                 Assert.That(popup.WgColumns[1].Children.OfType<ChannelSelectorItemButton>().Select(b => b.Channel),
                     Is.EqualTo(new[] { ChatSelectChannel.Radio }));
                 Assert.That(popup.WgColumns[1].Children.First(), Is.InstanceOf<ChannelSelectorItemButton>(), "Radio heads its column.");
-                Assert.That(popup.WgRadioRows.Select(r => r.Text), Is.EqualTo(new[] { engineering, medical }
-                    .Select(r => loc.GetString("wg-chat-selector-radio-row", ("key", r.KeyCode), ("name", loc.GetString(r.Name))))));
+                Assert.That(popup.WgRadioRows.Select(r => r.Text), Is.EqualTo(new[]
+                {
+                    loc.GetString("wg-chat-selector-radio-row", ("prefix", ":і (:e)"), ("name", loc.GetString(engineering.Name))),
+                    loc.GetString("wg-chat-selector-radio-row", ("prefix", ":м (:m)"), ("name", loc.GetString(medical.Name))),
+                }));
                 Assert.That(popup.WgRadioRows.All(r => r.Parent == popup.WgColumns[1]), Is.True);
 
                 // Solid, and sized by what it holds.

@@ -1,6 +1,7 @@
 using System.Collections.Frozen;
 using Content.Shared._Starlight.CollectiveMind; // Goobstation - Starlight collective mind port
 using System.Text.RegularExpressions;
+using Content.Shared._WG.ChatInput; // WOLFGATE(ChatInput)
 using Content.Shared.Popups;
 using Content.Shared.Radio;
 using Content.Shared.Speech;
@@ -69,8 +70,18 @@ public abstract partial class SharedChatSystem : EntitySystem
 
     private void CacheRadios()
     {
-        _keyCodes = _prototypeManager.EnumeratePrototypes<RadioChannelPrototype>()
-            .ToFrozenDictionary(x => x.KeyCode);
+        // WOLFGATE(ChatInput) START: index the canonical and Ukrainian shortcuts together
+        var keys = new Dictionary<char, RadioChannelPrototype>();
+        foreach (var channel in _prototypeManager.EnumeratePrototypes<RadioChannelPrototype>())
+        {
+            if (channel.KeyCode != default)
+                keys.Add(char.ToLowerInvariant(channel.KeyCode), channel);
+            if (WGRadioPrefixes.TryGetUkrainianKey(channel, out var key))
+                keys.Add(key, channel);
+        }
+
+        _keyCodes = keys.ToFrozenDictionary();
+        // WOLFGATE END
     }
 
     // Goobstation - Starlight collective mind port
@@ -127,8 +138,11 @@ public abstract partial class SharedChatSystem : EntitySystem
         if (!(input.StartsWith(RadioChannelPrefix) || input.StartsWith(RadioChannelAltPrefix)))
             return;
 
-        if (!_keyCodes.TryGetValue(char.ToLower(input[1]), out _))
+        // WOLFGATE(ChatInput) START: protect both default keys and all explicit radio keys from chat sanitization
+        var key = char.ToLowerInvariant(input[1]);
+        if (!IsDefaultRadioKey(key) && !_keyCodes.ContainsKey(key))
             return;
+        // WOLFGATE END
 
         prefix = input[..2];
         output = input[2..];
@@ -179,11 +193,10 @@ public abstract partial class SharedChatSystem : EntitySystem
             return true;
         }
 
-        var channelKey = input[1];
-        channelKey = char.ToLower(channelKey);
+        var channelKey = char.ToLowerInvariant(input[1]); // WOLFGATE(ChatInput): resolve either alphabet independently of locale
         output = SanitizeMessageCapital(input[2..].TrimStart());
 
-        if (channelKey == DefaultChannelKey)
+        if (IsDefaultRadioKey(channelKey)) // WOLFGATE(ChatInput): the Ukrainian default key uses the same equipment event
         {
             var ev = new GetDefaultRadioChannelEvent();
             RaiseLocalEvent(source, ev);
@@ -201,6 +214,9 @@ public abstract partial class SharedChatSystem : EntitySystem
 
         return true;
     }
+
+    // WOLFGATE(ChatInput)
+    private static bool IsDefaultRadioKey(char key) => key is DefaultChannelKey or WGRadioPrefixes.UkrainianDefaultKey;
 
     // Goobstation - Starlight collective mind port
     public bool TryProccessCollectiveMindMessage(

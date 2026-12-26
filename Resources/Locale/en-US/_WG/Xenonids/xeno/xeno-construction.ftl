@@ -100,8 +100,8 @@ rmc-xeno-construction-egg-morpher-examine-next-spawn = A new child will grow in 
 
 rmc-xeno-construction-recovery-node-heal-target = We feel a warm aura envelop us.
 rmc-xeno-construction-recovery-node-heal-other = {CAPITALIZE(THE($target))} glows as a warm aura envelops them.
-rmc-xeno-construction-recovery-node-xeno-examine = Recovers the {-rmc-xeno-construction-recovery-node-type-text(type: $type)} of adjacent Xenonids.
--rmc-xeno-construction-recovery-node-type-text =
+rmc-xeno-construction-recovery-node-xeno-examine = Recovers the {rmc-xeno-construction-recovery-node-type-text} of adjacent Xenonids.
+rmc-xeno-construction-recovery-node-type-text =
     { $type ->
         [Health] [color=green]health[/color]
         [Plasma] [color=cyan]plasma[/color]

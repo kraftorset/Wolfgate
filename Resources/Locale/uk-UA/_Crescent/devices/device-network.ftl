@@ -4,7 +4,7 @@ device-frequency-prototype-name-surveillance-camera-vanguard = Камери сп
 # device-frequency-prototype-name-surveillance-camera-solarian =  Solarian Survey Cameras
 device-frequency-prototype-name-surveillance-camera-solarian = Камери спостереження ООН
 # WOLFGATE END
-#not implemented possible mmc
+# not implemented possible mmc
 device-frequency-prototype-name-surveillance-camera-mieyo = Камери спостереження Mieyo
 
 ## drone control

@@ -219,7 +219,7 @@ marking-VoxLArmScales = Стандартна рука [НЕ ВИКОРИСТОВ
 marking-VoxLHandScales = Стандартна ліва кисть [НЕ ВИКОРИСТОВУВАТИ]
 marking-VoxRArmScales = Стандартна права рука [НЕ ВИКОРИСТОВУВАТИ]
 marking-VoxRHandScales = Стандартна права кисть [НЕ ВИКОРИСТОВУВАТИ]
-#voxslop - i might kill the impstation devs
+# voxslop - i might kill the impstation devs
 marking-VoxTail = Хвіст вокса (середній)
 marking-VoxLFootScales = Стандартна ліва ступня [НЕ ВИКОРИСТОВУВАТИ]
 marking-VoxLLegScales = Стандартна ліва нога [НЕ ВИКОРИСТОВУВАТИ]

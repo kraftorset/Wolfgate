@@ -755,7 +755,7 @@ public sealed partial class ChatUIController : UIController
     public void UpdateSelectedChannel(ChatBox box)
     {
         // <Goobstation> - Starlight collective mind port
-        var (prefixChannel, _, radioChannel, collectiveMind) = SplitInputContents(box.ChatInput.Input.Text.ToLower());
+        var (prefixChannel, _, radioChannel, collectiveMind) = SplitInputContents(box.ChatInput.Input.Text); // WOLFGATE(ChatInput): the prefix parser handles casing
 
         switch (prefixChannel)
         {

@@ -350,7 +350,7 @@ wg-mentor-review-concerns = { $count ->
    *[other] { $count } Concerns
     }
 wg-mentor-review-clean = Clean Record
--wg-mentor-review-waiting = { $days ->
+wg-mentor-review-waiting = { $days ->
     [0] under a day
     [one] 1 day
    *[other] { $days } days
@@ -358,7 +358,7 @@ wg-mentor-review-clean = Clean Record
 wg-mentor-review-summary = { $hours ->
     [one] 1 hour
    *[other] { $hours } hours
-    } played · applied { $date } · waiting { -wg-mentor-review-waiting(days: $days) }
+    } played · applied { $date } · waiting { wg-mentor-review-waiting }
 wg-mentor-review-open = Review
 wg-mentor-review-title = Review Application #{ $id }
 wg-mentor-review-decision = Decision

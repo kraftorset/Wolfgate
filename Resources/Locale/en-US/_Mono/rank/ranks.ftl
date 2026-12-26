@@ -56,7 +56,9 @@ pdv-asvaran = Asv.
 pdv-vizier = Grand Vizier
 pdv-tarkhan = PDRV Tarkhan
 
-#PDV Adminroles
+# WOLFGATE START: make the disabled entry a valid Fluent comment
+# PDV Adminroles
+# WOLFGATE END
 pdv-ambassador = Ambassador
 pdv-prince = Prince
 

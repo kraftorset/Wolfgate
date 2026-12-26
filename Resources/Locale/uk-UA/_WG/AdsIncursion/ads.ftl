@@ -49,8 +49,7 @@ wg-ads-watch = Варта сектору
 # The sender of the system's own chimed alerts: a node raised or broken, the tier rising, as a malfunctioning AI announces itself
 wg-ads-anomaly-alert = Тривога аномалії
 # The banner wrap for the system's announcements: the chat manager's, with the message in the synthetic readout face
-wg-ads-announcement-wrap = [font size=14][bold]Оголошення {$sender}:[/font][font="WGAdsSynth" size=10]
-    {$message}[/bold][/font]
+wg-ads-announcement-wrap = [font size=14][bold]Оголошення {$sender}:[/bold][/font][font="WGAdsSynth" size=10][bold]
     {$message}[/bold][/font]
 
 # Used as the station when the map has none

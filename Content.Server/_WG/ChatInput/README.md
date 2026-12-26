@@ -112,6 +112,12 @@ The emphasis conversion lives in Shared (`WGChatEmphasis`), so the preview conve
 
 ## The channel selector
 
+Radio shortcuts accept a leading colon or period and a case-insensitive channel key. The selector, composer and
+equipment examination show the Ukrainian shortcut alongside the original one. `WGRadioPrefixes` assigns aliases
+by channel prototype ID. The shared parser and the server's pre-sanitization lookup use the same key table.
+The colon or period followed by `в` or `h` asks the equipped radio for its default channel. A semicolon selects
+Broadband. A headset or other transmitter still needs access to the selected frequency.
+
 The channel selector opens a list in columns, each channel with its prefix and a description tooltip
 (`wg-chat-channel-desc-*`). The first column is Local, Whisper, Emotes and Subtle, then LOOC and SOOC, then OOC, Dead,
 Admin and Event. Beside it stands Radio with the player's own radio channels, read from the headset in their ears slot
@@ -167,6 +173,7 @@ render it; a `wgIcon` points at `/Textures/_WG/FontAwesome/Solid/<name>.svg.192d
 - [`Content.Shared/_WG/ChatInput/WGChatFormatEdit.cs`](../../../Content.Shared/_WG/ChatInput/WGChatFormatEdit.cs)
 - [`Content.Shared/_WG/ChatInput/WGChatInputCVars.cs`](../../../Content.Shared/_WG/ChatInput/WGChatInputCVars.cs)
 - [`Content.Shared/_WG/ChatInput/WGChatRefusedEvent.cs`](../../../Content.Shared/_WG/ChatInput/WGChatRefusedEvent.cs)
+- [`Content.Shared/_WG/ChatInput/WGRadioPrefixes.cs`](../../../Content.Shared/_WG/ChatInput/WGRadioPrefixes.cs)
 - [`Content.Shared/_WG/ChatInput/WGTextWords.cs`](../../../Content.Shared/_WG/ChatInput/WGTextWords.cs)
 
 ### Client
@@ -193,6 +200,7 @@ render it; a `wgIcon` points at `/Textures/_WG/FontAwesome/Solid/<name>.svg.192d
 
 - [`Content.IntegrationTests/Tests/_WG/ChatInput/WGChannelSelectorTest.cs`](../../../Content.IntegrationTests/Tests/_WG/ChatInput/WGChannelSelectorTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/ChatInput/WGChatInputTest.cs`](../../../Content.IntegrationTests/Tests/_WG/ChatInput/WGChatInputTest.cs)
+- [`Content.IntegrationTests/Tests/_WG/ChatInput/WGRadioPrefixesTest.cs`](../../../Content.IntegrationTests/Tests/_WG/ChatInput/WGRadioPrefixesTest.cs)
 
 ### Unit tests
 
@@ -210,6 +218,7 @@ render it; a `wgIcon` points at `/Textures/_WG/FontAwesome/Solid/<name>.svg.192d
 
 - [`Content.Client/Input/ContentContexts.cs`](../../../Content.Client/Input/ContentContexts.cs): Shift+Enter starts a new line in the chat input
 - [`Content.Client/UserInterface/Systems/Chat/ChatUIController.cs`](../../../Content.Client/UserInterface/Systems/Chat/ChatUIController.cs)
+  - the prefix parser handles casing
   - a message that isn't sent flashes the box
   - a Subtle goes to the composer, an unusable channel keeps the text
   - the radio channel picked under Radio, else ";"
@@ -244,7 +253,15 @@ render it; a `wgIcon` points at `/Textures/_WG/FontAwesome/Solid/<name>.svg.192d
 - [`Content.Server/Chat/Managers/ChatManager.RateLimit.cs`](../../Chat/Managers/ChatManager.RateLimit.cs): the sender's client is told, so it puts the text back
 - [`Content.Server/Chat/Managers/IChatManager.cs`](../../Chat/Managers/IChatManager.cs): tells the sender's client its message was refused
 - [`Content.Server/Chat/Systems/ChatSystem.cs`](../../Chat/Systems/ChatSystem.cs): the sender's client puts the text back
+- [`Content.Shared/Chat/SharedChatSystem.cs`](../../../Content.Shared/Chat/SharedChatSystem.cs)
+  - index the canonical and Ukrainian shortcuts together
+  - protect both default keys and all explicit radio keys from chat sanitization
+  - resolve either alphabet independently of locale
+  - the Ukrainian default key uses the same equipment event
 - [`Content.Shared/Input/ContentKeyFunctions.cs`](../../../Content.Shared/Input/ContentKeyFunctions.cs): Shift+Enter starts a new line in the chat input
+- [`Content.Shared/Radio/EntitySystems/EncryptionKeySystem.cs`](../../../Content.Shared/Radio/EntitySystems/EncryptionKeySystem.cs)
+  - show Ukrainian and legacy shortcuts on the equipment that grants them
+  - both default shortcuts
 - [`Content.Shared/Radio/RadioChannelPrototype.cs`](../../../Content.Shared/Radio/RadioChannelPrototype.cs): the channel's icon in the chat channel selector
 - [`Resources/keybinds.yml`](../../../Resources/keybinds.yml): Shift+Enter starts a new line in the chat input
 - [`Resources/Prototypes/_FarHorizons/radio_channels.yml`](../../../Resources/Prototypes/_FarHorizons/radio_channels.yml): its icon in the chat box

@@ -119,7 +119,7 @@ public sealed partial class ChannelSelectorPopup
     {
         var row = new Button
         {
-            Text = Loc.GetString("wg-chat-selector-radio-row", ("key", channel.KeyCode), ("name", Loc.GetString(channel.Name))),
+            Text = Loc.GetString("wg-chat-selector-radio-row", ("prefix", WGRadioPrefixes.GetDisplay(channel) ?? string.Empty), ("name", Loc.GetString(channel.Name))),
             ToolTip = Loc.GetString("wg-chat-selector-radio-row-tooltip", ("name", Loc.GetString(channel.Name))),
             Modulate = channel.Color,
             StyleClasses = { StyleNano.StyleClassChatChannelSelectorButton },

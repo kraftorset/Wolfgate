@@ -1,44 +1,42 @@
+# Індикатори здоров’я та моніторинг екіпажу
 
-# Health Bars and Crew Monitoring
+Хтось упав. **Спершу подивіться на символ.** Стрілка вниз означає, що людина при свідомості. Синя Z означає, що вона може отямитися сама. Червоний хрест означає, що треба з’ясувати, чому людина непритомна.
 
-Someone is on the deck. **Look at the symbol first.** A down arrow means they are awake. A blue Z means they may wake on their own. A red cross means you need to find out what is keeping them under.
+## Як читати індикатор
 
-## Reading the Bar
+Медичний HUD показує органічних пацієнтів, а діагностичний — шасі. Чотири сегменти вказують, наскільки пацієнт близький до втрати здатності стояти. Знеболювальні можуть підняти показник, навіть якщо рана досі кровоточить.
 
-A medical HUD shows organic patients. A diagnostic HUD shows chassis. The four segments show how close someone is to losing the ability to stand. Pain relief can bring the bar back up while a wound is still bleeding.
+<WolfmedMeterEmbed State="Functional">**Стан безпечний** · Зелена позначка. Коли запас здоров’я повний, індикатор над головою зникає. Монітор екіпажу й далі показує позначку.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="Wounded">**Поранений** · Жовте серце. Людина ще може пересуватися. Якщо показник продовжує падати, перевірте кровотечу.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="Severe">**Тяжкий стан** · Помаранчеве попередження. Людина от-от упаде. Допоможіть їй дістатися безпечного місця, поки вона ще може рухатися.</WolfmedMeterEmbed>
 
-<WolfmedMeterEmbed State="Functional">**Functional** · Green check. At full reserve the overhead bar disappears. The crew monitor still shows the check.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="Wounded">**Wounded** · Yellow heart. They can still get around. Check for bleeding if the bar keeps falling.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="Severe">**Severe** · Orange warning. They are close to going down. Help them reach safety while they can still move.</WolfmedMeterEmbed>
+## На підлозі
 
-## On the Deck
+Стежте за індикаторами поруч із символом на HUD. **Пульсування індикаторів** означає, що непритомність або перезапуск мають таймер. Нове ушкодження може відтермінувати пробудження або вимагати лікування.
 
-Watch the lights beside the symbol on your HUD. **Pulsing lights** mean a faint or restart is on a timer. A new injury can delay waking or leave the patient needing treatment.
+<WolfmedMeterEmbed State="Downed">**Упав** · При свідомості, але не може стояти. Може покликати на допомогу, іноді — відповзти або лікувати себе.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="KnockedOut">**Знепритомнів** · Тимчасова непритомність. Стежте, чи людина не ворушиться, і прислухайтеся до шарудіння. Вона може прокинутися в стані **«Упав»**.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="Incapacitated">**Недієздатний** · Невідомо, коли людина отямиться. Проскануйте її. Перевірте дихання, об’єм крові та тяжкі рани. Самих знеболювальних недостатньо, щоб подолати тяжку травму.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="Dying">**При смерті** · Фіолетова лінія пульсу означає, що ще можна допомогти. Негайно перевірте аналізатором, чи немає зупинки серця або несправності шасі.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="Dead">**Мертвий** · Сірий череп. Перевірте аналізатором, чи можливо оживити пацієнта.</WolfmedMeterEmbed>
 
-<WolfmedMeterEmbed State="Downed">**Downed** · Awake but unable to stand. They can call for help and may be able to crawl or treat themselves.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="KnockedOut">**Knocked out** · A temporary faint. Watch for stirring and listen for a rustle. They may wake up **Downed**.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="Incapacitated">**Incapacitated** · No reliable wake time. Scan them. Check breathing, blood volume and major wounds. Painkillers alone cannot clear severe trauma.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="Dying">**Dying** · The purple flatline means there is still time to help. Check the analyzer immediately for cardiac arrest or a failing chassis.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="Dead">**Dead** · Grey skull. Check the analyzer for revival options.</WolfmedMeterEmbed>
+## Синтетики та IPC
 
-## Synths and IPCs
+<WolfmedMeterEmbed State="Rebooting">**Перезапуск** · Синя блискавка й індикатори, що пульсують, означають, що триває перезапуск. Шасі може знову ввімкнутися, але ушкодження залишаться.</WolfmedMeterEmbed>
+<WolfmedMeterEmbed State="Offline">**Вимкнений** · Червоний символ живлення означає, що перезапуск не заплановано. Перевірте структурні ушкодження, витік гідравлічної рідини або несправність живлення.</WolfmedMeterEmbed>
 
-<WolfmedMeterEmbed State="Rebooting">**Rebooting** · The blue bolt and pulsing lights mean a restart is underway. The chassis can come back online with damage still present.</WolfmedMeterEmbed>
-<WolfmedMeterEmbed State="Offline">**Offline** · The red power symbol means there is no timed restart. Scan for structural damage, loss of hydraulic fluid or a power fault.</WolfmedMeterEmbed>
+Після сильного удару шасі може ще рухатися, а згодом зупинитися через витік рідини. Усуньте витік, поповніть запас рідини й проскануйте ще раз. Див. [**Синтетики й ви**](WGSynthsAndYou).
 
-A chassis can keep moving after a hard impact and collapse later as fluid leaks out. Repair the leak, restore the fluid and scan again. See [Synths and You](WGSynthsAndYou).
+## Моніторинг екіпажу
 
-## Crew Monitoring
+Увімкніть на костюмі датчики **«Життєві показники»**, щоб передавати свій стан, або **«Координати»**, щоб також передавати місце перебування. Режим **«Двійковий»** повідомляє лише, чи ви живі. Режим **«Вимкнено»** нічого не передає.
 
-Set your suit sensors to **Vitals** to send your condition or **Coordinates** to include your location. **Binary** only reports whether you are alive. **Off** sends nothing.
+Монітор використовує ті самі символи, але без пульсування. Наведіть курсор на стан, щоб побачити залишок запасу й причину, якщо її визначено. Стрілка після назви стану показує зміну порівняно з попереднім вимірюванням.
 
-The monitor uses the same symbols without the pulse. Hover over the condition for remaining reserve and a cause when available. The arrow after the name of the condition compares it with the previous reading.
+**↑** Поліпшується  **→** Без змін або перший вимір  **↓** Погіршується
 
-**↑** Improving     **→** No change or first reading     **↓** Worsening
+Сортуйте список за відділом, відстанню або тяжкістю стану. Відстань показано від монітора до кожного, хто передає координати в тому самому секторі. Кнопка **WPT** позначає місце пацієнта на всіх радарах вашого судна; позначка лишається, навіть якщо його сигнал зникне.
 
-Sort the list by department, by distance or with the worst off at the top. The distance is from the monitor, to anyone sending coordinates in the same sector. The **WPT** button marks a patient's position on every radar aboard your ship, where it stays if their signal is lost.
+Якщо стрілка поруч зі станом **«Недієздатний»** не змінюється, це не означає, що пацієнт не кровоточить. Скористайтеся аналізатором здоров’я, щоб з’ясувати, що треба лікувати.
 
-A steady arrow beside **Incapacitated** can still mean the patient is bleeding. Use a health analyzer to see what needs attention.
-
-See [Wounds](WGWounds) for what happens when you go down and [Wound Treatment](WGWoundTreatment) for care.
-
+Див. [**Рани**](WGWounds), щоб дізнатися, що відбувається, коли ви падаєте, і [**Лікування ран**](WGWoundTreatment), щоб дізнатися, як допомогти.

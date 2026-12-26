@@ -1,3 +1,3 @@
-chat-radio-traffic = Короткий діапазон
+chat-radio-traffic = Короткохвильовий
 chat-radio-nfsd = NFSD
-chat-radio-ncmc = Зв'язок TSF
+chat-radio-ncmc = Зв’язок ТСФ
