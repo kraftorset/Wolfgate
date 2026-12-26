@@ -1,0 +1,39 @@
+#Author: Starch(!)
+# Source: Monolith-Station/Monolith at 1328cd56c7713c9ed2b566e98dc09b1601632832.
+
+- type: vessel
+  id: Sentinel
+  parent: BaseVesselIFFDisabled
+  name: TSF-SKR Sentinel
+  description: An armored and shielded corvette with 2 front facing Bofors cannons, 4 MARAUDER plasma cannons, and 2 rear L85 20mms for PD.
+  price: 200000
+  purchasable: true
+  category: Medium
+  group: Security
+  access: Tsfmc
+  shuttlePath: /SharedMaps/_Mono/Shuttles/TSF/sentinel.yml
+  guidebookPage: Null
+  class:
+  - Patrol
+  - Corvette
+  engine:
+  - AME
+
+- type: gameMap
+  id: Sentinel
+  mapName: 'Sentinel'
+  mapPath: /SharedMaps/_Mono/Shuttles/TSF/sentinel.yml
+  minPlayers: 0
+  stations:
+    Sentinel:
+      stationProto: StandardFrontierSecurityVessel
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: 'Sentinel TSF{1}'
+        nameGenerator:
+          !type:NanotrasenNameGenerator
+          prefixCreator: '14'
+      - type: StationJobs
+        availableJobs:
+          Deputy: [ 0, 0 ]
+          TsfBorg: [ 0, 0 ]
