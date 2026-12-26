@@ -1,4 +1,6 @@
 #nullable enable
+using System.Globalization;
+using System.Linq;
 using Content.Server._WG.Photography;
 using Content.Server.Atmos.EntitySystems;
 using Content.Shared._WG.Photography;
@@ -6,8 +8,11 @@ using Content.Shared.Atmos.Components;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Prototypes;
 using Content.Shared.FixedPoint;
+using Content.Shared.Hands.Components;
+using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 
 namespace Content.IntegrationTests.Tests._WG.Photography;
 
@@ -116,6 +121,60 @@ public sealed class PhotographyTest
             Assert.That(Damage(), Is.EqualTo(loose), "A photo in an album took damage.");
 
             entMan.DeleteEntity(album);
+        });
+
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
+    public async Task PhotoCaptionLocalizesHeldItems()
+    {
+        await using var pair = await PoolManager.GetServerClient();
+        var server = pair.Server;
+        var entMan = server.EntMan;
+        var map = await pair.CreateTestMap();
+        var loc = server.ResolveDependency<ILocalizationManager>();
+
+        await server.WaitAssertion(() =>
+        {
+            var previous = loc.DefaultCulture!;
+            try
+            {
+                loc.DefaultCulture = CultureInfo.GetCultureInfo("uk-UA");
+                var mob = entMan.SpawnAttachedTo("MobHuman", map.GridCoords);
+                var hands = entMan.System<SharedHandsSystem>();
+                var captions = entMan.System<PhotoCaptionSystem>();
+                var metadata = entMan.System<MetaDataSystem>();
+                hands.AddHand(mob, "photo-test-hand", HandLocation.Middle);
+
+                Assert.That(captions.Describe([mob], 3, false).Description, Does.Not.Contain("в руках"));
+
+                var tools = new[] { "Crowbar", "Wrench", "Screwdriver" };
+                var names = new[] { "ломик", "гайковий ключ", "викрутка" };
+                for (var i = 0; i < tools.Length; i++)
+                {
+                    var item = entMan.SpawnAttachedTo(tools[i], map.GridCoords);
+                    metadata.SetEntityName(item, names[i]);
+                    Assert.That(hands.TryPickupAnyHand(mob, item, checkActionBlocker: false), Is.True);
+
+                    var order = hands.EnumerateHeld(mob)
+                        .Select(held => entMan.GetComponent<MetaDataComponent>(held).EntityName)
+                        .ToArray();
+                    Assert.That(order, Has.Length.EqualTo(i + 1));
+                    var expected = order.Length switch
+                    {
+                        1 => order[0],
+                        2 => $"{order[0]} і {order[1]}",
+                        3 => $"{order[0]}, {order[1]} і {order[2]}",
+                        _ => throw new InvalidOperationException("Unexpected number of held tools"),
+                    };
+                    Assert.That(captions.Describe([mob], 3, false).Description, Does.EndWith($": {expected}."));
+                }
+            }
+            finally
+            {
+                loc.DefaultCulture = previous;
+            }
         });
 
         await pair.CleanReturnAsync();
