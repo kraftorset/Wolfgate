@@ -1,34 +1,34 @@
-cm-xeno-egg-clear = We clear the hatched egg.
-cm-xeno-egg-not-developed = The egg is not developed yet.
+cm-xeno-egg-clear = Прибираємо спорожніле яйце.
+cm-xeno-egg-not-developed = Яйце ще не дозріло.
 
-cm-xeno-egg-failed-must-weeds = The egg must be planted on weeds.
-cm-xeno-egg-failed-must-hive-weeds = The egg must be planted on hive weeds, which grow around a hive core, pylon or cluster.
-cm-xeno-egg-failed-plant-outside = Best not to plant this thing outside of a containment cell.
-cm-xeno-egg-failed-already-there = There's already an egg there.
-cm-xeno-egg-blocked = There's something built here already.
-rmc-xeno-egg-blocked-vehicle = The egg cannot be planted inside a vehicle.
+cm-xeno-egg-failed-must-weeds = Яйце треба посадити на бур’янах.
+cm-xeno-egg-failed-must-hive-weeds = Яйце треба посадити на бур’янах Вулика. Вони ростуть навколо ядра, пілона або скупчення.
+cm-xeno-egg-failed-plant-outside = Це краще садити лише в ізоляційній камері.
+cm-xeno-egg-failed-already-there = Там уже є яйце.
+cm-xeno-egg-blocked = Тут уже щось збудовано.
+rmc-xeno-egg-blocked-vehicle = У транспорті не можна посадити яйце.
 
-rmc-xeno-egg-dead-child = This child is dead.
-rmc-xeno-egg-has-child = This one is occupied with a child.
-rmc-xeno-egg-awake-child = {CAPITALIZE($parasite)} doesn't want to go back in!
-rmc-xeno-egg-fail-return = This egg can't hold this child.
-rmc-xeno-egg-return-start = We start putting the child into the egg.
-rmc-xeno-egg-return-user = We place the child back into the egg.
-rmc-xeno-egg-return-self = {CAPITALIZE($parasite)} crawls back into the egg.
-rmc-xeno-egg-return = {CAPITALIZE($user)} slides {$parasite} back into the egg.
+rmc-xeno-egg-dead-child = Це дитинча мертве.
+rmc-xeno-egg-has-child = У яйці вже є дитинча.
+rmc-xeno-egg-awake-child = {CAPITALIZE($parasite)} не хоче повертатися!
+rmc-xeno-egg-fail-return = Це дитинча не поміститься в яйце.
+rmc-xeno-egg-return-start = Починаємо вкладати дитинча в яйце.
+rmc-xeno-egg-return-user = Повертаємо дитинча в яйце.
+rmc-xeno-egg-return-self = {CAPITALIZE($parasite)} заповзає назад у яйце.
+rmc-xeno-egg-return = {CAPITALIZE($user)} повертає дитинча «{$parasite}» в яйце.
 
-rmc-xeno-egg-ghost-verb = Become parasite
-rmc-xeno-egg-ghost-need-time = You ghosted too recently. You cannot become a parasite until 3 minutes have passed ({$seconds} seconds remaining).
-rmc-xeno-egg-ghost-need-time-round = You cannot become a parasite until enough time has passed in the round ({$seconds} seconds remaining).
-rmc-xeno-egg-ghost-bypass-time = You successfully infected your target. You may become a parasite again.
-rmc-xeno-egg-ghost-confirm = Are you sure you want to become a parasite?
+rmc-xeno-egg-ghost-verb = Стати паразитом
+rmc-xeno-egg-ghost-need-time = Ви стали привидом надто недавно. Стати паразитом можна за 3 хвилини після цього (залишилося {$seconds} с).
+rmc-xeno-egg-ghost-need-time-round = Щоб стати паразитом, треба дочекатися потрібного часу від початку раунду (залишилося {$seconds} с).
+rmc-xeno-egg-ghost-bypass-time = Ціль заражено. Ви знову можете стати паразитом.
+rmc-xeno-egg-ghost-confirm = Стати паразитом?
 
-rmc-xeno-egg-throw-xeno = Throwing the egg would break it!
-rmc-xeno-egg-throw = That's a bad idea.
+rmc-xeno-egg-throw-xeno = Якщо кинути яйце, воно розіб’ється!
+rmc-xeno-egg-throw = Це погана ідея.
 
-rmc-xeno-egg-plant-self = We start planting the egg.
-rmc-xeno-egg-plant = {CAPITALIZE($user)} starts planting an egg.
+rmc-xeno-egg-plant-self = Починаємо садити яйце.
+rmc-xeno-egg-plant = {CAPITALIZE($user)} починає садити яйце.
 
-rmc-xeno-egg-carrier-death = {CAPITALIZE(THE($xeno))} has dropped some precious eggs!
+rmc-xeno-egg-carrier-death = {CAPITALIZE(THE($xeno))} випускає дорогоцінні яйця!
 
-rmc-xeno-fragile-egg-prefix = fragile {$baseName}
+rmc-xeno-fragile-egg-prefix = крихке {$baseName}
