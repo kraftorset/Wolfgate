@@ -1,11 +1,11 @@
 # The wheel of moods.
-wg-protogen-visor-calm = Calm
-wg-protogen-visor-happy = Happy
-wg-protogen-visor-sad = Sad
-wg-protogen-visor-worried = Worried
-wg-protogen-visor-angry = Angry
-wg-protogen-visor-blank = Blank
-wg-protogen-visor-own = Your own colors
+wg-protogen-visor-calm = Спокійний
+wg-protogen-visor-happy = Радісний
+wg-protogen-visor-sad = Сумний
+wg-protogen-visor-worried = Стурбований
+wg-protogen-visor-angry = Сердитий
+wg-protogen-visor-blank = Порожній
+wg-protogen-visor-own = Твої кольори
 wg-protogen-visor-soon = Твій { $kind ->
     [screen] екран
    *[visor] візор

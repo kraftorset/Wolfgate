@@ -1,32 +1,34 @@
-wg-protogen-pair-alert-ask-name = Pair with a Protogen?
-wg-protogen-pair-alert-ask-desc = A Protogen wants you as their paired friend. While you are within 40 tiles they feel if you are well, hurt or down, and when you go down, which way you lie. Click to agree. You can end it at any time by right-clicking yourself.
+wg-protogen-pair-alert-ask-name = Стати парою протогена?
+wg-protogen-pair-alert-ask-desc = Протоген хоче стати твоїм другом-парою. Поки ти в межах 40 клітин, він відчуває, чи ти здоровий, поранений або непритомний, а коли ти падаєш — у який бік. Натисни, щоб погодитися. Ти можеш будь-коли розірвати зв’язок, клацнувши по собі правою кнопкою.
 
-wg-protogen-pair-alert-lost-name = Paired friend: no signal
-wg-protogen-pair-alert-lost-desc = You don't feel your friend. They are too far away, or something is in the way.
-wg-protogen-pair-alert-well-name = Paired friend: well
-wg-protogen-pair-alert-well-desc = Your friend is all right.
-wg-protogen-pair-alert-hurt-name = Paired friend: hurt
-wg-protogen-pair-alert-hurt-desc = Your friend is hurt.
-wg-protogen-pair-alert-down-name = Paired friend: down
-wg-protogen-pair-alert-down-desc = Your friend is down. The arrow shows which way.
+wg-protogen-pair-alert-lost-name = Друг-пара: немає сигналу
+wg-protogen-pair-alert-lost-desc = Ти не відчуваєш друга. Він надто далеко або щось заважає сигналу.
+wg-protogen-pair-alert-well-name = Друг-пара: усе гаразд
+wg-protogen-pair-alert-well-desc = З другом усе гаразд.
+wg-protogen-pair-alert-hurt-name = Друг-пара: поранений
+wg-protogen-pair-alert-hurt-desc = Твій друг поранений.
+wg-protogen-pair-alert-down-name = Друг-пара: непритомний
+wg-protogen-pair-alert-down-desc = Твій друг непритомний. Стрілка показує, у який бік він лежить.
 
-wg-protogen-pair-verb-ask = Ask to pair
-wg-protogen-pair-verb-ask-message = If they agree, you feel how they are, and which way they lie when they go down. You can have one paired friend.
-wg-protogen-pair-verb-end = End the pairing with { $name }
+wg-protogen-pair-verb-ask = Запропонувати стати парою
+wg-protogen-pair-verb-ask-message = Якщо друг погодиться, ти відчуватимеш його стан і знатимеш, у який бік він упав. Можна мати лише одного друга-пару.
+wg-protogen-pair-verb-end = Розірвати зв’язок ({ $name })
 
-wg-protogen-pair-already = You have a paired friend already.
-wg-protogen-pair-wait = You can pair again in { $minutes ->
-    [one] 1 minute
-   *[other] { $minutes } minutes
+wg-protogen-pair-already = Ти вже маєш друга-пару.
+wg-protogen-pair-wait = Наступний зв’язок можна встановити через { $minutes ->
+    [one] { $minutes } хвилину
+    [few] { $minutes } хвилини
+    [many] { $minutes } хвилин
+   *[other] { $minutes } хвилини
 }.
-wg-protogen-pair-late = It's too late to pair now.
-wg-protogen-pair-ask-self = You ask { THE($target) } to pair with you.
-wg-protogen-pair-ask-target = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "want", "wants") } to pair with you.
-wg-protogen-pair-done-self = A small heartbeat starts on your visor. It beats for { THE($target) }.
-wg-protogen-pair-done-target = A small heartbeat starts on the visor of { THE($user) }. It beats for you.
-wg-protogen-pair-ended = Your pairing with { $name } has ended.
-wg-protogen-pair-broken = The pulse cuts the link to your friend.
-wg-protogen-pair-shock = Your friend is down!
+wg-protogen-pair-late = Тепер уже запізно ставати парою.
+wg-protogen-pair-ask-self = Ти пропонуєш персонажу «{ THE($target) }» стати твоєю парою.
+wg-protogen-pair-ask-target = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "хочуть", "хоче") } стати твоєю парою.
+wg-protogen-pair-done-self = На твоєму візорі з’являється маленьке серце. Воно б’ється для персонажа «{ THE($target) }».
+wg-protogen-pair-done-target = На візорі персонажа «{ THE($user) }» з’являється маленьке серце. Воно б’ється для тебе.
+wg-protogen-pair-ended = Зв’язок розірвано. Твоя пара — { $name }.
+wg-protogen-pair-broken = Пульс обриває зв’язок із другом.
+wg-protogen-pair-shock = Твій друг непритомний!
 
-wg-protogen-pair-examine = A small heartbeat blinks in a corner of { POSS-ADJ($target) } visor.
-wg-protogen-pair-examine-you = A small heartbeat blinks in a corner of { POSS-ADJ($target) } visor. It beats for you.
+wg-protogen-pair-examine = У кутку { POSS-ADJ($target) } візора блимає маленьке серце.
+wg-protogen-pair-examine-you = У кутку { POSS-ADJ($target) } візора блимає маленьке серце. Воно б’ється для тебе.

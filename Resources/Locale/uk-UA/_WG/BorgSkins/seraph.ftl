@@ -1,1 +1,1 @@
-ent-WGBorgChassisPdvMedicalSeraph = медичний кіборг Seraph PDV
+ent-WGBorgChassisPdvMedicalSeraph = медичний кіборг ПДВ Seraph
