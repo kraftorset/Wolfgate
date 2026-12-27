@@ -1,22 +1,22 @@
-wg-goblin-haggle-verb = Haggle
-wg-goblin-haggle-verb-message = Argue for a better price on your next purchase. Push too hard and you pay more.
-wg-goblin-haggle-mute = You can't haggle without a voice.
-wg-goblin-haggle-owned = The owner of this ship sets the prices here. There is nobody to argue with.
+wg-goblin-haggle-verb = Торгуватися
+wg-goblin-haggle-verb-message = Спробуй збити ціну наступної покупки. Перетиснеш — заплатиш більше.
+wg-goblin-haggle-mute = Без голосу торгуватися не вийде.
+wg-goblin-haggle-owned = Ціни тут встановлює власник корабля. Сперечатися ні з ким.
 wg-goblin-haggle-wait = {$minutes ->
-    [one] No more arguing for now. Try again in a minute.
-   *[other] No more arguing for now. Try again in {$minutes} minutes.
+    [one] Досить суперечок на зараз. Спробуй ще за хвилину.
+   *[other] Досить суперечок на зараз. Спробуй ще за {$minutes} хвилин.
 }
-wg-goblin-haggle-busy = Finish what you are talking about first.
-wg-goblin-haggle-ask = Oh, you want to argue? Go on then. How many percent do you want off? I stop at {$most}.
-wg-goblin-haggle-ask-placeholder = Percent off, 1 to {$most}
-wg-goblin-haggle-backed-out = Didn't think so. The price is the price.
-wg-goblin-haggle-no-number = That isn't a number. Come back when you have one.
+wg-goblin-haggle-busy = Спершу закінчи поточну розмову.
+wg-goblin-haggle-ask = О, хочеш посперечатися? Ну давай. На скільки відсотків скинути ціну? Більше ніж на {$most} не поступлюся.
+wg-goblin-haggle-ask-placeholder = Знижка у відсотках, від 1 до {$most}
+wg-goblin-haggle-backed-out = Так і думав. Ціна є ціна.
+wg-goblin-haggle-no-number = Це не число. Повернися, коли матимеш число.
 wg-goblin-haggle-offer = {$mood ->
-    [calm] Hah. I can do {$percent} percent on your next purchase. Do you want to push me for more?
-    [wary] Hm. {$percent} percent on your next purchase. Do you really want to push me for more?
-   *[cross] That's cheek. {$percent} percent on your next purchase, and I am losing my patience. Are you going to push me for more?
+    [calm] Ха! Можу скинути {$percent} відсотків на наступну покупку. Хочеш натиснути ще?
+    [wary] Гм. {$percent} відсотків на наступну покупку. Ти справді хочеш тиснути далі?
+   *[cross] Оце нахабство. {$percent} відсотків на наступну покупку, і моє терпіння вже уривається. Будеш вимагати ще?
 }
-wg-goblin-haggle-deal = Fine. {$percent} percent off your next purchase, up to {$most}. No weapons, no vehicles, and don't take longer than {$minutes} minutes.
-wg-goblin-haggle-annoyed = That's it. For you everything is {$percent} percent more for the next {$minutes} minutes.
-wg-goblin-haggle-rule = Haggled price
-wg-goblin-haggle-rule-annoyed = Annoyed shopkeeper
+wg-goblin-haggle-deal = Гаразд. Знижка {$percent} відсотків на наступну покупку, не більше ніж {$most} відсотків. Без зброї та транспорту, і не барися довше ніж {$minutes} хвилин.
+wg-goblin-haggle-annoyed = Досить. Для тебе все коштуватиме на {$percent} відсотків дорожче протягом наступних {$minutes} хвилин.
+wg-goblin-haggle-rule = Ціна після торгу
+wg-goblin-haggle-rule-annoyed = Роздратований крамар

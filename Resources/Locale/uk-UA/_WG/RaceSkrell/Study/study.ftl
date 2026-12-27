@@ -1,20 +1,20 @@
-wg-trait-group-study = A Life of Study
+wg-trait-group-study = Життя в навчанні
 
-trait-wg-study-medicine-name = A Century of Medicine
-trait-wg-study-medicine-desc = Look closely at a body for 3 seconds and you can name the wounds that show, without a scanner. You also know the history of a doctor's tools. You can have studied one field.
-trait-wg-study-stars-name = A Century of Stars
-trait-wg-study-stars-desc = Look closely at ore, rock, ice or a navigator's instruments for 3 seconds and you know where it comes from. You can have studied one field.
-trait-wg-study-life-name = A Century of Plants and Beasts
-trait-wg-study-life-desc = Look closely at a crop or an animal for 3 seconds and you know its kind and its history. You can have studied one field.
-trait-wg-study-machines-name = A Century of Machines
-trait-wg-study-machines-desc = Look closely at a machine for 3 seconds and you know what it does and where the idea came from. You can have studied one field.
-trait-wg-study-history-name = A Century of History
-trait-wg-study-history-desc = Look closely at a relic, a uniform or an old weapon for 3 seconds and you know who made it. If the lore book has a page on them, it opens there. You can have studied one field.
+trait-wg-study-medicine-name = Століття медицини
+trait-wg-study-medicine-desc = Три секунди уважно оглядай тіло й назви видимі рани без сканера. Ти також знаєш історію медичних інструментів. Можна вивчити лише одну галузь.
+trait-wg-study-stars-name = Століття зірок
+trait-wg-study-stars-desc = Три секунди уважно оглядай руду, камінь, лід або навігаційні прилади — і дізнаєшся, звідки вони. Можна вивчити лише одну галузь.
+trait-wg-study-life-name = Століття рослин і звірів
+trait-wg-study-life-desc = Три секунди уважно оглядай рослину чи тварину — і дізнаєшся її вид та історію. Можна вивчити лише одну галузь.
+trait-wg-study-machines-name = Століття машин
+trait-wg-study-machines-desc = Три секунди уважно оглядай машину — і дізнаєшся, що вона робить і звідки взялася ця ідея. Можна вивчити лише одну галузь.
+trait-wg-study-history-name = Століття історії
+trait-wg-study-history-desc = Три секунди уважно оглядай реліквію, форму або стару зброю — і дізнаєшся, хто її створив. Якщо в книзі лору є сторінка про них, вона відкриється. Можна вивчити лише одну галузь.
 
-wg-study-verb = Look Closely
-wg-study-verb-desc = Take 3 seconds to look at this with a scholar's eye.
-wg-study-cant = You can't look closely at anything right now.
-wg-study-far = You need to be closer to see it well.
+wg-study-verb = Уважно оглянути
+wg-study-verb-desc = Придивися до цього оком ученого. Це займе 3 секунди.
+wg-study-cant = Зараз ти не можеш нічого уважно оглянути.
+wg-study-far = Підійди ближче, щоб роздивитися.
 wg-study-wounds = { CAPITALIZE($part) }: { $names }.
-wg-study-no-wounds = There is no wound to see.
-wg-study-covered = Clothing hides some of it.
+wg-study-no-wounds = Не видно жодної рани.
+wg-study-covered = Одяг дещо приховує.

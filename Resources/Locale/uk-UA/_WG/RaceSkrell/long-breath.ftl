@@ -1,11 +1,11 @@
-ent-WGActionLongBreath = Long Breath
-    .desc = Close your nostrils on one deep breath, or breathe again. You need no air for up to 90 seconds, or half that at a run. You can't speak meanwhile, and you are slow for 5 seconds afterwards. A full breath takes 60 seconds of good air to get back. It doesn't help against pressure or cold.
+ent-WGActionLongBreath = Тривала затримка дихання
+    .desc = Затисни ніздрі після глибокого вдиху або вдихни ще раз. До 90 секунд тобі не потрібне повітря, а під час бігу — удвічі менше. У цей час ти не можеш говорити, а потім 5 секунд рухаєшся повільно. Щоб повністю відновити дихання, потрібно 60 секунд чистого повітря. Це не захищає від тиску чи холоду.
 
-wg-long-breath-alert-name = Long Breath
-wg-long-breath-alert-desc = You need no air until the time is up, and you can't speak. Click to breathe again.
+wg-long-breath-alert-name = Тривала затримка дихання
+wg-long-breath-alert-desc = Тобі не потрібне повітря, поки не вийде час, але ти не можеш говорити. Натисни, щоб вдихнути раніше.
 
-wg-long-breath-started = You fill your lungs and close your nostrils.
-wg-long-breath-let-go = You open your nostrils and catch your breath.
-wg-long-breath-ran-out = Your breath runs out and you gasp for air.
-wg-long-breath-too-little = Your lungs aren't full yet. You need more good air first.
-wg-long-breath-silent = You can't speak while you hold your breath.
+wg-long-breath-started = Ти наповнюєш легені й затискаєш ніздрі.
+wg-long-breath-let-go = Ти відкриваєш ніздрі й хапаєш повітря.
+wg-long-breath-ran-out = Повітря закінчується, і ти хапаєш ротом повітря.
+wg-long-breath-too-little = Легені ще не наповнені. Спершу вдихни достатньо чистого повітря.
+wg-long-breath-silent = Затримавши дихання, ти не можеш говорити.
