@@ -1,125 +1,125 @@
-## Seeds
+## Насіння
 
-ent-WGKiriSeeds = packet of kiri starters
-    .desc = This bacterial colony forms into kiri fruits.
+ent-WGKiriSeeds = пакет закваски кірі
+    .desc = Ця бактеріальна культура виростає в плоди кірі.
 
-ent-WGMuliSeeds = packet of muli starters
-    .desc = This bacterial colony forms into muli pods.
+ent-WGMuliSeeds = пакет закваски мулі
+    .desc = Ця бактеріальна культура утворює стручки мулі.
 
-ent-WGNakatiSeeds = packet of nakati starters
-    .desc = This bacterial colony forms into bioluminescent nakati growths.
+ent-WGNakatiSeeds = пакет закваски накаті
+    .desc = Ця бактеріальна культура утворює біолюмінесцентні нарости накаті.
 
-ent-WGPiruSeeds = packet of piru starters
-    .desc = This bacterial colony forms into piru fronds.
+ent-WGPiruSeeds = пакет закваски піру
+    .desc = Ця бактеріальна культура виростає у вайї піру.
 
-## Produce
+## Урожай
 
-ent-WGFoodKiri = kiri fruit
-    .desc = A bizarre egg-shaped fruit, striped with a vivid pink and yellow color. It feels somewhat firm, but the entire thing is edible. Contains an ultra-sweet jelly typically used in avali cuisine, or it can be baked by itself for a delightful treat.
+ent-WGFoodKiri = плід кірі
+    .desc = Дивний яйцеподібний плід у яскравих рожевих і жовтих смугах. На дотик він доволі пружний, але їстівний цілком. Усередині — надзвичайно солодке желе, звичний інгредієнт кухні авалі. Якщо запекти желе окремо, вийдуть чудові ласощі.
 
-ent-WGFoodMuli = muli pod
-    .desc = A soft, oval-shaped pod. Contains a minty pale-blue juice used for many applications in avali cuisine.
+ent-WGFoodMuli = стручок мулі
+    .desc = М'який овальний стручок із блідо-блакитним м'ятним соком, який використовують для багатьох страв кухні авалі.
 
-ent-WGFoodNakati = nakati bark
-    .desc = A segment of fragrant brown "bark" from a nakati growth, grinds into a zesty spice widely used in avali cooking.
+ent-WGFoodNakati = кора накаті
+    .desc = Шматочок духмяної коричневої «кори» наросту накаті. Її подрібнюють на пряну спецію, поширену в кухні авалі.
 
-ent-WGFoodPiru = piru frond
-    .desc = A delicate frond of piru, resembling strands of silk more than leaves. It grinds down into piru flour used in avali cuisine.
+ent-WGFoodPiru = вайя піру
+    .desc = Ніжна вайя піру, більше схожа на шовкові нитки, ніж на листя. Після подрібнення стає борошном піру для страв кухні авалі.
 
-## Ingredients
+## Інгредієнти
 
-ent-WGFoodBottlePiruFlour = bottle of piru flour
-    .desc = A bottle of flour ground from piru fronds. It seems to clump together with itself.
+ent-WGFoodBottlePiruFlour = пляшка борошна піру
+    .desc = Борошно з подрібнених вай піру. Здається, воно злипається саме з собою.
 
-ent-WGFoodBottleKiriJelly = bottle of kiri jelly
-    .desc = A bottle of sticky, sweet jelly ground from kiri fruits. It almost seems to sparkle by itself.
+ent-WGFoodBottleKiriJelly = пляшка желе кірі
+    .desc = Липке солодке желе з подрібнених плодів кірі. Воно ніби мерехтить саме по собі.
 
-ent-WGFoodBottleMuliJuice = bottle of muli juice
-    .desc = A bottle of the pale-blue juice contained inside muli pods. Widely used in avali cuisine.
+ent-WGFoodBottleMuliJuice = пляшка соку мулі
+    .desc = Блідо-блакитний сік зі стручків мулі. Широко використовують у кухні авалі.
 
-ent-WGFoodShakerNakatiSpice = shaker of nakati spice
-    .desc = A shaker of coarse brown spice ground from nakati bark. The aroma is delightful, but extremely potent.
+ent-WGFoodShakerNakatiSpice = баночка спеції накаті
+    .desc = Грубо змелена коричнева спеція з кори накаті. Аромат чудовий, але дуже сильний.
 
-## Dishes
+## Страви
 
-ent-WGFoodPiruDough = piru dough
-    .desc = A coarse, stretchy dough made from piru flour and muli juice in a striking purple color, acting as the basis for most avali cuisine. Puffs up dramatically when grilled or baked.
+ent-WGFoodPiruDough = тісто піру
+    .desc = Грубе еластичне тісто яскраво-фіолетового кольору з борошна піру й соку мулі — основа більшості страв кухні авалі. Під час смаження чи випікання сильно надувається.
 
-ent-WGFoodPiruLoaf = piru loaf
-    .desc = A loaf of soft piru bread in a striking dark purple color, ready to be cut into slices. It's surprisingly stretchy, and smells quite minty.
+ent-WGFoodPiruLoaf = буханець хліба піру
+    .desc = Буханець м'якого хліба піру насиченого темно-фіолетового кольору, готовий до нарізання. Він напрочуд тягучий і має виразний м'ятний запах.
 
-ent-WGFoodPiruBreadSlice = piru bread slice
-    .desc = A slice of stretchy piru bread.
+ent-WGFoodPiruBreadSlice = скибка хліба піру
+    .desc = Скибка тягучого хліба піру.
 
-ent-WGFoodFlatPiruDough = flattened piru dough
-    .desc = Flattened piru dough, can be cooked on a griddle or sliced into pasta.
+ent-WGFoodFlatPiruDough = розпластане тісто піру
+    .desc = Розпластане тісто піру: його можна підсмажити на плиті або нарізати на локшину.
 
-ent-WGFoodGrilledPiruFlatbread = grilled piru flatbread
-    .desc = Crispy, grilled piru flatbread. No longer as stretchy, but it smells absolutely amazing.
+ent-WGFoodGrilledPiruFlatbread = смажений корж піру
+    .desc = Хрусткий підсмажений корж піру. Він уже не такий тягучий, зате неймовірно пахне.
 
-ent-WGFoodPiruPasta = piru pasta
-    .desc = Thick-cut segments of piru dough formed into chewy pasta.
+ent-WGFoodPiruPasta = паста піру
+    .desc = Товсті жувальні шматочки тіста піру, сформовані як паста.
 
-ent-WGFoodBakedKiri = baked kiri fruit
-    .desc = A kiri fruit baked in an oven, causing the jelly inside to caramelize into a jelly donut-like crispy treat. Try not to get addicted.
+ent-WGFoodBakedKiri = запечений плід кірі
+    .desc = Плід кірі, запечений у духовці: желе всередині карамелізувалося й утворило хрусткі ласощі, схожі на пончик із желе. Спробуй не звикнути.
 
-ent-WGFoodBakedMuli = baked muli pod
-    .desc = A muli pod baked in an oven, causing the minty liquid inside to condense and the exterior to soften, giving the vegetable a hard-boiled egg consistency. Remarkably tasty and healthy!
+ent-WGFoodBakedMuli = запечений стручок мулі
+    .desc = Стручок мулі, запечений у духовці: м'ятна рідина всередині згусла, а м'якоть розм'якла до консистенції яйця круто. Дивовижно смачно й поживно!
 
-ent-WGFoodSpicedJerky = spiced jerky
-    .desc = A segment of meat seasoned with nakati spice and dehydrated. Makes for a tasty, chewy snack.
+ent-WGFoodSpicedJerky = в'ялене м'ясо зі спеціями
+    .desc = Шматочок м'яса, приправлений спецією накаті й висушений. Смачний, жувальний перекус.
 
-ent-WGFoodSirisaiWrap = sirisai wrap
-    .desc = Meat and cabbage seasoned with nakati spice and wrapped tightly in flattened piru bread. Simple, light, delicious.
+ent-WGFoodSirisaiWrap = рол сірісай
+    .desc = М'ясо й капуста зі спецією накаті, щільно загорнуті в розпластаний хліб піру. Просто, легко й смачно.
 
-ent-WGFoodSweetPiruNoodles = sweet piru noodles
-    .desc = Piru pasta mixed in a bowl with chopped kiri fruit, muli pods, and carrots. It looks bizarre and seems kind of slimy, but the taste cannot be denied.
+ent-WGFoodSweetPiruNoodles = солодка локшина піру
+    .desc = Паста піру з нарізаними плодами кірі, стручками мулі й морквою. Виглядає дивно й трохи слизька, але смак незаперечний.
 
-ent-WGFoodKiriCurry = kiri curry
-    .desc = Spiced meat mixed with finely sliced piru pasta and minced chili all drizzled in piru jelly sauce, just the perfect balance of spicy and sweet.
+ent-WGFoodKiriCurry = карі з кірі
+    .desc = Приправлене м'ясо з тонко нарізаною пастою піру та подрібненим перцем чилі, усе полито соусом із желе кірі — ідеальний баланс гострого й солодкого.
 
-ent-WGFoodSirisaiFlatbread = sirisai flatbread
-    .desc = Piru flatbread grilled until crispy and topped with meat, chopped muli pods, and tomato sauce. Looks similar to a pizza, but way more purple and blue. Can be sliced!
+ent-WGFoodSirisaiFlatbread = корж сірісай
+    .desc = Хрусткий підсмажений корж піру з м'ясом, нарізаними стручками мулі й томатним соусом. Схожий на піцу, але значно фіолетовіший і блакитніший. Можна нарізати!
 
-ent-WGFoodSirisaiFlatbreadSlice = sirisai flatbread slice
-    .desc = A slice of piru flatbread grilled until crispy and topped with meat, chopped muli pods, and tomato sauce. Looks similar to a slice of pizza, but way more purple and blue.
+ent-WGFoodSirisaiFlatbreadSlice = шматок коржа сірісай
+    .desc = Шматок хрусткого підсмаженого коржа піру з м'ясом, нарізаними стручками мулі й томатним соусом. Схожий на шматок піци, але значно фіолетовіший і блакитніший.
 
-ent-WGFoodBluefeatherCrisp = bluefeather crisp
-    .desc = A spiced cracker made of flattened, dried piru bread. The name comes from the blue stain often left on feathers when eaten with muli dip.
+ent-WGFoodBluefeatherCrisp = хрусткий коржик «Синє перо»
+    .desc = Пряний крекер із розпластаного висушеного хліба піру. Назва — від синіх плям, які мулі залишає на пір'ї, коли його їдять із соусом.
 
-ent-WGFoodBluefeatherCrispsAndDip = bluefeather crisps and dip
-    .desc = Bluefeather crisp crackers, now with dip made of muli juice and tomatoes. The name comes from the blue stain often left on feathers when dripped onto them.
+ent-WGFoodBluefeatherCrispsAndDip = хрусткі коржики «Синє перо» із соусом
+    .desc = Крекери «Синє перо» із соусом із соку мулі й томатів. Назва — від синіх плям, які соус залишає на пір'ї, якщо накапати на нього.
 
-ent-WGFoodStewedMuli = stewed muli
-    .desc = A simple stew of meat, carrots and cabbage all cooked in muli juice. For the growing avali.
+ent-WGFoodStewedMuli = тушковане мулі
+    .desc = Просте рагу з м'яса, моркви й капусти, тушкованих у соку мулі. Для авалі, що ростуть.
 
-ent-WGFoodStuffedMuliPod = stuffed muli pod
-    .desc = A cooked muli pod, now stuffed with meat, minced kiri fruit, and chili. Chewy sweet and spicy all in one!
+ent-WGFoodStuffedMuliPod = фарширований стручок мулі
+    .desc = Приготований стручок мулі, начинений м'ясом, подрібненим плодом кірі й перцем чилі. Жувальний, солодкий і гострий водночас!
 
-ent-WGFoodCaramelJellyToast = caramel jelly toast
-    .desc = A toasted slice of piru bread with a generous slathering of thick caramel and sweet kiri jelly. Is this supposed to be breakfast or desert?
+ent-WGFoodCaramelJellyToast = тост із карамеллю та желе
+    .desc = Підсмажена скибка хліба піру, щедро намазана густою карамеллю й солодким желе кірі. Це сніданок чи десерт?
 
-ent-WGFoodKiriJellypuff = kiri jellypuff
-    .desc = A piece of piru bread puffed and rolled into a thick disk, containing a kiri jelly and cream filling and sprinkled with piru flour. Just one will never be enough.
+ent-WGFoodKiriJellypuff = слойка з желе кірі
+    .desc = Розпушений і скручений у товстий диск хліб піру з начинкою з желе кірі та вершків, посипаний борошном піру. Однієї точно не вистачить.
 
-## Drinks
+## Напої
 
-ent-WGDrinkGlassShakiri = glass of shakiri
-    .desc = A sweet, fragrant red drink made from fermented kiri fruits. It seems to gently sparkle when exposed to light.
+ent-WGDrinkGlassShakiri = склянка шакірі
+    .desc = Солодкий духмяний червоний напій із ферментованих плодів кірі. На світлі він ніжно мерехтить.
 
-ent-WGDrinkGlassShakiriSpritz = glass of shakiri spritz
-    .desc = A carbonated cocktail made from shakiri and orange juice with soda water.
+ent-WGDrinkGlassShakiriSpritz = склянка шакірі-спритцу
+    .desc = Газований коктейль із шакірі, апельсинового соку й содової.
 
-ent-WGDrinkGlassCrimsonHurricane = glass of crimson hurricane
-    .desc = A strong, citrusy cocktail of human origin, now made with shakiri and kiri jelly for a delightfully sweet drink.
+ent-WGDrinkGlassCrimsonHurricane = склянка «Багряного урагану»
+    .desc = Міцний цитрусовий коктейль людського походження, тепер із шакірі та желе кірі для чудово солодкого смаку.
 
-ent-WGDrinkGlassShakiriRogers = glass of shakiri rogers
-    .desc = A take on the classic Roy Rogers, with shakiri instead of grenadine. Sweet and refreshing.
+ent-WGDrinkGlassShakiriRogers = склянка шакірі-роджерса
+    .desc = Варіація класичного Roy Rogers: замість гренадину використано шакірі. Солодкий і освіжний.
 
-## Vendor
+## Автомат
 
 ent-WGVendingMachineAvaliPantry = Avali Pantry
-    .desc = A pantry vendor stocked with Avali seeds, produce, ingredients, dishes and drinks. It carries the whole larder until the kitchens catch up.
+    .desc = Автомат-комора з насінням, урожаєм, інгредієнтами, стравами й напоями авалі. У ньому є все потрібне, поки кухні не наздоженуть попит.
 
-ent-WGVendingMachineAvaliPantryFlatpack = Avali Pantry flatpack
-    .desc = A flatpack used for constructing an Avali Pantry.
+ent-WGVendingMachineAvaliPantryFlatpack = Avali Pantry (комплект автомата)
+    .desc = Комплект для складання автомата Avali Pantry.

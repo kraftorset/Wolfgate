@@ -1,19 +1,19 @@
-## Avali seeds
+## Насіння авалі
 
-wg-seeds-noun-starters = паростки
+wg-seeds-noun-starters = закваска
 
-wg-seeds-kiri-name = kiri
-wg-seeds-kiri-display-name = колонія кірі
-wg-seeds-kiri-packet-name = пакет паростків кірі
+wg-seeds-kiri-name = кірі
+wg-seeds-kiri-display-name = культура кірі
+wg-seeds-kiri-packet-name = пакет закваски кірі
 
-wg-seeds-muli-name = muli
-wg-seeds-muli-display-name = колонія мулі
-wg-seeds-muli-packet-name = пакет паростків мулі
+wg-seeds-muli-name = мулі
+wg-seeds-muli-display-name = культура мулі
+wg-seeds-muli-packet-name = пакет закваски мулі
 
-wg-seeds-nakati-name = nakati
-wg-seeds-nakati-display-name = колонія накаті
-wg-seeds-nakati-packet-name = пакет паростків накаті
+wg-seeds-nakati-name = накаті
+wg-seeds-nakati-display-name = культура накаті
+wg-seeds-nakati-packet-name = пакет закваски накаті
 
-wg-seeds-piru-name = piru
-wg-seeds-piru-display-name = колонія піру
-wg-seeds-piru-packet-name = пакет паростків піру
+wg-seeds-piru-name = піру
+wg-seeds-piru-display-name = культура піру
+wg-seeds-piru-packet-name = пакет закваски піру

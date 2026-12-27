@@ -1,63 +1,63 @@
-## Reagents
+## Реагенти
 
 reagent-name-wg-irn-bru = Irn-Bru
-reagent-desc-wg-irn-bru = A luminous orange soda. Nobody has ever managed to name the flavour.
-reagent-name-wg-dandelion-burdock = dandelion and burdock
-reagent-desc-wg-dandelion-burdock = A dark, fizzy root soda, sweet and herbal.
-reagent-name-wg-saturated-fat = saturated fat
-reagent-desc-wg-saturated-fat = Fat that settles in. Too much at once is hard on the heart.
+reagent-desc-wg-irn-bru = Яскраво-помаранчева газована вода. Ніхто так і не зміг визначити її смак.
+reagent-name-wg-dandelion-burdock = кульбаба й лопух
+reagent-desc-wg-dandelion-burdock = Темний газований напій із коріння, солодкий і духмяний.
+reagent-name-wg-saturated-fat = насичений жир
+reagent-desc-wg-saturated-fat = Жир, що накопичується в організмі. Велика порція за раз шкодить серцю.
 
-wg-saturated-fat-chest-tightens = Your chest tightens. That last deep fried Mars bar may have been one too many.
+wg-saturated-fat-chest-tightens = У грудях стискає. Мабуть, той останній батончик Mars у фритюрі був зайвим.
 
 wg-reagent-effect-guidebook-strain-heart =
     { $chance ->
-        [1] Takes
-       *[other] chance to take
-    } { $amount } health off the heart
+        [1] Забирає
+       *[other] має шанс забрати
+    } у серця { $amount } од. здоров'я
 
-## Flavors
+## Смаки
 
-wg-flavor-complex-pastry = like pastry
-wg-flavor-complex-barbecue-sauce = like barbecue sauce
-wg-flavor-complex-ale-gravy = like ale gravy
-wg-flavor-complex-savoury-jelly = like savoury jelly
-wg-flavor-complex-baked-beans = like baked beans
-wg-flavor-complex-meringue = like meringue
-wg-flavor-complex-clotted-cream = like clotted cream
-wg-flavor-complex-toffee = like toffee
-wg-flavor-complex-dates = like dates
-wg-flavor-complex-irn-bru = like hard labour and Celtic heritage
-wg-flavor-complex-dandelion-burdock = like herbal sweetness and a spiffing proper beverage
+wg-flavor-complex-pastry = на смак як тісто
+wg-flavor-complex-barbecue-sauce = на смак як соус барбекю
+wg-flavor-complex-ale-gravy = на смак як підлива з елем
+wg-flavor-complex-savoury-jelly = на смак як пікантне желе
+wg-flavor-complex-baked-beans = на смак як запечена квасоля
+wg-flavor-complex-meringue = на смак як безе
+wg-flavor-complex-clotted-cream = на смак як густі вершки
+wg-flavor-complex-toffee = на смак як іриска
+wg-flavor-complex-dates = на смак як фініки
+wg-flavor-complex-irn-bru = на смак як важка праця й кельтська спадщина
+wg-flavor-complex-dandelion-burdock = на смак як духмяна солодкість і справжній добротний напій
 
-## Recipes
+## Рецепти
 
-wg-recipe-hunters-chicken = hunter's chicken recipe
-wg-recipe-steak-ale-pie = steak and ale pie recipe
-wg-recipe-pork-pie = pork pie recipe
-wg-recipe-chicken-mushroom-pie = chicken and mushroom pie recipe
-wg-recipe-cornish-pasty = Cornish pasty recipe
-wg-recipe-cheesy-bean-melt = sausage, bean and cheese melt recipe
-wg-recipe-beans-on-toast = beans on toast recipe
-wg-recipe-welsh-cawl = Welsh cawl recipe
-wg-recipe-eton-mess = Eton mess recipe
-wg-recipe-scones = scones with jam and cream recipe
-wg-recipe-sticky-toffee-pudding = sticky toffee pudding recipe
-wg-recipe-mars-bar-battered = battered chocolate bar recipe
+wg-recipe-hunters-chicken = рецепт курки по-мисливськи
+wg-recipe-steak-ale-pie = рецепт пирога з яловичиною та елем
+wg-recipe-pork-pie = рецепт пирога зі свининою
+wg-recipe-chicken-mushroom-pie = рецепт пирога з куркою та грибами
+wg-recipe-cornish-pasty = рецепт корнуольського пиріжка
+wg-recipe-cheesy-bean-melt = рецепт гарячого сендвіча із сосискою, квасолею та сиром
+wg-recipe-beans-on-toast = рецепт квасолі на тості
+wg-recipe-welsh-cawl = рецепт валлійського каулу
+wg-recipe-eton-mess = рецепт Ітонського безладу
+wg-recipe-scones = рецепт сконів із джемом і вершками
+wg-recipe-sticky-toffee-pudding = рецепт пудингу з фініками та ірисковим соусом
+wg-recipe-mars-bar-battered = рецепт шоколадного батончика в клярі
 
 ## Mrs. Luvvit's Pie & Mash
 
-wg-advertisement-luvvits-1 = Fresh pies! Hot out of the oven!
-wg-advertisement-luvvits-2 = Proper pies, proper pasties, proper puddings!
-wg-advertisement-luvvits-3 = The finest pies on the station!
-wg-advertisement-luvvits-4 = Locally sourced!
-wg-thankyou-luvvits-1 = A customer! Here, eat it while it's hot!
+wg-advertisement-luvvits-1 = Свіжі пироги! Щойно з печі!
+wg-advertisement-luvvits-2 = Справжні пироги, справжні пиріжки, справжні пудинги!
+wg-advertisement-luvvits-3 = Найкращі пироги на станції!
+wg-advertisement-luvvits-4 = Місцеве виробництво!
+wg-thankyou-luvvits-1 = Покупець! Ось, їжте, поки гаряче!
 
-## Piping hot food and packs
+## Гаряча їжа та пакунки
 
-wg-piping-hot-examine = [color=orange]It's still piping hot.[/color]
-wg-piping-hot-too-hot = Too hot!
-wg-piping-hot-burn-self = You burn your tongue on {THE($food)}! It's still piping hot.
-wg-piping-hot-burn-others = {CAPITALIZE(THE($eater))} yelps and fans {POSS-ADJ($eater)} mouth.
+wg-piping-hot-examine = [color=orange]Ще дуже гаряче.[/color]
+wg-piping-hot-too-hot = Занадто гаряче!
+wg-piping-hot-burn-self = Ти обпікаєш язик об {THE($food)}! Воно ще дуже гаряче.
+wg-piping-hot-burn-others = {CAPITALIZE(THE($eater))} скрикує й обмахує {POSS-ADJ($eater)} рот.
 
-wg-unwrap-food-examine = Use it in hand to take the food out.
-wg-unwrap-food-done = You take {THE($food)} out of its packaging.
+wg-unwrap-food-examine = Використай у руці, щоб дістати їжу.
+wg-unwrap-food-done = Ти дістаєш {THE($food)} з упаковки.
