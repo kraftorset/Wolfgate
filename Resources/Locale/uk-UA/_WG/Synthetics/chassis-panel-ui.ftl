@@ -66,6 +66,14 @@ wg-chassis-slot-tongue = ВОКОДЕР
 wg-chassis-slot-appendix = ЗАПАС
 wg-chassis-slot-battery = АКУМУЛЯТОР
 wg-chassis-slot-radcollector = РАДІАЦІЙНИЙ КОЛЕКТОР
+wg-chassis-slot-wg_innate_sonar = СОНАР
+wg-chassis-slot-wg_innate_nanites = ВУЛИК НАНІТІВ
+wg-chassis-slot-wg_innate_plating = РАДІАЦІЙНИЙ ЕКРАН
+wg-chassis-slot-wg_innate_strips = СВІТЛОВІ СМУГИ
+wg-chassis-slot-wg_innate_injector = ІН'ЄКТОР
+wg-chassis-slot-wg_innate_spinner = ПРЯДИЛЬНИЙ МОДУЛЬ
+wg-chassis-slot-wg_innate_talons = КРІПЛЕННЯ КІГТІВ
+wg-chassis-slot-wg_innate_actuators = ПРИВОДИ КРИЛ
 
 # Hover tips. Sentences, not readout caps.
 wg-chassis-ui-tip-state-ok = Працює в межах норми.
