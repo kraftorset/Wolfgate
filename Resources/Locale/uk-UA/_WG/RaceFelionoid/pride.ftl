@@ -1,24 +1,24 @@
-ent-WGMeatPerson = strip of flesh (person)
-    .desc = Raw flesh, clawed off the body of a dead person. There is no mistaking it for animal meat.
+ent-WGMeatPerson = смужка людської плоті
+    .desc = Сире м’ясо, видерте кігтями з тіла померлої людини. Його не сплутаєш із тваринним.
 
-wg-felionoid-claw-verb = Claw open
-wg-felionoid-claw-verb-animal = Tear a fresh kill open with your claws. Takes twice as long as a knife and gives the same cuts.
-wg-felionoid-claw-verb-person = Tear two strips of flesh off someone who died in the last 5 minutes. They keep everything they have, and can still be revived. Admins can see who did it.
-wg-felionoid-claw-start = You start to claw { THE($target) } open.
-wg-felionoid-claw-start-others = { CAPITALIZE(THE($cat)) } starts to claw { THE($target) } open!
-wg-felionoid-claw-done = You claw { THE($target) } open.
+wg-felionoid-claw-verb = Роздерти кігтями
+wg-felionoid-claw-verb-animal = Роздерти кігтями свіжу здобич. Це вдвічі довше, ніж ножем, але шматки ті самі.
+wg-felionoid-claw-verb-person = Здерти дві смужки плоті з того, хто помер упродовж останніх 5 хвилин. Речі залишаться при ньому, його ще можна оживити. Адміністратори побачать, хто це зробив.
+wg-felionoid-claw-start = Ти починаєш роздирати кігтями { THE($target) }.
+wg-felionoid-claw-start-others = { CAPITALIZE(THE($cat)) } починає роздирати кігтями { THE($target) }!
+wg-felionoid-claw-done = Ти роздираєш кігтями { THE($target) }.
 
-wg-felionoid-claw-alive = { CAPITALIZE(THE($target)) } { CONJUGATE-BE($target) } not dead.
-wg-felionoid-claw-inside = Take { THE($target) } out of there first.
-wg-felionoid-claw-again = { CAPITALIZE(THE($target)) } was clawed open before. There is nothing more to take.
-wg-felionoid-claw-metal = There is no flesh on { THE($target) } for you.
-wg-felionoid-claw-pet = { CAPITALIZE(THE($target)) } was somebody's pet. Leave them be.
-wg-felionoid-claw-old = { CAPITALIZE(THE($target)) } { CONJUGATE-BE($target) } no longer a fresh kill.
+wg-felionoid-claw-alive = { CAPITALIZE(THE($target)) } { CONJUGATE-BE($target) } ще живий.
+wg-felionoid-claw-inside = Спершу витягни звідти { THE($target) }.
+wg-felionoid-claw-again = { CAPITALIZE(THE($target)) } уже роздерли кігтями. Більше нічого не взяти.
+wg-felionoid-claw-metal = На { THE($target) } немає плоті.
+wg-felionoid-claw-pet = { CAPITALIZE(THE($target)) } був чиїмось улюбленцем. Не чіпай його.
+wg-felionoid-claw-old = { CAPITALIZE(THE($target)) } { CONJUGATE-BE($target) } більше не є свіжою здобиччю.
 
-wg-felionoid-pride-person-tag = (person)
+wg-felionoid-pride-person-tag = (людина)
 wg-felionoid-pride-person-dish = { $dish } { wg-felionoid-pride-person-tag }
-wg-felionoid-pride-examine-person = [color=#e06060]This is the flesh of a person.[/color]
-wg-felionoid-pride-examine = It comes from the kill { $host } shares. Eat it near them and in company.
-wg-felionoid-pride-examine-guest = { $guest } is the guest of this meal.
-wg-felionoid-pride-guest = { CAPITALIZE(THE($guest)) } is the guest at the kill of { THE($host) }.
-wg-felionoid-pride-alone = It would taste better in company.
+wg-felionoid-pride-examine-person = [color=#e06060]Це людська плоть.[/color]
+wg-felionoid-pride-examine = Це здобич, яку { $host } розділяє з іншими. Їж поруч із ним і в товаристві.
+wg-felionoid-pride-examine-guest = { $guest } — гість цієї трапези.
+wg-felionoid-pride-guest = { CAPITALIZE(THE($guest)) } — гість на трапезі зі здобичі { THE($host) }.
+wg-felionoid-pride-alone = У товаристві було б смачніше.

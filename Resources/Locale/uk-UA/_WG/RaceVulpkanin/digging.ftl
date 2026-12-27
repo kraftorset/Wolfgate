@@ -1,23 +1,23 @@
 # Digging and sniffing the ground (WGGroundNoseSystem, WGSoftGroundSystem).
-wg-dig-no-ground = You need planet ground under your paws.
-wg-dig-too-hard = This ground is too hard, too wet or too crowded to dig.
-wg-dig-nothing-buried = Nothing is buried close by.
+wg-dig-no-ground = Під лапами має бути ґрунт планети.
+wg-dig-too-hard = Ґрунт надто твердий, мокрий або захаращений, щоб копати.
+wg-dig-nothing-buried = Поблизу нічого не закопано.
 
 # The buried cache (WGBuriedCacheSystem).
-wg-cache-dig-start = You start digging a hole for a cache.
-wg-cache-dug = The hole is ready. Put up to six small things in it, then dig here again to cover it.
-wg-cache-cover-start = You start pushing the soil back.
-wg-cache-filled-in = You fill the empty hole in.
-wg-cache-covered = Your cache is buried. It stays here until the round ends, and not past it.
-wg-cache-covered-left-out = Your cache is buried, but not all of it. You left out what is alive, or might be. It stays here until the round ends, and not past it.
-wg-cache-left-out = You can't bury anyone. You fill the hole in and leave what was in it on top.
-wg-cache-spot-taken = Someone has already dug here.
-wg-cache-open-start = You start digging into the loose soil.
-wg-cache-opened = You dig it up. Everything in it lies on the ground.
-wg-cache-already = You already have a hole or a cache. Dig that one up first.
-wg-cache-not-yours = Someone else is still filling this hole.
-wg-cache-ground-passing = This place won't be here for long. Anything you buried would be lost.
-wg-cache-use-shovel = The soil is loose here. A shovel would open it.
-wg-cache-use-paws = The soil is loose here. Dig, and you will see what is under it.
-wg-cache-smelled = Something is buried close by.
-wg-cache-lost = The place you buried your cache is gone, and your things with it.
+wg-cache-dig-start = Ти починаєш копати яму для схованки.
+wg-cache-dug = Яма готова. Поклади в неї до шести невеликих речей, а тоді знову копни, щоб засипати.
+wg-cache-cover-start = Ти починаєш засипати яму.
+wg-cache-filled-in = Ти засипаєш порожню яму.
+wg-cache-covered = Твою схованку закопано. Вона залишиться тут до кінця раунду, але не довше.
+wg-cache-covered-left-out = Твою схованку закопано, але не всю. Ти залишив зовні все живе або потенційно живе. Вона залишиться тут до кінця раунду, але не довше.
+wg-cache-left-out = Живих закопувати не можна. Ти засипаєш яму, а її вміст залишаєш згори.
+wg-cache-spot-taken = Тут уже хтось копав.
+wg-cache-open-start = Ти починаєш розгрібати пухкий ґрунт.
+wg-cache-opened = Ти відкопуєш схованку. Усе з неї лежить на землі.
+wg-cache-already = У тебе вже є яма або схованка. Спершу розкопай її.
+wg-cache-not-yours = Хтось інший ще засипає цю яму.
+wg-cache-ground-passing = Це місце скоро зникне. Усе закопане тут пропаде.
+wg-cache-use-shovel = Тут пухкий ґрунт. Його можна розкопати лопатою.
+wg-cache-use-paws = Тут пухкий ґрунт. Покопай — і побачиш, що під ним.
+wg-cache-smelled = Поблизу щось закопано.
+wg-cache-lost = Місце, де ти закопав схованку, зникло разом із твоїми речами.

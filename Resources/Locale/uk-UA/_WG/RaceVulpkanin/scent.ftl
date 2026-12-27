@@ -1,12 +1,12 @@
 # Taking and following a scent (WGScentTrackingSystem).
-wg-scent-verb = Take scent
-wg-scent-verb-message = If someone's scent is on this, follow their trail for two minutes.
-wg-scent-sniffed = { CAPITALIZE(THE($user)) } leans in and sniffs you.
-wg-scent-none = You can't pick out anyone's scent.
-wg-scent-taken = You have the scent.
-wg-scent-taken-no-trail = You have the scent, but there is no trail here.
-wg-scent-dropped = You let the scent go.
-wg-scent-faded = The scent slips away from you.
+wg-scent-verb = Взяти слід
+wg-scent-verb-message = Якщо тут є чийсь запах, іди за його слідом упродовж двох хвилин.
+wg-scent-sniffed = { CAPITALIZE(THE($user)) } нахиляється й обнюхує тебе.
+wg-scent-none = Не вдається розпізнати нічиїх запахів.
+wg-scent-taken = Ти взяв слід.
+wg-scent-taken-no-trail = Ти взяв слід, але тут його не видно.
+wg-scent-dropped = Ти полишаєш слід.
+wg-scent-faded = Слід вислизає від тебе.
 
-alerts-wg-scent-name = On the scent
-alerts-wg-scent-desc = You are following a scent. Its trail shows as faint wisps on the ground close to you. Click to let it go.
+alerts-wg-scent-name = Ідеш за запахом
+alerts-wg-scent-desc = Ти йдеш за запахом. Його слід видно як ледь помітні пасма біля землі. Натисни, щоб полишити його.
