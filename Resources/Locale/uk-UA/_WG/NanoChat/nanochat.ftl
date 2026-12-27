@@ -1,74 +1,77 @@
 nano-chat-program-name = ColoTalk
 nano-chat-title = ColoTalk
-nano-chat-new-chat = New chat
-nano-chat-no-chats = No chats yet
-nano-chat-select-chat = Select a chat to begin
-nano-chat-message-placeholder = Type a message...
-nano-chat-send = Send
-nano-chat-edit = Edit contact
-nano-chat-delete = Delete chat
-nano-chat-message-too-long = Message too long ({$current}/{$max} characters)
-nano-chat-max-recipients = Chat list full
-nano-chat-new-message-title = Message from {$sender}
+nano-chat-new-chat = Новий чат
+nano-chat-no-chats = Чатів поки немає
+nano-chat-select-chat = Виберіть чат, щоб почати
+nano-chat-message-placeholder = Введіть повідомлення...
+nano-chat-send = Надіслати
+nano-chat-edit = Редагувати контакт
+nano-chat-delete = Видалити чат
+nano-chat-message-too-long = Повідомлення задовге ({$current}/{$max} символів)
+nano-chat-max-recipients = Список чатів заповнений
+nano-chat-new-message-title = Повідомлення від {$sender}
 nano-chat-new-message-title-recipient = {$sender} ({$jobTitle})
 nano-chat-new-message-body = {$message}
-nano-chat-toggle-mute = Mute notifications
-nano-chat-toggle-mute-chat = Mute this chat
-nano-chat-delivery-failed = Not delivered
-nano-chat-look-up-no-server = No signal: no telecommunications server here.
-nano-chat-look-up = Directory
-nano-chat-list-number = List my number in the public directory
-nano-chat-no-card = No ID
-nano-chat-unknown-name = Unknown
-nano-chat-too-fast = You're sending messages too fast.
-nano-chat-subtle = Subtle: ghosts don't see what you send
-nano-chat-subtle-placeholder = Subtle message...
-nano-chat-effect = Message effect
-nano-chat-effect-none = Normal
-nano-chat-effect-loud = Loud
-nano-chat-effect-whisper = Whisper
-nano-chat-effect-shake = Shake
-nano-chat-effect-wave = Wave
-nano-chat-effect-rainbow = Rainbow
+nano-chat-toggle-mute = Вимкнути сповіщення
+nano-chat-toggle-mute-chat = Вимкнути сповіщення в цьому чаті
+nano-chat-delivery-failed = Не доставлено
+nano-chat-look-up-no-server = Немає сигналу: тут немає телекомунікаційного сервера.
+nano-chat-look-up = Довідник
+nano-chat-list-number = Додати мій номер до загального довідника
+nano-chat-no-card = Немає посвідчення
+nano-chat-unknown-name = Невідомо
+nano-chat-too-fast = Ви надсилаєте повідомлення надто часто.
+nano-chat-subtle = Тихе: привиди не бачать ваших повідомлень
+nano-chat-subtle-placeholder = Тихе повідомлення...
+nano-chat-effect = Ефект повідомлення
+nano-chat-effect-none = Звичайний
+nano-chat-effect-loud = Гучний
+nano-chat-effect-whisper = Шепіт
+nano-chat-effect-shake = Тремтіння
+nano-chat-effect-wave = Хвиля
+nano-chat-effect-rainbow = Веселка
 
-nano-chat-new-group = New group
-nano-chat-new-group-title = New group
-nano-chat-group-name-label = Group name
-nano-chat-group-name-placeholder = Name
-nano-chat-group-pick-members = Members
-nano-chat-group-no-contacts = Your contacts show here. You can add people later too.
-nano-chat-group-members = Members
-nano-chat-group-rename = Rename
-nano-chat-group-add = Add a contact
-nano-chat-group-kick = Kick
-nano-chat-group-leave = Leave group
-nano-chat-group-owner = {$member}, owner
-nano-chat-group-header = {$name} ({$count ->
-    [one] 1 member
-   *[other] {$count} members
+nano-chat-new-group = Нова група
+nano-chat-new-group-title = Нова група
+nano-chat-group-name-label = Назва групи
+nano-chat-group-name-placeholder = Ім’я
+nano-chat-group-pick-members = Учасники
+nano-chat-group-no-contacts = Тут відображатимуться ваші контакти. Ви зможете додати людей і пізніше.
+nano-chat-group-members = Учасники
+nano-chat-group-rename = Перейменувати
+nano-chat-group-add = Додати контакт
+nano-chat-group-kick = Вигнати
+nano-chat-group-leave = Покинути групу
+nano-chat-group-owner = {$member}, власник
+# Ukrainian count nouns need one, few, many and other forms; show the count once outside the selector.
+nano-chat-group-header = {$name} ({$count} { $count ->
+    [one] учасник
+    [few] учасники
+    [many] учасників
+   *[other] учасника
 })
-nano-chat-company-group-note = Everyone in your company is in this group.
-nano-chat-group = Group
-nano-chat-company-group = Company
-nano-chat-group-added = You were added to {$group}.
-nano-chat-group-kicked = You were removed from {$group}.
-nano-chat-group-message-title = {$sender} in {$group}
-nano-chat-ghost-message = [color=#c49bff][ColoTalk] [bold]{$sender}[/bold] to [bold]{$recipient}[/bold]:[/color] {$message}
-nano-chat-ghost-message-subtle = [color=#c49bff][ColoTalk, subtle] [bold]{$sender}[/bold] to [bold]{$recipient}[/bold]:[/color] {$message}
+nano-chat-company-group-note = Усі працівники вашої компанії є в цій групі.
+nano-chat-group = Група
+nano-chat-company-group = Компанія
+nano-chat-group-added = Вас додали до групи «{$group}».
+nano-chat-group-kicked = Вас видалили з групи «{$group}».
+nano-chat-group-message-title = {$sender} у групі «{$group}»
+nano-chat-ghost-message = [color=#c49bff][ColoTalk] [bold]{$sender}[/bold] до [bold]{$recipient}[/bold]:[/color] {$message}
+nano-chat-ghost-message-subtle = [color=#c49bff][ColoTalk, тихо] [bold]{$sender}[/bold] до [bold]{$recipient}[/bold]:[/color] {$message}
 
-nano-chat-new-title = New chat
-nano-chat-number-label = Number
-nano-chat-name-label = Name
-nano-chat-job-label = Job title
-nano-chat-number-placeholder = Four digits
-nano-chat-name-placeholder = Name
-nano-chat-job-placeholder = Job title (optional)
-nano-chat-cancel = Cancel
-nano-chat-create = Create
+nano-chat-new-title = Новий чат
+nano-chat-number-label = Номер
+nano-chat-name-label = Ім’я
+nano-chat-job-label = Посада
+nano-chat-number-placeholder = Чотири цифри
+nano-chat-name-placeholder = Ім’я
+nano-chat-job-placeholder = Посада (необов’язково)
+nano-chat-cancel = Скасувати
+nano-chat-create = Створити
 
-nano-chat-edit-title = Edit contact
-nano-chat-confirm = Confirm
+nano-chat-edit-title = Редагувати контакт
+nano-chat-confirm = Підтвердити
 
-nanochat-card-examine-no-number = Its ColoTalk number hasn't been assigned yet.
-nanochat-card-examine-number = Its ColoTalk number is [color=lightgreen]#{$number}[/color].
-wg-nano-chat-emoji = Emoji
+nanochat-card-examine-no-number = Номер ColoTalk ще не призначено.
+nanochat-card-examine-number = Номер ColoTalk: [color=lightgreen]#{$number}[/color].
+wg-nano-chat-emoji = Емодзі
