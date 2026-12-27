@@ -7,7 +7,7 @@ wg-felinid-refuse-far = Треба підійти ближче.
 
 # Climbing onto furniture
 wg-felinid-perch-verb = Вмоститися згори
-wg-felinid-perch-verb-message = Залазиш за 2 секунди, обидві руки мають бути вільні. Звідти не походиш, не поб’єшся й нічого не кинеш; будь-хто може тебе скинути.
+wg-felinid-perch-verb-message = Залазиш за 2 секунди, обидві руки мають бути вільні. Звідти не походиш, не поб’єшся й нічого не кинеш. Будь-хто може тебе скинути.
 wg-felinid-perch-hands = Щоб залізти, потрібні дві вільні руки.
 wg-felinid-perch-up = { CAPITALIZE(THE($user)) } залазить на { THE($spot) } і вмощується.
 
