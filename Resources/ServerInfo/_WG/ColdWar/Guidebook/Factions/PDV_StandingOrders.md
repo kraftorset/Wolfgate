@@ -1,32 +1,31 @@
-# Vanguard Standing Orders
+# Накази Авангарду
 
-How the [color=#a4885c]Vanguard[/color] is expected to act now that the war is over. Ignoring these may get you punished by your superiors.
+Як має діяти [color=#a4885c]Авангард[/color] тепер, коли війна скінчилася. За непокору начальство може покарати.
 
-[color=#d93c3c]OOC Note: These orders are In Character only and will not be punished by admins short of breaking the actual OOC rules. You may follow or disobey them of your own free will, but you may face IC punishments from your superiors.[/color]
+[color=#d93c3c]Примітка поза роллю: ці накази діють лише в ролі; адміністратори не каратимуть за їх порушення, якщо не порушено справжніх позарольових правил. Ви можете дотримуватися їх або ні — на власний розсуд, але начальство може покарати вас у межах ролі.[/color]
 
-## Always
+## Завжди
 
-1. The Lattice comes first. When an anchor or relay is under attack, every Vanguard ship in range answers alongside whoever else is answering.
+1. Решітка — понад усе. Якщо напали на якір або ретранслятор, кожен корабель Авангарду в межах досяжності має приєднатися до захисту.
 
-2. The war is over until the Sultan says otherwise. Do not fire on the United Nations, and do not give it a reason to fire on you.
+2. Війна не почнеться, доки Султан не скаже інакше. Не стріляйте по ООН і не давайте їй приводу стріляти у відповідь.
 
-3. If the United Nations fires first or boards you, defend yourself and report it to the [color=#b8860b]Asvaran[/color] or the [color=#9b59d0]Grand Vizier[/color]. They will settle it with the Colonel. Do not settle it yourself.
+3. Якщо ООН відкрила вогонь першою або висадилася на ваш корабель, захищайтеся й повідомте [color=#b8860b]Асварана[/color] або [color=#9b59d0]Великого візира[/color]. Вони владнають справу з полковником. Не з'ясовуйте стосунки самі.
 
-4. Answer distress calls from anyone fighting Reavers, the ADS, the Chimera, or the hives. Those are the enemy.
+4. Відповідайте на сигнали лиха від усіх, хто б'ється з рейверами, ADS, Химерою чи вуликами. Це вороги.
 
-5. Leave civilians alone. They are the Sultan's subjects, whether or not they know it.
+5. Не чіпайте цивільних. Вони піддані Султана, навіть якщо самі про це не знають.
 
-6. Hunt heretics. Anyone who answers the song or raises a hand against an anchor is branded a heretic.
+6. Полюйте на єретиків. Єретиком вважається кожен, хто відгукнувся на пісню або підняв руку на якір.
 
-7. Salvage, drop pods, and Monolithic Fragments go to whoever reaches them first. Racing the United Nations for them is fair. Shooting at it over them is not.
+7. Здобич, десантні капсули й уламки Моноліту дістаються тому, хто першим до них дістався. Змагатися з ООН за них можна. Стріляти через них — ні.
 
-## If the Accord Breaks (WAR LEVEL: HOT)
+## Якщо угоду буде розірвано (РІВЕНЬ ВІЙНИ: ГАРЯЧИЙ)
 
-Only the [color=#9b59d0]Grand Vizier[/color] and the Colonel together can break [the Caelestinus Accord](WGLoreAccord), and every soldier knows what it may cost.
+Лише [color=#9b59d0]Великий візир[/color] разом із полковником можуть розірвати [Целестінуську угоду](WGLoreAccord), і кожен солдат знає, якою буде ціна.
 
-1. United Nations ships and marines can be attacked anywhere, and the *Halcyon* can be struck.
+1. На кораблі й морпіхів ООН можна нападати будь-де, а по *«Гальсіону»* можна завдати удару.
 
-2. The Lattice still comes first. Never raise a hand against an anchor.
+2. Решітка й далі понад усе. Ніколи не піднімайте руку на якір.
 
-3. If the Accord is restored, stop fighting. Lick your wounds, and pray.
-
+3. Якщо угоду відновлять, припиніть бій. Зализуйте рани й моліться.

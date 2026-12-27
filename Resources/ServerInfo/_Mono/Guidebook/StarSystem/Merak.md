@@ -1,32 +1,32 @@
-  # Merak
+  # Мерак
 
-  A somewhat hospitable, sandy planet with no water and no signs of life.
+  Піщана, відносно придатна для життя планета без води й ознак життя.
 
-  Geological samples show high concentrations of neodymium under the sand. This causes anomalies in the magnetosphere, leading to beautiful views during solar flares.
+  Геологічні зразки показують високу концентрацію неодиму під піском. Через нього в магнітосфері виникають аномалії, що створюють мальовниче видовище під час сонячних спалахів.
 
-  Permanent settlements were deemed impossible due to constant high-magnitude earthquakes.
+  Постійні поселення вважали неможливими через постійні сильні землетруси.
 
-  ## Since the Collapse
+  ## Після Колапсу
 
-  The quakes eased after [the Collapse](WGLoreCollapse), and Merak turned out to be less dead than the surveys said. Dune seas, red badlands, cactus fields and cracked gravel flats cover the surface.
+  Після [Колапсу](WGLoreCollapse) поштовхи ослабли, і з'ясувалося, що Мерак не такий мертвий, як показували дослідження. Поверхню вкривають піщані моря, червоні пустки, поля кактусів і розтріскані гравійні рівнини.
 
-  Desert tarantulas and cobras hunt the badlands. Sand maws lie under the dunes and drag anything that walks over them into an acid belly. Reaver APCs patrol its roads.
+  У пустках полюють пустельні тарантули й кобри. Під дюнами залягають піщані пащі, які затягують перехожих у кислотне черево. Дороги патрулюють бронетранспортери рейверів.
 
-  ## Dangers
+  ## Небезпеки
 
-  Air: breathable. Afternoons are hot and nights are cool, and neither will hurt you.
+  Повітря: придатне для дихання. Удень спекотно, вночі прохолодно — жодна з цих температур не зашкодить.
 
-  **Creatures**
-  - Sand maws lie on the open sand, ten to twenty of them a round. A maw throws a tentacle round anyone within six tiles and drags them in, faster the longer it holds. Cut the tentacle with a blade; blunt weapons barely mark it.
-  - If a maw swallows you, you land in its belly among pools of acid. Break the wall, dig through the rock and you come out in the caverns. There is always a pickaxe in there.
-  - Desert tarantulas hunt the dunes. They are slow, and their bite is poisonous.
-  - Cobras lie in the shade of the badlands rocks. Hyena packs range over the dunes and badlands.
-  - Now and then a crate at an oasis is a mimic.
-  - Reaver APCs patrol the roads and fire on strangers.
+  **Істоти**
+  - На відкритому піску щозміни залягає від десяти до двадцяти піщаних пащ. Паща викидає щупалець до кожного в межах шести тайлів і затягує жертву — що довше тримає, то швидше. Переріжте щупальце лезом; тупа зброя майже не лишає на ньому сліду.
+  - Якщо паща вас проковтне, опинитеся в її череві серед калюж кислоти. Проламайте стіну, прокопайтеся крізь породу й вийдете в печерах. Там завжди є кирка.
+  - Пустельні тарантули полюють серед дюн. Вони повільні, але кусають отруйно.
+  - Кобри ховаються в тіні скель червоних пусток. По дюнах і пустках блукають зграї гієн.
+  - Часом ящик біля оази виявляється мімікрією.
+  - Бронетранспортери рейверів патрулюють дороги й стріляють у незнайомців.
 
-  **Ground**
-  - Spitting cacti in the badlands, the ones with red spines, flick needles at anyone within six tiles.
-  - Sting-nettles hide in the desert grass and stun you for a second.
-  - Sandstorms cut how far you can see.
+  **Місцевість**
+  - Кактуси-плювачі на червоних пустках, із червоними колючками, випльовують голки в кожного в межах шести тайлів.
+  - Жаливна кропива ховається серед пустельної трави й оглушує на секунду.
+  - Піщані бурі скорочують видимість.
 
-  **Bring** a knife or another edged weapon, an antitoxin, bandages and a friend to cut you loose.
+  **Візьміть** ніж або іншу гостру зброю, протиотруту, бинти й напарника, який зможе вас визволити.

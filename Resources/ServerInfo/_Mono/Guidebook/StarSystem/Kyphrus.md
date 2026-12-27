@@ -1,12 +1,12 @@
-  # Kyphrus
+  # Кіфрус
 
-  The primary star of the Colossus sector. A stable A-class star with a populated habitable zone.
+  Головна зоря сектора Колосс. Стабільна зоря класу A з населеною зоною, придатною для життя.
 
-  This star was surveyed long ago as a potential area for colonisation. These efforts proved fruitful as two planets were found within the star's Goldilocks zone.
-  Those within the sector would know those two planets as [color=green]Verda[/color] and [color=yellow]Merak[/color] respectively.
-  The other two, [color=orange]Fervidus[/color] and [color=cyan]Thrascias[/color], were determined too inhospitable for different reasons.
+  Колись цю зорю досліджували як можливе місце для колонізації. Зусилля дали плоди: у зоні Золотоволоски знайшли дві планети.
+  Мешканці сектора знають їх як [color=green]Верду[/color] і [color=yellow]Мерак[/color].
+  Два інші світи, [color=orange]Фервідус[/color] і [color=cyan]Траскіас[/color], визнали непридатними з різних причин.
 
-  Around the star itself is a ring of communications-interfering debris that prevents anyone from staying in highly close orbit for long, as it would cause total systems failure within days without proper shielding.
-  This debris is also why nobody ever attempted any megastructure project, as any long-term communication was made impossible.
+  Довкола самої зорі є кільце уламків, що заважають зв'язку. Воно не дає довго триматися на близькій орбіті: без належного захисту за кілька днів сталася б повна відмова систем.
+  Через це кільце ніхто й не брався будувати мегаструктури: тривалий зв'язок був неможливий.
 
-  *This page describes Kyphrus as it was. The star has since collapsed into a black hole; see [The Collapse](WGLoreCollapse).*
+  *На цій сторінці описано Кіфрус до колапсу. Тепер зоря сколапсувала в чорну діру; див. [Колапс](WGLoreCollapse).*

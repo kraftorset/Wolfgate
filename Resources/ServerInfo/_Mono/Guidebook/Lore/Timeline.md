@@ -14,58 +14,58 @@
 - The TSF has in recent times succeeded in crushing both the insurgent cells and the bulk of USSP presence in the sector, forcing a retreat. This imbalance of power in the Colossus sector has now forced the PDV to step into the light, who vow to repel the invaders threatening their control over the sector. Neither side could win outright, and the fighting has cooled into a ceasefire. This is where you play, in the struggles across the Colossus sector.
 -->
 
-  # A Short History
-  Nobody in Colossus agrees on how long any of this took. Time does not run evenly here, and each people keeps its own count of the years. What follows is only the order in which things are said to have happened. Nobody can promise that even that much is consistent.
+  # Коротка історія
+  Ніхто в Колоссі не погодиться, скільки часу все це тривало. Тут час іде нерівномірно, а кожен народ веде власний лік рокам. Далі подано лише порядок подій, про які розповідають. Ніхто не гарантує, що навіть він незмінний.
 
-  ## Before anyone's records
-  Six black pillars stood at the heart of the sector before anyone came to see them. No people living here claims to have raised them.
+  ## До перших літописів
+  Шість чорних стовпів стояли в серці сектора ще до приходу перших поселенців. Жоден народ, що живе тут, не приписує собі їхнє зведення.
 
-  ## Long ago: The Phaethon
-  The first to arrive were the passengers of a ship called the *Phaethon*. She had carried them away from a dying planet. They settled the worlds they found and took the ship's name for their own. In time they became the [Phaethon Dynasty](PDV_Entry).
+  ## Давнина: Фаетон
+  Першими прибули пасажири корабля *«Фаетон»*. Він забрав їх із планети, приреченої на загибель. Вони оселилися на знайдених світах і взяли собі назву корабля. Згодом стали [Династією Фаетон](PDV_Entry).
 
-  The Dynasty counts its years from that landing. It holds that [the Sultan](WGLoreSultan) who rules today is the same one who stepped off the ship.
+  Династія веде відлік років від тієї висадки. Вона вважає, що [Султан](WGLoreSultan), яка править сьогодні, — та сама, що зійшла з корабля.
 
-  ## Generations ago: The Dead Ships
-  Some generations later, a Syndicate battle group drifted into Dynasty space. It had already been broken by a war between the great corporations, a war that ruined both sides. None of its crews survived. The Dynasty spent many years taking the wrecks apart, and it learned to build from what it found.
+  ## Кілька поколінь тому: кораблі-привиди
+  За кілька поколінь у простір Династії заплив бойовий загін Синдикату. Війна між великими корпораціями вже розбила його й знищила обидві сторони. Жоден член екіпажу не вижив. Династія багато років розбирала уламки й навчилася будувати за знайденими зразками.
 
-  ## Within living memory: The Round Table
-  The [Union](USSP_Entry) came next. It was a workers' state from the distant colony of Vetrograd, and it came to trade. The Dynasty gave it leave to build six Freeports and a seventh between them as a hub, on a plot the Dynasty chose itself. The venture was called Operation Roundtable, and the hub became [Caelestinus Central](Caelestinus).
+  ## За пам’яті живих: Круглий стіл
+  Наступною прибула [Спілка](USSP_Entry). Це була робітнича держава з далекої колонії Вітрограда, що прийшла торгувати. Династія дозволила їй звести шість Вільних портів і сьомий між ними — як вузлову станцію, на ділянці, яку сама й обрала. Підприємство назвали операцією «Круглий стіл», а вузол став [Центральною станцією Целестінуса](Caelestinus).
 
-  The [Viper Group](Viper_Group) arrived alongside the Union as its hired escort. Settlers and fortune-seekers followed in a slow stream that has never quite dried up. Some came to find those lost before them. Some came for the salvage. Some came because nothing that enters ever comes back out.
+  [Група «Вайпер»](Viper_Group) прибула зі Спілкою як найнятий ескорт. За нею повільним потоком ішли поселенці й шукачі удачі, який і досі не пересох. Хтось прибув шукати зниклих до нього. Хтось — за брухтом. А хтось — бо ніщо з того, що входить у сектор, не може з нього вийти.
 
-  ## Some years ago: The Fleet
-  Then a [United Nations fleet](TSFMC_Entry) arrived, led by the carrier *Mandate* and the battleship *Halcyon*. It had been sent from an Earth lying under ash to find a home for its people. It believed it carried the authority of all humanity, and on that belief it claimed every human ship, port, and worker within the sector.
+  ## Кілька років тому: флот
+  Тоді прибула [флотилія ООН](TSFMC_Entry) на чолі з авіаносцем *«Мандат»* і лінкором *«Гальсіон»*. Її відправили із Землі, вкритої попелом, шукати дім для людства. Флот вважав, що має повноваження від усього людства, і на цій підставі заявив права на кожен людський корабель, порт і працівника в секторі.
 
-  The Union refused the claim. In what is now called the Requisition, the UN fleet took five of the Union's Freeports. Only two came out unscathed. Freeport Camelot stayed in the Union's hands. Caelestinus Central, placed within the heart of the sector thanks to the Dynasty, was able to remain neutral throughout. The fleet's own jurists, who would not serve the order, took refuge there.
+  Спілка відкинула ці претензії. Під час події, що тепер зветься Реквізицією, флот ООН захопив п’ять Вільних портів Спілки. Неушкодженими лишилися лише два. Вільний порт «Камелот» залишився у Спілки. Центральна станція Целестінуса, яку Династія розмістила в самому серці сектора, змогла зберегти нейтралітет. Там знайшли прихисток флотські правники, які відмовилися виконувати наказ.
 
-  ## Not long after: The Invasion
-  The worlds the UN fleet had come for belonged to the Dynasty, and in time it turned its gaze to them. The Dynasty answered openly, and its Vanguard came to defend its claim. The two fought a long and bitter war. The United Nations called it a pacification. The Dynasty called it the Invasion.
+  ## Невдовзі потому: вторгнення
+  Світи, за якими прийшов флот ООН, належали Династії, і з часом він звернув на них увагу. Династія відповіла відкрито, а її Авангард вирушив захищати ці права. Обидві сторони воювали довго й запекло. ООН називала це умиротворенням. Династія — вторгненням.
 
-  Years of bloody conflict followed, with rebellion in the Freeports rampant and hard to put down. Tens of thousands died, and the derelicts of that conflict still linger in rings wrapped around the various worlds.
+  Роки кривавих боїв супроводжувалися повстаннями у Вільних портах, придушувати які було важко. Загинули десятки тисяч. У кільцях довкола різних світів досі дрейфують покинуті кораблі тієї війни.
 
-  ## The Collapse
-  Neither side had won when [Kyphrus](WGLoreCollapse), the sector's sun, fell in on itself and became a black hole. [The Unmooring](WGLoreUnmooring) followed, coming in from the edge of the sector like a tide. Most of the UN fleet was out there to meet it, strung along the edge on its way to Dynasty worlds.
+  ## Колапс
+  Жодна сторона не перемогла, коли [Кіфрус](WGLoreCollapse), зоря сектора, стиснулася й стала чорною дірою. За нею прийшло [Роз’єднання](WGLoreUnmooring), що накотилося від краю сектора, наче приплив. Більша частина флоту ООН була там, щоб зустріти його, розтягнувшись уздовж краю на шляху до світів Династії.
 
-  The *Mandate* was the first ship to go quiet. Others followed her, one by one. A few returned long afterwards, with crews who were certain they had been gone an hour. When it was over, navies were shattered. Thousands had been swallowed whole by the darkness, and most were never seen again.
+  *«Мандат»* першим замовк. За ним один за одним замовкли інші. Дехто повернувся значно пізніше з екіпажем, який був певен, що минула лише година. Коли все скінчилося, флоти були розбиті. Тисячі поглинула темрява, і більшість із них більше ніхто не бачив.
 
-  ## The Long Night
-  The six pillars began to wake as [the Lattice](WGLoreLattice), but they woke one at a time. For forty days, the Unmooring came in through the gaps between them. United Nations engineers and Vanguard artificers had been enemies only days before. Now they worked side by side to brace the sleeping pillars and feed them power. The *Halcyon*'s foundries ran without pause to supply them.
+  ## Довга ніч
+  Шість стовпів почали пробуджуватися як [Решітка](WGLoreLattice), але кожен прокидався окремо. Сорок днів Роз’єднання просочувалося крізь прогалини між ними. Інженери ООН і інженери Авангарду ще кілька днів тому були ворогами. Тепер вони працювали пліч-о-пліч: укріплювали сплячі стовпи й подавали на них живлення. Ливарні *«Гальсіона»* працювали безперервно, постачаючи матеріали.
 
-  Through all of it, the inner worlds stayed whole. Clocks still kept their tick, and compasses still pointed to the poles. The Vanguard claims this was [the Sultan](WGLoreSultan)'s doing, holding the core worlds together as the darkness consumed the ones she could not hold. Nobody has offered a better explanation.
+  Увесь цей час внутрішні світи лишалися цілими. Годинники й далі цокали, а компаси показували на полюси. Авангард стверджує, що це заслуга [Султана](WGLoreSultan), яка втримала внутрішні світи, поки темрява поглинала ті, що їй були не під силу. Кращого пояснення ніхто не запропонував.
 
-  When the last pillar woke, the Unmooring stopped at the edge of their reach. The war stopped without a treaty.
+  Коли прокинувся останній стовп, Роз’єднання зупинилося на межі їхньої дії. Війна скінчилася без договору.
 
-  ## The Caelestinus Accord
-  Once the Lattice stood, neither side could bear the thought of the other holding it after spilling so much blood. The United Nations and the Dynasty agreed to give the anchors and the station to a third party, sworn to neither of them. The station's jurists became [the Bench](WGLoreJudges), and their [Common Writ](WGCommonWrit) became the law of the sector. The war was set aside [until reality is safe](WGLoreAccord).
+  ## Целестінуська угода
+  Коли Решітка стала, жодна сторона не могла змиритися з думкою, що після стількох жертв нею володітиме інша. ООН і Династія погодилися передати якорі та станцію третій стороні, яка не присягала жодній із них. Станційні правники стали [Судом](WGLoreJudges), а їхній [Загальний статут](WGCommonWrit) — законом сектора. Війну відклали [до відновлення безпеки реальності](WGLoreAccord).
 
-  ## Of late: Lantern Post
-  More recently, envoys of the [Astraeus Star Federation](WGAsf) have settled at the sector's edge. By their reckoning, far more time has passed outside than anyone here has lived through. They say they are looking for something.
+  ## Нещодавно: пост «Ліхтар»
+  Нещодавно посланці [Зоряної Федерації Астрея](WGAsf) оселилися на краю сектора. За їхнім ліком, ззовні минуло значно більше часу, ніж устигли прожити тутешні мешканці. Кажуть, що когось шукають.
 
-  ## Now
-  [Ships still wander in](WGLoreReinforcements) from the dark and head for the *Halcyon*. The people aboard all left the same Earth, yet they cannot agree on when.
+  ## Тепер
+  [Кораблі досі прибувають](WGLoreReinforcements) з темряви й летять до *«Гальсіона»*. Люди на борту всі вирушили з тієї самої Землі, але не можуть погодити, коли саме.
 
-  The [Reavers](WGLoreReavers) take in those the sector has broken, and the [ADS](WGLoreAds) stirs among its derelicts. Hives spread beneath Aerumna, and Chimera flesh drifts in on dead ships.
+  [Рейвери](WGLoreReavers) приймають тих, кого зламав сектор, а серед уламків прокидається [АСО](WGLoreAds). Під Аерумною ширяться вулики, а плоть Химери прибуває на мертвих кораблях.
 
-  Past the anchors, someone is singing.
+  За якорями хтось співає.
 
-  If the Lattice falls, everyone dies, whatever flag they fly. This is where you play.
+  Якщо Решітка впаде, загинуть усі — під яким би прапором вони не літали. Саме тут ви граєте.

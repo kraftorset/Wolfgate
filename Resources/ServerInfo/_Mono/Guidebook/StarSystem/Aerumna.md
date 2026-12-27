@@ -1,36 +1,36 @@
-  # Aerumna
+  # Аерумна
 
-  A biological experiment gone wrong. A miserable failure by every sense of the word.
+  Невдалий біологічний експеримент. Провал у всіх можливих значеннях цього слова.
 
-  The entire surface of the planet is covered in Chimera biomass that no amount of immolation can fully remove. There is simply too much.
-  Seas of Letoferol line the surface, rivers running through the biomass as it uses the fluid like a bloodstream to hold nutrients.
+  Уся поверхня планети вкрита біомасою Химери, яку не вдається повністю знищити навіть спаленням. Її просто надто багато.
+  Поверхню облямовують моря летоферолу; крізь біомасу течуть річки, і ця рідина слугує їй кровоносною системою для перенесення поживних речовин.
 
-  Almost no resources remain on this planet, the vast majority of surface ones being extracted by the biomass. No life except for the Chimera survives either due to the hazardous atmosphere from years of bio-terraforming.
+  На планеті майже не лишилося ресурсів: біомаса висмоктала більшість поверхневих запасів. Крім Химери, тут не виживає жодне життя — роки біотераформування зробили атмосферу небезпечною.
 
-  [color=red]Some factions would pay lavishly if you were to be able to destroy this hazard somehow, or at least purge it of its plague.[/color]
+  [color=red]Деякі фракції щедро заплатять, якщо вам вдасться знищити цю загрозу або хоча б очистити планету від зарази.[/color]
 
-  ## Since the Collapse
+  ## Після Колапсу
 
-  The biomass described above died back after [the Collapse](WGLoreCollapse). What survived of it is on [Carcinoma](WGLoreCarcinoma).
+  Біомаса, описана вище, відмерла після [Колапсу](WGLoreCollapse). Те, що вціліло, тепер на [Карциномі](WGLoreCarcinoma).
 
-  Under it were fungal forests, clay flats, boulder fields and crystal. Glowing slugs, shadow cats and gravity crabs live there now, and a chromite leviathan hunts the plains. So do the [xenonids](WGLoreXenonids): Aerumna is their homeworld.
+  Під нею були грибні ліси, глинясті рівнини, валунні поля й кристали. Тепер там живуть світні слимаки, тіньові коти й гравітаційні краби, а хромітовий левіафан полює на рівнинах. Тут живуть і [ксеноніди](WGLoreXenonids): Аерумна — їхній рідний світ.
 
-  ## Dangers
+  ## Небезпеки
 
-  Air: too little oxygen to breathe. Gravity: 3 g, so check that your ship can lift off before you land it.
+  Повітря: замало кисню для дихання. Гравітація: 3 g, тож перед посадкою переконайтеся, що корабель зможе злетіти.
 
-  **Creatures**
-  - Xenonids hold the hive ground, a dark crust covered in weeds. Drones, runners and spitters attack on sight.
-  - One or two chromite leviathans roam the open plains each round. They keep up with a running person, but walls and hulls stop them.
-  - Gravity crabs in the boulder fields are slow and hit very hard. Walk away from them.
-  - Living lights in the crystal spires shoot on sight.
-  - Iron and coal golems wander the flats. Wolf packs hunt in the fungal forest.
-  - Carrion birds circle anyone badly hurt and come down to peck at them.
+  **Істоти**
+  - Ксеноніди тримають територію вулика — темну кірку, порослу бур'янами. Дрони, бігуни й плювальники нападають одразу.
+  - Щозміни відкритими рівнинами блукає один або два хромітові левіафани. Вони не відстають від людини, що біжить, але стіни й корпуси їх зупиняють.
+  - Гравітаційні краби серед валунів повільні, зате б'ють дуже сильно. Просто відійдіть від них.
+  - Живі вогники на кристальних шпилях стріляють без попередження.
+  - Рівнинами блукають залізні й вугільні големи. У грибному лісі полюють вовчі зграї.
+  - Падальники кружляють над важкопораненими й пікірують, щоб їх клювати.
 
-  **Ground**
-  - Xenonid eggs lie in the resin chambers and hatch when someone walks up to them.
-  - Pale spore pods in the fungal forest burst into tear gas at arm's length.
-  - Some of the luce-vine around the overgrown ruins is alive. It lashes and poisons anyone who isn't a xenonid.
-  - Mind-fog mushrooms make you hallucinate if you eat them.
+  **Місцевість**
+  - Яйця ксенонідів лежать у смоляних камерах і вилуплюються, коли хтось до них підходить.
+  - Бліді спорові коробочки в грибному лісі на відстані витягнутої руки лускають і випускають сльозогінний газ.
+  - Деякі пагони люце-лози серед зарослих руїн живі. Вони батожать і отруюють усіх, крім ксенонідів.
+  - Якщо з'їсти гриби, що туманять розум, починаються галюцинації.
 
-  **Bring** internals, a full oxygen tank, a sealed helmet against the gas, a light and a weapon that stops a pack.
+  **Візьміть** внутрішнє дихання, повний кисневий балон, герметичний шолом від газу, ліхтар і зброю, здатну зупинити зграю.

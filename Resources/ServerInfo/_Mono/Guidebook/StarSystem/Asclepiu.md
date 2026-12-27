@@ -1,38 +1,36 @@
+  # Верда
 
-  # Verda
+  Придатна для життя планета зі стабільною біосферою та повітрям, яким можна дихати.
 
-  A hospitable planet with a stable biosphere and a breathable atmosphere.
+  На поверхні є чималі поклади титану, зате вміст більшості звичних металів порівняно низький. Глибші геологічні дослідження виявили під корою невеликі поклади рідкісних мінералів.
 
-  The surface of this planet is somewhat rich in Titanium, as well as having somewhat low concentrations of most conventional metals for its size.
-  Deeper geological surveys indicate the presence of rarer minerals in small quantities below the crust.
+  Більшість місцевого життя — це різновид трави, що живиться багатим на поживні речовини мулом, який накопичується вздовж узбережжя.
+  В океанах також багато морського життя. Переважно це бактерії, які розкладають більші багатоклітинні організми й перетворюють їх на концентрований поживний мул.
 
-  Most of the life on this planet consists of a type of grass that lives off of the highly nutrient dense slurry that concentrates around the shoreline.
-  There is also a large amount of marine life inside of the oceans, most of which is bacteria that breaks down the bigger multicellular organisms into a concentrated nutrient slurry.
+  Перші геологічні дослідження виявили аномально високу концентрацію ядерних матеріалів, а також побічних продуктів масштабного ядерного поділу й термоядерного синтезу тритію в ґрунті.
 
-  Early geological surveys show an abnormally high concentration of nuclear material, as well as byproducts of large scale nuclear fission and Tritium fusion within the soil.
+  ## Після Колапсу
 
-  ## Since the Collapse
+  Давні відходи реакторів у ґрунті Верди позначилися на тваринах: тут водяться мутовані й двоголові олені, шрамовані щури та щурячі королі. На холодніших пагорбах живуть морозні ведмеді.
 
-  The old reactor waste in Verda's soil shows in its animals: mutated and two-headed deer, scar rats and rat kings. Frost bears hold the colder hills.
+  Далеко від міста дослідницькі польоти втрачають прилади над однією й тією самою ділянкою глибокого лісу. ООН оголосила її закритою, але не пояснила чому.
 
-  Far from the city, survey flights lose their instruments over the same stretch of deep forest. The United Nations lists that stretch as restricted, and gives no reason.
+  Верда — єдиний світ зі справжнім містом. Див. [Крокус](WGLoreCrocus).
 
-  Verda is the one world with a real city. See [Crocus](WGLoreCrocus).
+  ## Небезпеки
 
-  ## Dangers
+  Повітря: придатне для дихання. Узимку досить холодно, щоб знадобилося пальто.
 
-  Air: breathable. Winters are cold enough to need a coat.
+  **Істоти**
+  - Один олень із десяти кидається на кожного, кого побачить. Решта стада тікає.
+  - Двоголові олені, опромінені щури й щурячі королі живуть у радіаційних шрамах — мертвих ділянках ґрунту.
+  - Морозні ведмеді тримають засніжені височини. У лісах живуть лютоведмеді.
+  - У високій траві ховаються змії, а серед польових квітів тримаються бджоли.
+  - Бронетранспортери рейверів патрулюють дороги й стріляють у незнайомців.
 
-  **Creatures**
-  - One stag in ten charges anyone it sees. The rest of the herd runs away.
-  - Two-headed deer, irradiated rats and rat kings live in the irradiated scars, the patches of dead ground.
-  - Frost bears hold the snowy highlands. Direbears live in the woods.
-  - Snakes lie in the tall grass and bees keep to the wildflowers.
-  - Reaver APCs patrol the roads and fire on strangers.
+  **Місцевість**
+  - Світний корінь — світний бур'ян у радіаційних шрамах — опромінює всіх, хто підійшов на відстань одного-двох тайлів.
+  - Колючі кущі в лісах батожать кожного, хто проходить поруч.
+  - Під час грози блискавка влучає в тих, хто стоїть просто неба. Знайдіть дах.
 
-  **Ground**
-  - Glowroot, a glowing weed in the scars, irradiates anyone within a tile or two.
-  - Snapping brambles in the woods lash whoever brushes past.
-  - Lightning strikes people standing in the open during a thunderstorm. Get under a roof.
-
-  **Bring** a weapon, a coat in winter, and radiation medicine if you mean to cross a scar.
+  **Візьміть** зброю, пальто на зиму й протирадіаційні ліки, якщо збираєтеся перетнути радіаційний шрам.

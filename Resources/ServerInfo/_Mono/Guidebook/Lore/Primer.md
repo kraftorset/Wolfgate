@@ -34,33 +34,33 @@
   No side is morally correct - Syndicate-originating technology is often unethical, and the TSF may be overstepping their bounds, but what is certain is that this conflict brings yet another danger to the already deadly sector.
 -->
 
-  # Welcome to Colossus
-  You came to Colossus for the same reason everyone does: the money, the mystery, or nowhere else to go.
+  # Ласкаво просимо до Колосса
+  Ви прибули до Колосса з тієї самої причини, що й усі: заради грошей, таємниць або тому, що більше нікуди податися.
 
-  **You are not leaving.** Nobody does. No ship, no signal, and no soul has ever made it out of the sector. Ships that fly for the edge come back with their instruments screaming, or they do not come back. You live here now.
+  **Ви звідси не виїдете.** Нікому це не вдавалося. Жоден корабель, сигнал чи дух не покинув сектор. Кораблі, що летять до краю, повертаються з приладами, які верещать, або не повертаються зовсім. Тепер це ваш дім.
 
-  ## Why Here?
-  Outside, Colossus is known only as a place that things vanish into. That has been reason enough.
+  ## Чому сюди?
+  Ззовні Колосс знають лише як місце, де все зникає. Цього вже досить.
 
-  - **The mystery.** Every expedition lost here is followed by one sent to find it. Then that one is lost too.
-  - **The money.** A lost fleet, a lost colony, and a vanished trade venture make a salvage legend. Nobody outside has ever collected on it.
-  - **Nowhere else to go.** A door that only opens inward suits a debtor, a deserter, or anyone hunted.
+  - **Таємниця.** За кожною експедицією, що зникла тут, вирушає наступна — знайти її. Потім зникає і вона.
+  - **Гроші.** Зниклий флот, загублена колонія й таємничо зникле торговельне підприємство — легенда про здобич. Ззовні за неї досі ніхто не отримав винагороди.
+  - **Більше нікуди податися.** Двері, що відчиняються лише всередину, пасують боржнику, дезертирові чи тому, за ким полюють.
 
-  Some never chose at all. Ships are taken off the lanes near the sector's edge, and a few arrive from years that match nobody else's.
+  Дехто ніколи сам не обирав. Кораблі перехоплюють на маршрутах біля краю сектора, а деякі прибувають із років, яких немає в календарях інших.
 
-  A few say they were called. Nobody likes to ask by what.
+  Дехто каже, що почув поклик. Ніхто не хоче питати, чий.
 
-  ## What you need to know
-  - **The sun is gone.** Kyphrus collapsed into a black hole. Its bent light hangs over every viewport. See [The Collapse](WGLoreCollapse).
-  - **Reality is held in place.** Six alien anchors around Caelestinus Central keep the world agreeing with itself. Past their reach, it stops. Stay inside unless you are paid well, and maybe even then. See [The Lattice](WGLoreLattice) and [The Unmooring](WGLoreUnmooring).
-  - **There is law, and it has judges.** The Bench of Caelestinus upholds the [Common Writ](WGCommonWrit) across the whole sector. Most of it is common sense. The part about things brought back from beyond the anchors is not negotiable.
-  - **The war is over.** The United Nations and the Phaethon Dynasty fought a long war, until the sun fell. Now they hold the line together, because if the Lattice fails, everyone dies. See [Factions](Factions).
-  - **The sector hunts back.** Reavers, old machines, flesh that walks, and stones that sing. See [Things That Hunt](WGLoreThreats).
+  ## Що треба знати
+  - **Сонце зникло.** Кіфрус сколапсував у чорну діру. Його викривлене світло нависає над кожним ілюмінатором. Див. [Колапс](WGLoreCollapse).
+  - **Реальність утримують на місці.** Шість чужинських якорів навколо Центральної станції Целестінуса не дають світу суперечити самому собі. Далі від них це припиняється. Не виходьте за межі, якщо вам за це добре не платять. І навіть тоді подумайте двічі. Див. [Решітку](WGLoreLattice) та [Роз’єднання](WGLoreUnmooring).
+  - **Є закон і є судді.** Суд Целестінуса стежить за дотриманням [Загального статуту](WGCommonWrit) в усьому секторі. Більшість його положень — здоровий глузд. А от вимоги щодо речей, привезених з-за якорів, не обговорюються.
+  - **Війна скінчилася.** ООН і Династія Фаетон воювали довго — аж поки не впало сонце. Тепер вони тримають рубіж разом, бо якщо Решітка впаде, загинуть усі. Див. [Фракції](Factions).
+  - **Сектор дає відсіч.** Рейвери, старі машини, ходяча плоть і камені, що співають. Див. [«Ті, хто полює»](WGLoreThreats).
 
-  ## Who you are
-  Nanotrasen is a ruin and the Syndicate a rumour. Nobody here is a corporate wage-slave any more. You might be a marine of the United Nations, a Vanguard warrior who answers only to the Sultan, a trader, a salvager, a doctor, or someone throwing the dice one last time.
+  ## Хто ви
+  «Нанотрейзен» лежить у руїнах, а Синдикат став чуткою. Тут більше ніхто не працює рабом корпорації. Ви можете бути морпіхом ООН, воїном Авангарду, що слухається лише Султана, торговцем, збирачем уламків, лікарем або тим, хто востаннє кидає кості.
 
-  Out here you owe loyalty to your crew, your ship, and yourself, in that order. Watch your back.
+  Тут ви вірні екіпажу, кораблю, а тоді собі. Пильнуйте спину.
 
-  ## Read on
-  [A Short History](Timeline) tells how the sector got this way, and [The Sector Today](WGLorePresentDay) tells where it stands. Both are short. Read them before your first flight.
+  ## Читайте далі
+  [Коротка історія](Timeline) розповідає, як сектор став таким, а [Сектор сьогодні](WGLorePresentDay) — де він опинився. Обидві сторінки короткі. Прочитайте їх перед першим вильотом.

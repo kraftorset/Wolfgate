@@ -1,52 +1,51 @@
-  # Astraeus Star Federation
+  # Зоряна Федерація Астрея
 
   <Box>
     <GuideEntityEmbed Entity="WGAsfBanner" Caption="ASF"/>
   </Box>
 
-  The [color=#A66BE0]Astraeus Star Federation[/color] (ASF) is a union of many species, Sol among them. The moth fleet ended humanity's last great war and offered the survivors a seat on the Federation council. Humans now sit there as one member of many.
+  [color=#A66BE0]Зоряна Федерація Астрея[/color] (АСФ) — союз багатьох видів, зокрема солян. Флот молей завершив останню велику війну людства й запропонував уцілілим місце в Раді Федерації. Тепер люди засідають там як один із багатьох народів.
 
-  The ASF keeps only a small presence in the Colossus sector: a handful of envoys, researchers, and colonists working out of [color=#A66BE0]Lantern Post[/color]. It is not a combat faction, but its people are trained to defend themselves.
+  АСФ має в секторі Колосс лише невелике представництво: кількох посланців, дослідників і колоністів на [color=#A66BE0]пості «Ліхтар»[/color]. Це не бойова фракція, але її члени вміють захистити себе.
 
-  The ASF's archives tell a different story from the one the marines believe. By the Federation's account, the [color=cyan]United Nations[/color] ended centuries ago, and humanity has thrived without it. The envoys told the Colonel, who does not believe them. Nobody can settle the matter from inside the sector. Relations are cordial, if a little awkward given the subject. See [The Reinforcements](WGLoreReinforcements).
+  В архівах АСФ викладено іншу історію, ніж ту, у яку вірять морпіхи. За версією Федерації, [color=cyan]ООН[/color] припинила існування століття тому, а людство й без неї процвітало. Посланці розповіли про це полковнику, але він їм не вірить. Ізсередини сектора істину не встановити. Стосунки приязні, хай і трохи незручні через цю тему. Див. [Підкріплення](WGLoreReinforcements).
 
-  The envoys also have a second errand that they do not advertise. A colony called Fallowstone went dark somewhere near here, and its people were never found.
+  У посланців є й друге, неоголошене доручення. Десь неподалік зникла колонія Феллоустоун, і її мешканців так і не знайшли.
 
-  The Federation council asks three things of its people in the sector:
+  Рада Федерації доручила своїм представникам у секторі три завдання:
 
-  > **[color=#A66BE0]Try to establish a more permanent presence, including colonisation.[/color]**
+  > **[color=#A66BE0]Закріпитися тут надовше, зокрема створити колонію.[/color]**
 
-  > **[color=#A66BE0]Study the sector and its artifacts, and bring the data home.[/color]**
+  > **[color=#A66BE0]Досліджувати сектор і його артефакти та привезти дані додому.[/color]**
 
-  > **[color=#A66BE0]Help whoever docks at Lantern Post, whatever their flag, within reason.[/color]**
+  > **[color=#A66BE0]Допомагати всім, хто пристає до поста «Ліхтар», незалежно від прапора, у розумних межах.[/color]**
 
-  ## Roles
+  ## Посади
 
-  - [color=#A66BE0]Envoy[/color]: runs Lantern Post and speaks for the Federation.
-  - [color=#A66BE0]Enforcer[/color]: keeps the post and ASF members safe. May or may not hold a rank within the Navy.
-  - [color=#A66BE0]Field Researcher[/color]: takes survey ships out, studies what they find, and brings the data back to the lab.
-  - [color=#A66BE0]Colonist[/color]: keeps the post running and looks for expansion opportunities.
+  - [color=#A66BE0]Посланець[/color]: керує постом «Ліхтар» і представляє Федерацію.
+  - [color=#A66BE0]Охоронець[/color]: охороняє пост і членів АСФ. Може мати, а може й не мати звання у флоті.
+  - [color=#A66BE0]Польовий дослідник[/color]: вирушає на дослідницьких кораблях, вивчає знахідки й повертає дані до лабораторії.
+  - [color=#A66BE0]Колоніст[/color]: підтримує роботу поста й шукає нагоди для розширення.
 
-  All ASF crew answer to the Envoy, and the Envoy to the Federation council.
+  Усі члени екіпажу АСФ підпорядковуються Посланцю, а той — Раді Федерації.
 
-  ## Surveying the Coda
+  ## Дослідження Коди
 
-  The Federation builds its own fittings for flying out past the Lattice. They run on bluespace crystal, which can be mined in safe space. The sector's own fittings run on exotic matter from the Coda. Research them on the lab's server and print them at the fabricator. Each machine comes as a flatpack, so it can be handed to any crew that docks.
+  Федерація виготовляє власне обладнання для польотів за межі Решітки. Воно працює на блюспейс-кристалах, які можна видобувати в безпечному просторі. Для обладнання сектора потрібна екзотична матерія з Коди. Дослідіть його на сервері лабораторії та надрукуйте на фабрикаторі. Кожна машина постачається комплектом, тож її можна передати будь-якому екіпажу, що причалить.
 
-  - [color=#A66BE0]Lantern-pattern stabiliser[/color]: keeps three fifths of the Drift off the ship. An exotic matter stabiliser keeps all of it off, so bring shards home when you find them.
-  - [color=#A66BE0]Lantern pendant[/color] and [color=#A66BE0]lodestar pens[/color]: for the surveyor's own head.
-  - [color=#A66BE0]Surge bus[/color]: the Coda can no longer trip the ship's breakers or make its power stutter.
-  - [color=#A66BE0]Watch lamp[/color]: nothing comes aboard within its light, and it sounds when something comes aboard elsewhere.
-  - [color=#A66BE0]Hull scrubber[/color]: bleeds off the Drift a hull has soaked in, once the ship is back out of the Coda.
-  - [color=#A66BE0]Survey array[/color]: lets the ship's scopes read through the Coda's static near the ship. Nobody at Lantern Post has the plans for one. Fallowstone did.
+  - [color=#A66BE0]Стабілізатор зразка «Ліхтар»[/color]: відводить від корабля три п'ятих Дрейфу. Стабілізатор на екзотичній матерії не дає йому накопичуватися взагалі, тож привозьте уламки, коли знайдете.
+  - [color=#A66BE0]Підвіска «Ліхтар»[/color] і [color=#A66BE0]ін’єктори «Провідна зоря»[/color]: для голови самого дослідника.
+  - [color=#A66BE0]Шина захисту від перепадів напруги[/color]: Кода більше не вибиватиме автомати корабля й не спричинятиме перебоїв живлення.
+  - [color=#A66BE0]Вартовий ліхтар[/color]: ніщо не зможе проникнути на борт у межах її світла; вона подасть сигнал, якщо щось потрапить усередину деінде.
+  - [color=#A66BE0]Очищувач корпусу[/color]: виводить Дрейф, яким просочився корпус, коли корабель уже вилетів із Коди.
+  - [color=#A66BE0]Розвідувальна антена[/color]: дає змогу корабельним сканерам пробиватися крізь перешкоди Коди поблизу судна. На посту «Ліхтар» немає її креслень. Вони були у Феллоустоуні.
 
-  Fallowstone's transponder can still be heard on the Federation's channel. It gives a bearing and no distance, and it says that all is well.
+  Позивний Феллоустоуна досі чути на каналі Федерації. Він указує напрямок, але не відстань, і повідомляє, що все гаразд.
 
-  ## Astraeus Reward Grants
+  ## Гранти АСФ
 
   <Box>
     <GuideEntityEmbed Entity="WGAsfRewardGrant" Caption="Astraeus Reward Grant"/>
   </Box>
 
-  The bounty console in Lantern Post's cargo bay offers ASF bounties. They pay in Astraeus Reward Grants (ARG), which can be traded for valuables from home. The envoys pay most of all for anything written at Fallowstone.
-
+  На вантажному відсіку поста «Ліхтар» є консоль винагород АСФ. Виплати нараховуються грантами АСФ (ARG), які можна обміняти на цінності з дому. Найбільше посланці платять за будь-які записи з Феллоустоуна.

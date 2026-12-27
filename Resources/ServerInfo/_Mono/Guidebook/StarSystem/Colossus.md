@@ -3,13 +3,13 @@
   This entry contains basic information about the stellar system that the Colossus Sector currently exists around, tentatively known as the Kyphrus system due to its primary star.
 -->
 
-  # The Kyphrus System
-  The Colossus sector lies around Kyphrus, once a stable A-class star.
+  # Система Кіфрус
+  Сектор Колосс розташований навколо Кіфруса, колись стабільної зорі класу A.
 
-  ## Before
-  Every survey of the system agrees on its worlds. Two lie in the habitable zone, [Verda](Asclepiu) and [Merak](Merak). [Fervidus](Fervidus) and [Thrascias](Thrascias) were judged too hostile, and [Aerumna](Aerumna) too alive. A ring of debris around the star blinded sensors and wrecked any ship that stayed in close orbit, so nobody ever built near it.
+  ## До
+  Усі дослідження системи збігаються щодо її світів. Два лежать у зоні, придатній для життя: [Верда](Asclepiu) та [Мерак](Merak). [Фервідус](Fervidus) і [Траскіас](Thrascias) вважали надто негостинними, а [Аерумну](Aerumna) — надто живою. Кільце уламків довкола зорі засліплювало датчики й трощило кораблі, що затримувалися на близькій орбіті, тож поблизу ніхто не будував.
 
-  ## After
-  Then [Kyphrus collapsed](WGLoreCollapse). A black hole hangs where the star was, ringed by a bright accretion disk that swallowed the old debris. The worlds kept their orbits but not their weather, and a fifth, [Carcinoma](WGLoreCarcinoma), came out from behind the glare.
+  ## Після
+  Потім [Кіфрус сколапсував](WGLoreCollapse). На місці зорі зависла чорна діра, оточена яскравим акреційним диском, що поглинув давнє кільце уламків. Світи зберегли орбіти, але втратили звичний клімат, а з-за сліпучого сяйва з'явився п'ятий світ — [Карцинома](WGLoreCarcinoma).
 
-  Around the sector's heart, [the Lattice](WGLoreLattice) holds reality in place. Beyond it, [the Unmooring](WGLoreUnmooring) begins, and past that is the edge nobody has crossed.
+  Довкола серця сектора [Решітка](WGLoreLattice) утримує реальність на місці. За нею починається [Роз’єднання](WGLoreUnmooring), а далі — край, якого ніхто не перетинав.

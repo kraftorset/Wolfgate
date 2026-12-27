@@ -1,37 +1,37 @@
-  # Fervidus
+  # Фервідус
 
-  An incredibly hot planet, seas of lava cutting into the basalt crust.
+  Неймовірно гаряча планета, базальтову кору якої прорізають моря лави.
 
-  The surface has an immensely high concentration of most conventional metals, to the point where even a small scale mining operation could supply an entire faction for years.
-  Attempts at deeper surveys failed due to the immensely high heat causing equipment failure.
+  На поверхні надзвичайно багато більшості звичних металів — настільки, що навіть невеликий видобуток може роками забезпечувати цілу фракцію.
+  Глибші дослідження провалилися: надмірна спека виводила обладнання з ладу.
 
-  The atmosphere is almost entirely poisonous, being concentrated BZ gas with a slight amount of ammonia.
+  Атмосфера майже повністю отруйна: це концентрований газ BZ із невеликою домішкою аміаку.
 
-  One of the primary reasons that long-term settlements have been deemed impossible, apart from the heat, is due to the lava rivers.
-  Unlike most molten planets, the lava is made of a mix of non-fissile, but still highly radioactive material.
+  Окрім спеки, довготривалі поселення унеможливлюють лавові річки.
+  На відміну від більшості розплавлених планет, лава тут складається з матеріалів, які не підтримують ядерного поділу, але залишаються дуже радіоактивними.
 
-  ## Since the Collapse
+  ## Після Колапсу
 
-  Fervidus is still the hottest world in the system: ash wastes, lava crust and tar pools under a sky of falling ash. The [Ashfall Reavers](WGLoreReavers) took their name from its ash belts.
+  Фервідус і досі найгарячіший світ системи: попелясті пустки, лавова кора й нафтові калюжі під небом із попелу. [Рейвери «Ешфол»](WGLoreReavers) назвалися на честь його попелястих поясів.
 
-  Its wildlife was not native. Laser raptors are a Syndicate weapons line gone feral, bred from stock aboard the battle group that died in this sector. Ash golems and cinder slimes came later, and nobody can say from where. Ash hawks ride the heat and stoop on anyone walking alone.
+  Місцева фауна не тутешня. Лазерні раптори — здичавіла лінійка зброї Синдикату, виведена з тварин, що були на борту бойової групи, яка загинула в цьому секторі. Попелясті големи й жарослизи з'явилися пізніше, і ніхто не знає звідки. Попелясті яструби ширяють у гарячому повітрі й пікірують на самітників.
 
-  ## Dangers
+  ## Небезпеки
 
-  Air: no oxygen, at about 100 degrees Celsius. You need internals and a suit rated for heat.
+  Повітря: кисню немає, температура близько 100 градусів за Цельсієм. Потрібні внутрішнє дихання й термостійкий скафандр.
 
-  **Creatures**
-  - Laser raptors in the ashfields shoot from range and are quick on their feet.
-  - Ash golems share the ashfields. They are slow, so keep your distance.
-  - Argocytes hunt on the open basalt.
-  - Cinder slimes live on the cooled crust beside the lava. Their touch burns and can set you on fire.
-  - A lava hellspawn turns up on the same crust once in a while. Leave unless you came with a crew and heavy weapons.
-  - Ash hawks stoop on people walking alone.
+  **Істоти**
+  - Лазерні раптори в попелищах стріляють здалеку й швидко бігають.
+  - Там само блукають попелясті големи. Вони повільні, тож тримайтеся від них подалі.
+  - Аргоцити полюють на відкритих базальтових рівнинах.
+  - Жарослизи живуть на охололій корі біля лави. Від їхнього дотику можна обпектися й спалахнути.
+  - Лавовий пекельник час від часу з'являється на цій самій корі. Тікайте, якщо не прибули з екіпажем і важкою зброєю.
+  - Попелясті яструби пікірують на самітників.
 
-  **Ground**
-  - Lava channels cut across the basalt. Ash storms make them hard to see, so stop or take cover until the storm passes.
-  - Ember flowers by the lava spit burning embers at anyone within five tiles.
-  - Fire-blossoms singe whoever steps on them. Pick the bloom from the next tile.
-  - Ash lungs puff out toxic smoke when you pass close.
+  **Місцевість**
+  - Лавові канали прорізають базальт. Під час попелястих бур їх важко помітити, тож зупиніться або знайдіть укриття, поки буря не мине.
+  - Жароцвіти біля лави випльовують палаючі жаринки на кожного в межах п'яти тайлів.
+  - Вогнецвіти обпалюють кожного, хто на них наступить. Зірвіть квітку із сусіднього тайла.
+  - Попелясті легені випускають отруйний дим, коли ви проходите поруч.
 
-  **Bring** internals, a heat-proof suit, a fire extinguisher, burn medicine and an antitoxin.
+  **Візьміть** внутрішнє дихання, термостійкий скафандр, вогнегасник, ліки від опіків і протиотруту.

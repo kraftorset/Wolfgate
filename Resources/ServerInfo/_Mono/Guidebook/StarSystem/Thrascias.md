@@ -1,34 +1,34 @@
-  # Thrascias
+  # Траскіас
 
-  A dense gas giant composed of a large concentration of Frezon.
+  Щільний газовий гігант із великою концентрацією фрезону.
 
-  The pressure on this planet is incredibly high, to the point that typical shuttle walls cannot withstand the lower levels without breaking.
-  In layman's terms, [color=red]going too deep without a specifically built shuttle will likely lead to your demise.[/color]
+  Тиск на планеті неймовірно високий: звичайні стінки шатлів руйнуються на нижніх рівнях.
+  Простіше кажучи, [color=red]занурення надто глибоко на шатлі без спеціального обладнання, найімовірніше, закінчиться загибеллю.[/color]
 
-  While there is no surface to land on, orbital scans show structures hovering around the planet.
-  Further inspection shows these structures are likely using the atmosphere as a massive heatsink for data processing to an unknown source.
+  Поверхні для посадки немає, але орбітальні сканування виявили споруди, що зависли довкола планети.
+  Подальше дослідження показало, що ці споруди, ймовірно, використовують атмосферу як величезний радіатор для обчислень, джерело яких невідоме.
 
-  ## Since the Collapse
+  ## Після Колапсу
 
-  [The Collapse](WGLoreCollapse) stripped away Thrascias's upper storms and showed what they had hidden: a crust of pack ice, frozen lakes, tundra, pine forests and crystal fields. It is cold enough to kill, but you can land on it.
+  [Колапс](WGLoreCollapse) зніс верхні шторми Траскіаса й відкрив те, що вони приховували: крижаний панцир, замерзлі озера, тундру, соснові ліси та кристальні поля. Тут достатньо холодно, щоб убити, але тепер можна сісти.
 
-  Snow foxes, yetis and crystal crabs live on the ice. The floating structures are still there above it, still running. Nobody knows what they compute, or for whom.
+  На крижаному панцирі живуть снігові лисиці, єті й кристальні краби. Плавучі споруди все ще там, усе ще працюють. Ніхто не знає, що вони обчислюють і для кого.
 
-  ## Dangers
+  ## Небезпеки
 
-  Air: no oxygen, at about -90 degrees Celsius. You need internals and a suit rated for cold.
+  Повітря: кисню немає, температура близько -90 градусів за Цельсієм. Потрібні внутрішнє дихання й холодостійкий скафандр.
 
-  **Creatures**
-  - Frost bears hunt the pack ice and attack on sight. Wolf packs range over the ice, the tundra and the pines.
-  - Snow spiders live under the pines, and so do direbears.
-  - Yetis leave you alone until you hit them. Don't.
-  - Crystal crabs live in the crystal fields.
+  **Істоти**
+  - Морозні ведмеді полюють на крижаному панцирі й одразу нападають. Вовчі зграї блукають кригою, тундрою та сосняками.
+  - Під соснами живуть снігові павуки й лютоведмеді.
+  - Єті не чіпають вас, поки ви їх не вдарите. Не бийте.
+  - У кристальних полях живуть кристальні краби.
 
-  **Ground**
-  - Pools of liquid plasma lie in the middle of the crystal fields. Don't walk into one, and keep flames away.
-  - Smooth ice and frozen lakes are slippery.
-  - Frost pods in the crystal fields burst into freezing mist when you come close.
-  - Whipvines under the pines knock you down as you pass.
-  - Blizzards make it colder still and hide everything a few steps away.
+  **Місцевість**
+  - Посеред кристальних полів є калюжі рідкої плазми. Не заходьте в них і тримайте вогонь подалі.
+  - Гладка крига й замерзлі озера слизькі.
+  - Морозні коробочки в кристальних полях лускають і випускають крижаний туман, коли ви підходите.
+  - Батоги-лози під соснами збивають із ніг перехожих.
+  - Завірюхи ще сильніше знижують температуру й ховають усе за кілька кроків.
 
-  **Bring** internals, a cold-proof suit, a light and a way to warm up. A lit bonfire helps, but don't rely on it alone in a blizzard.
+  **Візьміть** внутрішнє дихання, холодостійкий скафандр, ліхтар і спосіб зігрітися. Запалене багаття допоможе, але в заметілі не покладайтеся лише на нього.
