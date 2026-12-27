@@ -1,14 +1,14 @@
-ent-PdaAppStoreCartridge = app store cartridge
-ent-PdaAppStoreCartridge-desc = A catalogue of approved PDA software. Downloads are validated by the device.
+ent-PdaAppStoreCartridge = картридж магазину програм
+ent-PdaAppStoreCartridge-desc = Каталог схвалених програм для КПК. Пристрій перевіряє завантаження.
 
-ent-PdaDataDisk = data disk
-ent-PdaDataDisk-desc = A removable disk for PDA programs. Slide it into a PDA to read or copy its contents.
+ent-PdaDataDisk = диск даних
+ent-PdaDataDisk-desc = Знімний диск із програмами для КПК. Вставте його в КПК, щоб прочитати або скопіювати вміст.
 
-ent-PdaDataDiskAdvanced = advanced data disk
-ent-PdaDataDiskAdvanced-desc = A high-capacity removable disk for PDA programs.
+ent-PdaDataDiskAdvanced = покращений диск даних
+ent-PdaDataDiskAdvanced-desc = Знімний диск великої місткості для програм КПК.
 
-ent-PdaDataDiskSuper = super data disk
-ent-PdaDataDiskSuper-desc = An extra-capacity removable disk for PDA programs.
+ent-PdaDataDiskSuper = надмісткий диск даних
+ent-PdaDataDiskSuper-desc = Знімний диск особливо великої місткості для програм КПК.
 
-ent-PdaDataDiskContractor = contractor software disk
-ent-PdaDataDiskContractor-desc = A preloaded disk with common contractor PDA programs. Install them or discard it.
+ent-PdaDataDiskContractor = диск із програмами підрядника
+ent-PdaDataDiskContractor-desc = Диск із поширеними програмами підрядника для КПК. Установіть їх або викиньте диск.
