@@ -1,4 +1,3 @@
-  # Factions
+  # Фракції
 
-  The colossus sector, while filled with random people from different aspects of life, is also filled with organized groups of people united for some goal. This category describes these "factions" or "organizations".
-
+  У секторі Колосс можна зустріти людей найрізноманітнішого походження. Дехто з них об’єднався задля спільної мети. У цьому розділі описано такі фракції й організації.

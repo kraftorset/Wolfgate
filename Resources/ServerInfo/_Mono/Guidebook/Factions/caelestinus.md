@@ -15,22 +15,22 @@
     [color=#279659]Caelestinus[/color] control the civilian population centre in the center of the Colossus Sector known as [color=#279659]Caelestinus Central[/color], working to keep it safe from any belligerents who may wish to endanger its inhabitants for whatever reason. 
 -->
 
-    # Caelestinus
-    Caelestinus Central was built as the hub of Operation Roundtable. It was the seventh Freeport, and the exchange through which the [Union's](USSP_Entry) other six were meant to trade. The Dynasty chose its plot, in the middle of six dead pillars that nobody understood at the time.
+    # Целестінус
+    Центральну станцію Целестінуса побудували як осередок операції «Круглий стіл». Це був сьомий Вільний порт і торговий вузол для решти шести портів [Союзу](USSP_Entry). Династія обрала місце посеред шести мертвих стовпів, призначення яких тоді ніхто не розумів.
 
-    When the United Nations began the Requisition, the Union armed itself to resist. Central's administrators declared the hub neutral, to protect the people living aboard. It has answered to no navy since. The Union still calls it the seventh Freeport. Central does not.
+    Коли Організація Об’єднаних Націй почала Реквізицію, Союз узявся за зброю. Керівництво Центральної оголосило станцію нейтральною, щоб уберегти її мешканців. Відтоді вона не підпорядковується жодному флоту. Союз і далі називає її сьомим Вільним портом. Сама Центральна цієї назви не вживає.
 
-    The UN fleet's own jurists arrived not long afterwards. They had argued that the fleet's mandate could not override the United Nations Charter. When they lost that argument, they crossed over to Central rather than serve under the mandate. Some people still call them ColSec.
+    Невдовзі сюди прибули правники самого флоту ООН. Вони доводили, що мандат флоту не може скасувати Статут ООН. Коли їхні доводи відкинули, вони перейшли на Центральну, відмовившись служити за цим мандатом. Дехто досі називає їх ColSec, колоніальною службою безпеки.
 
-    The UN fleet's medical service followed them, because it would not refuse a patient on orders. Since the Caelestinus Accord, the jurists have been known as [the Bench](WGLoreJudges).
+    За ними пішла медична служба флоту ООН, бо не стала б відмовляти пацієнтам за наказом. Від часу Целестінуської угоди правників знають як [Суд](WGLoreJudges).
 
-    Caelestinus is run in two halves:
-    - **The Bench**: the **Overseer** and the **judges**. They hold the anchors, the station, and the [Common Writ](WGCommonWrit).
-    - **Medical Dispatch**: the **Director of Care** and the **Emergency Responders**. They answer for everyone, the Bench's prisoners included.
+    Целестінусом керують дві служби:
+    - **Суд** — **Наглядач** і **судді**. Вони тримають якорі, відповідають за станцію й забезпечують дотримання [Загального статуту](WGCommonWrit).
+    - **Медична диспетчерська** — **директор медичної служби** й **фахівці невідкладної допомоги**. Вони дбають про всіх, зокрема про в’язнів Суду.
 
-    Caelestinus keeps three oaths and does not compromise on them:
-    > Protect and aid the people of the Colossus sector.
-    > Bring down any threat to their well-being.
-    > Answer to no navy.
+    Целестінус непохитно дотримується трьох присяг:
+    > Захищати людей сектора Колосс і допомагати їм.
+    > Усувати кожну загрозу їхньому добробуту.
+    > Не підпорядковуватися жодному флоту.
 
-    Caelestinus Central sits at the heart of the sector, in the middle of [the Lattice](WGLoreLattice). The United Nations and the Dynasty signed [the Accord](WGLoreAccord) here, and their soldiers now drink in the same bar. The Writ forbids them to fight aboard, but these days it rarely needs to.
+    Центральна станція Целестінуса стоїть у серці сектора, посеред [Решітки](WGLoreLattice). Тут Організація Об’єднаних Націй і Династія підписали [угоду](WGLoreAccord). Тепер їхні солдати п’ють в одному барі. Статут забороняє битися на борту, але нині про цю заборону майже не доводиться нагадувати.

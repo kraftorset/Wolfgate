@@ -1,69 +1,69 @@
-  # The Pyramid
+  # Піраміда
 
-  *This page has been rewritten more often than any other in the book. Every version was true when it was written.*
+  *Цю сторінку переписували частіше за будь-яку іншу в книжці. Кожна версія була правдивою, коли її писали.*
 
-  *Bridge recording, hauler, name withheld.*
+  *Запис із містка вантажника. Назву приховано.*
 
-  "It's not on the scope. It's on the scope. It's been on the scope the whole time, why didn't anyone—"
+  «На радарі порожньо. Ні, ось воно. Воно весь цей час було на радарі. Чому ніхто не…»
 
-  **"Captain! Look at the wall!"**
+  **«Капітане! Гляньте на стіну!»**
 
-  "What— what about the damn wall?!"
+  «Що… Що з тією клятою стіною?!»
 
-  [color=#e8482a]**"Oh god— WHAT IS THAT—"**[/color]
+  [color=#e8482a]**«Боже… ЩО ЦЕ ТАКЕ…»**[/color]
 
-  [color=#808080]*The recording suddenly cuts.*[/color]
+  [color=#808080]*Запис раптово обривається.*[/color]
 
-  Ask anyone who has met it what it is, and they won't know. Ask them what it was like, and they all say the same thing, in the same words:
+  Спитайте в когось, хто її зустрів, що це таке. Ніхто не знає. Спитайте, якою вона була, і всі скажуть одне й те саме, тими самими словами:
 
-  [color=#9fd3ff]***It should not be there.***[/color]
+  [color=#9fd3ff]***Її там не мало бути.***[/color]
 
-  ## What Has Been Seen
+  ## Що бачили очевидці
 
-  *Salvage crew debrief. Three accounts, taken separately.*
+  *Звіт екіпажу утилізаторів. Три свідчення записано окремо.*
 
-  "It was bigger than the station."
+  «Вона була більша за станцію».
 
-  "It was small. I could have covered it with my thumb."
+  «Вона була маленька. Я міг закрити її великим пальцем».
 
-  "It wasn't any size. **Stop asking me that.**"
+  «У неї не було розмірів. **Перестаньте мене про це питати.**»
 
-  *Maintenance log, a line in the margin.*
+  *Журнал техобслуговування. Рядок на полях.*
 
-  "Sound only comes in waves near it. Between them I couldn't hear my own hands. Fixed the gyro in one of the quiet parts. *Don't remember fixing it.*"
+  «Поблизу неї звук приходить хвилями. Між ними я не чув навіть власних рук. Полагодив гіроскоп в одну з тихих хвилин. *Не пам’ятаю, як його лагодив.*»
 
-  *Interview, deck hand, after a hauler came back with its paint stripped bare.*
+  *Розмова з палубним матросом після того, як вантажник повернувся з обідраною до металу фарбою.*
 
-  "It looked at us. *I don't know what with.*"
+  «Вона дивилася на нас. *Не знаю чим.*»
 
-  *Cargo manifest, amended by hand.*
+  *Вантажний маніфест із рукописною приміткою.*
 
-  "One flake, chrome, taken off the outer hull. Heavier than it looks. Still warm after six hours. **Something has been following us since we brought it aboard.**"
+  «Одна хромована лусочка, знята із зовнішньої обшивки. Важча, ніж здається. І за шість годин ще тепла. **Відколи ми взяли її на борт, щось іде за нами.**»
 
-  [color=#808080]*No reply is on file.*[/color]
+  [color=#808080]*Відповіді в архіві немає.*[/color]
 
-  ## Where It Comes From
+  ## Звідки вона взялася
 
-  There is a rumour, passed between salvage crews who work deep within [the Coda](WGLoreUnmooring), and never confirmed: a Moon orbiting a fractured planet, *its surface wilting away like petals on a rose.*
+  Серед утилізаторів, які працюють у глибині [Коди](WGLoreUnmooring), ходить непідтверджена чутка. Нібито навколо розколотої планети обертається Місяць, *і його поверхня в’яне, наче пелюстки троянди*.
 
-  It is said that [the Choir](WGLoreChoir) goes **quiet** around the Moon.
+  Кажуть, довкола Місяця [Хор](WGLoreChoir) **затихає**.
 
-  *Recovered log, survey tender, date unreadable.*
+  *Відновлений журнал розвідувального судна. Дата нерозбірлива.*
 
-  "We'd been shadowing one of their ships for two days. Robes on the bridge, a stone on the deck, the usual. Then it turned round and burned for the anchors faster than I've seen anything move out there."
+  «Ми два дні йшли слідом за одним із їхніх кораблів. На містку постаті в шатах, на палубі камінь. Усе як завжди. Потім корабель розвернувся й рвонув до якорів. Я ще не бачив, щоб там щось рухалося так швидко».
 
-  "Did you follow it?"
+  «Ви пішли за ним?»
 
-  "No. We went on, to see what they'd turned away from. I don't know how we made it out."
+  «Ні. Пішли далі подивитися, від чого вони відвернули. Не знаю, як ми вибралися».
 
-  "What did you see?"
+  «Що ви побачили?»
 
-  "I don't know. [color=#e8482a]**It screamed.**[/color] We tried to turn, but it tore our ship in half. That's all I can remember."
+  «Не знаю. [color=#e8482a]**Воно закричало.**[/color] Ми спробували розвернутися, та воно розірвало наш корабель навпіл. Більше нічого не пам’ятаю».
 
-  ## If It Finds You
+  ## Якщо вона вас знайде
 
-  Stay out of its marks. Don't let it keep you. It has left ships alone before, once it was *done* with them.
+  Тримайтеся осторонь її міток. Не дайте їй вас утримати. Бувало, вона лишала кораблі в спокої, коли вже з ними *закінчила*.
 
-  Robes and a stone on the deck won't save you. It isn't the Choir's, and it hunts the Choir's own ships the same as anyone else's.
+  Шати й камінь на палубі не врятують. Вона не належить Хору й полює на його кораблі так само, як на решту.
 
-  [color=#e8482a]**There are always bodies after it's done.**[/color]
+  [color=#e8482a]**Після неї завжди залишаються тіла.**[/color]

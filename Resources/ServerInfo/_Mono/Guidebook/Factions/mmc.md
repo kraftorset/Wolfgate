@@ -1,13 +1,13 @@
-  # Mieyo Manufacturing Concern
+  # Виробничий концерн «Мієйо»
 
-  Mieyo is a long-standing eastern manufacturer that rose to some prominence after the dissolution of Nanotrasen. It has poor offensive capabilities, but great force multipliers and industrial potential.
+  «Мієйо» — давній виробник зі сходу, що здобув певну вагу після розпаду «НаноТрейзен». Наступальний потенціал концерну скромний, зате він має потужну промисловість і добре вміє посилювати спроможності союзників.
 
-  Its operations in Colossus have a single goal: making money for the company and fulfilling the desires of the Board of Directors. It operates independently and neutrally on the trading post of Hokkaido, and it can produce a large amount of industrial and combat utilities to sell to civilians and factions alike.
+  Єдина мета концерну в Колоссі — заробляти гроші для компанії та виконувати волю ради директорів. На торговому посту «Хоккайдо» концерн діє незалежно й зберігає нейтралітет. Він здатен виробляти у великих обсягах промислове й бойове обладнання та продавати його як цивільним, так і фракціям.
 
-  Mieyo is older than it looks. United Nations marines found its name stamped on the *Halcyon*'s reactors, because a Mieyo yard on Luna laid her keel. To the marines, it is the one familiar name from home in the whole sector. Mieyo honours the warranty as a courtesy, though by its own books it ran out a very long time ago.
+  «Мієйо» старший, ніж здається. Морпіхи ООН знайшли його клеймо на реакторах *«Гальсіона»*, бо корабель заклали на верфі «Мієйо» на Місяці. Для морпіхів це єдине знайоме з дому ім’я в усьому секторі. «Мієйо» з доброї волі дотримується гарантії, хоча за його обліком вона спливла дуже давно.
 
-  Its goals, as dictated by the Board of Directors, are to:
+  Рада директорів ставить перед концерном такі цілі:
 
-  > **[color=red]Maintain a good public image to keep investors and paying customers.**[/color]
+  > **[color=red]Берегти добру репутацію, щоб утримати інвесторів і платоспроможних клієнтів.[/color]**
 
-  > **[color=red]Make as much money as physically possible.**[/color]
+  > **[color=red]Заробити стільки грошей, скільки взагалі можливо.[/color]**

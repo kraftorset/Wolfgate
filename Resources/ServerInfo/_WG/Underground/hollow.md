@@ -1,101 +1,101 @@
-  # The Filthy Grail
+  # «Брудний Грааль»
 
-  After the Requisition, a few of the Round Table's factors moved their trade to the back room of a bar in the Outer Cloud.
+  Після Реквізиції кілька торгових агентів Круглого столу перенесли свої справи до задньої кімнати бару у Зовнішній хмарі.
 
-  At Freeport Camelot they still wash all seven cups of the Round Table every day. Mara Vale, the bartender at the Grail, claims she has the eighth under the till.
+  У Вільному порту «Камелот» досі щодня миють усі сім келихів Круглого столу. Мара Вейл, барменка «Брудного Грааля», запевняє, що восьмий лежить у неї під касою.
 
-  ## Getting There
+  ## Як дістатися
 
-  The Grail has no radar label. As a Vagrant or Mercenary, ask Reeva at Central's salvage stall for directions or take Mara's delivery job, Last Orders, from the public board. Pick up the parcel at Central. Once you leave, the Contracts app will show you where to take it.
+  «Брудний Грааль» не позначено на радарі. Якщо ви волоцюга або найманець, спитайте дорогу в Ріви в кіоску брухту на Центральній станції Целестінуса або візьміть із публічної дошки завдання Мари «Останні замовлення». Заберіть пакунок на Центральній станції Целестінуса. Щойно вирушите, застосунок «Контракти» покаже, куди його доставити.
 
-  ## Working for Rook
+  ## Робота на Рука
 
   <Box>
     <GuideEntityEmbed Entity="WGContractBoardHollow"/>
     <GuideEntityEmbed Entity="Telecrystal"/>
   </Box>
 
-  Find the bar by the southern docks. Ellis Rook's office is across the hall, up the steps. Only Vagrants and Mercenaries can sign his ledger. You can take one job at a time and track it on your PDA.
+  Знайдіть бар біля південних доків. Кабінет Елліса Рука — через коридор і нагорі сходів. У його реєстрі можуть підписатися лише волоцюги й найманці. Одночасно можна взяти одне завдання й стежити за ним у КПК.
 
-  One signature takes a job for the whole crew. Every connected Vagrant and Mercenary in your crew from Crew Setup goes on it, wherever they are, and nobody else has to come to the ledger. Before you sign, the ledger names who will be on the job, what each of you is paid and how much heat each of you takes. When it's done, all of them split the cash and gain standing with Rook, and all of them take the heat. Only the signer needs the standing for the job's tier. The signer gets the deposit back on completion, along with the telecrystals and any extra gear. If they abandon the job, they lose the deposit and some standing.
+  Одного підпису досить, щоб узяти завдання на весь екіпаж. До завдання долучаться всі волоцюги й найманці, які підключені до гри й числяться у вашому екіпажі в меню «Налаштування екіпажу», хоч би де вони були. Іншим не потрібно приходити до реєстру. Перед підписанням у реєстрі буде вказано учасників, платню кожного й рівень уваги митниці для кожного. Після виконання вони поділять гроші, здобудуть репутацію в Рука й отримають увагу митниці. Репутація відповідного рівня потрібна лише тому, хто підписує. Після виконання підписант отримає назад заставу, телекристали й додаткове спорядження. Якщо підписант покине завдання, він втратить заставу й частину репутації.
 
-  Your crewmates get a message when you sign. One who wants no part of it can leave the crew before helping with the job, and gets no pay, standing or heat. Once they have helped, by carrying the goods, firing on the target or selling a crate, they stay on it even if they leave. If the signer leaves the crew or kicks someone from it, everyone on the job stays on it. Someone who joins the crew after you sign isn't on that job. Neither is a crewmate with another employer, one already on a job for Rook, or one who did the same job in the last 20 minutes. If the job is abandoned or fails after a crime, only the signer and the crewmates who helped take the heat.
+  Коли ви підпишетеся, екіпаж отримає повідомлення. Той, хто не хоче брати участь, може вийти з екіпажу перш ніж допомогти із завданням й не отримає платні чи репутації та не приверне уваги митниці. Щойно він допоможе — перевозитиме товари, стрілятиме по цілі або продаватиме ящик — то залишиться учасником завдання, навіть якщо вийде з екіпажу. Якщо підписант вийде з екіпажу чи вижене когось, усі учасники завдання все одно в ньому залишаться. Той, хто приєднається до екіпажу після підписання, не братиме участі. Так само не братимуть участі член екіпажу з іншим замовником, той, хто вже виконує завдання Рука, або той, хто виконував це завдання протягом останніх 20 хвилин. Якщо завдання покинуто або воно провалилося після злочину, увагу митниці отримають лише підписант і члени екіпажу, які допомагали.
 
-  The lead earns 3-4 TC at tier 1, 5-6 at tier 2, 7-10 at tier 3, 11-14 at tier 4 and 18-22 at tier 5.
+  Керівник отримує 3–4 TC на рівні 1, 5–6 на рівні 2, 7–10 на рівні 3, 11–14 на рівні 4 і 18–22 на рівні 5.
 
-  You can take the same job again after 20 minutes. That wait applies to everyone who was on it, even if the signer walked away or someone else signs next time. Rook waives it if he calls off the job himself.
+  Повторно взяти те саме завдання можна через 20 хвилин. Чекати мають усі його учасники, навіть якщо підписант відмовився або наступного разу підпишеться хтось інший. Якщо Рук сам скасує завдання, чекати не потрібно.
 
-  ## Getting Better Work
+  ## Як отримати кращі завдання
 
-  You start as an Outsider with tiers 1 and 2. Associate (250 standing), Trusted (750) and Operator (1750) unlock tiers 3, 4 and 5. At 3500 the Inner Circle gets first look at offers. Ask Rook for a lead on a live freight run or request a private commission for a chance at Dead letter. Everyone on a job earns standing with Rook. Check the Standing tab for your rank, pay bonus and recent jobs.
+  Починаєте як Сторонній із доступом до рівнів 1 і 2. Спільник (250 репутації), Довірена особа (750) й Оперативник (1750) відкривають рівні 3, 4 і 5 відповідно. За 3500 репутації Внутрішнє коло першим отримує пропозиції. Попросіть Рука про наводку на чинний вантажний рейс або приватне завдання, щоб отримати шанс на «Мертвий лист». Кожен учасник завдання здобуває репутацію в Рука. Перегляньте вкладку «Репутація», щоб дізнатися звання, надбавку до платні й нещодавні завдання.
 
-  At 250 standing, ask Rook for a private offer. He can hold a job for you for 15 minutes, once every half hour. At 750 standing he'll sell you a travelling case for 12 TC.
+  За 250 репутації попросіть Рука про приватне завдання. Раз на пів години він може зарезервувати його для вас на 15 хвилин. За 750 репутації він продасть вам дорожній футляр за 12 TC.
 
-  The night window carries the usual uplink stock at standard prices. Anyone can buy items under 15 TC, including the Codespeak translator implant for 10 TC. Vagrants and Mercenaries unlock more stock at 250 standing (15-24 TC), 750 (25-39 TC), 1750 (40-69 TC) and 3500 (70 TC and up). Stock priced at 25 TC and up rotates every 30 minutes. Anyone can spend the balance you leave behind.
+  У нічному прилавку звичайний асортимент аплінку за стандартними цінами. Будь-хто може придбати товари дешевші за 15 TC, зокрема імплант-перекладач коду за 10 TC. Волоцюгам і найманцям додаткові товари відкриваються за 250 репутації (15–24 TC), 750 (25–39 TC), 1750 (40–69 TC) і 3500 (від 70 TC). Асортимент від 25 TC оновлюється кожні 30 хвилин. Залишений вами баланс може витратити будь-хто.
 
-  Find the shipyard beside the civilian console. Bring your ID and pay in credits. The Excelsior requires 250 standing, the Bluefin 750, the Mudskipper 1750 and the Lurker 3500. These ships use normal crew access once purchased.
+  Знайдіть верф біля цивільної консолі. Візьміть посвідчення й заплатіть кредитами. Для «Ексельсіора» потрібно 250 репутації, для «Блюфіна» — 750, для «Мадскіппера» — 1750, а для «Луркера» — 3500. Після придбання на цих кораблях діють звичайні правила доступу екіпажу.
 
-  The clinic is west of the ledger. The two rooms north of Rook have card and dice tables. The northwest docking corridor has privacy curtains. Keep the two marked bays by the freight fence clear for unloading.
+  Клініка розташована на захід від реєстру. У двох кімнатах на північ від Рука стоять столи для карт і кісток. У північно-західному стикувальному коридорі є ширми. Не захаращуйте два позначені майданчики біля вантажного огородження — там розвантажуються.
 
-  ## Deliveries and Orders
+  ## Доставки й замовлення
 
-  Check the briefing on your PDA after signing. Rook can give you a second drop at a cargo port. The port changes between jobs. Yours stays put. Bring marked evidence or a packed parcel within 2.5 metres of the listed chute, or use the Grail as usual.
+  Після підписання перегляньте брифінг у КПК. Рук може призначити додатковий пункт здачі у вантажному порту. Між завданнями порт змінюється, але ваш пункт залишається незмінним. Принесіть мічений доказ або запакований пакунок у межі 2,5 метра від зазначеного приймача або, як завжди, доставте його до «Брудного Грааля».
 
-  Ask around for the goods on a manifest. Buying them from another crew counts. Pack the items in the parcel and bring it back to the Grail.
+  Розпитайте про товари з маніфесту. Купити їх в іншого екіпажу теж можна. Складіть товари в пакунок і віднесіть його до «Брудного Грааля».
 
-  For A professional courtesy, find a willing recipient at the listed station. A player who isn't on the job must hold the parcel there. If nobody is available for three minutes, Rook calls off the job.
+  У завданні «Послуга колезі» знайдіть охочого отримувача на зазначеній станції. Пакунок там має потримати гравець, який не бере участі в завданні. Якщо протягом трьох хвилин нікого не знайдеться, Рук скасує завдання.
 
-  ## Freight
+  ## Вантаж
 
-  Ask Mara or Rook about work to unlock the Underground tab in the Market app for the rest of the shift.
+  Розпитайте Мару або Рука про роботу, щоб до кінця зміни відкрити вкладку «Підпілля» в застосунку «Ринок».
 
-  - Smuggling crates cost 25,000 credits at the cargo bay. The vendor there takes orders of up to five and delivers them beside it or to a delivery zone, such as one in your ship's hold. Check Market for the current drop. Customs gets the location five minutes after it moves.
-  - For sealed freight taken from NPC haulers, use the fence at the Grail. On a freight contract you can also sell at the chute in your briefing. Any cash the chute pays counts toward the fee. Rook pays the rest.
+  - Контрабандні ящики коштують 25 000 кредитів у вантажному відсіку. Автомат там приймає замовлення до п’яти ящиків і доставляє їх поруч або до зони доставки, наприклад у вантажний відсік вашого корабля. Перевірте в «Ринку» поточне місце доставки. Через п’ять хвилин після переміщення ящиків митниця дізнається їхнє місце.
+  - Запечатаний вантаж із суден NPC продавайте скупникові в «Брудному Граалі». За вантажним контрактом можна також продати його через приймач, зазначений у брифінгу. Гроші від приймача зараховуються як частина платні. Решту виплатить Рук.
 
-  For Short shipment, examine the hauler's crates for a manifest seal. Trade goods go into the chute by hand. For a storage crate, leave it unopened, pull it next to the chute and right-click the chute to turn it in. The crate and its contents go to Rook. The chute pays no advance for storage crates.
+  Для завдання «Нестача у вантажі» огляньте ящики вантажного судна й перевірте пломбу маніфесту. Торгові товари вручну кладіть у приймач. Складський ящик не відкривайте: підтягніть його до приймача й клацніть приймач правою кнопкою, щоб здати ящик. Ящик і його вміст дістануться Руку. За складські ящики приймач аванс не виплачує.
 
-  Lost in transit pays for a specific shipment. Match both the ship and the destination in your contract. Rook refunds the deposit if the whole shipment disappears before you can sell a crate. Ask Mara about inbound freight and shortages.
+  Завдання «Зник у дорозі» оплачує конкретне відправлення. Звірте корабель і пункт призначення з контрактом. Якщо все відправлення зникне, перш ніж ви встигнете продати ящик, Рук поверне заставу. Про прибулі вантажі й нестачі розпитайте Мару.
 
-  The drop pays 55,000 credits and 3 TC per crate. Heat can cut the cash to 38,500. Even with a clean record, selling three crates in quick succession puts a warrant on you.
+  За доставку платять 55 000 кредитів і 3 TC за ящик. Через увагу митниці виплату кредитами можуть зменшити до 38 500. Навіть із чистою репутацією три швидко продані поспіль ящики призведуть до ордера на ваш арешт.
 
-  Smuggling and fencing can fund the Reavers. Customs can trace a crate back to the class of ship that carried it. Each sale puts heat on the seller, even without a contract. On a freight job, Rook counts that heat toward the seller's total.
+  Контрабанда й збут краденого можуть фінансувати рейверів. Митниця може встановити клас корабля, який перевозив ящик. Кожен продаж привертає увагу митниці до продавця, навіть без контракту. Під час вантажного завдання Рук зараховує цю увагу до загального рівня продавця.
 
-  ## Blackwire
+  ## «Блеквайр»
 
-  Trusted Vagrants and Mercenaries can buy a single-use skimmer from Rook for 5 TC. Hold it in your active hand and another crew's PDA in the other, with its issued ID inside. Activate the reader and stay still for 30 seconds.
+  Довірені волоцюги й найманці можуть купити в Рука одноразовий зчитувач за 5 TC. Візьміть його в активну руку, а КПК іншого екіпажу з виданим посвідченням — у другу. Увімкніть зчитувач і стійте нерухомо 30 секунд.
 
-  You can also use the skimmer directly on a fully cuffed person, even without a PDA. They get an immediate warning. Stay still and within reach for 10 seconds. Damage to you or the victim getting free interrupts the scan. Once it finishes, Judges and the Overseer get the approximate location. You can move away, but keep the skimmer in your active hand for 30 more seconds to process the scan.
+  Також можна застосувати зчитувач безпосередньо до людини, повністю закутої в кайданки, навіть без КПК. Вона одразу отримає попередження. Протягом 10 секунд залишайтеся нерухомо й у межах досяжності. Якщо вас поранять або жертва звільниться, зчитування перерветься. Після завершення Судді й Наглядач отримають приблизне місце перебування. Можна відійти, але для обробки зчитування ще 30 секунд тримайте зчитувач в активній руці.
 
-  Both methods require the account owner to be alive and connected. The first successful read protects their account against repeat attempts this shift.
+  Для обох способів власник рахунку має бути живим і підключеним. Після першого успішного зчитування його рахунок захищено від повторних спроб до кінця зміни.
 
-  Blackwire adds your character's available checking balance to your shared savings. The first 100,000 credits are protected across both accounts. The bank holds 20% of the rest, up to 2,000,000 credits per shift. It takes checking above 100,000 first, then savings. With 150,000 in checking and 10 million in savings, the hold is 50,000 from checking and 1,950,000 from savings.
+  «Блеквайр» додає доступний залишок поточного рахунку вашого персонажа до спільного ощадного рахунку. Перші 100 000 кредитів на обох рахунках захищені. Банк утримує 20% решти, але не більше ніж 2 000 000 кредитів за зміну. Спершу утримує кошти з поточного рахунку понад 100 000, а потім — з ощадного. Якщо на поточному рахунку 150 000, а на ощадному — 10 мільйонів, буде утримано 50 000 із поточного й 1 950 000 з ощадного.
 
-  If the read succeeds, Customs issues a warrant for your arrest. The Bench posts a recovery contract. Judges and the responding crew get a rough position every 15 to 45 seconds, even if the token is inside a container. Bigger thefts signal more often. Bring the token to Central in hand for the recovery fee.
+  Якщо зчитування успішне, митниця видає ордер на ваш арешт. Суд публікує контракт на повернення. Судді й екіпаж, який відгукнувся, кожні 15–45 секунд отримуватимуть приблизне місце перебування — навіть якщо жетон у контейнері. Що більша крадіжка, то частіше надходить сигнал. Принесіть жетон у руці на Центральну станцію Целестінуса, щоб отримати плату за повернення.
 
-  The token changes hands like any other item. It unlocks two minutes after extraction and expires after fifteen. Examine it in your active hand for your cut, the remaining time and any alternate drop. Keep it in hand, speak to Rook or right-click the assigned chute and choose to cash out. Stay there for 15 seconds. Rook keeps 15%.
+  Жетон можна передавати як звичайний предмет. Він розблокується через дві хвилини після вилучення, а через п’ятнадцять хвилин стане недійсним. Огляньте його в активній руці, щоб побачити свою частку, час до завершення строку й можливий запасний пункт здачі. Не випускаючи жетон із руки, поговоріть із Руком або клацніть правою кнопкою по призначеному приймачу й виберіть отримання виплати. Залишайтеся біля нього 15 секунд. Рук забирає 15%.
 
-  If you receive a fraud alert, right-click a powered ATM and request a reversal. It takes five minutes. Recovery, destruction, expiry or a completed reversal releases the hold if Rook hasn't already cleared payment. Normal roleplay and escalation rules still apply.
+  Якщо отримаєте сповіщення про шахрайство, клацніть правою кнопкою по ввімкненому банкомату й запросіть скасування переказу. Це займає п’ять хвилин. Повернення жетона, його знищення, завершення строку дії або скасування переказу знімає блокування коштів, якщо Рук ще не провів виплату. Звичайні правила рольової гри й ескалації залишаються чинними.
 
-  ## Customs
+  ## Митниця
 
-  Check the Contracts app or the ledger summary for your current heat, time to cool and warrant status. When Customs radios security, you see what they sent.
+  Перевіряйте рівень уваги митниці, час до його зниження й наявність ордера в застосунку «Контракти» або в зведенні реєстру. Коли митниця передає повідомлення службі безпеки рацією, ви бачите його зміст.
 
-  It's legal to visit the bar and read the ledger. Finishing a job for Rook raises heat for everyone in the crew who was on it. A delivery draws less attention than a convoy bounty. Recent sales and jobs add up. Customs can get a tip about the deal or put a public warrant on you. The warrant can stay up after your heat has cooled.
+  Відвідувати бар і читати реєстр можна законно. Виконання завдання Рука підвищує увагу митниці до кожного учасника екіпажу, який у ньому брав участь. Доставка привертає менше уваги, ніж винагорода за конвой. Нещодавні продажі й завдання накопичуються. Митниця може отримати наводку на угоду або публічно видати ордер на ваш арешт. Ордер може лишитися чинним і після того, як увага митниці спаде.
 
-  While your heat is high and you have a Customs warrant, the drop pays 5 TC per smuggling crate instead of 3. If you're in that position when a job with Rook is signed, he adds 10% to your share of the final payment, plus 1 TC at tier 3, 2 TC at tier 4 or 3 TC at tier 5. Each crew member qualifies separately.
+  Якщо рівень уваги митниці високий і на вас є ордер, за контрабандний ящик у пункті здачі платять 5 TC замість 3. Якщо на момент підписання завдання з Руком виконується ця умова, він додасть 10% до вашої частки остаточної виплати, а також 1 TC на рівні 3, 2 TC на рівні 4 або 3 TC на рівні 5. Право на надбавку визначається окремо для кожного члена екіпажу.
 
-  A quiet theft can draw less heat. Witnesses, top-tier hits and attacks on a marked freighter draw more. A client who identifies you can cut your standing by 25 points per tier. Walking away after a crime leaves its heat on your record.
+  Тиха крадіжка може привернути менше уваги. Свідки, завдання найвищого рівня й напади на позначені вантажні судна привертають більше. Якщо замовник вас упізнає, ваша репутація з ним зменшиться на 25 балів за рівень завдання. Якщо після злочину покинути місце, увага митниці залишиться у вашому записі.
 
-  ## Competing Contracts
+  ## Конкурентні контракти
 
-  Read the briefing before you sign. Some jobs put you in competition with other players. Both crews hear when a responder takes the job. Nobody gets the other crew's names.
+  Перед підписанням прочитайте брифінг. Деякі завдання зіштовхують вас з іншими гравцями. Обидва екіпажі отримують повідомлення, коли хтось береться за зустрічне завдання. Назв інших екіпажів ніхто не бачить.
 
-  The Bench can post a response to a high-value job. Judges and the Overseer get a PDA alert and up to 60 seconds to claim the response through Dispatch. If nobody on duty can take it, it opens to other crews immediately. Judges can still see the last Blackwire signal in Dispatch after a civilian crew takes the job.
+  Суд може опублікувати зустрічне доручення до цінного завдання. Судді й Наглядач отримують сповіщення в КПК і мають до 60 секунд, щоб прийняти його через «Диспетчерську». Якщо чергові не можуть узяти доручення, воно одразу стає доступним іншим екіпажам. Навіть після того, як завдання візьме цивільний екіпаж, судді бачитимуть у «Диспетчерській» останній сигнал «Блеквайр».
 
-  Check the public board. Civilian contracts authorize protection and recovery. Judges handle arrests, fines and enforcement of the Common Writ.
+  Перевірте публічну дошку. Цивільні контракти дозволяють охорону й повернення майна. Арешти, штрафи та виконання Загального статуту належать до повноважень Суддів.
 
-  The Bench only posts protection work for ships that don't fire on Judges. To protect a ship, spend three minutes within 450 metres without firing on it. To recover evidence, bring one marked item to Central in your hand. A stolen freight crate can be brought to Central with a responder beside it. The first side to finish wins. If the other side quits or runs out of time while one of your crew has a marked item on them or a marked crate in tow, the Bench pays you in full at once. A crate still aboard its freighter doesn't count. Without one, your assignment ends unpaid. Your crew cannot work both sides.
+  Суд публікує завдання з охорони лише для кораблів, які не стріляють по Суддях. Щоб охороняти корабель, проведіть біля нього три хвилини на відстані до 450 метрів, не відкриваючи вогню. Щоб повернути доказ, принесіть один позначений предмет у руці на Центральну станцію Целестінуса. Викрадений вантажний ящик можна доставити на Центральну станцію Целестінуса, якщо поруч із ним перебуває суддя, який відгукнувся на виклик. Перемагає сторона, яка завершить завдання першою. Якщо інша сторона здасться або в неї вийде час, поки хтось із вашого екіпажу має при собі позначений предмет або тягне позначений ящик, Суд одразу виплатить вам повну суму. Ящик, який досі на борту вантажного корабля, не зараховується. Без такого предмета завдання завершиться без оплати. Ваш екіпаж не може працювати на обидві сторони.
 
-  ## Roleplay
+  ## Рольова гра
 
-  Visitors have no obligation to help each other. A bounty from Rook covers only the NPC vessels listed in the contract. The usual escalation rules apply to encounters with other players.
+  Відвідувачі не зобов’язані допомагати одне одному. Винагорода від Рука стосується лише суден NPC, зазначених у контракті. Під час зустрічей з іншими гравцями діють звичайні правила ескалації.

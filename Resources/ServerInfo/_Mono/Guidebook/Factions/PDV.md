@@ -65,84 +65,84 @@ The [color=tan]Phaethon Dynasty Imperial Vanguard[/color] is an isolated monarch
   - Just like the weaponry, there is no objectively good armor, you have to prepare what is available with what is necessary.
 -->
 
-  # The Phaethon Dynasty Vanguard
+  # Авангард Династії Фаетон
 
-  The Phaethon Dynasty has ruled the worlds of Colossus for longer than anyone outside it can reckon. Its people came here from a dying Earth, aboard a ship called the *Phaethon*. No register beyond the sector lists a ship of that name, and the Dynasty has never seen a reason to explain it.
+  Династія Фаетон править світами Колосса довше, ніж будь-хто за його межами здатен полічити. Її народ прибув сюди з умираючої Землі на кораблі *«Фаетон»*. У жодному реєстрі поза сектором немає корабля з таким ім’ям, і Династія ніколи не вважала за потрібне це пояснювати.
 
-  To everyone who came later, the Dynasty are the locals. That includes the Union's traders, the United Nations, and the prospectors and desperate people who followed them. To the Dynasty, everyone else is a guest, and some are better guests than others.
+  Для всіх, хто прибув згодом, Династія — місцеві. Так вважають і торговці Союзу, і представники Організації Об’єднаних Націй, і старателі та зневірені люди, які прилетіли слідом. Для Династії всі інші — гості. Одним тут раді більше, ніж іншим.
 
-  The [color=tan]Vanguard[/color] is the Dynasty's sword: its soldiers, pilots, surgeons, and artificers. They answer to the [color=purple]Grand Vizier[/color], and through the Grand Vizier to [the Sultan](WGLoreSultan).
+  [color=tan]Авангард[/color] — меч Династії. У ньому служать її солдати, пілоти, хірурги й інженери. Вони підпорядковуються [color=purple]Великому візирові[/color], а через нього — [Султану](WGLoreSultan).
 
-  ## Born here
+  ## Народжені тут
 
-  Vanguard soldiers grew up under Kyphrus, on worlds the UN fleet's charts call hostile. Their grandmothers warned them away from the outer dark long before anyone had a name for the Unmooring. The Dynasty's oldest star charts mark it as forbidden, though nobody remembers who first wrote that there. Those charts are drawn on a grid that the fleet's navigators knew on sight. The navigators were told not to ask about it.
+  Воїни Авангарду виросли під світлом Кіфруса, на світах, які на картах флоту ООН позначені як ворожі. Ще задовго до того, як Роз’єднання отримало назву, бабусі застерігали їх від зовнішньої темряви. На найстаріших зоряних картах Династії вона позначена як заборонена зона, хоча ніхто не пам’ятає, хто першим зробив цю позначку. Карти накреслені на координатній сітці, яку штурмани флоту впізнали з першого погляду. Їм наказали не ставити запитань.
 
-  The Vanguard knows which rocks hide Reavers, which wrecks still hum, and which worlds are best left alone.
+  Авангард знає, серед яких кам’яних брил ховаються рейвери, які уламки досі гудуть і які світи краще облишити.
 
-  What the Dynasty lacked in technology, it took from the wrecks of a Syndicate battle group that died in its space. Nearly everything the Vanguard fields began as a Syndicate blueprint and was rebuilt, cruder and tougher, in Dynasty foundries. Outsiders call it theft. The Dynasty calls it salvage.
+  Технології, яких бракувало Династії, вона дістала з уламків бойової групи Синдикату, що загинула в її просторі. Майже все спорядження Авангарду походить із креслень Синдикату. У ливарнях Династії зразки переробили, зробивши простішими й міцнішими. Чужинці називають це крадіжкою. Династія — збиранням брухту.
 
-  ## The Invasion
+  ## Вторгнення
 
-  When the [color=cyan]United Nations[/color] turned on the Dynasty's worlds, it meant to stay. The Vanguard met it in the open and bled it for a long while. It fought by the old creed that no cost is too great, and that every death is repaid with interest. The Vanguard says it was winning. The United Nations disagrees. Neither will ever find out, because Kyphrus fell and the Unmooring swallowed the UN fleet in forty days.
+  Коли [color=cyan]Організація Об’єднаних Націй[/color] напала на світи Династії, вона розраховувала залишитися там. Авангард вийшов назустріч у відкритий бій і довго виснажував її військо. Він тримався давньої настанови, що немає надто високої ціни й за кожну смерть відплачують із лишком. Авангард каже, що перемагав. ООН із цим не згодна. Хто мав рацію, вже ніхто не дізнається. Кіфрус упав, а Роз’єднання за сорок днів поглинуло флот ООН.
 
-  The Dynasty paid as well. The Vanguard squadrons shadowing the UN fleet at the edge were lost with it. The outer worlds, beyond what the Sultan could hold, went dark with everyone on them. Every Vanguard family counts someone among the missing.
+  Династія теж заплатила свою ціну. Ескадрильї Авангарду, які стежили за флотом ООН на краю сектора, зникли разом із ним. Зовнішні світи, до яких не сягала влада Султана, згасли разом з усіма їхніми мешканцями. У кожній родині Авангарду хтось зник безвісти.
 
-  ## The Sultan's peace
+  ## Мир Султана
 
-  During the Long Night, the Sultan sent one word to the Vanguard: *hold*. The Vanguard stopped fighting. Its artificers worked beside United Nations engineers to wake the last of [the Lattice](WGLoreLattice). Its ships stood guard over the very foundries they had spent the war trying to burn.
+  Під час Довгої ночі Султан передала Авангардові одне слово: *тримайте*. Авангард припинив бій. Його інженери разом з інженерами ООН пробуджували останні стовпи [Решітки](WGLoreLattice). Його кораблі стали на варту тих самих ливарень, які всю війну намагалися спалити.
 
-  The war has not resumed, and the Sultan has not said that it may. See the [standing orders](WGPdvStandingOrders).
+  Війна досі не відновилася, і Султан не давала на це дозволу. Дивіться [постійні накази](WGPdvStandingOrders).
 
-  The Vanguard has not forgiven the United Nations, and it does not need to. It needs the anchors to stand. A Rahkshan may hate the marine beside them, but they will still hold the line together. The Sultan has willed it, and the alternative is oblivion.
+  Авангард не пробачив ООН, і пробачення від нього ніхто не вимагає. Йому потрібно, щоб якорі вистояли. Рахшан може ненавидіти морпіха поруч із собою, та вони все одно разом триматимуть стрій. Така воля Султана, а інший шлях веде в небуття.
 
-  ## Directives
+  ## Накази
 
-  The Sultan has given her Vanguard three directives:
+  Султан дала своєму Авангардові три накази:
 
-  > **[color=red]Hold the Lattice. The Sultan held reality itself together once. She should not have to do it again.[/color]**
+  > **[color=red]Утримуйте Решітку. Султан уже раз утримала саму реальність від розпаду. Нехай їй не доведеться робити це знову.[/color]**
 
-  > **[color=red]Protect the people of Colossus. They are her subjects, whether or not they know it.[/color]**
+  > **[color=red]Захищайте людей Колосса. Вони її піддані, навіть якщо самі про це не знають.[/color]**
 
-  > **[color=red]Hunt the heretics: those who answer the song, those who break the anchors, and those who raise a hand against the Sultan.[/color]**
+  > **[color=red]Полюйте на єретиків: на тих, хто відгукується на пісню, ламає якорі або здіймає руку на Султана.[/color]**
 
-  # Hierarchy (I-V)
+  # Ієрархія (I–V)
 
-  (I) [color=purple]Grand Vizier[/color]. The highest rank in the Vanguard and the closest to the Sultan. The Grand Vizier has the final say in every operation, and refusing a Vizier is no different from treason. The Grand Vizier also speaks for the Dynasty at Caelestinus, and is the one officer who deals with the Colonel as an equal.
+  (I) [color=purple]Великий візир[/color]. Найвищий чин Авангарду й найближча до Султана особа. Великий візир має останнє слово в кожній операції. Непокора візирові рівнозначна зраді. Він також говорить від імені Династії на Целестінусі й один із її офіцерів веде справи з полковником як рівний із рівним.
 
-  (II) [color=yellow]Asvaran[/color]. Second only to the Grand Vizier, and answerable to no one else. The Asvaran hand out the work of the Vanguard and guard its head of operations.
+  (II) [color=yellow]Асварани[/color]. Поступаються чином лише Великому візирові й підзвітні тільки йому. Асварани розподіляють завдання в Авангарді й охороняють керівника операцій.
 
-  (III) [color=gold]Denasvar[/color]. Experienced soldiers trusted to lead. Denasvar command small detachments of Rahkshan and are the guiding hand on the front line.
+  (III) [color=gold]Денасвари[/color]. Досвідчені воїни, яким довіряють командування. Денасвари очолюють малі загони рахшанів і керують боєм на передовій.
 
-  (IV) [color=orange]Rahkshan[/color]. The backbone of the Vanguard, since without foot soldiers there is no army. Act with purpose and follow the will of the Grand Vizier. To die holding the line is the highest honour, and to live and share in the Sultan's victories is a privilege.
+  (IV) [color=orange]Рахшани[/color]. Кістяк Авангарду, бо без піхоти немає армії. Дійте цілеспрямовано й виконуйте волю Великого візира. Загинути, тримаючи стрій, — найвища честь. Дожити до перемог Султана й розділити їх — привілей.
 
-  (IV-a) [color=orange]Jarrah[/color]. The Vanguard's field surgeons. They keep their brothers and sisters in arms on their feet, and they are not afraid to fight.
+  (IV-a) [color=orange]Джаррахи[/color]. Польові хірурги Авангарду. Вони ставлять на ноги своїх бойових побратимів і посестер та самі не бояться бою.
 
-  (IV-b) [color=orange]Artificers[/color]. The Vanguard's engineers. They keep its ships flying and fortify its holdings, and during the Long Night they helped wake the Lattice.
+  (IV-b) [color=orange]Інженери[/color]. Інженери Авангарду. Вони підтримують кораблі в льотному стані й укріплюють володіння Династії, а під час Довгої ночі допомогли пробудити Решітку.
 
-  (IV-c) [color=red]Spasaka[/color]. You will not meet a Spasaka unless they allow it. They work in disguise, even among their own, using old Syndicate agent technology to change almost anything about themselves. Since the war ended, their work has been listening: watching for heretics, Choir sympathisers, and anyone who would see an anchor fall. Whatever they do, a Spasaka keeps their goals in line with their commanders'.
+  (IV-c) [color=red]Спасаки[/color]. Ви зустрінете спасаку, тільки якщо він сам цього захоче. Вони приховують свою особу навіть серед своїх, користуючись давніми технологіями агентів Синдикату, які дають змогу змінити в собі майже все. Від кінця війни вони прислухаються й стежать за єретиками, прихильниками Хору й усіма, хто бажає падіння якорів. Хоч би за що брався спасака, він діє в інтересах свого командування.
 
-  (V) [color=gray]Cyborgs[/color]. Automatons built by the finest minds of the Dynasty, ready to serve any order the Vanguard gives them.
+  (V) [color=gray]Кіборги[/color]. Автомати, створені найвидатнішими умами Династії й готові виконати будь-який наказ Авангарду.
 
-  Above them all are the [color=red]Tarkhan[/color], the Vanguard's elite, rarely sent into Colossus and never without reason.
+  Над ними всіма стоять [color=red]тархани[/color], еліта Авангарду. У Колосс їх відряджають рідко й завжди з вагомої причини.
 
-  The oldest Vanguard families carry names that mean Bridge, Engine and Hold. Nobody remembers why.
+  Найдавніші родини Авангарду мають імена, що означають «місток», «двигун» і «трюм». Ніхто не пам’ятає чому.
 
-  # Gear
+  # Спорядження
 
   <Box>
     <GuideEntityEmbed Entity="WeaponSubMachineGunC20r"/>
     <GuideEntityEmbed Entity="WeaponSniperHristov"/>
   </Box>
 
-  The Vanguard is supplied by its own industry and by the technology it salvaged, and there is no shortage of surplus weaponry. Most of it is low-tech, reliable-enough ballistics: automatic rifles, heavy sidearms, and explosives.
+  Авангард забезпечує себе завдяки власній промисловості й технологіям, зібраним з уламків. Запасів зброї не бракує. Здебільшого це проста й доволі надійна вогнепальна зброя, як-от автоматичні гвинтівки й важкі пістолети. Є й вибухівка.
 
-  [color=green]Strengths:[/color]
-  - The armoury is broad enough to prepare for almost any fight. No single loadout is perfect, but there is nearly always a tool for the job.
-  - Older equipment has no single counter. An EMP will not disarm a Vanguard soldier: you have to outgun or outfight them.
+  [color=green]Переваги:[/color]
+  - Арсенал досить широкий, щоб підготуватися майже до будь-якого бою. Універсального комплекту немає, зате майже завжди знайдеться щось для конкретного завдання.
+  - Проти старішої техніки немає одного надійного засобу. ЕМІ не роззброїть воїна Авангарду. Його доведеться здолати вогневою міццю або майстерністю.
 
-  [color=red]Weaknesses:[/color]
-  - Specialised gear can leave you stuck against the wrong enemy. Always have a fallback plan.
-  - Few weapons are good all-rounders. A Vanguard loadout is whatever you make of the current supplies.
+  [color=red]Недоліки:[/color]
+  - Вузькоспеціалізоване спорядження може підвести, якщо противник виявиться не тим, до кого ви готувалися. Завжди майте запасний план.
+  - Справді універсальних зразків зброї мало. Комплект Авангарду залежить від того, як ви скористаєтеся наявними запасами.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitPirateScaf"/>
@@ -150,11 +150,11 @@ The [color=tan]Phaethon Dynasty Imperial Vanguard[/color] is an isolated monarch
     <GuideEntityEmbed Entity="ClothingOuterHardsuitJuggernaut"/>
   </Box>
 
-  Vanguard armour shares the story of its guns: reverse-engineered, mass-produced, low-tech, and effective, for the most part. Some suits have very particular strengths, so choose carefully.
+  Броня Авангарду має ту саму історію, що й його зброя. Її відтворили за трофейними зразками й налагодили масове виробництво. Конструкція проста й здебільшого дієва. Окремі скафандри мають дуже специфічні переваги, тому вибирайте уважно.
 
-  [color=green]Strengths:[/color]
-  - Simple armour is easy to judge. Pick whatever gives you the mobility or protection your weapon needs.
-  - The options are nearly unlimited. Stealth, juggernaut, you name it: the Dynasty has probably tried it.
+  [color=green]Переваги:[/color]
+  - Властивості простої броні легко оцінити. Вибирайте захист і рухливість, які пасують до вашої зброї.
+  - Варіантів майже безліч. Маскувальний скафандр, важкий «Джагернаут» чи будь-що інше — Династія, мабуть, уже це випробувала.
 
-  [color=red]Weaknesses:[/color]
-  - As with the weapons, no suit is best at everything. Match what is available to what the job needs.
+  [color=red]Недоліки:[/color]
+  - Як і зі зброєю, жоден скафандр не найкращий у всьому. Вибирайте з того, що маєте, під конкретне завдання.
