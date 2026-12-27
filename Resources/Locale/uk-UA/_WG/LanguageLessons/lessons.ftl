@@ -1,38 +1,38 @@
-wg-lesson-verb = Ask to learn { $language }
-wg-lesson-tutor-verb-category = Teach a Language
-wg-lesson-tutor-verb-desc = Takes about { $minutes } minutes together, both seated. You can stop and pick it up later. They will understand it for the rest of the round, but not speak it. One language a round for each pupil.
-wg-lesson-verb-desc = Takes { $lessons } short lessons spread over the shift. You will understand it for the rest of the round, but not speak it. One language a round.
-wg-lesson-alert-name = Language lesson
-wg-lesson-alert-desc = Click to agree to a short language lesson. You both stand still and close together until it ends. Leave it to say no.
+wg-lesson-verb = Попросити навчити мови: { $language }
+wg-lesson-tutor-verb-category = Навчити мови
+wg-lesson-tutor-verb-desc = Триває близько { $minutes } хв., ви обоє маєте сидіти. Можна зупинитися й продовжити пізніше. До кінця раунду учень розумітиме мову, але не зможе нею говорити. Кожного учня можна навчити однієї мови за раунд.
+wg-lesson-verb-desc = Потрібно { $lessons } коротких уроків протягом зміни. До кінця раунду ви розумітимете мову, але не зможете нею говорити. Одна мова за раунд.
+wg-lesson-alert-name = Урок мови
+wg-lesson-alert-desc = Натисніть, щоб погодитися на короткий урок мови. До його завершення вам обом треба стояти поруч і не рухатися. Вийдіть, щоб відмовитися.
 
-wg-lesson-request-self = You ask { THE($other) } for a lesson.
-wg-lesson-request-teacher = { CAPITALIZE(THE($other)) } asks you to teach { OBJECT($other) } some { $language }. Click the alert to agree.
-wg-lesson-request-pupil = { CAPITALIZE(THE($other)) } offers to teach you some { $language }. Click the alert to agree.
-wg-lesson-asked = { CAPITALIZE(THE($other)) } has a lesson to answer. Try again in a moment.
+wg-lesson-request-self = Ви просите персонажа «{ THE($other) }» провести урок.
+wg-lesson-request-teacher = { CAPITALIZE(THE($other)) } просить вас навчити { OBJECT($other) } мови { $language }. Натисніть сповіщення, щоб погодитися.
+wg-lesson-request-pupil = { CAPITALIZE(THE($other)) } пропонує навчити вас мови { $language }. Натисніть сповіщення, щоб погодитися.
+wg-lesson-asked = { CAPITALIZE(THE($other)) } чекає на вашу відповідь щодо уроку. Спробуйте трохи згодом.
 
-wg-lesson-withdrawn = { CAPITALIZE(THE($other)) } no longer asks you for a lesson.
+wg-lesson-withdrawn = { CAPITALIZE(THE($other)) } більше не просить провести урок.
 
-wg-lesson-no-teacher = You can't learn that language here.
-wg-lesson-known = That language is already understood.
-wg-lesson-busy = There is no time for a lesson now.
-wg-lesson-one-language = One language a round, and this round it is { $language }.
-wg-lesson-too-soon = Let the last lesson sink in. The next one can start in { $minutes ->
-        [one] a minute
-       *[other] { $minutes } minutes
+wg-lesson-no-teacher = Тут ви не можете вивчити цю мову.
+wg-lesson-known = Ви вже розумієте цю мову.
+wg-lesson-busy = Зараз немає часу на урок.
+wg-lesson-one-language = За раунд можна вивчити одну мову. Цього раунду це { $language }.
+wg-lesson-too-soon = Дайте попередньому уроку засвоїтися. Наступний можна почати за { $minutes ->
+        [one] хвилину
+       *[other] { $minutes } хвилин
     }.
-wg-lesson-far = { CAPITALIZE(THE($other)) } is too far away.
-wg-lesson-unable = You both need to be free, awake and able to talk.
-wg-lesson-cannot = The lesson can't start right now.
+wg-lesson-far = { CAPITALIZE(THE($other)) } надто далеко.
+wg-lesson-unable = Ви обоє маєте бути вільними, при свідомості та здатними говорити.
+wg-lesson-cannot = Зараз урок не може початися.
 
-wg-lesson-tutor-refused = { CAPITALIZE(THE($other)) } can't take a lesson from you right now.
-wg-lesson-one-pupil = One pupil at a time.
-wg-lesson-not-seated = You both need to sit down first.
+wg-lesson-tutor-refused = { CAPITALIZE(THE($other)) } зараз не може брати у вас урок.
+wg-lesson-one-pupil = Навчати можна лише одного учня за раз.
+wg-lesson-not-seated = Спершу вам обом треба сісти.
 
-wg-lesson-start = The lesson begins. Stand still.
-wg-lesson-start-seated = The lesson begins. Stay seated and talk, or just keep each other company.
-wg-lesson-stopped = The lesson was cut short.
-wg-lesson-paused = The lesson stops here. What was learned so far is kept.
-wg-lesson-done = You pick up a little { $language }. Lesson { $done } of { $lessons } is done, and the next can start in { $minutes } minutes.
-wg-lesson-done-going = Lesson { $done } of { $lessons } in { $language } is done.
-wg-lesson-done-teacher = That lesson is done.
-wg-lesson-learned = You can follow { $language } now, though you can't speak it.
+wg-lesson-start = Урок почався. Не рухайтеся.
+wg-lesson-start-seated = Урок почався. Сидіть і розмовляйте або просто побудьте разом.
+wg-lesson-stopped = Урок перервано.
+wg-lesson-paused = На цьому урок завершено. Усе вивчене збережено.
+wg-lesson-done = Ви трохи опанували мову { $language }. Урок { $done } із { $lessons } завершено. Наступний можна почати через { $minutes } хв.
+wg-lesson-done-going = Урок { $done } із { $lessons } з мови { $language } завершено.
+wg-lesson-done-teacher = Урок завершено.
+wg-lesson-learned = Тепер ви розумієте мову { $language }, але не можете нею говорити.

@@ -1,60 +1,63 @@
-join-progress-stage-Connecting = CONNECTING
-join-progress-stage-Handshake = SETTING UP CONNECTION
-join-progress-stage-Downloading = DOWNLOADING SERVER FILES
-join-progress-stage-EnteringGame = ENTERING THE GAME
+join-progress-stage-Connecting = З’ЄДНАННЯ
+join-progress-stage-Handshake = НАЛАШТУВАННЯ З’ЄДНАННЯ
+join-progress-stage-Downloading = ЗАВАНТАЖЕННЯ ФАЙЛІВ СЕРВЕРА
+join-progress-stage-EnteringGame = ВХІД ДО ГРИ
 
-join-progress-download = { $received } OF { $total } AT { $speed }/S
+join-progress-download = { $received } ІЗ { $total } · { $speed }/С
 
-join-progress-stuck = THE CONNECTION IS TAKING LONGER THAN USUAL. TRY RECONNECTING. IF THIS KEEPS HAPPENING, CHECK WHETHER YOUR FIREWALL OR ANTIVIRUS IS BLOCKING FILE TRANSFERS.
-join-progress-reconnect = RECONNECT
-join-progress-copy = COPY DETAILS
-join-progress-reconnect-reason = Retrying connection.
+join-progress-stuck = З’ЄДНАННЯ ТРИВАЄ ДОВШЕ, НІЖ ЗАЗВИЧАЙ. СПРОБУЙТЕ ПІДКЛЮЧИТИСЯ ЗНОВУ. ЯКЩО ПРОБЛЕМА НЕ ЗНИКНЕ, ПЕРЕВІРТЕ, ЧИ НЕ БЛОКУЄ БРАНДМАУЕР АБО АНТИВІРУС ПЕРЕДАВАННЯ ФАЙЛІВ.
+join-progress-reconnect = ПІДКЛЮЧИТИСЯ ЗНОВУ
+join-progress-copy = КОПІЮВАТИ ДАНІ
+join-progress-reconnect-reason = Повторна спроба з’єднання.
 
-join-progress-details-header = Join details for { $address }:
-join-progress-details-stage = Step { $step }, { $stage }: { $seconds } s
-join-progress-details-files = Files: { $count }, { $size }, over { $transport }
+join-progress-details-header = Дані підключення до { $address }:
+join-progress-details-stage = Крок { $step}, { $stage}: { $seconds } с
+join-progress-details-files = Файлів: { $count }, { $size }, через { $transport }
 
-join-console-title = WOLFGATE // CONNECTION
-join-console-exit = EXIT
-join-console-link = LINK  PING { $ping } MS | RX { $received } | TX { $sent } | FILES { $transport }
-join-console-transport-unknown = UNKNOWN
-join-console-transport-game = GAME LINK
-join-console-transport-socket = FAST FILE CHANNEL
+join-console-title = WOLFGATE // З’ЄДНАННЯ
+join-console-exit = ВИХІД
+join-console-link = З’ЄДНАННЯ · ЗАТРИМКА { $ping } МС | RX { $received } | TX { $sent } | ФАЙЛИ { $transport }
+join-console-transport-unknown = НЕВІДОМО
+join-console-transport-game = ІГРОВЕ З’ЄДНАННЯ
+join-console-transport-socket = ШВИДКИЙ КАНАЛ ФАЙЛІВ
 
-join-console-channel-row = { $tag } FAST FILE CHANNEL: { $result }
-join-console-channel-GameConnection = OFF ON THIS SERVER
-join-console-channel-WebSocket = CONNECTED
-join-console-channel-WebSocketFailed = FAILED, USING THE SLOWER GAME LINK
-join-console-log-channel-WebSocket = FAST FILE CHANNEL CONNECTED
-join-console-log-channel-WebSocketFailed = FAST FILE CHANNEL FAILED, DOWNLOADS USE THE GAME LINK
-join-progress-details-channel = Fast file channel: { $result }
+join-console-channel-row = { $tag } ШВИДКИЙ КАНАЛ ФАЙЛІВ: { $result }
+join-console-channel-GameConnection = НА ЦЬОМУ СЕРВЕРІ ВИМКНЕНО
+join-console-channel-WebSocket = З’ЄДНАНО
+join-console-channel-WebSocketFailed = ПОМИЛКА, ВИКОРИСТОВУЄТЬСЯ ПОВІЛЬНІШЕ ІГРОВЕ З’ЄДНАННЯ
+join-console-log-channel-WebSocket = ШВИДКИЙ КАНАЛ ФАЙЛІВ ПІДКЛЮЧЕНО
+join-console-log-channel-WebSocketFailed = ШВИДКИЙ КАНАЛ ФАЙЛІВ НЕ ПРАЦЮЄ, ФАЙЛИ ЗАВАНТАЖУЮТЬСЯ ЧЕРЕЗ ІГРОВЕ З’ЄДНАННЯ
+join-progress-details-channel = Швидкий канал файлів: { $result }
 
 join-console-tag-Pending = [    ]
 join-console-tag-Active = [ >> ]
-join-console-tag-Stuck = [WAIT]
-join-console-tag-Done = [ OK ]
-join-console-tag-Failed = [FAIL]
+join-console-tag-Stuck = [ЧЕКАЙ]
+join-console-tag-Done = [ ГОТ ]
+join-console-tag-Failed = [ЗБІЙ]
 join-console-row = { $tag } { $step }/{ $total } { $stage }
-join-console-seconds = { $seconds } S
+join-console-seconds = { $seconds } С
 
 join-console-bar = {"       "}{ $bar } { $percent }%
 join-console-bar-scan = {"       "}{ $bar }
 join-console-detail = {"       "}> { $text }
-join-console-hint-Handshake = STRING TABLE, SERIALIZER, FILE CHANNEL
-join-console-hint-Downloading = WAITING ON SERVER FILES AND SESSION
-join-console-hint-EnteringGame = SERVER IS LOADING YOUR CHARACTER
+join-console-hint-Handshake = ТАБЛИЦЯ РЯДКІВ, СЕРІАЛІЗАТОР, КАНАЛ ФАЙЛІВ
+join-console-hint-Downloading = ОЧІКУВАННЯ ФАЙЛІВ СЕРВЕРА ТА СЕСІЇ
+join-console-hint-EnteringGame = СЕРВЕР ЗАВАНТАЖУЄ ВАШОГО ПЕРСОНАЖА
 
-join-console-overall = TOTAL { $bar } { $seconds } S
+join-console-overall = УЗАГАЛОМ { $bar } { $seconds } С
 
 join-console-log = [{ $offset }] { $text }
-join-console-log-Handshake = LOGIN ACCEPTED
-join-console-log-Downloading = HANDSHAKE DONE
-join-console-log-EnteringGame = SESSION READY
-join-console-log-files = SERVER HAS { $count ->
-    [one] 1 FILE
-   *[other] { $count } FILES
+join-console-log-Handshake = ВХІД ПІДТВЕРДЖЕНО
+join-console-log-Downloading = РУКОСТИСКАННЯ ЗАВЕРШЕНО
+join-console-log-EnteringGame = СЕСІЮ ГОТОВА
+# Ukrainian count nouns need one, few, many and other forms; show the count once outside the selector.
+join-console-log-files = НА СЕРВЕРІ { $count } { $count ->
+    [one] ФАЙЛ
+    [few] ФАЙЛИ
+    [many] ФАЙЛІВ
+   *[other] ФАЙЛУ
 }, { $size }
-join-console-log-stuck = NO ANSWER ON THE FILE CHANNEL
-join-console-log-reconnect = RECONNECTING
-join-console-log-closed = CONNECTION CLOSED
-join-console-log-failed = CONNECTION FAILED
+join-console-log-stuck = КАНАЛ ФАЙЛІВ НЕ ВІДПОВІДАЄ
+join-console-log-reconnect = ПОВТОРНЕ З’ЄДНАННЯ
+join-console-log-closed = З’ЄДНАННЯ ЗАКРИТО
+join-console-log-failed = ПОМИЛКА З’ЄДНАННЯ
