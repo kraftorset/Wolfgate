@@ -579,3 +579,7 @@ wg-moyo-douse-vacuum = Вода випаровується раніше, ніж 
 wg-moyo-taste-verb = Скуштувати
 wg-moyo-taste-empty = У ньому немає нічого, що можна скуштувати.
 wg-moyo-taste-header = Ви занурюєте мембрану, і частина цього просочується в вас. Там:
+
+## Swimming by water temperature (WGSwimThermal)
+wg-moyo-swim-cold = Холодна вода підходить вашому тілу. Ви ковзаєте крізь неї майже без зусиль.
+wg-moyo-swim-warm = У теплій воді тіло млявіє. Плисти важко й повільно.
