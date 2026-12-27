@@ -11,12 +11,12 @@
 
 -->
 
-  # USSP Overview
+  # Огляд ССП
 
-  The [color=yellow]Union of Soviet Socialist Planets[/color] is a workers' state born from the collapse of the old corporate order. It began as a small industrial company on the colony of Vetrograd, under the star [color=yellow]Nova Cygni[/color]. When the Corporate War destroyed the megacorporations above it, the company's workers took it over. The Union is held together by ideology, by central institutions, and by a deeply instilled belief that collective purpose will outlast private ambition.
+  [color=yellow]Союз Радянських Соціалістичних Планет[/color] — робітнича держава, що постала після краху старого корпоративного порядку. Її витоки — невелика промислова компанія в колонії Вітроград біля зорі [color=yellow]Нова Цигні[/color]. Коли Корпоративна війна знищила мегакорпорації, що панували над колонією, робітники перебрали компанію під свій контроль. Союз тримається на ідеології, центральних установах і глибоко вкоріненій вірі в те, що спільна мета переживе приватні амбіції.
 
-  The Union was forged in opposition to the age that came before it. To the Union, the Corporate War proved that greed, private power, and compromise with the old order could only lead to ruin. Nova Cygni became the birthplace of the Revolution, and it remains the political and symbolic heart of the state.
+  Союз сформувався на противагу попередній добі. На його думку, Корпоративна війна довела: жадоба, приватна влада й компроміси зі старим порядком ведуть лише до загибелі. Нова Цигні стала колискою Революції й досі лишається політичним та символічним осердям держави.
 
-  The Union that sent Operation Roundtable was no longer the revolutionary Union of its founding. It was more bureaucratic and more politically strained. The death of the [color=gold]Autarch[/color] did not erase the state, but it did transform it. Rule by a single revolutionary leader gave way to a more collective and procedural system, with the Commission Board among its organs. The new state was also more willing to gamble in search of leverage. Roundtable was one of those gambles: a trade expedition into a sector from which nobody had returned.
+  Союз, що відправив експедицію «Круглий стіл», уже не був революційною державою часів заснування. Він став бюрократичнішим і переживав політичне напруження. Смерть [color=gold]Автарха[/color] не знищила державу, але змінила її. Одноосібне правління революційного лідера поступилося колективнішій системі з усталеними процедурами, серед органів якої була Комісійна рада. Нова держава також охочіше йшла на ризик заради здобуття переваги. «Круглий стіл» був одним із таких ризиків: торговельною експедицією до сектора, звідки ніхто не повертався.
 
-  The Union in Colossus has had no word from home in all the time since. It met the United Nations only here. Before that, it knew the United Nations only from history books. For its citizens, guards, and officials alike, the Union remains a living state with its own society and traditions. It is sustained by discipline, by memory, and by the belief that history has not yet finished with it.
+  Відтоді Союз у Колоссі не отримував жодних звісток із дому. З Об’єднаними Націями він зустрівся лише тут. До цього Союз знав про них тільки з підручників історії. Для його громадян, гвардійців і посадовців Союз і досі є живою державою зі своїм суспільством і традиціями. Його підтримують дисципліна, пам’ять і віра в те, що історія ще не завершилася.

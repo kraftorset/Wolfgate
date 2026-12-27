@@ -1,32 +1,31 @@
-  # USSP SOP
+  # Статут ССП
 
-  [color=yellow]Article 1.[/color]
-  The serviceman of the Union serves the people, the Party, and the State, and shall conduct himself in a manner worthy of that duty.
+  [color=yellow]Стаття 1.[/color]
+  Військовослужбовець Союзу служить народові, Партії та Державі й має поводитися гідно цієї служби.
 
-  [color=yellow]Article 2.[/color]
-  Discipline is the foundation of service. Orders lawfully given are to be carried out promptly, exactly, and without self-serving interpretation.
+  [color=yellow]Стаття 2.[/color]
+  Дисципліна — основа служби. Законні накази слід виконувати вчасно й точно, без корисливого тлумачення.
 
-  [color=yellow]Article 3.[/color]
-  The serviceman shall preserve his weapon, equipment, uniform, and post in proper order. Property of the Armed Forces is property of the people and shall not be wasted through negligence, vanity, or neglect.
+  [color=yellow]Стаття 3.[/color]
+  Військовослужбовець має підтримувати зброю, спорядження, однострій і місце служби в належному стані. Майно Збройних сил належить народові; його не можна марнувати через недбалість, марнославство чи безгосподарність.
 
-  [color=yellow]Article 4.[/color]
-  Comradeship is a duty of service. A serviceman shall not abandon his comrades, nor act in a manner that weakens unit cohesion, morale, or readiness.
+  [color=yellow]Стаття 4.[/color]
+  Товариськість — службовий обов’язок. Військовослужбовець не повинен кидати товаришів або послаблювати згуртованість, бойовий дух чи готовність підрозділу.
 
-  [color=yellow]Article 5.[/color]
-  The serviceman shall be vigilant against cowardice, indiscipline, corruption, defeatism, and hostile influence in all forms.
+  [color=yellow]Стаття 5.[/color]
+  Військовослужбовець має пильнувати за проявами боягузтва, недисциплінованості, корупції, поразництва й ворожого впливу в будь-якій формі.
 
-  [color=yellow]Article 6.[/color]
-  In hardship, isolation, or combat, the serviceman is expected to preserve order, clarity, and fidelity to the Union.
+  [color=yellow]Стаття 6.[/color]
+  У скруті, ізоляції чи бою від військовослужбовця очікують, що він збереже порядок, ясність думки й відданість Союзу.
 
-  [color=yellow]Article 7.[/color]
-  Technical competence, useful labour, and calm conduct under pressure bring credit to the Armed Forces no less than courage in battle.
+  [color=yellow]Стаття 7.[/color]
+  Технічна вправність, корисна праця й спокій під тиском не менше прославляють Збройні сили, ніж мужність у бою.
 
-  [color=yellow]Article 8.[/color]
-  The conduct of the serviceman toward civilians shall be firm, correct, and restrained. Abuse of authority dishonours both the uniform and the Union.
+  [color=yellow]Стаття 8.[/color]
+  Військовослужбовець має поводитися з цивільними твердо, коректно й стримано. Зловживання владою ганьбить і однострій, і Союз.
 
-  [color=yellow]Article 9.[/color]
-  A serviceman of the USSP is judged not only by victory, but by steadiness, reliability, and the example he sets for others.
+  [color=yellow]Стаття 9.[/color]
+  Військовослужбовця ССП оцінюють не лише за перемогами, а й за стійкістю, надійністю та прикладом для інших.
 
-  [color=yellow]Article 10.[/color]
-  A serviceman, regardless of rank, accused of misconduct in his post, may face court martial whenever possible. Such matters are expected to receive proper review, testimony, and the fair judgement of equals.
-
+  [color=yellow]Стаття 10.[/color]
+  Військовослужбовця, незалежно від звання, якого звинувачують у порушенні обов’язків на службі, за можливості можуть віддати під військовий суд. Такі справи мають належно розглянути, заслухати свідчення й ухвалити справедливе рішення за участі рівних за статусом.

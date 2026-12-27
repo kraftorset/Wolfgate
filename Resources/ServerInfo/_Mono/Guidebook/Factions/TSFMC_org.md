@@ -1,2 +1,1 @@
-The following pages outline the structure of the detachment assigned to the Colossus Sector.
-
+На наступних сторінках описано структуру загону, призначеного до сектора Колосс.

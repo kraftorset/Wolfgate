@@ -1,60 +1,59 @@
-# TSFMC Standard Operating Procedure
+# Стандартні операційні процедури КМП ТСФ
 
-The following document outlines the general procedures and behavior marines should expect to have. Failure to adhere to this document may result in warnings, docked pay, demerits, dismissal from service, or even execution, depending on how bad the transgression is or if multiple infractions occurred. Allowance will be made for honest mistakes, *willful disobedience* and intentional harm towards fellow marines will be punished.
+У цьому документі наведено загальні правила поведінки морпіхів. За їх порушення можуть оголосити попередження, зменшити платню, нарахувати штрафні бали, звільнити зі служби або навіть стратити — залежно від тяжкості проступку та кількості порушень. За ненавмисні помилки покарання пом’якшать, але *свідома непокора* й навмисна шкода побратимам каратимуться.
 
-[color=red]OOC Note: This SOP is In Character only and will not be punished by admins in AHELP short of breaking the actual OOC rules on Wolfgate. You may follow or disobey this SOP of your own free will, but you may face IC punishments from your superior officers.[/color]
+[color=red]Позагрова примітка: цей статут діє лише в ігровому світі. Адміністратори не каратимуть за його порушення через AHELP, якщо ви не порушили справжні позаігрові правила Wolfgate. Ви можете на власний розсуд дотримуватися статуту або порушити його, але старші офіцери можуть покарати вас у грі.[/color]
 
-## United Nations Trans-Solar Federation - Colossus Sector Mission Statement
+## Завдання місії ООН — сектор Колосс
 
-"We are not civilians, mercenaries for hire, or would-be murderers. We are Marines. We are soldiers. We are professionals. We live and die for our brothers-in-arms, our superiors, the government, and the loyal civilians of this sector. The TSFMC is the strongest military power in this sector, and we use that strength to destroy our enemies, but it is only as strong as every marine fighting for it. We treat our brothers-in-arms and outsiders with dignity and respect, not because we are afraid of their ire, but because it is right. Where cowards falter, we stand strong and unafraid, because we are the TSF Marine Corps."
+«Ми не цивільні, найманці чи потенційні вбивці. Ми — морпіхи. Ми — солдати. Ми — професіонали. Ми живемо й гинемо заради бойових побратимів, начальства, уряду та вірних цивільних цього сектора. КМП ТСФ — найсильніша військова сила в секторі, і ми використовуємо цю міць, щоб знищувати ворогів. Але сила корпусу залежить від кожного морпіха, який за нього воює. Ми ставимося з гідністю та повагою до побратимів і сторонніх не зі страху перед їхнім гнівом, а тому що так правильно. Там, де боягузи здаються, ми стоїмо міцно й без страху, бо ми — Корпус морської піхоти ТСФ».
 
-# S.O.P.
+# Статут
 
-1. The Colonel is the ultimate authority in the Sector and has the ability to warn, assign demerits, demote, dismiss, or execute marines who are a danger to the TSFMC or do not follow orders.
+1. Полковник — найвища влада в секторі. Він може оголошувати попередження, нараховувати штрафні бали, знижувати у званні, звільняти або страчувати морпіхів, які становлять загрозу КМП ТСФ чи не виконують накази.
 
-2. Communicate: lack of communication kills soldiers. Tell us where you are going, even if you are alone. Report in immediately with task and location when asked. Communicate with others when on task. If you are calling for help when you are in active combat, you are already dead.
+2. Спілкуйтеся: брак зв’язку вбиває солдатів. Повідомляйте, куди прямуєте, навіть якщо йдете самі. На вимогу негайно доповідайте про завдання й місце перебування. Під час завдання підтримуйте зв’язок з іншими. Якщо просите про допомогу вже в активному бою — ви запізнилися.
 
-3. Assist your fellow marines where possible: If you have no prior orders superceding a call for backup, then get out there as fast as possible.
+3. За можливості допомагайте побратимам. Якщо вам не наказали інакше, негайно вирушайте на підмогу.
 
-3.a. Likewise, do not endanger your fellow marines by rushing into pointless battles you cannot win. Retreat, regroup, coordinate, re-engage with stronger numbers. Do not force someone to save you for the 20th time.
+3.a. Так само не наражайте побратимів на небезпеку, кидаючись у безглузді бої, які вам не виграти. Відступіть, перегрупуйтеся, скоординуйте дії й атакуйте з перевагою в силах. Не змушуйте когось рятувати вас удвадцяте.
 
-4. Remain professional on comms: we are marines, not immature highschoolers. This includes TSF comms, Broadband, and the announcement console. Banter and discussion is acceptable, treating fellow marines and unaffiliated civilians like trash is not. Especially avoid berating your fellow marines on TSF comms, sowing discord and creating a toxic atmosphere.
+4. Будьте професійними в ефірі: ми морпіхи, а не незрілі школярі. Це стосується каналів ТСФ, широкосмугового зв’язку та консолі оголошень. Жарти й обговорення дозволені, але не принижуйте морпіхів чи цивільних. Особливо не сваріть побратимів у каналах ТСФ, не сійте розбрату й не створюйте токсичної атмосфери.
 
-5. Treat the civilian population with dignity and respect: we are here to protect them from Reavers, pirates and the things that hunt in this sector, just as they are here to support the TSF as the rightful ruler of the sector.
+5. Ставтеся до цивільних гідно й шанобливо. Ми захищаємо їх від рейверів, піратів і хижаків цього сектора, а вони підтримують ТСФ як законного володаря сектора.
 
-6. When out in the field, whether guarding contraband vaults, patrolling the sector, or monitoring Halcyon, aim to hail first, even if it is an IFFless ship. Allow for at least 30 seconds, unless they choose to run or open fire. If they escape, consider it a win that they were too afraid to face you.
+6. У полі — чи то охороняєте сховища контрабанди, патрулюєте сектор або стежите за «Гальсіоном» — спершу спробуйте зв’язатися, навіть якщо на кораблі немає IFF. Зачекайте щонайменше 30 секунд, якщо тільки корабель не тікає чи не відкриває вогонь. Якщо він утік, вважайте це перемогою: ворог злякався зустрічі з вами.
 
-7. Avoid gibbing people where possible.
+7. За можливості не розривайте тіла.
 
-8. Do not fire on Medical Dispatch ships without a VERY good reason. Other medical ships may be included if they are actively rescuing and not being used for war efforts.
+8. Не відкривайте вогонь по кораблях Медичної диспетчерської без ДУЖЕ вагомої причини. Це може стосуватися й інших медичних суден, якщо вони активно рятують людей і не беруть участі у воєнних діях.
 
-### With Regards to Civilians
+### Щодо цивільних
 
-1. When hailing any civilian ship, allow anywhere from 1-5 minutes for response. Civilians are sometimes oblivious and may not notice right away. Be flexible: the civilian may be SSD, in critical condition, or the vessel may be abandoned. Investigate first, do not simply fire because you didn't receive a response.
+1. Під час виклику цивільного корабля зачекайте на відповідь 1–5 хвилин. Цивільні можуть не помітити виклик одразу. Зважайте на обставини: людина може бути SSD, у критичному стані, або судно може бути покинуте. Спершу перевірте ситуацію; не стріляйте лише через відсутність відповіді.
 
-2. Do not arrest civilians for the possession of contraband: seize their contraband, fine them and let them go.
+2. Не заарештовуйте цивільних за зберігання контрабанди: вилучіть її, випишіть штраф і відпустіть їх.
 
-3. If the civilian chooses to flee or open fire, aim to disable and arrest over gibbing.
+3. Якщо цивільний тікає або відкриває вогонь, намагайтеся вивести його з ладу й заарештувати, а не розривати тіло.
 
-### With Regards to IFFless
+### Щодо суден без IFF
 
-1. If it looks like a civilian ship, ask them to turn their IFF on. They are more likely hiding from Reavers and pirates than from the TSF.
+1. Якщо судно схоже на цивільне, попросіть увімкнути IFF. Імовірніше, воно ховається від рейверів і піратів, а не від ТСФ.
 
-2. If it looks like a Vanguard ship, hail it. Vanguard ships answer. If it doesn't, treat it as a Reaver flying stolen colours. If the Accord has broken (WAR LEVEL: HOT), you may choose to hail or immediately open fire, depending on the situation you find yourself in.
+2. Якщо судно схоже на корабель Авангарду, викличте його. Кораблі Авангарду відповідають. Якщо відповіді немає, вважайте його рейверським кораблем під чужим прапором. Якщо Угоду розірвано (РІВЕНЬ ВІЙНИ: ГАРЯЧА ФАЗА), можете викликати судно або відкрити вогонь одразу — залежно від обставин.
 
-### With Regards to the Vanguard
+### Щодо Авангарду
 
-1. The war is over. Do not fire on Vanguard ships or personnel unless they fire first or board you. Report it up the chain, and let the Colonel settle it with the Grand Vizier.
+1. Війна скінчилася. Не стріляйте по кораблях чи особовому складу Авангарду, якщо вони не стріляють першими або не беруть вас на абордаж. Доповідайте начальству й залиште полковнику розв’язання питання з Великим візиром.
 
-2. A Vanguard ship under attack by Reavers, the ADS, drones or anything from the deep is to be assisted, the same as any other ship.
+2. Допомагайте кораблю Авангарду, на який напали рейвери, ADS, дрони чи будь-яка загроза з глибин, так само як допомогли б будь-якому іншому судну.
 
-3. Smuggling still happens. Seize contraband and intercept dead drops, whoever they belong to. Seizing is not shooting.
+3. Контрабанда нікуди не зникла. Вилучайте її й перехоплюйте таємні схованки незалежно від власника. Вилучити — не означає стріляти.
 
-4. Salvage, drop pods and Monolithic Fragments go to whoever reaches them first. Race for them; don't fight over them.
+4. Уламки, десантні капсули й монолітні фрагменти дістаються тому, хто першим до них дістався. Змагайтеся за них, але не бийтеся між собою.
 
-5. Only the Colonel and the Grand Vizier together can break the Accord. If it breaks (WAR LEVEL: HOT), Vanguard ships and personnel can be engaged anywhere except near an anchor. If it is restored, stop fighting.
+5. Угоду можуть розірвати лише полковник і Великий візир разом. Після розірвання (РІВЕНЬ ВІЙНИ: ГАРЯЧА ФАЗА) можна атакувати кораблі й особовий склад Авангарду будь-де, крім району якоря. Коли Угоду відновлять — припиніть бій.
 
-### With Regards to Prisoners
-Treat them with dignity and respect. Do not perform experiments on them, do not leave them without basic clothes, PDA, food and water. Torture should be avoided unless absolutely necessary, i.e. to reveal critically important information.
+### Щодо полонених
 
-
+Ставтеся до них гідно й шанобливо. Не проводьте над ними експериментів і не залишайте без базового одягу, КПК, їжі та води. Уникайте тортур, якщо вони не є вкрай необхідними, наприклад для отримання критично важливої інформації.

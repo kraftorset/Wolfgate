@@ -20,34 +20,34 @@ Winter Solstice, while typically considered synonymous with TSF High Command, is
 
 -->
 
-# Culture
+# Культура
 
-*This is Earth as its marines remember it.*
+[italic]Такою Землю пам’ятають її морпіхи.[/italic]
 
-## The Day of Ash
+## День попелу
 
-The marines' Earth ended in a single day. Hundreds of nuclear detonations brought down most of what the world had built. Radioactive ash settled over what was left. Nobody aboard the *Halcyon* agrees on who fired first. Three versions of the story are told in the mess halls, and no officer has ever tried to settle which is true.
+Земля морпіхів загинула за один день. Сотні ядерних вибухів зруйнували більшу частину створеного людством. Радіоактивний попіл осів на тому, що вціліло. Ніхто на борту *«Гальсіона»* не знає, хто вистрілив першим. У їдальнях розповідають три версії, і жоден офіцер не намагався визначити, яка з них правдива.
 
-The marines call the Earth they left Caligo, the murk, after the colour of its sky.
+Землю, яку вони покинули, морпіхи називають Каліґо — «імла», через колір неба.
 
-## The United Nations
+## Об’єднані Нації
 
-In the years after the ash, the United Nations was the only government left that anyone would obey. It governed by emergency powers. There were ration books, labour drafts, and lotteries for a berth off-world. Parts of the UN's own Charter were suspended for the duration.
+У роки після випадіння попелу Об’єднані Нації були єдиним урядом, якому хтось підкорявся. Вони керували за надзвичайними повноваженнями. Існували картки на пайки, трудова мобілізація та жеребкування місць на кораблях для втечі з планети. Дію окремих частин Хартії ООН на цей час призупинили.
 
-A good citizen in those years was someone who knew their place, kept their papers in order, and did as their superior said. Posters for the UN fleet hung in every shelter, and the marines grew up looking at them.
+Тоді добрим громадянином вважався той, хто знав своє місце, тримав документи в порядку й виконував накази начальства. У кожному сховищі висіли плакати флоту ООН, на які морпіхи дивилися, ще дорослішаючи.
 
-## Winter Solstice
+## «Зимове сонцестояння»
 
-Winter Solstice is the programme that was meant to carry humanity through its longest night. The probes, the yards on Luna and Mars, and the UN fleet itself were all its work. Its directorate answers only to the Security Council, and it may attach itself to any operation or unit it chooses.
+«Зимове сонцестояння» — програма, покликана провести людство крізь його найдовшу ніч. Зонди, верфі на Місяці й Марсі та сам флот ООН — усе це її дітища. Її директорат підзвітний лише Раді Безпеки й може долучатися до будь-якої операції чи підрозділу на власний розсуд.
 
-Its members are handpicked for merit, skill, or connections, and they are fanatically loyal. Not every senior officer belongs to it, but those who do carry more authority than their rank would suggest. To stand in the presence of Winter Solstice officers is counted an honour. It is an honour that tends to frighten ordinary civilians, and ordinary marines as well.
+Його членів обирають за заслуги, вміння чи зв’язки; вони фанатично віддані справі. Не кожен старший офіцер належить до директорату, але ті, хто належать, мають більше влади, ніж передбачає їхнє звання. Стояти в присутності офіцерів «Зимового сонцестояння» вважають за честь. Від цієї честі зазвичай лячно і цивільним, і морпіхам.
 
-The directorate still has officers in Colossus. They are few, and they keep their own channels. They carry UN Command's word to the Colonel, and they answer to nobody else aboard. The Security Council is out of anyone's reach, so nobody in the sector can say who they answer to now. They do not say either.
+У секторі Колосс досі є офіцери директорату. Їх мало, і вони мають власні канали. Вони передають полковникові слово Командування ООН і не підпорядковуються нікому на борту. Рада Безпеки недосяжна, тож ніхто в секторі не знає, кому тепер підзвітні офіцери. Вони теж не кажуть.
 
-## The Mandate
+## Мандат
 
-The UN fleet sailed under a single mandate: to secure a habitable world by any means. The [jurists](WGLoreJudges) who sailed with it held that no mandate could override the Charter. They lost that argument, and they stayed with the fleet only as far as Colossus.
+Флот ООН вирушив з єдиним мандатом: будь-якою ціною здобути придатний для життя світ. [Юристи](WGLoreJudges), які вирушили з ним, наполягали, що жоден мандат не може переважати Хартію. Вони програли суперечку й залишалися з флотом лише до Колосса.
 
-## Remembrance
+## Пам’ять
 
-Once a year, on the Day of Ash, the marines stand a watch for Earth and read out the names of the ships that are gone. They close the watch the way they close every message home: "Terra waits."
+Щороку в День попелу морпіхи стоять на варті пам’яті Землі й читають імена зниклих кораблів. Варту вони завершують так само, як кожне повідомлення додому: «Терра чекає».

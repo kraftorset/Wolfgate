@@ -13,60 +13,60 @@ Marines fresh from boot camp (also known as 'boots'), transferring from other un
 
 -->
 
-# The 21st Brigade
+# 21-ша бригада
 
-The 21st Mechanized Cavalry Brigade came to Colossus with the UN fleet. Along the way, it took in what was left of the 404th Division. The 404th had lost its commander and most of its staff in the Requisition and in the early fighting of the Invasion. Its survivors are now spread across the 21st's squadrons.
+21-ша механізована кавалерійська бригада прибула до Колосса разом із флотом ООН. Дорогою вона прийняла до своїх лав залишки 404-ї дивізії. Та втратила командира й більшість штабу під час Реквізиції та перших боїв Вторгнення. Уцілілі тепер розподілені між ескадронами 21-ї.
 
-The 21st was trained and outfitted to fight on the frontier with limited support. That has turned out to be the only kind of war it will ever get.
+21-шу навчали й оснащували для боїв на окраїні з обмеженою підтримкою. Виявилося, що іншої війни їй уже не судилося побачити.
 
-## The Halcyon
+## «Гальсіон»
 
-The UNS *Halcyon* was never meant to be a warship first. She has a battleship's hull, but she was designed as a foundry. Her refineries, fabrication decks, and drydocks were built to keep a fleet supplied far from any help. Give her ore, and she will give you a frigate. She was the UN fleet's forge, and now she is all that remains.
+UNS [italic]«Гальсіон»[/italic] не задумувався передусім як бойовий корабель. У нього корпус лінкора, але його спроєктували як ливарню. Нафтопереробні установки, виробничі палуби й сухі доки мали забезпечувати флот далеко від будь-якої допомоги. Дайте йому руду — і він збудує фрегат. Це була кузня флоту ООН, і тепер вона — все, що лишилося.
 
-Her keel was laid at Mieyo's yard on Luna, under Winter Solstice, the programme meant to carry humanity through its longest night. She takes her name from the halcyon days, the calm that is said to fall around the winter solstice.
+Кіль заклали на верфі «Мієйо» на Місяці за програмою «Зимове сонцестояння», покликаною провести людство крізь найдовшу ніч. Назву корабель отримав від «золотих днів» — затишшя, що, за повір’ям, настає під час зимового сонцестояння.
 
-She survived the Collapse because of where she was. She was holding station at the sector's heart as the fleet's anchorage, while the line ships pushed out towards Dynasty worlds. When the Unmooring came, they were at the edge and she was not.
+Корабель пережив Колапс завдяки своєму розташуванню. Він стояв у серці сектора як якірна стоянка флоту, поки лінійні кораблі вирушали до світів Династії. Коли почалося Роз’єднання, вони були на окраїні, а він — ні.
 
-Through the Long Night, her foundries never stopped. A good share of the braces and relays that woke the last of the Lattice came off her decks. The Vanguard does not say this aloud, and it does not have to. The results speak for themselves.
+Під час Довгої ночі його ливарні не зупинялися. Значну частину підпор і реле, що знову запустили решту Решітки, виготовили на його палубах. Авангард про це не говорить уголос, та й не мусить. За нього говорять результати.
 
-Today she is the UN's flagship, forward operating base, shipyard, capital, and home. She is hope.
+Тепер він — флагман ООН, передова база, верф, столиця й дім. Він — надія.
 
-## The Mandate
+## «Мандат»
 
-The UNS *Mandate* was the UN's lead carrier, and the first ship the Unmooring took. She has never been found. The marines keep her on the rolls all the same. Each year, on the Day of Ash, hers is the first name read out.
+UNS [italic]«Мандат»[/italic] був головним авіаносцем ООН і першим кораблем, який забрало Роз’єднання. Його так і не знайшли. Морпіхи все одно залишили його в списках. Щороку в День попелу його ім’я читають першим.
 
-## The Colonel
+## Полковник
 
-The UN fleet came to Colossus under admirals. They flew their flags aboard the *Mandate*, and they were lost with her. Command passed down the list until it reached the senior officer still alive. That officer was the colonel of the 21st Brigade.
+Флот ООН прибув до Колосса під командуванням адміралів. Вони піднімали свої прапори на борту *«Мандата»* й загинули разом із ним. Командування передавали далі за списком, аж поки воно не дісталося старшого офіцера, який лишився живим. Ним був полковник 21-ї бригади.
 
-That is why a marine colonel commands what is left of a navy. The Colonel did not ask for the post, and has never been confirmed in it. The rank has stayed the same. The marines call that modesty. The Navy's officers say a colonel cannot promote themself.
+Тому залишками флоту командує полковник морської піхоти. Він не просив цієї посади, і його ніколи офіційно на неї не затверджували. Звання не змінилося. Морпіхи називають це скромністю. Офіцери флоту кажуть, що полковник не може сам себе підвищити.
 
-The Colonel answers to UN Command, and to nobody else in the sector.
+Полковник підзвітний Командуванню ООН і більше нікому в секторі.
 
-## UN Command
+## Командування ООН
 
-Every sealed order is signed by UN Command. No ship that could carry such a command has been seen since the Collapse, and the *Halcyon* does not write the orders herself.
+Кожен запечатаний наказ підписаний Командуванням ООН. Від Колапсу не бачили жодного корабля, здатного доставити таке командування, а [italic]«Гальсіон»[/italic] не пише наказів сам.
 
-Not every envelope comes in from the edge with the [reinforcements](WGLoreReinforcements). Some are brought by Winter Solstice officers, who do not log where they have been. The *Halcyon*'s signals deck has taken a bearing on the directorate's channel more than once. Each time, it pointed at [Verda](Asclepiu), into deep forest a long way from [Crocus](WGLoreCrocus). Each patrol sent to look found only trees.
+Не кожен конверт прибуває з окраїни разом із [підкріпленням](WGLoreReinforcements). Деякі привозять офіцери «Зимового сонцестояння», які не записують, де побували. Сигнальна палуба «Гальсіона» не раз засікала напрямок на канал директорату. Щоразу він вказував на [Верду](Asclepiu), у глибину лісів далеко від [Крокуса](WGLoreCrocus). Кожен патруль, відправлений на пошуки, знаходив самі дерева.
 
-The Colonel has ordered the searching stopped. The marines have drawn their own conclusion all the same. Somewhere there is a command that is not the *Halcyon*, and it is still signing.
+Полковник наказав припинити пошуки. Морпіхи й без того зробили власні висновки. Десь є командування, яке не є *«Гальсіоном»*, і воно й досі підписує накази.
 
-## The patrols
+## Патрульні кораблі
 
-A handful of capital ships came through with the *Halcyon*. Most are Luda and Fujian hulls. One is a carrier, the UNS *Chengdu*, whose hangar decks can build small craft of their own. These ships patrol the edge of moored space, and they are the only United Nations warships left that can stand in a line of battle. Every marine aboard the *Halcyon* knows them by name.
+Разом із *«Гальсіоном»* прибуло кілька великих кораблів. Більшість — корпуси класів *«Луда»* та *«Фуцзянь»*. Один із них — авіаносець UNS [italic]«Ченду»[/italic], чиї ангари можуть будувати малі судна. Ці кораблі патрулюють край пришвартованого простору й лишаються єдиними бойовими кораблями ООН, здатними тримати стрій у генеральній битві. Кожен морпіх на «Гальсіоні» знає їхні назви.
 
-## The squadrons
+## Ескадрони
 
-The 5th Squadron, nicknamed the 'Party Crashers', is the 21st's heavy infantry and mechanised squadron. It is the hammer that breaks the enemy's back. Its marines favour heavy weapons and generous demolitions, and they are the first to the front line. When things are quiet, or the ship needs more security, elements of the 5th serve as military police.
+5-й ескадрон, прозваний «Гостями без запрошення», — важкий піхотний і механізований підрозділ 21-ї. Це молот, що ламає ворогові хребет. Його морпіхи віддають перевагу важкій зброї та щедро застосовують вибухівку, а на передову прибувають першими. Коли тихо або кораблю потрібна додаткова охорона, частина 5-го ескадрону служить військовою поліцією.
 
-The 9th Squadron, nicknamed the 'Eagle's Eyes', is the 21st's support squadron. Most of its people work in logistics and support, though it has its own troops of light infantry. It provides backup and a rear guard when the 5th runs into trouble. The UN-TSMC combat engineers and the UN-TSN medical detachments fall under its command.
+9-й ескадрон, прозваний «Орлиним зором», — підрозділ підтримки 21-ї. Більшість його бійців займаються логістикою й забезпеченням, хоча в ньому є й загони легкої піхоти. Коли 5-й потрапляє в скруту, 9-й надсилає підмогу й прикриває тил. Бойові інженери UN-TSMC і медичні підрозділи UN-TSN підпорядковані йому.
 
-## New arrivals
+## Новоприбулі
 
-New marines are assigned to a troop, a company-sized unit, under one of these battalion-sized squadrons. Some are fresh from boot camp, and are known as 'boots'. Others are transferring from other units, or waking from cryo for the first time. There are always [new arrivals](WGLoreReinforcements). Ask two of them when they shipped out, and you may well get two different answers.
+Нових морпіхів призначають до роти — підрозділу розміру роти — в одному з ескадронів розміру батальйону. Одні щойно закінчили навчальний табір і звуться «салагами». Інші перевелися з інших підрозділів або вперше прокинулися після кріосну. [Підкріплення](WGLoreReinforcements) прибуває постійно. Запитайте двох бійців, коли вони вирушили, — і, цілком можливо, почуєте дві різні відповіді.
 
-## From the record
+## Зі службового звіту
 
-*Quartermaster's monthly return, the Halcyon. The same line has appeared in every return since the Long Night.*
+[italic]Щомісячний звіт квартирмейстера «Гальсіона». Цей рядок є в кожному звіті від часів Довгої ночі.[/italic]
 
-"Personnel: at strength. Source of replacements: per UN Command."
+«Особовий склад: укомплектований. Джерело поповнення: згідно з наказом Командування ООН».

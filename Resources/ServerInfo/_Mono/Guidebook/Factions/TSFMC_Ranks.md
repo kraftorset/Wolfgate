@@ -1,59 +1,60 @@
-# Ranks and General Protocol
+# Звання та загальний порядок
 
-Every Marine has a rank and a posting, though not every Marine has a position aboard the Halcyon. The Chain of Command normally places officers above enlisted when following orders, but this may not be the case when NCOs (Non-Commissioned Officers) are assigned as FTLs. Regardless of position, though, an enlisted will always salute an officer, and an officer will always salute a higher-ranking officer. An enlisted will NEVER salute another enlisted but will come to attention in the presence of a Sergeant or higher in charge of a platoon. Respect and protocol go hand in hand.
+Кожен морпіх має звання й призначення, хоча не кожен служить на «Гальсіоні». Зазвичай ланцюг командування ставить офіцерів вище за рядовий склад під час виконання наказів, але це може бути не так, коли сержантський склад (NCO) призначають командирами вогневих груп (FTL). Незалежно від посади, рядовий завжди вітає офіцера, а офіцер — старшого за званням офіцера. Рядовий НІКОЛИ не вітає іншого рядового, але стає струнко перед сержантом або старшим, який командує взводом. Повага й статутний порядок нероздільні.
 
-Those who are for some reason unaware of their rank and position should consult a duty officer to rectify any missing paperwork.
+Якщо ви не знаєте свого звання чи призначення, зверніться до чергового офіцера, щоб виправити відсутні документи.
 
-## Command
+## Командування
 
-The Colonel - This may either be a Colonel or a Lieutenant Colonel assigned to a post, and short of a General appearing on the scene, they are in charge.
+Полковник — на посаду можуть призначити полковника або підполковника. Якщо не з’явиться генерал, він очолює загін.
 
-The Captain - While this is unironically meant to be a Captain (and the XO of the Colonel), there may also on the very rare occasion be a Major holding this position. Rarely will there be a 1LT, in this situation they were most likely battlefield promoted.
+Капітан — зазвичай це капітан (і XO полковника), але в дуже рідкісних випадках цю посаду може обіймати майор. Перший лейтенант (1LT) трапляється ще рідше; найімовірніше, його підвищили прямо на полі бою.
 
-The FTLs - This can be either an NCO or an Officer, as both have their own unique skill sets. NCOs start as low as Corporal and go as high as Master Sergeant or First Sergeant. Some FTLs may be 2LTs as they gain experience to go on to become a Captain in charge of a unit.
+Командири вогневих груп (FTL) — ними можуть бути сержанти або офіцери, адже кожен має свої вміння. Сержантський склад може мати звання від капрала до майстер-сержанта чи першого сержанта. Деякі командири груп можуть бути другими лейтенантами (2LT), які набираються досвіду, щоб згодом очолити підрозділ у званні капітана.
 
-Chain of Command (CoC) - A disciplinary tool to keep order in a unit. On Halcyon it follows from Colonel > Captain > FTL > Marine/Engineer/Corpsman>Borg, with Officer > Enlisted taking secondary priority.
+Ланцюг командування (CoC) — засіб підтримання порядку в підрозділі. На «Гальсіоні» він такий: полковник > капітан > FTL > морпіх/інженер/бойовий медик > кіборг; черговість «офіцер > рядовий склад» має другорядний пріоритет.
 
-## Enlisted Ranks
+## Звання рядового складу
 
-- E-0 Recruit (Rct)  (You won't see any marines with this rank, only in boot camp.)
-- E-1 Private (Pvt.)
-- E-2 Private First Class (PFC.)
-- E-3 Lance Corporal (LCpl.)
-- E-4 Corporal (Cpl.)
-- E-5 Sergeant (Sgt.)
-- E-6 Staff Sergeant (SSgt.)
-- E-7 Gunnery Sergeant (GySgt.)
-- E-8 Master Sergeant (MSgt.)
-- E-8 First Sergeant (1stSgt.)
-- E-9 Master Gunnery Sergeant (MGySgt)
-- E-9 Sergeant Major (SgtMaj) (Career enlisted, extremely rare)
-- E-9 Sergeant Major of the Marine Corps (SMMC) (Reserved for Winter Solstice / High Command)
+- E-0 Рекрут (Rct) (Морпіхів із цим званням не побачиш — лише новобранців у навчальному таборі.)
+- E-1 Рядовий (Pvt.)
+- E-2 Рядовий першого класу (PFC.)
+- E-3 Молодший капрал (LCpl.)
+- E-4 Капрал (Cpl.)
+- E-5 Сержант (Sgt.)
+- E-6 Штаб-сержант (SSgt.)
+- E-7 Сержант-артилерист (GySgt.)
+- E-8 Майстер-сержант (MSgt.)
+- E-8 Перший сержант (1stSgt.)
+- E-9 Майстер-сержант-артилерист (MGySgt)
+- E-9 Сержант-майор (SgtMaj) (Кар’єрний рядовий склад, надзвичайно рідкісне звання)
+- E-9 Сержант-майор Корпусу морської піхоти (SMMC) (Для «Зимового сонцестояння» / Вищого командування)
 
-## Officer Ranks
+## Офіцерські звання
 
-- O-1 2nd Lieutenant (2LT.)
-- O-2 1st Lieutenant (1LT.)
-- O-3 Captain (Cpt.)
-- O-4 Major (Maj.)
-- O-5 Lieutenant Colonel (LtCol.)
-- O-6 Colonel (Col.)
-- O-7 Brigadier General (BGen)
-- O-8 Major General (MGen)
-- O-9 Lieutenant General (LtGen)
-- O-10 General (Gen)
+- O-1 Молодший лейтенант (2LT.)
+- O-2 Перший лейтенант (1LT.)
+- O-3 Капітан (Cpt.)
+- O-4 Майор (Maj.)
+- O-5 Підполковник (LtCol.)
+- O-6 Полковник (Col.)
+- O-7 Бригадний генерал (BGen)
+- O-8 Генерал-майор (MGen)
+- O-9 Генерал-лейтенант (LtGen)
+- O-10 Генерал (Gen)
 
-## Warrant Officers
-E-4 - E7 may become specialists in their chosen military occupational specialty. Warrant officers are also commissioned officers. Warrant Officers CWO3 - CWO5 are exceedingly rare to see.
+## Прапорщики
 
-- W-1 Warrant Officer (WO)
-- W-2 Chief Warrant Officer 2 (CWO2)
+Військовослужбовці зі званнями E-4–E-7 можуть стати фахівцями у своїй військовій спеціальності. Прапорщики також належать до офіцерського складу. Прапорщики CWO3–CWO5 трапляються вкрай рідко.
 
-## TSF Navy Corpsman Ranks
-- E-2 Hospitalman Apprentice (HA)
-- E-3 Hospitalman (HN)
-- E-4 Hospital Corpsman 3rd Class (HM3)
-- E-5 Hospital Corpsman 2nd Class (HM2)
-- E-6 Hospital Corpsman 1st Class (HM1)
-- E-7 Chief Hospital Corpsman (HMC)
+- W-1 Прапорщик (WO)
+- W-2 Старший прапорщик 2-го класу (CWO2)
 
+## Звання медичної служби ВМС ТСФ
+
+- E-2 Учень санітара (HA)
+- E-3 Санітар (HN)
+- E-4 Санітар 3-го класу (HM3)
+- E-5 Санітар 2-го класу (HM2)
+- E-6 Санітар 1-го класу (HM1)
+- E-7 Старший санітар (HMC)

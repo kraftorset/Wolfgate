@@ -51,7 +51,7 @@
     <GuideEntityEmbed Entity="WeaponDP29"/>
   </Box>
 
-  <!-- WOLFGATE: typo -->The USSP's ground combat doctrine involves primarily ballistic weapons, namely the AK weapons platform along with 4 gauge shotguns and light machine guns.
+  The USSP's ground combat doctrine involves primarily ballistic weapons, namely the AK weapons platform along with 4 gauge shotguns and light machine guns.
 
   [color=green]Strengths:
   - USSP weapons for the most part use a variety of common calibers.
@@ -81,50 +81,50 @@
   - They lack diagnostic HUDs, sorry IPCs.
 
 -->
-<Document>
-  # The Union in Colossus
 
-  The [color=yellow]Union of Soviet Socialist Planets[/color] was the first group of outsiders the Dynasty allowed to stay. It came to Colossus to trade. Its venture was called Operation Roundtable. The plan was to build six Freeports with a seventh between them as a hub, and so open the sector to commerce. In time, the Union built all seven. The hub is now known as [Caelestinus Central](Caelestinus).
+  # Союз у Колоссі
 
-  ## The Requisition
+  [color=yellow]Союз Радянських Соціалістичних Планет[/color] став першою групою чужинців, яким Династія дозволила залишитися. Він прибув до Колосса торгувати. Експедицію назвали операцією «Круглий стіл». Планували збудувати шість вільних портів і сьомий між ними як спільний вузол, щоб відкрити сектор для торгівлі. Зрештою Союз звів усі сім. Тепер центральний вузол відомий як [Центральна станція Целестінуса](Caelestinus).
 
-  When the [color=cyan]United Nations[/color] arrived, it declared every human ship, port, and worker in the sector to be a Terran asset. The Union knew the United Nations only from its history books, and those books said it had ended centuries before. The Union sent delegates to show its officers the books. The officers called the books forgeries and arrested the delegates.
+  ## Реквізиція
 
-  In the seizure that followed, five of the seven Freeports were taken, stripped, or scuttled. Avalon, Lyonesse, Tintagel, Caerleon, and Astolat still hang as hulks over the worlds they once served. Two survive. The Union still holds Freeport Camelot, and Caelestinus Central declared itself neutral. The Union has not forgiven the hub for that, and has not stopped trading through it either.
+  Коли прибули [color=cyan]Об’єднані Нації[/color], вони оголосили кожен людський корабель, порт і працівника в секторі власністю Терри. Союз знав про Об’єднані Нації лише з підручників історії, де йшлося, що вони припинили існування кілька століть тому. Союз надіслав делегатів показати офіцерам ці книжки. Офіцери назвали їх фальшивками й заарештували делегатів.
 
-  The Collapse took more. The Union's convoys on the outer lanes never came back, and neither did the crews working to salvage its dead Freeports. Camelot has run short-handed ever since.
+  Під час Реквізиції п’ять із семи Вільних портів захопили, розграбували або затопили. Авалон, Ліонес, Тінтагель, Керлеон і Астолат досі висять понівеченими корпусами над світами, яким колись служили. Уціліли два порти. Союз досі утримує вільний порт Камелот, а Центральна станція Целестінуса проголосила нейтралітет. Союз не пробачив центральному вузлу цього рішення, але й не припинив через нього торгівлю.
 
-  The hostility cooled after the Long Night. The Union is no longer in open conflict with the [color=cyan]TSF[/color] or the [color=gold]PDV[/color]. Both are too busy holding the Lattice to finish off this weakened but stubborn force. The Union has gone back to what it came for: moving cargo, and keeping the sector's civilians alive.
+  Колапс забрав іще більше. Конвої Союзу на зовнішніх маршрутах не повернулися, як і екіпажі, що намагалися зібрати уламки його загиблих вільних портів. Відтоді на «Камелоті» постійно бракує людей.
 
-  The survivors are cut off from their distant home, and they have had no word from the Commission Board. They are held together by camaraderie, by pride, and by a stubborn belief that the work must still mean something. Some hold fast to the hope that the Union will one day send for them. Others have begun to doubt that it ever will.
+  Після Довгої ночі ворожнеча стихла. Союз більше не перебуває у відкритому конфлікті з [color=cyan]ТСФ[/color] чи [color=gold]ПДВ[/color]. Обидві сили надто зайняті підтриманням Решітки, щоб добити ослабленого, але впертого супротивника. Союз повернувся до початкової справи: перевозити вантажі й захищати цивільних сектора.
 
-  ## The Round Table
+  Уцілілі відрізані від далекого дому й не мають звісток від Комісійної ради. Їх тримають разом товариськість, гордість і вперта віра, що їхня праця досі має сенс. Одні не полишають надії, що Союз колись пошле по них кораблі. Інші вже сумніваються, що це станеться.
 
-  The venture was named for a table, and the table is real. It stands in the hall of Freeport Camelot, with seven places, one for each Freeport.
+  ## Круглий стіл
 
-  Two places are laid at every meal. The other five are laid as well, each with its cup turned down. Nobody sits in them, and nobody clears them away.
+  Експедицію назвали на честь столу, і він справді існує. Він стоїть у залі Вільного порту «Камелот», має сім місць — по одному для кожного вільного порту.
 
-  Anyone may eat in the hall, whatever flag they fly, and many do. A crew that has lost a ship, a shipmate, or its nerve tends to end up there. People leave the hall steadier than they came in, and few of them could say why.
+  До кожної трапези накривають два місця. Решту п’ять також накривають, але чашки на них перевернуті. Ніхто там не сидить і не прибирає зі столу.
 
-  The Union has a rule about the turned cups. When a Freeport is taken back, its cup is set upright. None has been yet. The cups are washed every day all the same.
+  У залі може їсти кожен, хоч би під яким прапором він служив, і багато хто так і робить. Туди часто приходять екіпажі, що втратили корабель, товариша або відвагу. Із зали люди виходять спокійнішими, ніж заходили, хоча мало хто пояснить чому.
 
-  The Union's objectives, as briefed by the Commission Board before contact was lost, are to:
+  У Союзі є правило щодо перевернутих чашок. Коли вільний порт повернуть, його чашку поставлять правильно. Поки що не повернули жодного. Та чашки миють щодня.
 
-  > **[color=red]Secure Camelot as a centre of operations.[/color]**
+  Цілі Союзу, визначені Комісійною радою до втрати зв’язку:
 
-  > **[color=red]Maintain workable relations with neutral and non-hostile groups.[/color]**
+  > **[color=red]Забезпечити Камелот як оперативний центр.[/color]**
 
-  > **[color=red]Help any civilian craft that asks for aid.[/color]**
+  > **[color=red]Підтримувати робочі відносини з нейтральними й недружніми групами.[/color]**
 
-  # The Chain of Command
+  > **[color=red]Допомагати кожному цивільному кораблю, що попросить про це.[/color]**
 
-  [color=gold]Commissars[/color] are the Commission Board's officers, and they make up the whole of the Union's formal officer corps. They hold command. They are also responsible for discipline, morale, and a sense of purpose. Their quality varies a good deal. Some are hardened leaders who were shaped by the Requisition. Others are more bureaucrat than soldier, and are happier behind a console than in front of a formation. Few of them are left, and they are the last reminder of the Board's will.
+  # Ланцюг командування
 
-  [color=darkyellow]Serzhants[/color] are usually the longest-serving and most reliable comrades in the Guard. A Commissar puts a candidate forward, and the ranks confirm the choice by private vote. The Union holds that leadership has to be earned as well as granted. Serzhants stand between the line and the Commissars. In a fight, they are often the only leadership present.
+  [color=gold]Комісари[/color] — посадовці Комісійної ради, що складають увесь офіцерський корпус Союзу. Вони командують, а також відповідають за дисципліну, бойовий дух і відчуття мети. Їхні здібності різняться. Дехто став загартованим лідером під час Реквізиції. Інші більше бюрократи, ніж солдати, і радше сидітимуть за пультом, ніж стоятимуть перед строєм. Комісарів залишилося мало, і вони — останнє нагадування про волю Ради.
 
-  [color=yellow]Riflemen[/color] are the Freeport Guard. They were dock workers, haulers, and convoy escorts, trained in boarding actions and small-unit fighting so that they could protect cargo. The Requisition made soldiers of them, whether they wished it or not. They work with a good deal of independence. They are supported by their own smaller craft, and by a culture that has held together through everything since.
+  [color=darkyellow]Сержанти[/color] зазвичай найдосвідченіші й найнадійніші товариші в Гвардії. Комісар висуває кандидата, а рядовий склад підтверджує вибір таємним голосуванням. Союз вважає, що лідерство треба заслужити, а не лише отримати призначенням. Сержанти стоять між рядовими й комісарами. У бою вони часто єдині командири поруч із бійцями.
 
-  # Gear
+  [color=yellow]Стрільці[/color] — Гвардія вільних портів. Раніше вони працювали докерами, вантажниками й охоронцями конвоїв; їх навчали абордажу й діям малих підрозділів для захисту вантажів. Реквізиція зробила з них солдатів, хотіли вони цього чи ні. Вони діють досить самостійно, спираються на власні малі судна й на традиції, що допомогли їм вистояти.
+
+  # Спорядження
 
   <Box>
     <GuideEntityEmbed Entity="WeaponShotgunBigLeady"/>
@@ -132,18 +132,18 @@
     <GuideEntityEmbed Entity="WeaponDP29"/>
   </Box>
 
-  <!-- WOLFGATE: typo -->The USSP's ground combat doctrine involves primarily ballistic weapons, namely the AK weapons platform along with 4 gauge shotguns and light machine guns.
+  Наземна бойова доктрина ССП спирається переважно на балістичну зброю: автомати платформи АК, дробовики 4-го калібру та легкі кулемети.
 
-  [color=green]Strengths:
-  - USSP weapons for the most part use a variety of common calibers.
-  - Their 4 gauges can load flashbangs, useful for disorientating chimeras and other OPFORs
-  - Their research grants insight into a wider array of explosives.
+  [color=green]Переваги:
+  - Зброя ССП здебільшого використовує поширені калібри.
+  - Дробовики 4-го калібру можуть стріляти світлошумовими гранатами, корисними для дезорієнтації химер та інших ворожих сил.
+  - Дослідження Союзу дають змогу створювати ширший спектр вибухівки.
 
-  [color=red]Weaknesses:
-  - The 9mm and 7.39mm cartridges used in standard firearms lack a bit of firepower compared to their larger counterparts.
-  - The DP29 lacks the ammo capacity that the Ratel and Grizzly possess.
-  - Inadequate anti-mech response outside of 12 and 4 gauge slugs.
-  - What you see is generally what you get, lacking any of the fancy schticks TSF or PDV weapons possess.
+  [color=red]Недоліки:
+  - Набої 9 мм і 7,39 мм у стандартній стрілецькій зброї дещо поступаються більшим калібрам за потужністю.
+  - Боєзапас DP29 менший, ніж у «Ратела» та «Грізлі».
+  - Проти мехів майже нічого немає, окрім куль 12-го й 4-го калібру.
+  - Зброя ССП здебільшого робить лише те, що видно; їй бракує хитрих функцій зброї ТСФ чи ПДВ.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitUsspL27"/>
@@ -151,14 +151,13 @@
     <GuideEntityEmbed Entity="ClothingHeadHelmetHeavyUSSP"/>
   </Box>
 
-  The 13th Naval Infantry makes use of general purpose hardsuits, with a couple of MODsuits mixed in.
+  13-й батальйон морської піхоти використовує універсальні скафандри, а також кілька MOD-скафандрів.
 
-  [color=green]Strengths:
-  - The L-line of suits all have MEDhuds, allowing for a slightly more diverse eye loadout.
-  - The Varyag and Zastavnik MODsuits allow the flexible use of ground combat armors or lighter, less protected hardsuits. The Zastavnik in particular has HUD modules.
+  [color=green]Переваги:
+  - Усі скафандри серії L мають медичні HUD, що дає більше варіантів для візорів.
+  - MOD-скафандри «Варяг» і «Заставник» дають змогу гнучко обирати між наземною бойовою бронею та легшими, менш захищеними скафандрами. «Заставник» особливо вирізняється модулями HUD.
 
-  [color=red]Weaknesses:
-  - Their armors don't quite reach the durability of the Cybersuit Juggernaut Suits nor do they possess integrated shields.
-  - They lack diagnostic HUDs, sorry IPCs.
+  [color=red]Недоліки:
+  - Їхня броня не така міцна, як кіберброня «Юґернаут», і не має вбудованих щитів.
+  - Їм бракує діагностичних HUD. Вибачте, IPC.
 <!-- WOLFGATE END -->
-</Document>
