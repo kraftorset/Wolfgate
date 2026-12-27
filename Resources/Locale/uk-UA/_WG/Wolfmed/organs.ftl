@@ -3,37 +3,37 @@
 # Удар по голові: непритомність на кілька секунд.
 wolfmed-cause-head-blow = удар по голові
 wolfmed-cause-head-blow-title = Непритомний: удар по голові
-wolfmed-cause-head-blow-symptom = Удар по голові вибив вас з свідомості.
-wolfmed-cause-head-blow-help = Ви прийдете до тями за секунди.
-wolfmed-cause-head-blow-help-timed = Прийдете до тями через { $seconds } с.
-wolfmed-cause-head-blow-help-blocked = Удар мине за секунди; щось інше тримає вас під.
-wolfmed-cause-head-blow-out = Удар по голові вибиває вас з свідомості.
+wolfmed-cause-head-blow-symptom = Удар по голові позбавив вас свідомості.
+wolfmed-cause-head-blow-help = За кілька секунд ви опритомнієте.
+wolfmed-cause-head-blow-help-timed = Ви опритомнієте через { $seconds } с.
+wolfmed-cause-head-blow-help-blocked = За кілька секунд дія удару мине, але щось інше й далі не дає вам опритомніти.
+wolfmed-cause-head-blow-out = Удар по голові позбавляє вас свідомості.
 
 # Пошкодження мозку: збитий, доки мозок не відремонтують.
 wolfmed-cause-brain = травма голови
 wolfmed-cause-brain-title = Збитий: травма голови
 wolfmed-cause-brain-symptom = Думки туманні, тіло не слухається.
-wolfmed-cause-brain-help = Хірургія мозку або манітол піднімуть вас. Знеболювальні ні.
-wolfmed-cause-brain-help-blocked = Хірургія мозку або манітол, плюс лікування решти, піднімуть вас.
+wolfmed-cause-brain-help = Операція на мозку або манітол допоможуть вам підвестися. Знеболювальні — ні.
+wolfmed-cause-brain-help-blocked = Операція на мозку або манітол, а також лікування інших проблем допоможуть вам підвестися.
 wolfmed-cause-brain-down = Голова пливе, і ви падаєте.
 wolfmed-cause-brain-wake = Ви приходите до тями, голова пливе.
-wolfmed-cause-brain-stand = Голова прояснюється достатньо, щоб стояти.
+wolfmed-cause-brain-stand = Голова прояснилася настільки, що ви можете стояти.
 
 # Пошкодження позитронного ядра: шасі збите, ніколи не вимкнене ним.
 wolfmed-cause-core = пошкодження ядра
 wolfmed-cause-core-title = Збитий: пошкодження ядра
-wolfmed-cause-core-symptom = Цілісність ядра критична. Рухливість погіршена.
-wolfmed-cause-core-help = Ремонт ядра поверне рух. Зварювання рами ні.
+wolfmed-cause-core-symptom = Цілісність ядра критично низька. Керування рухом порушене.
+wolfmed-cause-core-help = Після ремонту ядра ви знову зможете рухатися. Зварювання рами не допоможе.
 wolfmed-cause-core-down = Цілісність ядра критична. Рухливість втрачена.
-wolfmed-cause-core-stand = Цілісність ядра відновлена. Рухливість онлайн.
+wolfmed-cause-core-stand = Ядро відновлено. Керування рухом знову працює.
 wolfmed-synthetic-cause-core = ЦІЛІСНІСТЬ ЯДРА КРИТИЧНА: РУХЛИВІСТЬ ВТРАЧЕНА
 
 alerts-wolfmed-faint-head-blow-name = Непритомний: удар по голові
-alerts-wolfmed-faint-head-blow-desc = Непритомність від удару по голові. Минає за секунди.
+alerts-wolfmed-faint-head-blow-desc = Непритомність від удару по голові. За кілька секунд ви опритомнієте.
 alerts-wolfmed-downed-brain-name = Збитий: травма голови
-alerts-wolfmed-downed-brain-desc = Ваш мозок сильно пошкоджений. Хірургія мозку або манітол піднімуть вас; знеболювальні ні. Ви можете повзти.
+alerts-wolfmed-downed-brain-desc = Ваш мозок тяжко травмований. Операція на мозку або манітол допоможуть вам підвестися. Знеболювальні тут не допоможуть. Ви можете повзти.
 alerts-wolfmed-downed-core-name = Збитий: пошкодження ядра
-alerts-wolfmed-downed-core-desc = Цілісність ядра критична. Ремонт ядра поверне рух.
+alerts-wolfmed-downed-core-desc = Цілісність ядра критично низька. Після ремонту ядра ви знову зможете рухатися.
 
 # Блок життєвих показників аналізатора.
 wolfmed-vitals-cause-headblow = удар по голові
@@ -42,8 +42,8 @@ wolfmed-vitals-cause-core = пошкодження ядра
 wolfmed-vitals-breathing-laboured = Дихання утруднене
 wolfmed-vitals-breathing-none-lungsdamaged = Не дихає: легені пошкоджені
 
-wolfmed-vitals-organ-band-impaired = { $organ } пошкоджений
-wolfmed-vitals-organ-band-failed = { $organ } відмовив
+wolfmed-vitals-organ-band-impaired = Порушена функція: { $organ }
+wolfmed-vitals-organ-band-failed = Відмова органа: { $organ }
 wolfmed-vitals-organ-brain = Мозок
 wolfmed-vitals-organ-eyes = Очі
 wolfmed-vitals-organ-lungs = Легені
@@ -59,13 +59,13 @@ health-analyzer-window-organ-health-impaired = { $percent } % пошкоджен
 health-analyzer-window-organ-health-failed = відмовив
 
 # Огляд: пошкоджені легені, ослаблене серце, травмований мозок.
-wolfmed-look-short-of-breath-self = Вам не вистачає повітря.
-wolfmed-look-short-of-breath-other = { CAPITALIZE(THE($target)) } не вистачає повітря.
+wolfmed-look-short-of-breath-self = Ви задихаєтеся.
+wolfmed-look-short-of-breath-other = { CAPITALIZE(THE($target)) } задихається.
 wolfmed-look-pulse-irregular-self = Ваш пульс нерівний.
-wolfmed-look-pulse-irregular-other = { CAPITALIZE(THE($target)) } має нерівний пульс.
+wolfmed-look-pulse-irregular-other = У { CAPITALIZE(THE($target)) } нерівний пульс.
 wolfmed-look-unequal-pupils-self = Думки туманні.
-wolfmed-look-unequal-pupils-other = { CAPITALIZE(THE($target)) } має нерівні зіниці і здається розгубленим.
+wolfmed-look-unequal-pupils-other = У { CAPITALIZE(THE($target)) } зіниці різного розміру й розгублений вигляд.
 
-# Тіло, у якого язик вийшов зі свого місця або повернувся.
-wolfmed-tongue-lost = Ви не можете формувати слова без язика.
-wolfmed-tongue-back = Ви знову можете говорити чітко.
+# Коли язик випав із гнізда або повернувся на місце.
+wolfmed-tongue-lost = Без язика ви не можете вимовляти слова.
+wolfmed-tongue-back = Ви знову можете говорити виразно.

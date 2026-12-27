@@ -1,7 +1,7 @@
 # Під автодока. Рядки, що вимовляє S.A.M., живуть в autodoc-voice.ftl, який пише генератор голосу.
 
 wolfmed-autodoc-verb-enter = Лягти всередину
-wolfmed-autodoc-verb-eject = Викинути пацієнта
+wolfmed-autodoc-verb-eject = Випустити пацієнта
 
 wolfmed-autodoc-examine-idle = На панелі статусу написано «ОЧІКУВАННЯ».
 wolfmed-autodoc-examine-preparing = На панелі статусу написано «ПІДГОТОВКА».
@@ -37,7 +37,7 @@ wolfmed-autodoc-requirement-waiting = ОЧІКУВАННЯ
 
 wolfmed-autodoc-symmetry-left = лівий
 wolfmed-autodoc-symmetry-right = правий
-wolfmed-autodoc-symmetry-none = без сторони
+wolfmed-autodoc-symmetry-none = без уточнення боку
 
 wolfmed-autodoc-parttype-other = частина
 wolfmed-autodoc-parttype-torso = тулуб
@@ -49,7 +49,7 @@ wolfmed-autodoc-parttype-foot = стопа
 wolfmed-autodoc-parttype-tail = хвіст
 wolfmed-autodoc-parttype-segment = сегмент тіла
 
-# Орган, який просить операція з пересадки, за ключем компонента органу, який називає умова операції.
+# Орган для пересадки: ключ відповідає назві компонента органа в умові операції.
 wolfmed-autodoc-organ-brain = мозок
 wolfmed-autodoc-organ-borgbrain = позитронний мозок
 wolfmed-autodoc-organ-heart = серце

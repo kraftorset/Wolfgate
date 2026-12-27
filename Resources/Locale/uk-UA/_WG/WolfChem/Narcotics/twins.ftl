@@ -1,79 +1,79 @@
-## Neuroware twins: each drug profile's program name, load banner and HUD fault lines.
+## Пари нейропрограм: назва програми, банер запуску й рядки помилок на дисплеї.
 
 wg-neuroware-whiteline = Whiteline
-wg-neuroware-whiteline-banner = whiteline.d: CLOCK LIMITER DISENGAGED
-wg-neuroware-whiteline-fault-1 = UNSIGNED PROCESS: whiteline.d
-wg-neuroware-whiteline-fault-2 = CORE CLOCK ABOVE RATED SPEED
+wg-neuroware-whiteline-banner = whiteline.d: ОБМЕЖУВАЧ ЧАСТОТИ ВИМКНЕНО
+wg-neuroware-whiteline-fault-1 = НЕПІДПИСАНИЙ ПРОЦЕС: whiteline.d
+wg-neuroware-whiteline-fault-2 = ЧАСТОТА ЯДРА ПЕРЕВИЩУЄ НОМІНАЛЬНУ
 
 wg-neuroware-null-loop = Null Loop
-wg-neuroware-null-loop-banner = null_loop: SENSOR GAIN REDUCED
-wg-neuroware-null-loop-fault-1 = UNSIGNED PROCESS: null_loop
-wg-neuroware-null-loop-fault-2 = DAMAGE SENSORS ATTENUATED
+wg-neuroware-null-loop-banner = null_loop: ЧУТЛИВІСТЬ СЕНСОРІВ ЗНИЖЕНО
+wg-neuroware-null-loop-fault-1 = НЕПІДПИСАНИЙ ПРОЦЕС: null_loop
+wg-neuroware-null-loop-fault-2 = ЧУТЛИВІСТЬ ДАТЧИКІВ ПОШКОДЖЕНЬ ЗНИЖЕНО
 
 wg-neuroware-burst = Burst
-wg-neuroware-burst-banner = burst.exe: ACTUATOR CAPS LIFTED
-wg-neuroware-burst-fault-1 = UNSIGNED PROCESS: burst.exe
-wg-neuroware-burst-fault-2 = ACTUATOR DUTY CYCLE EXCEEDED
+wg-neuroware-burst-banner = burst.exe: ОБМЕЖЕННЯ АКТУАТОРІВ ЗНЯТО
+wg-neuroware-burst-fault-1 = НЕПІДПИСАНИЙ ПРОЦЕС: burst.exe
+wg-neuroware-burst-fault-2 = ПЕРЕВИЩЕНО РОБОЧИЙ ЦИКЛ АКТУАТОРІВ
 
 wg-neuroware-redline = Redline
-wg-neuroware-redline-banner = REDLINE FIRMWARE ACTIVE
-wg-neuroware-redline-fault-1 = THERMAL GOVERNOR OVERRIDDEN
-wg-neuroware-redline-fault-2 = FAULT INTERRUPTS MASKED
+wg-neuroware-redline-banner = ПРОШИВКУ REDLINE АКТИВОВАНО
+wg-neuroware-redline-fault-1 = ТЕПЛОВИЙ РЕГУЛЯТОР ВІДКЛЮЧЕНО
+wg-neuroware-redline-fault-2 = МАСКУВАННЯ ПЕРЕРИВАНЬ ПОМИЛОК АКТИВНЕ
 
 wg-neuroware-damper = Damper
-wg-neuroware-damper-banner = damper: IMPACT TELEMETRY SUPPRESSED
-wg-neuroware-damper-fault-1 = UNSIGNED PROCESS: damper
-wg-neuroware-damper-fault-2 = DAMAGE LOG WRITE DEFERRED
+wg-neuroware-damper-banner = damper: ТЕЛЕМЕТРІЮ УДАРІВ ПРИГЛУШЕНО
+wg-neuroware-damper-fault-1 = НЕПІДПИСАНИЙ ПРОЦЕС: damper
+wg-neuroware-damper-fault-2 = ЗАПИС ЖУРНАЛУ ПОШКОДЖЕНЬ ВІДКЛАДЕНО
 
 wg-neuroware-choir = Choir.sig
-wg-neuroware-choir-banner = choir.sig: LISTENING
-wg-neuroware-choir-fault-1 = UNKNOWN SIGNAL ON INTERNAL BUS
-wg-neuroware-choir-fault-2 = PATTERN MATCH: NO SOURCE
+wg-neuroware-choir-banner = choir.sig: ПРОСЛУХОВУВАННЯ
+wg-neuroware-choir-fault-1 = НЕВІДОМИЙ СИГНАЛ НА ВНУТРІШНІЙ ШИНІ
+wg-neuroware-choir-fault-2 = ЗБІГ ЗРАЗКА: ДЖЕРЕЛА НЕМАЄ
 
 wg-neuroware-halo = Halo
-wg-neuroware-halo-banner = halo: SOCIAL WEIGHTS RAISED
-wg-neuroware-halo-fault-1 = UNSIGNED PROCESS: halo
-wg-neuroware-halo-fault-2 = CORE TEMPERATURE ABOVE NOMINAL
+wg-neuroware-halo-banner = halo: СОЦІАЛЬНІ ВАГИ ПІДВИЩЕНО
+wg-neuroware-halo-fault-1 = НЕПІДПИСАНИЙ ПРОЦЕС: halo
+wg-neuroware-halo-fault-2 = ТЕМПЕРАТУРА ЯДРА ВИЩА ЗА НОМІНАЛЬНУ
 
 wg-neuroware-idle = Idle
-wg-neuroware-idle-banner = idle: TASK PRIORITY LOWERED
-wg-neuroware-idle-fault-1 = UNSIGNED PROCESS: idle
-wg-neuroware-idle-fault-2 = SCHEDULER THROTTLED
+wg-neuroware-idle-banner = idle: ПРІОРИТЕТ ЗАВДАНЬ ЗНИЖЕНО
+wg-neuroware-idle-fault-1 = НЕПІДПИСАНИЙ ПРОЦЕС: idle
+wg-neuroware-idle-fault-2 = ПЛАНУВАЛЬНИК ОБМЕЖЕНО
 
-## Drinks and smokes. A program's name is set here once; the sticks and the other strings take it from here.
-## The readout cuts a fault line at 25 characters.
+## Напої та цигарки. Назву програми задають тут; стіки й інші рядки беруть її звідси.
+## Дисплей розділяє рядок помилки після 25 символів.
 
 wg-neuroware-booze = Screwdriver
-wg-neuroware-booze-banner = screwdriver: HAPPY HOUR STARTED
-wg-neuroware-booze-fault-1 = FLOOR ANGLE DISPUTED
-wg-neuroware-booze-fault-2 = SPEECH BUFFER LEAKING
+wg-neuroware-booze-banner = screwdriver: ЩАСЛИВА ГОДИНА ПОЧАЛАСЯ
+wg-neuroware-booze-fault-1 = КУТ ПІДЛОГИ ВИКЛИКАЄ СУМНІВ
+wg-neuroware-booze-fault-2 = ВИТОК БУФЕРА МОВЛЕННЯ
 
 wg-neuroware-booze-vintage = Hard Iron
-wg-neuroware-booze-vintage-banner = hard_iron v0.9: DECANTING
-wg-neuroware-booze-vintage-fault-1 = LEGACY: hard_iron
-wg-neuroware-booze-vintage-fault-2 = CLOCK SET TO BETTER DAYS
+wg-neuroware-booze-vintage-banner = hard_iron v0.9: ДЕКАНТУВАННЯ
+wg-neuroware-booze-vintage-fault-1 = СПАДЩИНА: hard_iron
+wg-neuroware-booze-vintage-fault-2 = ГОДИННИК ПОВЕРНУТО В КРАЩІ ЧАСИ
 
 wg-neuroware-booze-reserve = Rum&Bolts
-wg-neuroware-booze-reserve-banner = rum&bolts: CASK TAPPED
-wg-neuroware-booze-reserve-fault-1 = BOLTS LOOSE, MORALE HIGH
-wg-neuroware-booze-reserve-fault-2 = CONFIDENCE OVER LIMIT
+wg-neuroware-booze-reserve-banner = rum&bolts: БОЧКУ ВІДКРИТО
+wg-neuroware-booze-reserve-fault-1 = БОЛТИ ХИТАЮТЬСЯ, НАСТРІЙ БОЙОВИЙ
+wg-neuroware-booze-reserve-fault-2 = ВПЕВНЕНІСТЬ ЗА МЕЖЕЮ
 
 wg-neuroware-booze-rotgut = Datakrash
-wg-neuroware-booze-rotgut-banner = datakrash: CHECKSUM SKIPPED
-wg-neuroware-booze-rotgut-fault-1 = UNSIGNED: datakrash
-wg-neuroware-booze-rotgut-fault-2 = SEEING THIS LINE TWICE
+wg-neuroware-booze-rotgut-banner = datakrash: КОНТРОЛЬНУ СУМУ ПРОПУЩЕНО
+wg-neuroware-booze-rotgut-fault-1 = НЕПІДПИСАНИЙ: datakrash
+wg-neuroware-booze-rotgut-fault-2 = БАЧИШ ЦЕЙ РЯДОК УДРУГЕ
 
 wg-neuroware-smoke = Drag
-wg-neuroware-smoke-banner = drag: SMOKE BREAK STARTED
-wg-neuroware-smoke-fault-1 = PROCESS: drag
-wg-neuroware-smoke-fault-2 = EXHAUST VENTING FOR STYLE
+wg-neuroware-smoke-banner = drag: ПЕРЕКУР ПОЧАВСЯ
+wg-neuroware-smoke-fault-1 = ПРОЦЕС: drag
+wg-neuroware-smoke-fault-2 = ВИХЛОП ДЛЯ СТИЛЮ
 
 wg-neuroware-smoke-menthol = Cool Boot
-wg-neuroware-smoke-menthol-banner = cool_boot: INTAKE CHILLED
-wg-neuroware-smoke-menthol-fault-1 = PROCESS: cool_boot
-wg-neuroware-smoke-menthol-fault-2 = COOLANT TASTES OF MINT
+wg-neuroware-smoke-menthol-banner = cool_boot: ЗАБІР ОХОЛОДЖЕНО
+wg-neuroware-smoke-menthol-fault-1 = ПРОЦЕС: cool_boot
+wg-neuroware-smoke-menthol-fault-2 = ОХОЛОДЖУВАЧ НА СМАК ЯК М'ЯТА
 
 wg-neuroware-smoke-premium = Smoking Jacket
-wg-neuroware-smoke-premium-banner = smoking_jacket: LEATHER CHAIR NOT FOUND
-wg-neuroware-smoke-premium-fault-1 = PROCESS: smoking_jacket
-wg-neuroware-smoke-premium-fault-2 = MONOLOGUE BUFFER FILLING
+wg-neuroware-smoke-premium-banner = smoking_jacket: ШКІРЯНЕ КРІСЛО НЕ ЗНАЙДЕНО
+wg-neuroware-smoke-premium-fault-1 = ПРОЦЕС: smoking_jacket
+wg-neuroware-smoke-premium-fault-2 = БУФЕР МОНОЛОГУ ЗАПОВНЮЄТЬСЯ

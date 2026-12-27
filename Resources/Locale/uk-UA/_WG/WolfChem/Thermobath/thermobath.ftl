@@ -1,1 +1,1 @@
-wg-thermoregulator-upgrade-power = Потужність нагріву та охолодження
+wg-thermoregulator-upgrade-power = Потужність нагрівання й охолодження

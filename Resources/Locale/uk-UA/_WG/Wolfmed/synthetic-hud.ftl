@@ -19,12 +19,12 @@ wolfmed-synthetic-idle-1 = ТЕРМО НОРМА
 wolfmed-synthetic-idle-2 = ГІРО КАЛІБРОВАНО
 wolfmed-synthetic-idle-3 = ПРОШИВКА 4.2.1
 wolfmed-synthetic-idle-4 = НЕСПРАВНОСТЕЙ НЕ ЗАФІКСОВАНО
-wolfmed-synthetic-idle-5 = ЦІЛІСНІСТЬ ШИНИ OK
+wolfmed-synthetic-idle-5 = ЦІЛІСНІСТЬ ШИНИ: НОРМА
 wolfmed-synthetic-idle-6 = ОХОЛОДЖЕННЯ ЦИРКУЛЮЄ
 
 # Теги серйозності.
 wolfmed-synthetic-tag-info = ІНФО
-wolfmed-synthetic-tag-warn = ПОПЕР
+wolfmed-synthetic-tag-warn = УВАГА
 wolfmed-synthetic-tag-crit = КРИТ
 wolfmed-synthetic-tag-fail = ВІДМОВА
 
@@ -65,8 +65,8 @@ wolfmed-synthetic-line-isolated = ІЗОЛЯВАНО
 wolfmed-synthetic-advice = ПОРАДА: { $advice }
 wolfmed-synthetic-advice-dent = ВИПРОСТУВАТИ ПАНЕЛЬ
 wolfmed-synthetic-advice-breach = ЗАВАРИТИ ПРОБОЇНУ
-wolfmed-synthetic-advice-short-circuit = ПЕРЕПРОВЕСТИ
-wolfmed-synthetic-advice-servo = ЗАМІНИТИ СЕРВО: КАТУШКА
+wolfmed-synthetic-advice-short-circuit = ПЕРЕВІРИТИ КОЛА
+wolfmed-synthetic-advice-servo = ЗАМІНИТИ КОТУШКУ СЕРВОПРИВОДА
 wolfmed-synthetic-advice-overheating = СКИНУТИ ТЕПЛО
 wolfmed-synthetic-advice-chassis-breach = ШУКАТИ АВТОДОК
 wolfmed-synthetic-advice-frame = ШУКАТИ ОБСЛУГОВУВАННЯ
@@ -80,9 +80,9 @@ wolfmed-synthetic-advice-optics = НАКЛАСТИ ЛИСТОК СКЛА
 wolfmed-synthetic-advice-isolated = ВІДНОВИТИ З ПАНЕЛІ
 
 # Банери через верхній край, спочатку найгірші.
-wolfmed-synthetic-banner-integrity = ЦІЛІСНІСТЬ КОНСТРУКЦІЇ { $value } - ШУКАТИ ОБСЛУГОВУВАННЯ
-wolfmed-synthetic-banner-downed = РУХЛИВІСТЬ ВТРАЧЕНА - РЕЖИМ ПОВЗАННЯ
-wolfmed-synthetic-banner-standby = СТЕНДБАЙ
+wolfmed-synthetic-banner-integrity = ЦІЛІСНІСТЬ: { $value } — ПОТРІБНЕ ОБСЛУГОВУВАННЯ
+wolfmed-synthetic-banner-downed = РУХЛИВІСТЬ ВТРАЧЕНА — РЕЖИМ ПОВЗАННЯ
+wolfmed-synthetic-banner-standby = ОЧІКУВАННЯ
 wolfmed-synthetic-banner-reboot = ПЕРЕЗАВАНТАЖЕННЯ ОЧІКУЄТЬСЯ...
 wolfmed-synthetic-banner-panic = ПАНІКА ЯДРА
 wolfmed-synthetic-panic-dump = ПОМИЛКА СЕГМЕНТАЦІЇ ЗА АДРЕСОЮ 0x{ $address }
@@ -92,7 +92,7 @@ wolfmed-synthetic-death-banner-sub = Подальшої діагностики �
 # M1a: банер називає те, що тримає шасі збитим, замість загального STANDBY (план §5.6).
 wolfmed-synthetic-cause-pain = РУХЛИВІСТЬ ВТРАЧЕНА: ПОШКОДЖЕННЯ РАМИ
 wolfmed-synthetic-cause-legs = РУХЛИВІСТЬ ВТРАЧЕНА: АКТУАТОРИ НЕ ПРАЦЮЮТЬ
-wolfmed-synthetic-cause-oil = ГІДРАВЛІЧНИЙ ТИСК НИЗЬКИЙ: ЗАВАРИТИ ВИТОКИ, ВСТАНОВИТИ ГІДРАВЛІЧНИЙ ПАКЕТ
+wolfmed-synthetic-cause-oil = НИЗЬКИЙ ТИСК РІДИНИ: УСУНУТИ ВИТОКИ, ВСТАНОВИТИ ГІДРАВЛІЧНИЙ МОДУЛЬ
 wolfmed-synthetic-cause-shutdown = { $source ->
     [Pump] ОХОЛОДЖУВАЛЬНА ПОМПА НЕ ПРАЦЮЄ: ВИМКНЕНО
    *[other] АКУМУЛЯТОР ПОРОЖНІЙ: ВИМКНЕНО. ОЧІКУВАННЯ ЖИВЛЕННЯ.
