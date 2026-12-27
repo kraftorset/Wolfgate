@@ -1,96 +1,109 @@
-wg-billiards-window-title = Billiards
-wg-billiards-window-power = Power
+wg-billiards-window-title = Більярд
+wg-billiards-window-power = Сила удару
 wg-billiards-window-power-value = { $power }%
-wg-billiards-window-wheel = Wheel
-wg-billiards-window-wheel-tooltip = Set the power with the mouse wheel while you drag. The drag then only aims.
-wg-billiards-window-pocketed = Pocketed
+wg-billiards-window-wheel = Коліщатко
+wg-billiards-window-wheel-tooltip = Задавайте силу удару коліщатком миші під час перетягування. Перетягування тоді лише націлює кий.
+wg-billiards-window-pocketed = Забито
 wg-billiards-window-pocketed-count = { $count } / { $total }
-wg-billiards-window-join = Join game
-wg-billiards-window-leave = Leave
-wg-billiards-window-skip = Skip turn
-wg-billiards-window-skip-tooltip = Pass a player's turn.
-wg-billiards-window-new-game = New game
-wg-billiards-window-restart = Restart
+wg-billiards-window-join = Приєднатися до гри
+wg-billiards-window-leave = Вийти
+wg-billiards-window-skip = Пропустити хід
+wg-billiards-window-skip-tooltip = Передати хід іншому гравцеві.
+wg-billiards-window-new-game = Нова гра
+wg-billiards-window-restart = Почати спочатку
 wg-billiards-window-help-tooltip =
-    Hold a billiards cue to play. Right-click a table to take one from its rack.
-    To shoot, press on the felt, drag the way the ball should go, and let go. The further you drag, the harder the shot.
-    Mouse wheel while dragging: fine aim, or power if Wheel is checked.
-    Right click while dragging: put the shot down.
-    Ball in hand: move the cue ball and click to place it. Right click to pick it up again.
+    Тримайте більярдний кий, щоб грати. Клацніть столом правою кнопкою, щоб узяти кий зі стійки.
+    Щоб ударити, натисніть на сукно, перетягніть у напрямку руху кулі й відпустіть. Чим далі перетягнете, тим сильнішим буде удар.
+    Коліщатко миші під час перетягування: точне прицілювання або сила удару, якщо ввімкнено «Коліщатко».
+    Права кнопка миші під час перетягування: скасувати удар.
+    Биток з руки: перемістіть биток і клацніть, щоб поставити його. Клацніть правою кнопкою, щоб знову підняти його.
 
-wg-billiards-menu-title = Choose a game
-wg-billiards-menu-back = Back
-wg-billiards-menu-need-cue = Pick up a cue to start a game.
+wg-billiards-menu-title = Виберіть гру
+wg-billiards-menu-back = Назад
+wg-billiards-menu-need-cue = Візьміть кий, щоб почати гру.
 
-wg-billiards-mode-freeplay = Free play
-wg-billiards-mode-freeplay-desc = No turns or score, make your own game.
-wg-billiards-mode-casual = Casual
-wg-billiards-mode-casual-desc = Every ball you sink is a point, clear the table with the highest score!
-wg-billiards-mode-solids-stripes = Solids & Stripes
-wg-billiards-mode-solids-stripes-desc = Sink all the solid or striped balls, then sink the black 8 ball to win the game!
-wg-billiards-mode-killer = Killer
-wg-billiards-mode-killer-desc = Sink a ball each turn or lose a life, last player remaining wins!
-wg-billiards-mode-fewest-shots = Fewest shots
-wg-billiards-mode-fewest-shots-desc = Challenge yourself to clear the table in as few turns as possible!
+wg-billiards-mode-freeplay = Вільна гра
+wg-billiards-mode-freeplay-desc = Без ходів і рахунку — грайте за власними правилами.
+wg-billiards-mode-casual = Звичайна гра
+wg-billiards-mode-casual-desc = Кожна забита куля приносить бал. Очистьте стіл і наберіть найбільше балів!
+wg-billiards-mode-solids-stripes = Суцільні та смугасті
+wg-billiards-mode-solids-stripes-desc = Забийте всі суцільні або смугасті кулі, а потім чорну кулю 8, щоб перемогти!
+wg-billiards-mode-killer = Кілер
+wg-billiards-mode-killer-desc = Забивайте кулю кожного ходу, інакше втратите життя. Перемагає останній гравець!
+wg-billiards-mode-fewest-shots = Найменше ударів
+wg-billiards-mode-fewest-shots-desc = Спробуйте очистити стіл за якомога менше ходів!
 
-wg-billiards-players-anyone = Anyone can play
-wg-billiards-players-solo = 1 player
-wg-billiards-players-range = 1-{ $max } players
+wg-billiards-players-anyone = Грати може кожен
+wg-billiards-players-solo = 1 гравець
+wg-billiards-players-range = 1–{ $max } гравців
 
-wg-billiards-examine-mode = A game of [color=yellow]{ $mode }[/color] is on the table.
-wg-billiards-examine-turn = It's [color=white]{ $player }[/color]'s shot.
+wg-billiards-examine-mode = На столі грають у [color=yellow]{ $mode }[/color].
+wg-billiards-examine-turn = Удар гравця [color=white]{ $player }[/color].
 wg-billiards-examine-score = { $player }: { $score }
-wg-billiards-examine-lives = { $player }: { $score ->
-    [one] 1 life
-   *[other] { $score } lives
+# Ukrainian cardinal forms; display the score once outside the selector.
+wg-billiards-examine-lives = { $player }: { $score } { $score ->
+    [one] життя
+    [few] життя
+    [many] життів
+   *[other] життя
 }
 wg-billiards-examine-cues = { $count ->
-    [0] Its cue rack is empty.
-    [one] Its rack holds 1 cue.
-   *[other] Its rack holds { $count } cues.
+    [0] Стійка для київ порожня.
+    [one] У стійці { $count } кий.
+    [few] У стійці { $count } киї.
+    [many] У стійці { $count } київ.
+   *[other] У стійці { $count } кия.
 }
 
-wg-billiards-verb-take-cue = Take a cue
-wg-billiards-verb-return-cue = Put the cue back
-wg-billiards-verb-rack-empty = The rack is empty.
-wg-billiards-verb-rack-full = The rack is full.
+wg-billiards-verb-take-cue = Взяти кий
+wg-billiards-verb-return-cue = Повернути кий
+wg-billiards-verb-rack-empty = Стійка порожня.
+wg-billiards-verb-rack-full = Стійка заповнена.
 
-wg-billiards-callout-your-turn = Your turn!
-wg-billiards-callout-ball-in-hand = Ball in hand!
+wg-billiards-callout-your-turn = Ваш хід!
+wg-billiards-callout-ball-in-hand = Биток з руки!
 
-wg-billiards-finish-casual = { $player } wins with { $score } { $score ->
-    [one] point
-   *[other] points
+wg-billiards-finish-casual = { $player } перемагає з { $score } { $score ->
+    [one] балом
+    [few] балами
+    [many] балами
+   *[other] бала
 }!
-wg-billiards-finish-tie = It's a tie!
-wg-billiards-finish-rack = { $player } wins the rack!
-wg-billiards-finish-killer = { $player } is the last one standing!
-wg-billiards-finish-cleared = Cleared in { $shots } { $shots ->
-    [one] shot
-   *[other] shots
+wg-billiards-finish-tie = Нічия!
+wg-billiards-finish-rack = { $player } виграє партію!
+wg-billiards-finish-killer = { $player } — останній гравець у грі!
+wg-billiards-finish-cleared = Стіл очищено за { $shots } { $shots ->
+    [one] удар
+    [few] удари
+    [many] ударів
+   *[other] удару
 }!
-wg-billiards-finish-game-over = Game over!
-wg-billiards-finish-scratched = Scratched! Game over.
+wg-billiards-finish-game-over = Гру завершено!
+wg-billiards-finish-scratched = Биток у лузі! Гру завершено.
 
-wg-billiards-popup-your-turn = It's your turn at the billiards table.
-wg-billiards-popup-scratch = { $player } scratches! Ball in hand.
-wg-billiards-popup-scratch-anyone = Scratch! Ball in hand.
-wg-billiards-popup-sunk = { $player } sinks { $count } { $count ->
-    [one] ball
-   *[other] balls
+wg-billiards-popup-your-turn = Ваш хід за більярдним столом.
+wg-billiards-popup-scratch = { $player } забив биток! Биток з руки.
+wg-billiards-popup-scratch-anyone = Биток у лузі! Биток з руки.
+wg-billiards-popup-sunk = { $player } забиває { $count } { $count ->
+    [one] кулю
+    [few] кулі
+    [many] куль
+   *[other] кулі
 }!
-wg-billiards-popup-solids = { $player } takes solids.
-wg-billiards-popup-stripes = { $player } takes stripes.
-wg-billiards-popup-early-eight = { $player } sank the 8 early!
-wg-billiards-popup-eight-spotted = The 8 goes back on the foot spot.
-wg-billiards-popup-life-lost = { $player } loses a life.
-wg-billiards-popup-out = { $player } is out!
-wg-billiards-popup-rerack = Table cleared!
-wg-billiards-popup-too-big = This many tables pushed together is too big to play billiards on.
-wg-billiards-popup-foul-nohit = { $player } hits nothing. Foul, ball in hand.
-wg-billiards-popup-foul-wrongball = { $player } hits the wrong ball first. Foul, ball in hand.
-wg-billiards-popup-jolt = The balls go rolling as the deck lurches!
-wg-billiards-popup-jolt-sunk = The jolt drops { $count } { $count ->
-    [one] ball
-   *[other] balls
+wg-billiards-popup-solids = { $player } грає суцільними кулями.
+wg-billiards-popup-stripes = { $player } грає смугастими кулями.
+wg-billiards-popup-early-eight = { $player } передчасно забив кулю 8!
+wg-billiards-popup-eight-spotted = Кулю 8 повернуто на задню точку.
+wg-billiards-popup-life-lost = { $player } втрачає життя.
+wg-billiards-popup-out = { $player } вибуває!
+wg-billiards-popup-rerack = Стіл очищено!
+wg-billiards-popup-too-big = Стільки з’єднаних столів завеликі для гри в більярд.
+wg-billiards-popup-foul-nohit = { $player } не влучив у жодну кулю. Фол, биток з руки.
+wg-billiards-popup-foul-wrongball = { $player } першим зачепив не ту кулю. Фол, биток з руки.
+wg-billiards-popup-jolt = Кулі покотилися, коли палуба здригнулася!
+wg-billiards-popup-jolt-sunk = Від поштовху забито { $count } { $count ->
+    [one] кулю
+    [few] кулі
+    [many] куль
+   *[other] кулі
 }!

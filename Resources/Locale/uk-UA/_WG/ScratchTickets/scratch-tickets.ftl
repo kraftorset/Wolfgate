@@ -1,44 +1,44 @@
 # What is printed on the card
-wg-scratch-ticket-card-top-prize = WIN UP TO { $amount }!
+wg-scratch-ticket-card-top-prize = ВИГРАЙТЕ ДО { $amount }!
 wg-scratch-ticket-card-match = ×{ $count }
-wg-scratch-ticket-card-key-left = WINNING
-wg-scratch-ticket-card-key-right = SYMBOL
-wg-scratch-ticket-card-game = GAME { $number }
-wg-scratch-ticket-card-serial = No. CPL-{ $serial }
-wg-scratch-ticket-card-dud = NOTHING
-wg-scratch-ticket-card-won = WINNER! This ticket pays { $amount }.
-wg-scratch-ticket-card-lost = Not a winner. Better luck on the next one.
+wg-scratch-ticket-card-key-left = ВИГРАШНІ
+wg-scratch-ticket-card-key-right = СИМВОЛ
+wg-scratch-ticket-card-game = ГРА { $number }
+wg-scratch-ticket-card-serial = № CPL-{ $serial }
+wg-scratch-ticket-card-dud = ПУСТО
+wg-scratch-ticket-card-won = ВИГРАШ! За цим квитком виплатять { $amount }.
+wg-scratch-ticket-card-lost = Не виграв. Хай пощастить наступного разу.
 
-wg-scratch-ticket-mother-lode-title = MOTHER LODE
-wg-scratch-ticket-mother-lode-tagline = MATCH THREE ORES TO WIN
-wg-scratch-ticket-mother-lode-dud = SPOIL
-wg-scratch-ticket-foundry-title = FOUNDRY GOLD
-wg-scratch-ticket-foundry-tagline = FIND THE WINNING INGOT
-wg-scratch-ticket-foundry-dud = SLAG
-wg-scratch-ticket-tycoon-title = THALER TYCOON
-wg-scratch-ticket-tycoon-tagline = MATCH A PAIR IN ANY GAME TO WIN
-wg-scratch-ticket-tycoon-dud = CHANGE
-wg-scratch-ticket-card-small-print-redeem = Cash in at a bank ATM that takes deposits. Void if eaten.
-wg-scratch-ticket-card-small-print-issuer = Caelestinus Prospectors' Lottery
+wg-scratch-ticket-mother-lode-title = МАТЕРИНСЬКА ЖИЛА
+wg-scratch-ticket-mother-lode-tagline = ЗНАЙДІТЬ ТРИ ОДНАКОВІ РУДИ, ЩОБ ВИГРАТИ
+wg-scratch-ticket-mother-lode-dud = ПУСТО
+wg-scratch-ticket-foundry-title = ЗОЛОТО ЛИВАРНІ
+wg-scratch-ticket-foundry-tagline = ЗНАЙДІТЬ ВИГРАШНИЙ ЗЛИТОК
+wg-scratch-ticket-foundry-dud = ШЛАК
+wg-scratch-ticket-tycoon-title = ТАЛЕРНИЙ МАГНАТ
+wg-scratch-ticket-tycoon-tagline = ЗНАЙДІТЬ ПАРУ В БУДЬ-ЯКІЙ ГРІ, ЩОБ ВИГРАТИ
+wg-scratch-ticket-tycoon-dud = ДРІБ’ЯЗОК
+wg-scratch-ticket-card-small-print-redeem = Отримайте виграш у банкоматі, який приймає депозити. Квиток недійсний, якщо його з’їли.
+wg-scratch-ticket-card-small-print-issuer = Лотерея старателів «Caelestinus»
 
-wg-scratch-ticket-examine-fresh = The foil is [color=silver]unscratched[/color].
-wg-scratch-ticket-examine-won = It is a [color=gold]winner[/color], worth { $amount } at an ATM.
-wg-scratch-ticket-examine-lost = It has been scratched and won [color=gray]nothing[/color].
+wg-scratch-ticket-examine-fresh = Фольгу ще не [color=silver]стерто[/color].
+wg-scratch-ticket-examine-won = Це [color=gold]виграшний квиток[/color] на { $amount } у банкоматі.
+wg-scratch-ticket-examine-lost = Фольгу стерто, але виграшу немає: [color=gray]порожньо[/color].
 
-wg-scratch-ticket-pile-no-hand = You need a free hand to pull a ticket out.
+wg-scratch-ticket-pile-no-hand = Щоб узяти квиток, потрібна вільна рука.
 
-wg-scratch-ticket-atm-fresh = The ATM won't read a ticket with its foil still on.
-wg-scratch-ticket-atm-lost = The ATM spits the losing ticket back out.
-wg-scratch-ticket-atm-withdraw-only = This ATM only pays out. Try one that takes deposits.
-wg-scratch-ticket-atm-paid = The ATM takes the ticket and pays { $amount } into your account.
-wg-scratch-ticket-atm-paid-cash = The ATM takes the ticket and pays out { $amount } in cash.
+wg-scratch-ticket-atm-fresh = Банкомат не прийме квиток, доки на ньому є фольга.
+wg-scratch-ticket-atm-lost = Банкомат випльовує невиграшний квиток.
+wg-scratch-ticket-atm-withdraw-only = Цей банкомат лише видає гроші. Спробуйте той, що приймає депозити.
+wg-scratch-ticket-atm-paid = Банкомат забирає квиток і зараховує { $amount } на ваш рахунок.
+wg-scratch-ticket-atm-paid-cash = Банкомат забирає квиток і видає { $amount } готівкою.
 
 # Scratches-to-Win, the ticket seller in the Caelestinus Central bar
-wg-scratch-seller-greeting = Feeling lucky? I've just opened a new roll.
-wg-scratch-seller-farewell = Good luck!
-wg-scratch-seller-prompt-shop = I'll take a ticket.
-wg-scratch-seller-response-shop = How many? I've got singles and packs of ten or twenty.
-wg-scratch-seller-prompt-how = How does it work?
-wg-scratch-seller-response-how = Rub off the silver. On Mother Lode you need three matching ores. For Foundry Gold, look for the winning ingot among your six. Thaler Tycoon gives you three chances to match a pair. That one's got the five million jackpot. Take winning tickets to a bank ATM that accepts deposits.
-wg-scratch-seller-prompt-who = Who are you?
-wg-scratch-seller-response-who = Scratches-to-Win. Bought this roll with my first big win. Figured I'd better sell the rest before I scratched the lot.
+wg-scratch-seller-greeting = Щастить? Я щойно відкрив новий рулон.
+wg-scratch-seller-farewell = Хай щастить!
+wg-scratch-seller-prompt-shop = Дайте мені квиток.
+wg-scratch-seller-response-shop = Скільки? Є по одному, а ще пачки по десять чи двадцять.
+wg-scratch-seller-prompt-how = Як це працює?
+wg-scratch-seller-response-how = Зітріть сріблястий шар. У «Материнській жилі» потрібні три однакові руди. У «Золоті ливарні» знайдіть виграшний злиток серед шести. «Талерний магнат» дає три шанси знайти пару. Там джекпот — п’ять мільйонів. Виграшні квитки віднесіть до банкомата, який приймає депозити.
+wg-scratch-seller-prompt-who = Хто ви?
+wg-scratch-seller-response-who = «Скретч-і-Виграш». Купив цей рулон на свій перший великий виграш. Подумав, що краще продам решту, поки не стер усе сам.

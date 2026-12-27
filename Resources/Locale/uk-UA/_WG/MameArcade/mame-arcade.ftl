@@ -1,71 +1,76 @@
-mame-arcade-title = Retro arcade
-mame-arcade-library-title = Game library
-mame-arcade-library-summary = { $ready } ready · { $incomplete } incomplete · { $zips } { $zips ->
-    [one] zip
-   *[other] zips
-} in your ROM folder
-mame-arcade-empty-library = Your library is empty. This cabinet plays your own MAME sets for the Neo Geo and Capcom's CPS2: import each game's zip, and for Neo Geo games neogeo.zip for the BIOS. They stay on your computer and are never uploaded.
-mame-arcade-no-bios = No Neo Geo BIOS found. Import neogeo.zip, or no Neo Geo game will start.
-mame-arcade-unused-zips = Not a game this cabinet runs: { $zips }
-mame-arcade-search = Search games...
-mame-arcade-ready-only = Ready only
-mame-arcade-cabinet-heading = On this cabinet
-mame-arcade-import = Import ROM zip...
-mame-arcade-open-folder = Open ROM folder
-mame-arcade-refresh = Refresh
-mame-arcade-import-failed = That file isn't a zip.
-mame-arcade-no-games = None of your zips holds a game this cabinet runs yet. Import a Neo Geo or CPS2 game's MAME set, and for Neo Geo games neogeo.zip for the BIOS.
-mame-arcade-game-ready = Ready
-mame-arcade-game-missing = Missing { $count } { $count ->
-    [one] file
-   *[other] files
+mame-arcade-title = Ретроаркада
+mame-arcade-library-title = Бібліотека ігор
+# Ukrainian cardinal forms; preserve the displayed archive count and selector variable count.
+mame-arcade-library-summary = Готово: { $ready } · неповних: { $incomplete } · { $zips } { $zips ->
+    [one] архів
+    [few] архіви
+    [many] архівів
+   *[other] архіву
+} у теці ROM
+mame-arcade-empty-library = Бібліотека порожня. Цей автомат запускає ваші набори MAME для Neo Geo та Capcom CPS2: імпортуйте ZIP-архів кожної гри, а для Neo Geo — також neogeo.zip із BIOS. Файли залишаються на вашому комп’ютері й нікуди не надсилаються.
+mame-arcade-no-bios = BIOS Neo Geo не знайдено. Імпортуйте neogeo.zip, інакше жодна гра Neo Geo не запуститься.
+mame-arcade-unused-zips = Автомат не запускає гру з цього архіву: { $zips }
+mame-arcade-search = Пошук ігор...
+mame-arcade-ready-only = Лише готові
+mame-arcade-cabinet-heading = На цьому автоматі
+mame-arcade-import = Імпортувати ZIP із ROM...
+mame-arcade-open-folder = Відкрити теку ROM
+mame-arcade-refresh = Оновити
+mame-arcade-import-failed = Цей файл не є ZIP-архівом.
+mame-arcade-no-games = У ваших архівах поки немає ігор, які запускає цей автомат. Імпортуйте набір MAME для Neo Geo або CPS2, а для Neo Geo — також neogeo.zip із BIOS.
+mame-arcade-game-ready = Готова
+mame-arcade-game-missing = Бракує { $count } { $count ->
+    [one] файла
+    [few] файлів
+    [many] файлів
+   *[other] файла
 }
-mame-arcade-missing-list = Missing: { $files }
+mame-arcade-missing-list = Бракує: { $files }
 mame-arcade-game-entry = { $title } ({ $year })
 mame-arcade-detail-maker = { $year } · { $maker } · { $board }
 mame-arcade-board-neogeo = Neo Geo
 mame-arcade-board-cps2 = CPS2
-mame-arcade-detail-set = MAME set { $set }
-mame-arcade-detail-clone = MAME set { $set }, a version of { $parent }
-mame-arcade-detail-ready = Ready to play
-mame-arcade-detail-state = You have a save state for this game.
-mame-arcade-play = Play
-mame-arcade-host = Host 2-player
-mame-arcade-host-hint = Hosting lets a second player join at this cabinet. They need the same set and BIOS.
+mame-arcade-detail-set = Набір MAME { $set }
+mame-arcade-detail-clone = Набір MAME { $set }, версія гри { $parent }
+mame-arcade-detail-ready = Готова до запуску
+mame-arcade-detail-state = Для цієї гри є збережений стан.
+mame-arcade-play = Грати
+mame-arcade-host = Створити гру для двох
+mame-arcade-host-hint = Створіть гру, щоб другий гравець міг приєднатися до цього автомата. Йому потрібні той самий набір і BIOS.
 
-mame-arcade-lobby-hosting = { $host } is hosting { $game } for two players.
-mame-arcade-lobby-need-game = { $host } is hosting { $game }. You need the same set and BIOS to join.
-mame-arcade-lobby-waiting = Waiting for a second player to join { $game }...
-mame-arcade-lobby-busy = { $host } and { $guest } are playing { $game }.
-mame-arcade-lobby-join = Join as player 2
-mame-arcade-lobby-cancel = Cancel
+mame-arcade-lobby-hosting = { $host } очікує на другого гравця в грі { $game }.
+mame-arcade-lobby-need-game = { $host } створив гру { $game }. Для приєднання потрібні той самий набір і BIOS.
+mame-arcade-lobby-waiting = Очікування другого гравця для гри { $game }...
+mame-arcade-lobby-busy = { $host } і { $guest } грають у { $game }.
+mame-arcade-lobby-join = Приєднатися другим гравцем
+mame-arcade-lobby-cancel = Скасувати
 
-mame-arcade-loading = Loading { $game }...
-mame-arcade-failed = The cabinet crashed. Open it again to restart.
-mame-arcade-quit = Quit
-mame-arcade-save-state = Save state
-mame-arcade-load-state = Load state
-mame-arcade-state-saved = State saved.
-mame-arcade-no-state = No saved state for this game.
-mame-arcade-seat = { $game } · Player { $seat }, with { $partner } · { $delay } ms input delay
-mame-arcade-waiting-partner = Waiting for the other player...
-mame-arcade-partner-left = The other player left. Player { $seat } stays idle.
-mame-arcade-desynced = The two games went out of sync, so you're playing alone now.
+mame-arcade-loading = Завантаження { $game }...
+mame-arcade-failed = Автомат аварійно завершив роботу. Відкрийте його знову, щоб перезапустити.
+mame-arcade-quit = Вийти
+mame-arcade-save-state = Зберегти стан
+mame-arcade-load-state = Завантажити стан
+mame-arcade-state-saved = Стан збережено.
+mame-arcade-no-state = Для цієї гри немає збереженого стану.
+mame-arcade-seat = { $game } · гравець { $seat }, з { $partner } · затримка вводу { $delay } мс
+mame-arcade-waiting-partner = Очікування іншого гравця...
+mame-arcade-partner-left = Інший гравець вийшов. Гравець { $seat } чекає.
+mame-arcade-desynced = Ігри розсинхронізувалися, тож тепер ви граєте самі.
 
-mame-arcade-showing = { $player } is playing { $game } on this cabinet.
-mame-arcade-cabinet-busy = Someone else started a game on this cabinet first. You can watch it instead.
-mame-arcade-watch = Watch
-mame-arcade-watch-full = Watch (full)
-mame-arcade-stop-watching = Stop watching
-mame-arcade-watching = Watching { $player } play { $game }
-mame-arcade-watch-waiting = Waiting for the picture...
-mame-arcade-watch-ended = The game you were watching ended.
-mame-arcade-spectator-idle = Nothing is on the screen.
-mame-arcade-status-watched = { $status } · { $count } watching
+mame-arcade-showing = { $player } грає в { $game } на цьому автоматі.
+mame-arcade-cabinet-busy = Хтось інший уже запустив гру на цьому автоматі. Ви можете спостерігати.
+mame-arcade-watch = Спостерігати
+mame-arcade-watch-full = Спостерігати (усі місця зайняті)
+mame-arcade-stop-watching = Припинити спостереження
+mame-arcade-watching = Спостерігаєте за грою { $game } гравця { $player }
+mame-arcade-watch-waiting = Очікування зображення...
+mame-arcade-watch-ended = Гра, за якою ви спостерігали, завершилася.
+mame-arcade-spectator-idle = На екрані нічого немає.
+mame-arcade-status-watched = { $status } · глядачів: { $count }
 
 mame-arcade-deck-seat = { $seat }P
-mame-arcade-deck-you = You
-mame-arcade-deck-idle = Not playing
+mame-arcade-deck-you = Ви
+mame-arcade-deck-idle = Не грає
 mame-arcade-deck-a = A
 mame-arcade-deck-b = B
 mame-arcade-deck-c = C
@@ -74,7 +79,7 @@ mame-arcade-deck-key-a = J
 mame-arcade-deck-key-b = K
 mame-arcade-deck-key-c = U
 mame-arcade-deck-key-d = I
-mame-arcade-deck-key-stick = WASD / arrows
+mame-arcade-deck-key-stick = WASD / стрілки
 mame-arcade-deck-start = START
 mame-arcade-deck-coin = COIN
 mame-arcade-deck-key-start = Enter
