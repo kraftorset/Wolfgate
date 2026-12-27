@@ -30,6 +30,7 @@ using Content.Shared.Temperature.Components;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 using Robust.Shared.Map;
 
 namespace Content.IntegrationTests.Tests._WG.InnateOrgans;
@@ -262,7 +263,10 @@ public sealed class OrganDrawbackTest
                 },
             });
             var notes = Descendants(panel).OfType<Label>().Where(label => label.HasStyleClass("LabelSubText") && label.Visible).Select(label => label.Text).ToList();
-            Assert.That(notes, Has.Member("In the left arm. Give plasma. Oxygen poisons them."));
+            var arm = Loc.GetString("wg-organ-place-leftarm").ToLower();
+            var placement = Loc.GetString("wg-organ-note-place", ("place", arm));
+            var plasmaNote = Loc.GetString("wg-organ-note-plasma-lungs");
+            Assert.That(notes, Has.Member($"{placement} {plasmaNote}"));
             Assert.That(notes.Count(note => note is "" or null), Is.Zero);
             ent.DeleteEntity(lungs);
             ent.DeleteEntity(heart);
