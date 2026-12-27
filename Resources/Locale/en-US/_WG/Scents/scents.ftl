@@ -1,4 +1,6 @@
 wg-body-scent-line = [color=#b7a6cf]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BASIC($target, "smell", "smells") } of { $notes }.[/color]
+wg-body-scent-list-pair = { $first } and { $last }
+wg-body-scent-list-many = { $earlier }, and { $last }
 wg-body-scent-faint = a trace of { $note }
 wg-body-scent-strong = strong { $note }
 wg-body-scent-noticed = You smell { $note }.

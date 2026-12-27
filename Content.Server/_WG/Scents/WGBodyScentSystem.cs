@@ -16,7 +16,6 @@ using Content.Shared.Examine;
 using Content.Shared.GameTicking;
 using Content.Shared.Humanoid;
 using Content.Shared.Interaction;
-using Content.Shared.Localizations;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Popups;
@@ -276,8 +275,16 @@ public sealed partial class WGBodyScentSystem : EntitySystem
         if (notes.Count == 0)
             return;
 
-        var names = notes.Select(pair => Describe(pair.Note, pair.Level)).ToList();
-        args.PushMarkup(Loc.GetString("wg-body-scent-line", ("target", ent.Owner), ("notes", ContentLocalizationManager.FormatList(names))), -2);
+        var names = notes.Select(pair => Describe(pair.Note, pair.Level)).ToArray();
+        var formatted = names.Length switch
+        {
+            1 => names[0],
+            2 => Loc.GetString("wg-body-scent-list-pair", ("first", names[0]), ("last", names[1])),
+            _ => Loc.GetString("wg-body-scent-list-many",
+                ("earlier", string.Join(", ", names, 0, names.Length - 1)),
+                ("last", names[^1])),
+        };
+        args.PushMarkup(Loc.GetString("wg-body-scent-line", ("target", ent.Owner), ("notes", formatted)), -2);
     }
 
     private string Describe(WGScentNotePrototype note, float level)

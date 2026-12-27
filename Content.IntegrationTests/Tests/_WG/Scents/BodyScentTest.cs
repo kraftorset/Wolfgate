@@ -1,4 +1,5 @@
 #nullable enable
+using System.Globalization;
 using System.Linq;
 using System.Numerics;
 using Content.IntegrationTests.Pair;
@@ -16,6 +17,7 @@ using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction.Events;
 using Content.Shared.Inventory;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Localization;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 
@@ -96,7 +98,7 @@ public sealed class BodyScentTest
             Assert.That(Smelled(nose), Is.EqualTo(new[] { "WGScentJasmine", "WGScentBlood" }), "A keen nose isn't fooled.");
 
             var text = server.System<ExamineSystemShared>().GetExamineText(body, human).ToString();
-            Assert.That(text, Does.Contain("smells of jasmine."));
+            Assert.That(text, Does.Contain(Loc.GetString("wg-scent-note-jasmine")));
 
             server.System<SharedTransformSystem>().SetCoordinates(human, at.Offset(new Vector2(3, 0)));
             server.System<SharedTransformSystem>().SetCoordinates(nose, at.Offset(new Vector2(0, 3)));
@@ -108,6 +110,46 @@ public sealed class BodyScentTest
 
             scents.Add(body, "WGScentSex", 1f);
             Assert.That(scents.Level(body, "WGScentSex"), Is.Zero, "Nobody without the opt-in smells of it.");
+        });
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
+    public async Task MultipleNotesUseTheCurrentLanguage()
+    {
+        await using var pair = await PoolManager.GetServerClient();
+        var server = pair.Server;
+        var ent = server.EntMan;
+        var at = await Air(pair);
+        await server.WaitAssertion(() =>
+        {
+            var loc = server.ResolveDependency<ILocalizationManager>();
+            var previous = loc.DefaultCulture!;
+            try
+            {
+                loc.DefaultCulture = CultureInfo.GetCultureInfo("uk-UA");
+                var scents = server.System<WGBodyScentSystem>();
+                var body = ent.SpawnAttachedTo("WGTestScentBody", at);
+                var viewer = ent.SpawnAttachedTo("MobHuman", at.Offset(new Vector2(1, 0)));
+                var examine = server.System<ExamineSystemShared>();
+
+                scents.Add(body, "WGScentFuel", 0.65f);
+                scents.Add(body, "WGScentCoffee", 0.55f);
+                var two = examine.GetExamineText(body, viewer).ToString();
+                Assert.That(two, Does.Contain("паливом і кавою."));
+
+                scents.Add(body, "WGScentGarlic", 0.45f);
+                var three = examine.GetExamineText(body, viewer).ToString();
+                Assert.That(three, Does.Contain("паливом, кавою і часником."));
+
+                loc.DefaultCulture = CultureInfo.GetCultureInfo("en-US");
+                var english = examine.GetExamineText(body, viewer).ToString();
+                Assert.That(english, Does.Contain("fuel, coffee, and garlic."));
+            }
+            finally
+            {
+                loc.DefaultCulture = previous;
+            }
         });
         await pair.CleanReturnAsync();
     }

@@ -1,4 +1,6 @@
 wg-body-scent-line = [color=#b7a6cf]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BASIC($target, "пахнуть", "пахне") } { $notes }.[/color]
+wg-body-scent-list-pair = { $first } і { $last }
+wg-body-scent-list-many = { $earlier } і { $last }
 wg-body-scent-faint = ледь відчутно { $note }
 wg-body-scent-strong = сильно { $note }
 wg-body-scent-noticed = Пахне { $note }.
