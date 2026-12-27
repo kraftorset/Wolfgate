@@ -172,6 +172,7 @@ in the upstream `_Mono` lore, factions and star system pages.
 - [`Resources/Prototypes/_Mono/Entities/Structures/Machines/Computers/tsf_comm_computer.yml`](../../../Resources/Prototypes/_Mono/Entities/Structures/Machines/Computers/tsf_comm_computer.yml): the UN name
 - [`Resources/Prototypes/_Mono/Entities/Structures/Machines/vault_server.yml`](../../../Resources/Prototypes/_Mono/Entities/Structures/Machines/vault_server.yml): the UN name; was "Solarian"
 - [`Resources/Prototypes/_Mono/Guidebook/factions.yml`](../../../Resources/Prototypes/_Mono/Guidebook/factions.yml)
+  - localized navigation title
   - the faction pages moved to the lore book
   - the ADS guide stays in the guidebook under WGFactionsGuide; its lore page is here
   - the people who fly no flag

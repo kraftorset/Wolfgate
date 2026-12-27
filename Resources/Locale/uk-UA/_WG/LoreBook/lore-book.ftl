@@ -35,6 +35,22 @@ wg-lore-entry-forbidden = Заборонене
 wg-lore-entry-guide = Книга лору
 wg-lore-entry-factions-guide = Фракції
 
+wg-lore-entry-factions = Фракції
+wg-lore-entry-tsfmc = Морська піхота ТСФ
+wg-lore-entry-pdv = Авангард Династії Фаетон
+wg-lore-entry-tsfmc-sop = Порядок дій
+wg-lore-entry-tsfmc-structure = Структура
+wg-lore-entry-tsfmc-brigade = 21-ша бригада
+wg-lore-entry-tsfmc-ranks = Звання
+wg-lore-entry-tsfmc-culture = Культура
+wg-lore-entry-ussp = ССП
+wg-lore-entry-ussp-sop = Порядок дій
+wg-lore-entry-ussp-overview = Союз Радянських Соціалістичних Планет
+wg-lore-entry-viper-group = Група «Вайпер»
+wg-lore-entry-mmc = Виробничий концерн «Мієйо»
+wg-lore-entry-caelestinus = Целестінус
+wg-lore-entry-underground = «Брудний Грааль»
+
 # Lines the book writes into its own pages once it has been read too closely.
 wg-lore-book-whisper-1 = ти вже читав цю сторінку
 wg-lore-book-whisper-2 = воно не далі. воно внизу

@@ -1,26 +1,25 @@
-  # Automated Defense System
+  # Автоматизована система оборони
 
-  The [color=#9B4DFF]Automated Defense System[/color] (ADS) is the pre-Fracture silicon fleet whose derelict hulls drift through the sector. Some of them are awake. They are organised, they hold ground, and they follow their directives to the letter. On the sector map they are [color=#9B4DFF]purple[/color]. Its history is in the lore book: [The Automated Defense System](lore:WGLoreAds).
+  [color=#9B4DFF]Автоматизована система оборони[/color] (ADS) — флот машин із часів до Розколу. Його покинуті кораблі дрейфують сектором. Деякі прокинулися. Вони діють злагоджено, утримують територію й дослівно виконують свої директиви. На мапі сектора їх позначено [color=#9B4DFF]фіолетовим[/color]. Історію флоту викладено в книзі лору в розділі [«Автоматизована система оборони»](lore:WGLoreAds).
 
-  ## What It Does
+  ## Як діє ADS
 
-  - [color=#9B4DFF]Nodes[/color] are Nebula hulls holding a cell as gun platforms. They never leave their cell. Each is crewed by bare automatons, no suits or armour, and carries ADS repair tools and energy weapons worth boarding for.
-  - [color=#9B4DFF]Sentinels[/color] circle their node. [color=#9B4DFF]Sweeps[/color] fly fixed routes through ADS space. Both give up once they are out of it.
-  - [color=#9B4DFF]Interdictors[/color] close on a crewed ship that lingers in ADS space to query it, or sail out to contest a cell another faction holds.
-  - The ADS is at war with the TSF, the Vanguard and the Ashfall Reavers. Their warships fight it on sight. A player ship is fired on only if it declares itself a threat, fires on the ADS or keeps mining ADS asteroids after a warning.
+  - [color=#9B4DFF]Вузли[/color] — кораблі класу Nebula, що утримують комірку як вогневі платформи. Вони не залишають своїх комірок. Екіпаж складається з автоматів без скафандрів і броні. На борту є ремонтні інструменти ADS та енергетична зброя.
+  - [color=#9B4DFF]Вартові[/color] облітають свій вузол. [color=#9B4DFF]Патрулі[/color] літають визначеними маршрутами в просторі ADS. За його межами вони припиняють переслідування.
+  - [color=#9B4DFF]Перехоплювачі[/color] зближуються з пілотованими суднами, які затрималися в просторі ADS, щоб викликати їх на зв’язок. Вони також вилітають оспорювати комірки, які утримує інша фракція.
+  - ADS воює з ТСФ, Авангардом і рейверами «Ешфол». Їхні військові кораблі відкривають по ній вогонь, щойно помітять. По кораблю гравців ADS стріляє, лише якщо той оголосить себе загрозою, відкриє вогонь по ADS або після попередження продовжить видобуток на її астероїдах.
 
-  ## The Directives
+  ## Директиви
 
-  - **Disarmament.** The ADS disables, it does not kill. Its ships stop firing once yours is combat-ineffective. Nobody is hunted, boarded or chased across the sector.
-  - **Asset preservation.** The ADS never claims, contests or blockades a cell that holds a station. Every station stays a safe harbour.
-  - **Resource protection.** Asteroids in ADS space are protected. Mine one and you are warned. Stop and you are left alone. Keep mining and you are logged as a threat, whatever you told a query, and any ADS sweep that can reach you turns on you.
+  - **Роззброєння.** ADS виводить кораблі з ладу й припиняє вогонь, щойно вони втрачають боєздатність. Вона не добиває екіпажі, не йде на абордаж і не переслідує нікого через увесь сектор.
+  - **Збереження об’єктів.** ADS не захоплює, не оспорює й не блокує комірок зі станціями. Усі станції залишаються безпечними гаванями.
+  - **Захист ресурсів.** Астероїди в просторі ADS перебувають під охороною. За видобуток спершу попереджають. Якщо зупинитеся, вас залишать у спокої. Якщо продовжите, вас позначать як загрозу, незалежно від відповіді на виклик. По вас відкриє вогонь будь-який патруль ADS у межах досяжності.
 
-  ## How to Deal with It
+  ## Як поводитися з ADS
 
-  1. Answer the query. An ADS ship hails every ship inside its exclusion zone and asks whether it is a threat. Answer NO and it leaves you alone. Answer YES, or fire on any ADS ship, and its guns turn on you. A ship that does not answer is asked again a few minutes later.
-  2. A ship that lingers in ADS space has an interdictor sent to query it. It holds beside you, asks, and flies on.
-  3. To break a node, put its Nebula out of the fight. Its cells go free, its sentinels lose their anchor and the bounty is paid to those who hit it.
-  4. A sentinel is a single Wyrm. A sweep or an interdictor is a Wyrm with a Razor fighter flying escort. Destroy the Wyrm and the Razor turns for home. Destroying a sweep frees the cell it died in, and all of them pay a bounty.
-  5. Stand off and let the machines and the Reavers bleed each other if you would rather not fight either.
-  6. At Overrun the ADS wakes a Wyvern [color=#9B4DFF]dreadnought[/color] that hunts the Reavers' strongholds; destroy it and the ADS goes dormant for the rest of the round.
-
+  1. Відповідайте на виклик. Корабель ADS питає кожне судно в закритій зоні, чи становить воно загрозу. Відповідь «Ні» дає змогу продовжити шлях. Якщо відповісте «Так» або обстріляєте корабель ADS, вона відкриє вогонь. Якщо промовчите, вона повторить виклик за кілька хвилин.
+  2. Якщо затримаєтеся в просторі ADS, до вас пошлють перехоплювач. Він стане поруч, поставить запитання й полетить далі.
+  3. Щоб ліквідувати вузол, виведіть з ладу його Nebula. Комірки звільняться, вартові втратять прив’язку до вузла, а ті, хто влучив у корабель, отримають винагороду.
+  4. Вартовий — одиночний Wyrm. Патруль чи перехоплювач — Wyrm у супроводі винищувача Razor. Якщо знищити Wyrm, Razor повернеться на базу. Знищення патруля звільняє комірку, у якій він загинув. За ці кораблі виплачують винагороду.
+  5. Якщо не хочете воювати ні з машинами, ні з рейверами, тримайтеся осторонь, поки вони виснажують одне одного.
+  6. На стадії «Навала» ADS будить [color=#9B4DFF]дредноут[/color] класу «Віверна», який полює на фортеці рейверів. Після його знищення ADS згасає до кінця раунду.

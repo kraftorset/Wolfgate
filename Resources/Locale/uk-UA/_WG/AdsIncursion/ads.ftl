@@ -61,7 +61,7 @@ wg-ads-tier-1 = Прокидається
 wg-ads-tier-2 = Активний
 wg-ads-tier-3 = Тривога
 wg-ads-tier-4 = Укріплений
-wg-ads-tier-5 = Перенасичений
+wg-ads-tier-5 = Навала
 
 wg-ads-tier-rising = Загроза Автоматизованої системи оборони зростає: {$tier}. Утримується { $nodes ->
         [one] {$nodes} вузол
@@ -347,7 +347,7 @@ cmd-wg_ads-status-regroup-due = Вузлів немає. Система ADS зн
 cmd-wg_ads-status-founding-overdue = Вузлів немає. Час заснування настав; спроба повторюється щохвилини, доки не знайдеться придатна клітинка. Виконай wg_ads found, щоб поставити зараз.
 cmd-wg_ads-status-founding-untimed = Вузлів немає, а відлік до заснування ще не почався. Виконай wg_ads found, щоб поставити зараз.
 cmd-wg_ads-status-finished = Системі ADS кінець: її дредноут знищено. У цьому раунді нічого не засновується, не запускається й не надсилається; те, що лишилося, б'ється до знищення. Виконай wg_ads clear, щоб прибрати.
-cmd-wg_ads-status-dreadnought-due = На рівні Overrun: дредноут активується через {$seconds} с, щойно біля якогось вузла буде вільний простір.
+cmd-wg_ads-status-dreadnought-due = На рівні «Навала»: дредноут активується через {$seconds} с, щойно біля якогось вузла буде вільний простір.
 cmd-wg_ads-status-dreadnought-hunting = Дредноут {$uid} полює на {$target}, відстань {$range} км, у вильоті {$seconds} с.
 cmd-wg_ads-status-dreadnought-holding = Дредноут {$uid} чекає біля {$target}, твердинь Reavers немає, відстань {$range} км, у вильоті {$seconds} с.
 cmd-wg_ads-status-deployment-out = Триває розгортання; наступне заснування чекає, доки воно прибуде або буде зупинене.

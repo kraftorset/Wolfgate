@@ -491,14 +491,22 @@ A bad parameter is a 400 `{ "error": "bad_request", "message" }`.
 - [`Resources/Locale/uk-UA/_NF/guidebook/guides.ftl`](../../../Resources/Locale/uk-UA/_NF/guidebook/guides.ftl): server name
 - [`Resources/Locale/uk-UA/guidebook/guidebook.ftl`](../../../Resources/Locale/uk-UA/guidebook/guidebook.ftl): matches the Title Case entry name
 - [`Resources/Locale/uk-UA/guidebook/guides.ftl`](../../../Resources/Locale/uk-UA/guidebook/guides.ftl): Title Case entry name
-- [`Resources/Prototypes/_CE/Guidebook/flight.yml`](../../../Resources/Prototypes/_CE/Guidebook/flight.yml): Markdown page
+- [`Resources/Prototypes/_CE/Guidebook/flight.yml`](../../../Resources/Prototypes/_CE/Guidebook/flight.yml)
+  - localized navigation title
+  - Markdown page
 - [`Resources/Prototypes/_DV/Guidebook/species.yml`](../../../Resources/Prototypes/_DV/Guidebook/species.yml): Markdown page
 - [`Resources/Prototypes/_FarHorizons/Guidebook/engineering.yml`](../../../Resources/Prototypes/_FarHorizons/Guidebook/engineering.yml): Markdown page
 - [`Resources/Prototypes/_Goobstation/Guidebook/engineering.yml`](../../../Resources/Prototypes/_Goobstation/Guidebook/engineering.yml): Markdown page
-- [`Resources/Prototypes/_Mono/Guidebook/basics.yml`](../../../Resources/Prototypes/_Mono/Guidebook/basics.yml): Markdown page
+- [`Resources/Prototypes/_Mono/Guidebook/basics.yml`](../../../Resources/Prototypes/_Mono/Guidebook/basics.yml)
+  - localized navigation title
+  - Markdown page
 - [`Resources/Prototypes/_Mono/Guidebook/creatures.yml`](../../../Resources/Prototypes/_Mono/Guidebook/creatures.yml): Markdown page
-- [`Resources/Prototypes/_Mono/Guidebook/economy.yml`](../../../Resources/Prototypes/_Mono/Guidebook/economy.yml): Markdown page
-- [`Resources/Prototypes/_Mono/Guidebook/factions.yml`](../../../Resources/Prototypes/_Mono/Guidebook/factions.yml): Markdown page
+- [`Resources/Prototypes/_Mono/Guidebook/economy.yml`](../../../Resources/Prototypes/_Mono/Guidebook/economy.yml)
+  - localized navigation title
+  - Markdown page
+- [`Resources/Prototypes/_Mono/Guidebook/factions.yml`](../../../Resources/Prototypes/_Mono/Guidebook/factions.yml)
+  - Markdown page
+  - localized navigation title
 - [`Resources/Prototypes/_Mono/Guidebook/gunnery.yml`](../../../Resources/Prototypes/_Mono/Guidebook/gunnery.yml)
   - Markdown page
   - an everyday word, so mentions of it don't link here

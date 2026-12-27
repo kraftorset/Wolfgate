@@ -35,6 +35,22 @@ wg-lore-entry-forbidden = Forbidden
 wg-lore-entry-guide = Lore Book
 wg-lore-entry-factions-guide = Factions
 
+wg-lore-entry-factions = Factions
+wg-lore-entry-tsfmc = TSFMC
+wg-lore-entry-pdv = PDV
+wg-lore-entry-tsfmc-sop = S.O.P.
+wg-lore-entry-tsfmc-structure = Structure
+wg-lore-entry-tsfmc-brigade = 21st Brigade
+wg-lore-entry-tsfmc-ranks = Ranks
+wg-lore-entry-tsfmc-culture = Culture
+wg-lore-entry-ussp = USSP
+wg-lore-entry-ussp-sop = S.O.P
+wg-lore-entry-ussp-overview = Union of Soviet Socialist Planets
+wg-lore-entry-viper-group = The Viper Group
+wg-lore-entry-mmc = Mieyo Manufacturing Concern
+wg-lore-entry-caelestinus = Caelestinus
+wg-lore-entry-underground = The Filthy Grail
+
 # Lines the book writes into its own pages once it has been read too closely.
 wg-lore-book-whisper-1 = you have read this page before
 wg-lore-book-whisper-2 = it is not further out. it is underneath

@@ -1,5 +1,5 @@
 - type: guideEntry
   id: BeginnerGuide
-  name: Beginner's Guide
+  name: guide-entry-wg-beginner # WOLFGATE(Guidebook): localized navigation title
   text: "/ServerInfo/_Mono/Guidebook/BeginnerGuide.md" # WOLFGATE(Guidebook): Markdown page
   priority: 2

@@ -20,3 +20,9 @@ guide-entry-monolith-rule-conflict-one-random-deathmatch = Conflict Rule 1 - Ran
 guide-entry-monolith-rule-conflict-two-new-life = Conflict Rule 2 - New Life
 guide-entry-monolith-rule-conflict-three-fair-play = Conflict Rule 3 - Demands and Piracy
 guide-entry-monolith-rule-conflict-four-port-striking = Conflict Rule 4 - Outpost Striking
+
+guide-entry-wg-flight = Flight
+guide-entry-wg-beginner = Beginner's Guide
+guide-entry-wg-industrial-components = Industrial Components
+guide-entry-wg-smuggling = Smuggling
+guide-entry-wg-defusal = Defusal

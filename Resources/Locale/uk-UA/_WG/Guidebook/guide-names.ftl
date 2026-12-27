@@ -20,3 +20,9 @@ guide-entry-monolith-rule-conflict-one-random-deathmatch = Конфліктне 
 guide-entry-monolith-rule-conflict-two-new-life = Конфліктне правило 2 - Нове життя
 guide-entry-monolith-rule-conflict-three-fair-play = Конфліктне правило 3 - Вимоги і піратство
 guide-entry-monolith-rule-conflict-four-port-striking = Конфліктне правило 4 - Удар по аванпосту
+
+guide-entry-wg-flight = Політ
+guide-entry-wg-beginner = Посібник новачка
+guide-entry-wg-industrial-components = Промислові компоненти
+guide-entry-wg-smuggling = Контрабанда
+guide-entry-wg-defusal = Знешкодження вибухівки
