@@ -1,31 +1,31 @@
 # Marines (WGCrewMarine): said along with the common lines.
 
-wg-crew-bark-marine-struck-1 = Good hit, Boss! Again?
-wg-crew-bark-marine-struck-2 = Hits harder than the last boarders, Boss.
-wg-crew-bark-marine-struck-3 = Thanks for the practice, Boss!
-wg-crew-bark-marine-struck-4 = Chin up. Right, Boss!
+wg-crew-bark-marine-struck-1 = Гарний удар, шефе! Ще раз?
+wg-crew-bark-marine-struck-2 = Сильніше, ніж ті, хто востаннє йшов на абордаж, шефе.
+wg-crew-bark-marine-struck-3 = Дякую за тренування, шефе!
+wg-crew-bark-marine-struck-4 = Підборіддя вище. Є, шефе!
 
-wg-crew-bark-marine-attacked-1 = Get your hands off me!
-wg-crew-bark-marine-attacked-2 = Back off!
+wg-crew-bark-marine-attacked-1 = Руки геть!
+wg-crew-bark-marine-attacked-2 = Відійди!
 
-wg-crew-bark-marine-greet-boss-1 = Deck's secure, Boss.
-wg-crew-bark-marine-greet-boss-2 = No trouble on my watch, Boss.
-wg-crew-bark-marine-greet-boss-3 = Marine detail, all present, Boss!
+wg-crew-bark-marine-greet-boss-1 = Палуба під контролем, шефе.
+wg-crew-bark-marine-greet-boss-2 = На моїй вахті все спокійно, шефе.
+wg-crew-bark-marine-greet-boss-3 = Загін морпіхів у повному складі, шефе!
 
-wg-crew-bark-marine-greet-guest-1 = Keep your hands where I can see them, please.
-wg-crew-bark-marine-greet-guest-2 = Move along, friend.
+wg-crew-bark-marine-greet-guest-1 = Тримайте руки так, щоб я їх бачив.
+wg-crew-bark-marine-greet-guest-2 = Проходьте, будь ласка.
 
-wg-crew-bark-marine-greet-barred-1 = You're not cleared for this ship. Out.
-wg-crew-bark-marine-greet-barred-2 = One wrong step and you're in the brig.
+wg-crew-bark-marine-greet-barred-1 = У вас немає доступу на цей корабель. На вихід.
+wg-crew-bark-marine-greet-barred-2 = Ще крок, і підете під арешт.
 
-wg-crew-bark-marine-idle-1 = Left, right, left. Turn. Left, right, left.
-wg-crew-bark-marine-idle-2 = That loose plate clicks every time I walk past.
-wg-crew-bark-marine-idle-3 = Can't hear a thing in this helmet.
-wg-crew-bark-marine-idle-4 = Who's got the next watch?
-wg-crew-bark-marine-idle-5 = These boots took a week to break in.
+wg-crew-bark-marine-idle-1 = Лівою, правою, лівою. Поворот. Лівою, правою, лівою.
+wg-crew-bark-marine-idle-2 = Ця розхитана плита клацає щоразу, коли я проходжу.
+wg-crew-bark-marine-idle-3 = У цьому шоломі нічого не чути.
+wg-crew-bark-marine-idle-4 = Хто на наступній вахті?
+wg-crew-bark-marine-idle-5 = Поки розносилися ці черевики, минув тиждень.
 
-wg-crew-bark-marine-fight-1 = Marines, on me!
-wg-crew-bark-marine-fight-2 = Weapons free on the intruder!
+wg-crew-bark-marine-fight-1 = Морпіхи, за мною!
+wg-crew-bark-marine-fight-2 = Вогонь по порушнику дозволено!
 
-wg-crew-bark-marine-healed-1 = Thanks, I'll take it from here.
-wg-crew-bark-marine-healed-2 = Back in the fight!
+wg-crew-bark-marine-healed-1 = Дякую, далі я впораюся.
+wg-crew-bark-marine-healed-2 = Знову до бою!
