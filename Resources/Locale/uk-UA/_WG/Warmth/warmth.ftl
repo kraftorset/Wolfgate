@@ -1,29 +1,39 @@
-wg-warmth-here = Here { $celsius }°C
-wg-warmth-here-vacuum = Here: vacuum
-wg-warmth-near = Near warmth
+wg-warmth-here = Навколо { $celsius } °C
+wg-warmth-here-vacuum = Навколо вакуум
+wg-warmth-near = Поруч джерело тепла
 
-wg-warmth-feel-freezing = Freezing
-wg-warmth-feel-cold = Cold
-wg-warmth-feel-chilly = Chilly
-wg-warmth-feel-comfortable = Comfortable
-wg-warmth-feel-warm = Warm
-wg-warmth-feel-hot = Hot
-wg-warmth-feel-overheating = Overheating
+wg-warmth-feel-freezing = Замерзання
+wg-warmth-feel-cold = Холодно
+wg-warmth-feel-chilly = Прохолодно
+wg-warmth-feel-comfortable = Комфортно
+wg-warmth-feel-warm = Тепло
+wg-warmth-feel-hot = Спекотно
+wg-warmth-feel-overheating = Перегрів
 
-wg-warmth-cold-start = You're getting dangerously cold. Get warm: a fire, shelter or a coat.
-wg-warmth-heat-start = You're overheating. Get out of the heat.
-wg-warmth-cold-sign-1 = You shiver uncontrollably.
-wg-warmth-cold-sign-2 = Your fingers are numb with cold.
-wg-warmth-cold-sign-3 = Your teeth chatter.
-wg-warmth-heat-sign-1 = Sweat pours down your face.
-wg-warmth-heat-sign-2 = You feel dizzy from the heat.
-wg-warmth-heat-sign-3 = Your clothes cling to you, soaked with sweat.
-wg-warmth-sweat-others = { CAPITALIZE(THE($target)) } is drenched in sweat.
+wg-warmth-cold-start = Вам небезпечно холодно. Зігрійтеся біля вогню, зайдіть в укриття або надягніть теплий одяг.
+wg-warmth-heat-start = Ви перегріваєтеся. Відійдіть від джерела тепла.
+wg-warmth-cold-sign-1 = Ви нестримно тремтите.
+wg-warmth-cold-sign-2 = У вас німіють пальці від холоду.
+wg-warmth-cold-sign-3 = У вас цокотять зуби.
+wg-warmth-heat-sign-1 = По обличчю стікає піт.
+wg-warmth-heat-sign-2 = Від спеки паморочиться в голові.
+wg-warmth-heat-sign-3 = Змоклий від поту одяг липне до тіла.
+wg-warmth-sweat-others = З персонажа «{ CAPITALIZE(THE($target)) }» піт ллється струмками.
 
-wg-warmth-examine-soaked = [color=lightblue]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } soaking wet.[/color]
-wg-warmth-examine-damp = [color=lightblue]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } damp.[/color]
+wg-warmth-examine-soaked = [color=lightblue]{ CAPITALIZE(SUBJECT($target)) } { GENDER($target) ->
+    [male] промок
+    [female] промокла
+    [epicene] промокли
+   *[other] промокло
+} наскрізь.[/color]
+wg-warmth-examine-damp = [color=lightblue]{ CAPITALIZE(SUBJECT($target)) } трохи { GENDER($target) ->
+    [male] змок
+    [female] змокла
+    [epicene] змокли
+   *[other] змокло
+}.[/color]
 
-wg-warmth-clothing-warm-to = [color=lightblue]On its own, keeps you warm down to about { $celsius }°C in still, dry air.[/color]
-wg-warmth-clothing-deep-cold = [color=lightblue]Keeps you warm even in deep cold.[/color]
-wg-warmth-clothing-heat-shield = [color=orange]Shields you from heat.[/color]
-wg-warmth-clothing-heat-trap = [color=orange]Holds heat in: you overheat sooner in hot air.[/color]
+wg-warmth-clothing-warm-to = [color=lightblue]Гріє без додаткового одягу до температури приблизно { $celsius } °C у сухому нерухомому повітрі.[/color]
+wg-warmth-clothing-deep-cold = [color=lightblue]Гріє навіть за сильного морозу.[/color]
+wg-warmth-clothing-heat-shield = [color=orange]Захищає від спеки.[/color]
+wg-warmth-clothing-heat-trap = [color=orange]Утримує тепло. У спекотному повітрі ви швидше перегріваєтеся.[/color]
