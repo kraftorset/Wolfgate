@@ -6,7 +6,7 @@ The STNP splash and menu stamp, window badges, icons and changelog tab. Run
 next to it. `Resources/manifest.yml` selects the icons, stamp and initial window title. All generators use Pillow.
 The splash background stays black because the engine hard-codes it. The module also tracks the earlier rebrand
 from Monolith in the repository README, the MOTD and localized strings. `Resources/Changelog/Monolith.yml`
-stays as history but is `AdminOnly`, so players no longer see its tab.
+stays as history but is hidden by `ChangelogManager.HiddenChangelogs` for players and staff.
 
 `WGWindowBranding.Apply(window)` brands a window's title bar: the clean lettering (`wordmark.png`) and six-bar mark beside
 the header buttons (they step aside on narrow windows) and the
@@ -35,6 +35,7 @@ the badge above is already there), and `WGBrandingFooter` adds a logo strip as t
 
 ### Integration tests
 
+- [`Content.IntegrationTests/Tests/_WG/Branding/ChangelogTabsTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Branding/ChangelogTabsTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Branding/WindowBrandingTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Branding/WindowBrandingTest.cs)
 
 ### Localization
@@ -69,6 +70,9 @@ the badge above is already there), and `WGBrandingFooter` adds a logo strip as t
 
 ## Non-modular edits
 
+- [`Content.Client/Changelog/ChangelogManager.cs`](../../Changelog/ChangelogManager.cs)
+  - files kept as history that nobody is shown, staff included
+  - not loaded, so it has no tab
 - [`Content.Client/Lathe/UI/LatheMenu.xaml.cs`](../../Lathe/UI/LatheMenu.xaml.cs): Wolfgate title bar
 - [`Content.Client/MainMenu/UI/MainMenuControl.xaml.cs`](../../MainMenu/UI/MainMenuControl.xaml.cs): Wolfgate logo
 - [`Content.Client/Shuttles/UI/RadarConsoleWindow.xaml.cs`](../../Shuttles/UI/RadarConsoleWindow.xaml.cs): Wolfgate title bar
@@ -78,7 +82,7 @@ the badge above is already there), and `WGBrandingFooter` adds a logo strip as t
   - link to the contributor guidelines
   - rebrand contributing section
   - reworded license section for Wolfgate branding
-- [`Resources/Changelog/Monolith.yml`](../../../Resources/Changelog/Monolith.yml): Monolith's changelog is kept as history; only admins see its tab
+- [`Resources/Changelog/Monolith.yml`](../../../Resources/Changelog/Monolith.yml): Monolith's changelog is kept as history; ChangelogManager skips it, so it has no tab
 - [`Resources/ConfigPresets/_Mono/monolithCore.toml`](../../../Resources/ConfigPresets/_Mono/monolithCore.toml): was Monolith motd
 - [`Resources/Locale/en-US/_NF/adventure/adventure.ftl`](../../../Resources/Locale/en-US/_NF/adventure/adventure.ftl): Wolfgate's name instead of Monolith's
 - [`Resources/Locale/en-US/_NF/holiday/holiday-greet.ftl`](../../../Resources/Locale/en-US/_NF/holiday/holiday-greet.ftl): Wolfgate's birthday instead of Monolith's
