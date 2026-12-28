@@ -1,111 +1,125 @@
-## Mapping screen: Link mode (signal links, device lists, access)
+## Режим «З’єднання»: сигнали, списки пристроїв і доступ
 
-wg-mapping-screen-mode-link = Link
-wg-mapping-screen-mouse-link = Signals: click a source, then a sink to pick ports; right click a sink to unlink. Devices: click an air alarm or other list, then click devices to add or remove them, or drag a box to add them all. Access: click a door or other reader. Alarms: click a vent, scrubber, sensor or air alarm to set its alarm thresholds. Tab: next tool.
-wg-mapping-screen-layer-links = Links (signals, device lists)
-wg-mapping-screen-layer-links-count = {$links ->
-    [one] 1 signal link
-   *[other] {$links} signal links
-} and {$lists ->
-    [one] 1 device list
-   *[other] {$lists} device lists
-} on this level.
-wg-mapping-screen-layer-links-none = Nothing to draw: no signal links or device lists on this level yet. Wire some in Link mode (9).
-wg-mapping-screen-key-WGMappingLinkCycle = Link mode: next tool (signals, devices, access, alarms)
+wg-mapping-screen-mode-link = З’єднання
+wg-mapping-screen-mouse-link = Сигнали: клацніть джерело, потім приймач і виберіть порти. Права кнопка на приймачі роз’єднує його. Пристрої: виберіть повітряну тривогу чи інший список. Клацайте пристрої, щоб додавати й вилучати їх, або виділіть ділянку, щоб додати всі. Доступ: клацніть двері чи інший зчитувач. Тривоги: клацніть вентиляційний отвір, скрубер, датчик чи повітряну тривогу. Tab перемикає інструмент.
+wg-mapping-screen-layer-links = З’єднання (сигнали й списки пристроїв)
+wg-mapping-screen-layer-links-count = На рівні: {$links ->
+    [one] {$links} сигнальне з’єднання
+    [few] {$links} сигнальні з’єднання
+    [many] {$links} сигнальних з’єднань
+   *[other] {$links} сигнального з’єднання
+} і {$lists ->
+    [one] {$lists} список пристроїв
+    [few] {$lists} списки пристроїв
+    [many] {$lists} списків пристроїв
+   *[other] {$lists} списку пристроїв
+}.
+wg-mapping-screen-layer-links-none = На цьому рівні ще немає сигнальних з’єднань і списків пристроїв. Їх можна додати в режимі «З’єднання» (9).
+wg-mapping-screen-key-WGMappingLinkCycle = Режим «З’єднання»: наступний інструмент (сигнали, пристрої, доступ, тривоги)
 
-wg-mapping-link-tool-signals = Signals
-wg-mapping-link-tool-signals-tooltip = Link a button, lever or sensor to doors, lights and other machines.
-wg-mapping-link-tool-devices = Devices
-wg-mapping-link-tool-devices-tooltip = Choose the vents, scrubbers, sensors and firelocks an air alarm, fire alarm or console watches.
-wg-mapping-link-tool-access = Access
-wg-mapping-link-tool-access-tooltip = Set which access opens a door, locker or other reader.
-wg-mapping-link-tool-thresholds = Alarms
-wg-mapping-link-tool-thresholds-tooltip = Set when vents, scrubbers and sensors raise their air alarm. Click an air alarm to set every device it watches.
-wg-mapping-link-clear = Clear selection
-wg-mapping-link-selected = Selected: {$name}
-wg-mapping-link-hint-signals = Click a signal source.
-wg-mapping-link-hint-devices = Click an air alarm, fire alarm or console.
-wg-mapping-link-hint-access = Click a door or other reader.
-wg-mapping-link-hint-thresholds = Click a vent, scrubber, sensor or air alarm.
+wg-mapping-link-tool-signals = Сигнали
+wg-mapping-link-tool-signals-tooltip = З’єднує кнопку, важіль чи датчик із дверима, освітленням та іншим обладнанням.
+wg-mapping-link-tool-devices = Пристрої
+wg-mapping-link-tool-devices-tooltip = Вибрати вентиляційні отвори, скрубери, датчики й протипожежні двері для повітряної тривоги, пожежної сигналізації чи консолі.
+wg-mapping-link-tool-access = Доступ
+wg-mapping-link-tool-access-tooltip = Задати, які дозволи відкривають двері, шафку чи інший пристрій зі зчитувачем.
+wg-mapping-link-tool-thresholds = Тривоги
+wg-mapping-link-tool-thresholds-tooltip = Задати, коли вентиляційні отвори, скрубери й датчики викликають повітряну тривогу. Клацніть повітряну тривогу, щоб змінити пороги всіх пристроїв під її наглядом.
+wg-mapping-link-clear = Очистити виділення
+wg-mapping-link-selected = Вибрано: {$name}
+wg-mapping-link-hint-signals = Клацніть джерело сигналу.
+wg-mapping-link-hint-devices = Клацніть повітряну тривогу, пожежну сигналізацію чи консоль.
+wg-mapping-link-hint-access = Клацніть двері або інший зчитувач.
+wg-mapping-link-hint-thresholds = Клацніть вентиляційний отвір, скрубер, датчик або повітряну тривогу.
 
-wg-mapping-link-readout-signals = Link: signals, click a source
-wg-mapping-link-readout-source = Link: signals, source: {$name} ({$count} linked)
-wg-mapping-link-readout-devices = Link: devices, click a device list
-wg-mapping-link-readout-holder = Link: devices, list: {$name} ({$count}/{$max})
-wg-mapping-link-readout-access = Link: access, click a reader
-wg-mapping-link-readout-thresholds = Link: alarms, click a vent, scrubber, sensor or air alarm
+wg-mapping-link-readout-signals = Сигнали: клацніть джерело
+wg-mapping-link-readout-source = Сигнали: джерело {$name}, з’єднань {$count}
+wg-mapping-link-readout-devices = Пристрої: клацніть список пристроїв
+wg-mapping-link-readout-holder = Пристрої: список {$name} ({$count}/{$max})
+wg-mapping-link-readout-access = Доступ: клацніть зчитувач
+wg-mapping-link-readout-thresholds = Тривоги: клацніть вентиляційний отвір, скрубер, датчик чи повітряну тривогу
 
-wg-mapping-link-not-source = That doesn't send signals.
-wg-mapping-link-not-sink = That doesn't take signals.
-wg-mapping-link-switched-devices = Switched to Devices.
-wg-mapping-link-switched-devices-pick = Switched to Devices. Click an air alarm, fire alarm or console.
-wg-mapping-link-not-holder = That has no device list.
-wg-mapping-link-not-device = That can't go in a device list.
-wg-mapping-link-not-reader = That has no access reader.
-wg-mapping-link-box-empty = No devices in that box.
-wg-mapping-link-access-no-selection = Nothing in the selection has an access reader.
-wg-mapping-link-thresholds-no-selection = Nothing is selected.
-wg-mapping-link-not-monitor = That isn't a vent, scrubber, sensor or air alarm.
+wg-mapping-link-not-source = Цей пристрій не надсилає сигналів.
+wg-mapping-link-not-sink = Цей пристрій не приймає сигналів.
+wg-mapping-link-switched-devices = Вибрано інструмент «Пристрої».
+wg-mapping-link-switched-devices-pick = Вибрано інструмент «Пристрої». Клацніть повітряну тривогу, пожежну сигналізацію чи консоль.
+wg-mapping-link-not-holder = У цього пристрою немає списку.
+wg-mapping-link-not-device = Цей пристрій не можна додати до списку.
+wg-mapping-link-not-reader = У цього об’єкта немає зчитувача.
+wg-mapping-link-box-empty = У цій ділянці немає пристроїв.
+wg-mapping-link-access-no-selection = У виділенні немає зчитувачів доступу.
+wg-mapping-link-thresholds-no-selection = Нічого не виділено.
+wg-mapping-link-not-monitor = Цей об’єкт не є вентиляційним отвором, скрубером, датчиком чи повітряною тривогою.
 
-wg-mapping-link-apply = Apply
-wg-mapping-link-ports-title = Signal links
+wg-mapping-link-apply = Застосувати
+wg-mapping-link-ports-title = Сигнальні з’єднання
 wg-mapping-link-ports-heading = {$source} → {$sink}
-wg-mapping-link-ports-corner = Source ↓ Sink →
-wg-mapping-link-ports-none = One of them has no ports.
-wg-mapping-link-ports-defaults = Link defaults
-wg-mapping-link-ports-clear = Unlink all
+wg-mapping-link-ports-corner = Джерело ↓ Приймач →
+wg-mapping-link-ports-none = Один із пристроїв не має портів.
+wg-mapping-link-ports-defaults = З’єднати типові порти
+wg-mapping-link-ports-clear = Роз’єднати всі порти
 
-wg-mapping-link-access-title = Access
-wg-mapping-link-access-target = Reader: {$name}
-wg-mapping-link-access-note = Anyone with one of the ticked accesses gets in. None ticked: anyone gets in.
-wg-mapping-link-access-other = Other
-wg-mapping-link-access-copy = Copy from last
-wg-mapping-link-access-clear = Clear
-wg-mapping-link-access-selection = Apply to selection
-wg-mapping-link-access-selection-tooltip = Sets every door and reader in the current selection.
+wg-mapping-link-access-title = Доступ
+wg-mapping-link-access-target = Зчитувач: {$name}
+wg-mapping-link-access-note = Для входу достатньо будь-якого позначеного дозволу. Якщо не позначено жодного, увійти може будь-хто.
+wg-mapping-link-access-other = Інше
+wg-mapping-link-access-copy = Скопіювати попереднє
+wg-mapping-link-access-clear = Очистити
+wg-mapping-link-access-selection = Застосувати до виділення
+wg-mapping-link-access-selection-tooltip = Змінює доступ для всіх дверей і зчитувачів у поточному виділенні.
 
-wg-mapping-link-thresholds-title = Alarm thresholds
-wg-mapping-link-thresholds-target = {$name}: sets {$count} {$count ->
-    [one] device
-   *[other] devices
+wg-mapping-link-thresholds-title = Пороги тривоги
+wg-mapping-link-thresholds-target = {$name}: буде налаштовано {$count} {$count ->
+    [one] пристрій
+    [few] пристрої
+    [many] пристроїв
+   *[other] пристрою
 }
-wg-mapping-link-thresholds-note = These save with the map. A device only takes the kinds it already checks.
-wg-mapping-link-thresholds-kelvin = In kelvin: 273 K is 0 °C, 293 K is 20 °C.
-wg-mapping-link-thresholds-preset = {$kind} preset:
-wg-mapping-link-thresholds-preset-pick = Load a preset...
-wg-mapping-link-thresholds-none = This device checks nothing.
-wg-mapping-link-thresholds-selection-tooltip = Sets every vent, scrubber and sensor in the current selection, and every device the selected air alarms watch.
+wg-mapping-link-thresholds-note = Пороги зберігаються з мапою. На пристрої можна налаштувати лише показники, за якими він уже стежить.
+wg-mapping-link-thresholds-kelvin = У кельвінах: 273 К — це 0 °C, а 293 К — 20 °C.
+wg-mapping-link-thresholds-preset = Набір «{$kind}»:
+wg-mapping-link-thresholds-preset-pick = Завантажити набір…
+wg-mapping-link-thresholds-none = Цей пристрій не перевіряє жодного показника.
+wg-mapping-link-thresholds-selection-tooltip = Налаштовує всі вентиляційні отвори, скрубери й датчики у виділенні, а також усі пристрої під наглядом вибраних повітряних тривог.
 
-wg-mapping-link-bad = That can't be linked.
-wg-mapping-link-bad-port = One of those ports doesn't exist on it.
-wg-mapping-link-out-of-range = Too far apart to link; the source reaches {$range} tiles.
-wg-mapping-link-unchanged = Nothing to change.
-wg-mapping-link-linked = Linked {$count} {$count ->
-    [one] port
-   *[other] ports
+wg-mapping-link-bad = Цей об’єкт не можна з’єднати.
+wg-mapping-link-bad-port = Одного з цих портів немає на пристрої.
+wg-mapping-link-out-of-range = Пристрої надто далеко один від одного. Радіус джерела в клітинках: {$range}.
+wg-mapping-link-unchanged = Змін немає.
+wg-mapping-link-linked = З’єднано {$count} {$count ->
+    [one] порт
+    [few] порти
+    [many] портів
+   *[other] порту
 }.
-wg-mapping-link-unlinked = Unlinked.
+wg-mapping-link-unlinked = З’єднання розірвано.
 wg-mapping-link-some-refused = {$count} {$count ->
-    [one] link was
-   *[other] links were
-} refused by the devices.
-wg-mapping-link-devices-bad = Only network devices on the same map can go in a device list.
-wg-mapping-link-devices-too-many = A device list holds at most {$max} devices.
-wg-mapping-link-devices-set = The list holds {$count}/{$max} devices.
-wg-mapping-link-access-bad = Unknown access level.
-wg-mapping-link-access-no-reader = Only things with an access reader can be set.
-wg-mapping-link-access-set = Access set on {$count} {$count ->
-    [one] reader
-   *[other] readers
+    [one] з’єднання відхилено
+    [few] з’єднання відхилено
+    [many] з’єднань відхилено
+   *[other] з’єднання відхилено
+} пристроями.
+wg-mapping-link-devices-bad = До списку можна додати лише мережеві пристрої на тій самій мапі.
+wg-mapping-link-devices-too-many = Межа кількості пристроїв у списку: {$max}.
+wg-mapping-link-devices-set = Пристроїв у списку: {$count}/{$max}.
+wg-mapping-link-access-bad = Невідомий рівень доступу.
+wg-mapping-link-access-no-reader = Налаштовувати доступ можна лише в об’єктів зі зчитувачем.
+wg-mapping-link-access-set = Доступ налаштовано. Оброблено {$count} {$count ->
+    [one] зчитувач
+    [few] зчитувачі
+    [many] зчитувачів
+   *[other] зчитувача
 }.
-wg-mapping-link-thresholds-no-devices = That air alarm watches no vents, scrubbers or sensors yet.
-wg-mapping-link-thresholds-set = Alarm thresholds set on {$count} {$count ->
-    [one] device
-   *[other] devices
+wg-mapping-link-thresholds-no-devices = Ця повітряна тривога ще не стежить за жодним вентиляційним отвором, скрубером чи датчиком.
+wg-mapping-link-thresholds-set = Пороги тривоги налаштовано. Оброблено {$count} {$count ->
+    [one] пристрій
+    [few] пристрої
+    [many] пристроїв
+   *[other] пристрою
 }.
 
-wg-mapping-tools-edit-link = signal link
-wg-mapping-tools-edit-unlink = signal unlink
-wg-mapping-tools-edit-device-list = device list change
-wg-mapping-tools-edit-access = access change
-wg-mapping-tools-edit-thresholds = alarm threshold change
+wg-mapping-tools-edit-link = сигнальне з’єднання
+wg-mapping-tools-edit-unlink = роз’єднання сигналу
+wg-mapping-tools-edit-device-list = зміна списку пристроїв
+wg-mapping-tools-edit-access = зміна доступу
+wg-mapping-tools-edit-thresholds = зміна порогів тривоги

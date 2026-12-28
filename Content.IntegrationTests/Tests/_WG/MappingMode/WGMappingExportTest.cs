@@ -249,8 +249,8 @@ public sealed class WGMappingExportTest
             Assert.That(proto, Does.Contain("price, category"), "The header names the fields still guessed.");
             Assert.That(readme, Does.Contain("Resources/SharedMaps/_WG/Community/export_ship.yml"));
             Assert.That(readme, Does.Contain("Resources/Prototypes/_WG/Community/export_ship.yml"));
-            Assert.That(readme, Does.Contain("Issues report"));
-            Assert.That(readme, Does.Contain("No issues."), readme);
+            Assert.That(readme, Does.Contain("Звіт на момент експорту"));
+            Assert.That(readme, Does.Contain("Проблем немає."), readme);
         });
 
         // The details persisted in the version, rewrote its vessel file, reach the listing and ride into the next save.
@@ -276,7 +276,7 @@ public sealed class WGMappingExportTest
             Assert.That(library.TryFindVersion(player.UserId, ShipName, null, out map, out _), Is.True);
             var old = export.TryBuild(player, map!, version, WGMappingExportKind.Ship, new WGMappingShipDetails { Price = 1 });
             Assert.That(old, Is.Not.Null, "An older version exports unchecked.");
-            Assert.That(Text(WGMappingExportPackage.Unzip(old!), "README.txt"), Does.Contain("The session wasn't checked"));
+            Assert.That(Text(WGMappingExportPackage.Unzip(old!), "README.txt"), Does.Contain("Сесію не перевірено"));
         });
 
         await pair.RunTicksSync(5);
@@ -401,7 +401,7 @@ public sealed class WGMappingExportTest
             Assert.That(zMap, Does.Contain("index 0"));
             Assert.That(readme, Does.Contain("Resources/Maps/_WG/Community/export_levels/z1.yml"));
             Assert.That(readme, Does.Contain("Resources/Prototypes/_WG/Community/export_levels.yml"));
-            Assert.That(readme, Does.Contain("Issues report"));
+            Assert.That(readme, Does.Contain("Звіт на момент експорту"));
         });
 
         await Disable(pair);

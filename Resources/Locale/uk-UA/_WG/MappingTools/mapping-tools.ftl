@@ -1,223 +1,247 @@
-cmd-mappingtools-desc = Opens or closes the mapping tools window.
-cmd-mappingtools-help = Usage: {$command} [true|false]
+cmd-mappingtools-desc = Відкриває або закриває вікно інструментів мапування.
+cmd-mappingtools-help = Використання: {$command} [true|false]
 
-wg-mapping-tools-title = Mapping tools
-wg-mapping-tools-action-name = Mapping tools
+wg-mapping-tools-title = Інструменти мапування
+wg-mapping-tools-action-name = Інструменти мапування
 
-wg-mapping-tools-select = Enable selection tools
-wg-mapping-tools-select-tooltip = While on, left click selects and drags instead of interacting (M). Picking something in the spawn menu pauses it.
+wg-mapping-tools-select = Увімкнути виділення
+wg-mapping-tools-select-tooltip = Ліва кнопка виділяє й перетягує замість взаємодії. Перемикач: M. Вибір об’єкта в меню створення тимчасово вимикає виділення.
 
-wg-mapping-tools-eyedropper = Eyedropper
-wg-mapping-tools-eyedropper-tooltip = Click an entity to start placing it with the same rotation, or empty floor to place that tile.
+wg-mapping-tools-eyedropper = Піпетка
+wg-mapping-tools-eyedropper-tooltip = Клацніть сутність, щоб узяти її з тим самим кутом, або порожню підлогу, щоб узяти плитку.
 
-wg-mapping-tools-section-edit = Edit
-wg-mapping-tools-section-history = History
-wg-mapping-tools-section-view = View
-wg-mapping-tools-section-keys = Keys
-wg-mapping-tools-section-files = Files
-wg-mapping-tools-section-zlevels = Z-levels
-wg-mapping-tools-maps = Save / load maps...
-wg-mapping-tools-maps-tooltip = Save your grid or map, or open a saved one, with a preview.
+wg-mapping-tools-section-edit = Редагування
+wg-mapping-tools-section-history = Історія
+wg-mapping-tools-section-view = Вигляд
+wg-mapping-tools-section-keys = Клавіші
+wg-mapping-tools-section-files = Файли
+wg-mapping-tools-section-zlevels = Z-рівні
+wg-mapping-tools-maps = Збереження й завантаження мап…
+wg-mapping-tools-maps-tooltip = Зберегти сітку чи мапу або переглянути й відкрити збережену.
 
-wg-mapping-tools-copy = Copy
-wg-mapping-tools-cut = Cut
-wg-mapping-tools-paste = Paste
-wg-mapping-tools-rotate = Rotate
-wg-mapping-tools-delete = Delete
+wg-mapping-tools-copy = Копіювати
+wg-mapping-tools-cut = Вирізати
+wg-mapping-tools-paste = Вставити
+wg-mapping-tools-rotate = Обертати
+wg-mapping-tools-delete = Видалити
 wg-mapping-tools-copy-tooltip = Ctrl+C
 wg-mapping-tools-cut-tooltip = Ctrl+X
 wg-mapping-tools-paste-tooltip = Ctrl+V
 wg-mapping-tools-rotate-tooltip = R
 wg-mapping-tools-delete-tooltip = Delete
-wg-mapping-tools-mirror = Mirror L/R
-wg-mapping-tools-mirror-vertical = Mirror T/B
-wg-mapping-tools-mirror-tooltip = Mirror the selection left to right (F)
-wg-mapping-tools-mirror-vertical-tooltip = Mirror the selection top to bottom (Shift+F)
-wg-mapping-tools-undo = Undo
-wg-mapping-tools-redo = Redo
-wg-mapping-tools-undo-tooltip = Undo your last mapping edit (Ctrl+Z)
-wg-mapping-tools-redo-tooltip = Redo (Ctrl+Y or Ctrl+Shift+Z)
+wg-mapping-tools-mirror = Віддзеркалити горизонтально
+wg-mapping-tools-mirror-vertical = Віддзеркалити вертикально
+wg-mapping-tools-mirror-tooltip = Віддзеркалити виділення зліва направо (F)
+wg-mapping-tools-mirror-vertical-tooltip = Віддзеркалити виділення згори вниз (Shift+F)
+wg-mapping-tools-undo = Скасувати дію
+wg-mapping-tools-redo = Повторити дію
+wg-mapping-tools-undo-tooltip = Скасувати останню дію мапування (Ctrl+Z)
+wg-mapping-tools-redo-tooltip = Повторити скасовану дію (Ctrl+Y або Ctrl+Shift+Z)
 
-wg-mapping-tools-hide-walls = Hide walls
-wg-mapping-tools-hide-walls-tooltip = Hides every wall on your screen, so you can see and click what's behind them. Only you see this.
+wg-mapping-tools-hide-walls = Приховати стіни
+wg-mapping-tools-hide-walls-tooltip = Приховує стіни на вашому екрані, щоб бачити об’єкти за ними й клацати їх. Зміну бачите лише ви.
 
-wg-mapping-tools-level = Level {$depth}
-wg-mapping-tools-level-ground = Level 0 (ground)
-wg-mapping-tools-level-up = Up
-wg-mapping-tools-level-down = Down
-wg-mapping-tools-level-up-tooltip = Go up a level (Page Up). The level below shows through empty space.
-wg-mapping-tools-level-down-tooltip = Go down a level (Page Down)
-wg-mapping-tools-level-add-above = Add above
-wg-mapping-tools-level-add-below = Add below
-wg-mapping-tools-level-remove = Remove
-wg-mapping-tools-level-add-above-tooltip = Adds an empty level directly above yours. Levels above it move up one.
-wg-mapping-tools-level-add-below-tooltip = Adds an empty level directly below yours. Levels below it move down one.
-wg-mapping-tools-level-remove-tooltip = Deletes your level and everything on it. Can't be undone.
-wg-mapping-tools-level-remove-confirm = Delete level?
+wg-mapping-tools-level = Рівень {$depth}
+wg-mapping-tools-level-ground = Рівень 0 (основний)
+wg-mapping-tools-level-up = Вище
+wg-mapping-tools-level-down = Нижче
+wg-mapping-tools-level-up-tooltip = Піднятися на рівень (Page Up). Нижчий рівень видно крізь порожні клітинки.
+wg-mapping-tools-level-down-tooltip = Спуститися на рівень (Page Down)
+wg-mapping-tools-level-add-above = Додати вище
+wg-mapping-tools-level-add-below = Додати нижче
+wg-mapping-tools-level-remove = Видалити
+wg-mapping-tools-level-add-above-tooltip = Додає порожній рівень одразу над поточним. Усі вищі рівні зсунуться на один угору.
+wg-mapping-tools-level-add-below-tooltip = Додає порожній рівень одразу під поточним. Усі нижчі рівні зсунуться на один униз.
+wg-mapping-tools-level-remove-tooltip = Видаляє поточний рівень з усім його вмістом. Дію не можна скасувати.
+wg-mapping-tools-level-remove-confirm = Видалити рівень?
 
 wg-mapping-tools-key-toggle = M
-wg-mapping-tools-key-toggle-desc = Turn selection tools on or off
-wg-mapping-tools-key-click = Click
-wg-mapping-tools-key-click-desc = Select an entity
-wg-mapping-tools-key-shift-click = Shift+click
-wg-mapping-tools-key-shift-click-desc = Add or remove an entity
-wg-mapping-tools-key-drag = Drag
-wg-mapping-tools-key-drag-desc = Box-select tiles and what's on them
-wg-mapping-tools-key-shift-drag = Shift+drag
-wg-mapping-tools-key-shift-drag-desc = Add to the box
-wg-mapping-tools-key-move = Drag selection
-wg-mapping-tools-key-move-desc = Move it
+wg-mapping-tools-key-toggle-desc = Увімкнути або вимкнути інструменти виділення
+wg-mapping-tools-key-click = Клацання
+wg-mapping-tools-key-click-desc = Виділити сутність
+wg-mapping-tools-key-shift-click = Shift+клацання
+wg-mapping-tools-key-shift-click-desc = Додати або вилучити сутність із виділення
+wg-mapping-tools-key-drag = Перетягування
+wg-mapping-tools-key-drag-desc = Виділити рамкою плитки та об’єкти на них
+wg-mapping-tools-key-shift-drag = Shift+перетягування
+wg-mapping-tools-key-shift-drag-desc = Додати ділянку до виділення
+wg-mapping-tools-key-move = Перетягування виділення
+wg-mapping-tools-key-move-desc = Перемістити виділення
 wg-mapping-tools-key-rotate = R
-wg-mapping-tools-key-rotate-desc = Rotate the selection or the paste
+wg-mapping-tools-key-rotate-desc = Повернути виділення або об’єкти перед вставленням
 wg-mapping-tools-key-mirror = F / Shift+F
-wg-mapping-tools-key-mirror-desc = Mirror left-right / top-bottom
+wg-mapping-tools-key-mirror-desc = Віддзеркалити зліва направо / згори вниз
 wg-mapping-tools-key-delete = Delete
-wg-mapping-tools-key-delete-desc = Delete the selection
+wg-mapping-tools-key-delete-desc = Видалити виділення
 wg-mapping-tools-key-clipboard = Ctrl+C / X / V
-wg-mapping-tools-key-clipboard-desc = Copy, cut, paste
-wg-mapping-tools-key-keep-pasting = Shift+click
-wg-mapping-tools-key-keep-pasting-desc = Paste and keep pasting
-wg-mapping-tools-key-clear = Right click
-wg-mapping-tools-key-clear-desc = Clear the selection
+wg-mapping-tools-key-clipboard-desc = Копіювати, вирізати, вставити
+wg-mapping-tools-key-keep-pasting = Shift+клацання
+wg-mapping-tools-key-keep-pasting-desc = Вставити й залишити об’єкт для повторного вставлення
+wg-mapping-tools-key-clear = Права кнопка миші
+wg-mapping-tools-key-clear-desc = Очистити виділення
 wg-mapping-tools-key-history = Ctrl+Z / Ctrl+Y
-wg-mapping-tools-key-history-desc = Undo, redo (spawn menu too)
+wg-mapping-tools-key-history-desc = Скасувати чи повторити дію (також працює в меню створення)
 wg-mapping-tools-key-level = Page Up / Down
-wg-mapping-tools-key-level-desc = Go up or down a level
+wg-mapping-tools-key-level-desc = Піднятися або спуститися на рівень
 
-wg-mapping-maps-title = Maps
-wg-mapping-maps-search = Search files
-wg-mapping-maps-refresh = Refresh
-wg-mapping-maps-source-saved = Your saves
-wg-mapping-maps-source-ships = Ships
-wg-mapping-maps-source-maps = Maps
-wg-mapping-maps-open = Open on a new map
-wg-mapping-maps-open-tooltip = Opens the file for editing on a fresh map, like the mapping command.
-wg-mapping-maps-open-stack = Open z-stack
-wg-mapping-maps-open-stack-tooltip = Opens every level of the z-stack this file belongs to (name_z0.yml, name_z1.yml, ...).
-wg-mapping-maps-load-here = Load here
-wg-mapping-maps-load-here-tooltip = Drops a copy of the grid where you are standing, on the current map.
-wg-mapping-maps-section-save = Save
-wg-mapping-maps-name = File name
-wg-mapping-maps-save-grid = Save grid
-wg-mapping-maps-save-grid-tooltip = Saves the grid you are standing on.
-wg-mapping-maps-save-map = Save map
-wg-mapping-maps-save-map-tooltip = Saves the whole map you are on, every grid included.
-wg-mapping-maps-save-stack = Save z-stack
-wg-mapping-maps-save-stack-tooltip = Saves every level of your z-stack into a folder of that name, one map file per level.
-wg-mapping-maps-overwrite = Overwrite?
-wg-mapping-maps-save-folder = Saves go to {$folder}
-wg-mapping-maps-info = {$path} - {$width}x{$height}, {$tiles} tiles
-wg-mapping-maps-preview-none = Pick a file to preview it
-wg-mapping-maps-preview-missing = That file no longer exists
-wg-mapping-maps-preview-too-large = Too large to preview
-wg-mapping-maps-preview-whole-map = Whole maps can't be previewed; open it instead
-wg-mapping-maps-bad-name = Use letters, numbers, - and _ only
-wg-mapping-maps-no-grid = Stand on the grid you want to save
-wg-mapping-maps-saved = Saved to {$path}
-wg-mapping-maps-save-failed = Couldn't save {$path}
-wg-mapping-maps-load-here-failed = Couldn't load that as a single grid
+wg-mapping-maps-title = Мапи
+wg-mapping-maps-search = Пошук файлів
+wg-mapping-maps-refresh = Оновити
+wg-mapping-maps-source-saved = Ваші збереження
+wg-mapping-maps-source-ships = Кораблі
+wg-mapping-maps-source-maps = Мапи
+wg-mapping-maps-open = Відкрити на новій мапі
+wg-mapping-maps-open-tooltip = Відкриває файл для редагування на новій мапі, як команда mapping.
+wg-mapping-maps-open-stack = Відкрити набір Z-рівнів
+wg-mapping-maps-open-stack-tooltip = Відкриває всі рівні набору, до якого належить файл (name_z0.yml, name_z1.yml, …).
+wg-mapping-maps-load-here = Завантажити тут
+wg-mapping-maps-load-here-tooltip = Розміщує копію сітки на поточній мапі там, де ви стоїте.
+wg-mapping-maps-section-save = Збереження
+wg-mapping-maps-name = Назва файла
+wg-mapping-maps-save-grid = Зберегти сітку
+wg-mapping-maps-save-grid-tooltip = Зберігає сітку, на якій ви стоїте.
+wg-mapping-maps-save-map = Зберегти мапу
+wg-mapping-maps-save-map-tooltip = Зберігає всю поточну мапу разом з усіма сітками.
+wg-mapping-maps-save-stack = Зберегти набір Z-рівнів
+wg-mapping-maps-save-stack-tooltip = Зберігає всі рівні набору в однойменну папку, по одному файлу мапи на рівень.
+wg-mapping-maps-overwrite = Перезаписати файл?
+wg-mapping-maps-save-folder = Папка збережень: {$folder}
+wg-mapping-maps-info = {$path} — {$width}×{$height}, плиток: {$tiles}
+wg-mapping-maps-preview-none = Виберіть файл для попереднього перегляду
+wg-mapping-maps-preview-missing = Цього файла вже немає
+wg-mapping-maps-preview-too-large = Файл завеликий для попереднього перегляду
+wg-mapping-maps-preview-whole-map = Попередній перегляд цілої мапи недоступний. Відкрийте її
+wg-mapping-maps-bad-name = Використовуйте лише літери, цифри, дефіс і підкреслення
+wg-mapping-maps-no-grid = Станьте на сітку, яку хочете зберегти
+wg-mapping-maps-saved = Збережено в {$path}
+wg-mapping-maps-save-failed = Не вдалося зберегти {$path}
+wg-mapping-maps-load-here-failed = Не вдалося завантажити як окрему сітку
 
-wg-mapping-zlevels-none-above = No level above
-wg-mapping-zlevels-none-below = No level below
-wg-mapping-zlevels-moved = Level {$depth}
-wg-mapping-zlevels-added = Added level {$depth}
-wg-mapping-zlevels-removed = Level removed
-wg-mapping-zlevels-last = Can't remove the only level
-wg-mapping-zlevels-live = Only maps opened for mapping can change levels
-wg-mapping-zlevels-saved = Saved {$count ->
-    [one] 1 level
-   *[other] {$count} levels
-} to {$path}
-wg-mapping-zlevels-save-failed = Couldn't save every level to {$path}
-wg-mapping-zlevels-no-ground = That z-stack has no level 0 (name_z0.yml)
-wg-mapping-zlevels-open-failed = Couldn't open {$path}
+wg-mapping-zlevels-none-above = Вище немає рівня
+wg-mapping-zlevels-none-below = Нижче немає рівня
+wg-mapping-zlevels-moved = Рівень {$depth}
+wg-mapping-zlevels-added = Додано рівень {$depth}
+wg-mapping-zlevels-removed = Рівень видалено
+wg-mapping-zlevels-last = Не можна видалити єдиний рівень
+wg-mapping-zlevels-live = Рівні можна змінювати лише на мапах, відкритих для редагування
+wg-mapping-zlevels-saved = У {$path} збережено {$count ->
+    [one] {$count} рівень
+    [few] {$count} рівні
+    [many] {$count} рівнів
+   *[other] {$count} рівня
+}
+wg-mapping-zlevels-save-failed = Не вдалося зберегти всі рівні до {$path}
+wg-mapping-zlevels-no-ground = У наборі немає рівня 0 (name_z0.yml)
+wg-mapping-zlevels-open-failed = Не вдалося відкрити {$path}
 
-wg-mapping-tools-nothing-to-undo = Nothing to undo
-wg-mapping-tools-nothing-to-redo = Nothing to redo
-wg-mapping-tools-undid = Undid {$edit}
-wg-mapping-tools-redid = Redid {$edit}
+wg-mapping-tools-nothing-to-undo = Немає дій для скасування
+wg-mapping-tools-nothing-to-redo = Немає дій для повторення
+wg-mapping-tools-undid = Скасовано дію «{$edit}»
+wg-mapping-tools-redid = Повторено дію «{$edit}»
 
-wg-mapping-tools-edit-move = move
-wg-mapping-tools-edit-rotate = rotate
-wg-mapping-tools-edit-mirror = mirror
-wg-mapping-tools-edit-paste = paste
-wg-mapping-tools-edit-cut = cut
-wg-mapping-tools-edit-delete = delete
-wg-mapping-tools-edit-place = place
-wg-mapping-tools-edit-erase = erase
-wg-mapping-tools-edit-tile = tile placement
-wg-mapping-tools-edit-decal = decal edit
-wg-mapping-tools-edit-draw-tiles = tile drawing
-wg-mapping-tools-edit-draw-entities = entity drawing
-wg-mapping-tools-edit-erase-decals = decal erase
-wg-mapping-tools-edit-erase-entities = entity erase
-wg-mapping-tools-edit-draw-pipes = pipe laying
-wg-mapping-tools-edit-paint-pipes = pipe painting
-wg-mapping-tools-edit-place-pipe-device = atmos device placement
+wg-mapping-tools-edit-move = переміщення
+wg-mapping-tools-edit-rotate = обертання
+wg-mapping-tools-edit-mirror = віддзеркалення
+wg-mapping-tools-edit-paste = вставлення
+wg-mapping-tools-edit-cut = вирізання
+wg-mapping-tools-edit-delete = видалення
+wg-mapping-tools-edit-place = розміщення
+wg-mapping-tools-edit-erase = стирання
+wg-mapping-tools-edit-tile = розміщення плитки
+wg-mapping-tools-edit-decal = редагування декалі
+wg-mapping-tools-edit-draw-tiles = малювання плитками
+wg-mapping-tools-edit-draw-entities = малювання сутностями
+wg-mapping-tools-edit-erase-decals = стирання декалей
+wg-mapping-tools-edit-erase-entities = стирання сутностей
+wg-mapping-tools-edit-draw-pipes = прокладання труб
+wg-mapping-tools-edit-paint-pipes = фарбування труб
+wg-mapping-tools-edit-place-pipe-device = розміщення атмосферного обладнання
 
-wg-mapping-tools-draw-too-many = That covers too many tiles; the most is {$max}.
-wg-mapping-tools-draw-bad = That shape can't be drawn.
-wg-mapping-tools-draw-bad-tile = That tile doesn't exist.
-wg-mapping-tools-draw-bad-prototype = That can't be placed.
-wg-mapping-tools-draw-not-allowed = You can't use the mapping tools right now.
-wg-mapping-tools-draw-nothing = Nothing there to change.
-wg-mapping-tools-protected = Players, ghosts and observers can't be erased.
-wg-mapping-tools-draw-needs-grid = Entities need a floor. Draw tiles there first.
-wg-mapping-tools-overlaps-grid = That would put tiles on top of another grid.
-wg-mapping-tools-draw-no-tiles = None of those cells has a floor to put that on.
-wg-mapping-tools-draw-skipped = Skipped {$count} {$count ->
-    [one] cell
-   *[other] cells
-} with no floor.
-wg-mapping-tools-pipes-no-floor = Pipes need a floor, and {$count} {$count ->
-    [one] cell has
-   *[other] cells have
-} none.
-wg-mapping-tools-pipes-nothing = Nothing to change: the pipes there already connect that way and are that colour.
-wg-mapping-tools-pipes-paint-nothing = That network is already that colour.
+wg-mapping-tools-draw-too-many = Забагато плиток. Максимум: {$max}.
+wg-mapping-tools-draw-bad = Цю фігуру неможливо намалювати.
+wg-mapping-tools-draw-bad-tile = Цієї плитки не існує.
+wg-mapping-tools-draw-bad-prototype = Цей об’єкт не можна розмістити.
+wg-mapping-tools-draw-not-allowed = Інструменти мапування зараз недоступні.
+wg-mapping-tools-draw-nothing = Тут нічого змінювати.
+wg-mapping-tools-protected = Не можна стерти гравців, привидів і спостерігачів.
+wg-mapping-tools-draw-needs-grid = Сутності потребують підлоги. Спершу покладіть плитки.
+wg-mapping-tools-overlaps-grid = Плитки перекрили б іншу сітку.
+wg-mapping-tools-draw-no-tiles = У жодній із цих клітинок немає підлоги.
+wg-mapping-tools-draw-skipped = Пропущено {$count} {$count ->
+    [one] клітинку
+    [few] клітинки
+    [many] клітинок
+   *[other] клітинки
+} без підлоги.
+wg-mapping-tools-pipes-no-floor = Для прокладання труб потрібна підлога. Без підлоги {$count} {$count ->
+    [one] клітинка
+    [few] клітинки
+    [many] клітинок
+   *[other] клітинки
+}.
+wg-mapping-tools-pipes-nothing = Труби вже з’єднані в потрібному напрямку й мають потрібний колір.
+wg-mapping-tools-pipes-paint-nothing = Мережа вже має такий колір.
 wg-mapping-tools-pipes-all-skipped = {$skipped ->
-    [one] That cell already has a pipe.
-   *[other] Those {$skipped} cells already have pipes.
-} Turn on Replace to rebuild them.
+    [1] У цій клітинці вже є труба.
+   *[other] У цих клітинках уже є труби (усього {$skipped}).
+} Увімкніть «Заміну», щоб перебудувати їх.
 wg-mapping-tools-pipes-all-blocked = {$blocked ->
-    [one] A device or a stack of pipes is in the way there.
-   *[other] Devices or stacks of pipes are in the way on those {$blocked} cells.
-} They're never rebuilt.
-wg-mapping-tools-pipes-all-skipped-blocked = Nothing laid: {$skipped} {$skipped ->
-    [one] cell already has a pipe
-   *[other] cells already have pipes
-} (turn on Replace to rebuild them) and {$blocked} {$blocked ->
-    [one] cell holds a device
-   *[other] cells hold devices
+    [1] У цій клітинці заважає пристрій або кілька труб.
+   *[other] Пристрої або кілька труб заважають у цих клітинках (усього {$blocked}).
+} Перебудувати їх неможливо.
+wg-mapping-tools-pipes-all-skipped-blocked = Нічого не прокладено. {$skipped} {$skipped ->
+    [one] клітинка вже має трубу
+    [few] клітинки вже мають труби
+    [many] клітинок уже мають труби
+   *[other] клітинки вже мають труби
+} (для перебудови ввімкніть «Заміну»), а {$blocked} {$blocked ->
+    [one] клітинка зайнята пристроєм
+    [few] клітинки зайняті пристроями
+    [many] клітинок зайнято пристроями
+   *[other] клітинки зайнято пристроями
 }.
-wg-mapping-tools-pipes-laid-skipped = Laid {$laid} {$laid ->
-    [one] pipe
-   *[other] pipes
-}; {$skipped} {$skipped ->
-    [one] cell already had a pipe
-   *[other] cells already had pipes
-} (turn on Replace to rebuild them).
-wg-mapping-tools-pipes-laid-blocked = Laid {$laid} {$laid ->
-    [one] pipe
-   *[other] pipes
-}; {$blocked} {$blocked ->
-    [one] cell holds a device and was
-   *[other] cells hold devices and were
-} left alone.
-wg-mapping-tools-pipes-laid-skipped-blocked = Laid {$laid} {$laid ->
-    [one] pipe
-   *[other] pipes
-}; {$skipped} {$skipped ->
-    [one] cell already had a pipe
-   *[other] cells already had pipes
-} (turn on Replace to rebuild them) and {$blocked} {$blocked ->
-    [one] cell holds a device
-   *[other] cells hold devices
+wg-mapping-tools-pipes-laid-skipped = Прокладено {$laid} {$laid ->
+    [one] трубу
+    [few] труби
+    [many] труб
+   *[other] труби
+}. {$skipped} {$skipped ->
+    [one] клітинка вже мала трубу
+    [few] клітинки вже мали труби
+    [many] клітинок уже мали труби
+   *[other] клітинки вже мали труби
+} (для перебудови ввімкніть «Заміну»).
+wg-mapping-tools-pipes-laid-blocked = Прокладено {$laid} {$laid ->
+    [one] трубу
+    [few] труби
+    [many] труб
+   *[other] труби
+}. Без змін залишено {$blocked} {$blocked ->
+    [one] клітинку з пристроєм
+    [few] клітинки з пристроями
+    [many] клітинок із пристроями
+   *[other] клітинки з пристроями
 }.
-wg-mapping-tools-pipes-device-bad = That isn't one of the atmos devices.
-wg-mapping-tools-pipes-device-no-layer = The {$device} only goes on layer 1, not layer {$layer}.
-wg-mapping-tools-pipes-device-no-floor = Devices need a floor. Draw tiles there first.
-wg-mapping-tools-pipes-device-blocked = A device or a stack of pipes is already there.
-wg-mapping-tools-pipes-device-occupied = A pipe is already there. Turn on Replace to swap it for the device.
-wg-mapping-tools-pipes-needs-color = Pick a colour to paint with first.
-wg-mapping-tools-pipes-no-pipe = There's no pipe there.
+wg-mapping-tools-pipes-laid-skipped-blocked = Прокладено {$laid} {$laid ->
+    [one] трубу
+    [few] труби
+    [many] труб
+   *[other] труби
+}. {$skipped} {$skipped ->
+    [one] клітинка вже мала трубу
+    [few] клітинки вже мали труби
+    [many] клітинок уже мали труби
+   *[other] клітинки вже мали труби
+} (для перебудови ввімкніть «Заміну»), а {$blocked} {$blocked ->
+    [one] клітинка зайнята пристроєм
+    [few] клітинки зайняті пристроями
+    [many] клітинок зайнято пристроями
+   *[other] клітинки зайнято пристроями
+}.
+wg-mapping-tools-pipes-device-bad = Це не атмосферне обладнання.
+wg-mapping-tools-pipes-device-no-layer = «{$device}» можна розмістити лише на шарі 1. Поточний шар: {$layer}.
+wg-mapping-tools-pipes-device-no-floor = Пристрої потребують підлоги. Спершу покладіть плитки.
+wg-mapping-tools-pipes-device-blocked = Тут уже є пристрій або кілька труб.
+wg-mapping-tools-pipes-device-occupied = Тут уже є труба. Увімкніть «Заміну», щоб поставити пристрій замість неї.
+wg-mapping-tools-pipes-needs-color = Спершу виберіть колір для фарбування.
+wg-mapping-tools-pipes-no-pipe = Тут немає труби.

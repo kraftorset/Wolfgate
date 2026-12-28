@@ -1,33 +1,33 @@
-## Live testing: walking a copy of the session as your character
+## Тестування копії сесії за свого персонажа
 
-wg-mapping-test-map-name = Test of {$name}
-wg-mapping-test-range-name = Test range
+wg-mapping-test-map-name = Тест «{$name}»
+wg-mapping-test-range-name = Випробувальний полігон
 
-wg-mapping-test-started = Testing {$name}. Back to mapping takes you back where you were.
-wg-mapping-test-returned = Back to mapping {$name}.
-wg-mapping-test-time-up = The test of {$name} ran out of time.
-wg-mapping-test-ended-by-owner = The owner ended the test of {$name}.
-wg-mapping-test-already = You are already testing.
-wg-mapping-test-no-edit = Nothing can be edited while testing. Go back to mapping first.
-wg-mapping-test-cooldown = The last test just ended; try again in {$seconds} seconds.
-wg-mapping-test-global-cooldown = Another test just started on the server; try again in {$seconds} seconds.
-wg-mapping-test-max-running = The server already runs {$max} tests, its limit. Try again when one ends.
-wg-mapping-test-too-big = The session has {$count} entities; a test copies it, so it needs {$max} or fewer (entity limit {$limit}).
-wg-mapping-test-failed = The test couldn't be started.
-wg-mapping-test-end-not-owner = Only the owner ends the test for everyone.
-wg-mapping-test-no-ftl = No FTL in a test: fly the ship with its thrusters.
-wg-mapping-test-appraised = Initialised, the ship appraises at {$value}.
+wg-mapping-test-started = Тест «{$name}» почався. Кнопка «До мапування» поверне вас на попереднє місце.
+wg-mapping-test-returned = Ви повернулися до мапування «{$name}».
+wg-mapping-test-time-up = Час тестування «{$name}» сплив.
+wg-mapping-test-ended-by-owner = Власник завершив тест «{$name}».
+wg-mapping-test-already = Ви вже тестуєте мапу.
+wg-mapping-test-no-edit = Під час тесту мапу не можна редагувати. Спершу поверніться до мапування.
+wg-mapping-test-cooldown = Попередній тест щойно закінчився. Спробуйте через {$seconds} с.
+wg-mapping-test-global-cooldown = На сервері щойно стартував інший тест. Спробуйте через {$seconds} с.
+wg-mapping-test-max-running = Сервер уже виконує максимальну кількість тестів ({$max}). Спробуйте, коли один із них закінчиться.
+wg-mapping-test-too-big = У сесії {$count} сутностей. Для тесту створюється копія, тож потрібно не більш як {$max} сутностей (загальна межа {$limit}).
+wg-mapping-test-failed = Не вдалося почати тест.
+wg-mapping-test-end-not-owner = Завершити тест для всіх може лише власник сесії.
+wg-mapping-test-no-ftl = У тесті недоступні надсвітлові стрибки. Керуйте кораблем за допомогою рушіїв.
+wg-mapping-test-appraised = Корабель завантажено. Оціночна вартість: {$value}.
 
-# The mapping screen's menu bar button
-wg-mapping-screen-bar-test = Test map: walk a running copy of it as your character
-wg-mapping-screen-bar-test-join = Join the test ({$testers}): walk the running copy as your character
+# Кнопка на панелі мапування.
+wg-mapping-screen-bar-test = Перевірити мапу: пройтися робочою копією за свого персонажа
+wg-mapping-screen-bar-test-join = Приєднатися до тесту ({$testers}): пройтися робочою копією за свого персонажа
 
-# The strip over the gameplay screen while testing
-wg-mapping-test-banner-title = Testing {$name}
-wg-mapping-test-banner-back = Back to mapping
-wg-mapping-test-banner-back-key = Back to mapping ({$key})
-wg-mapping-test-banner-time = Time left {$time}
-wg-mapping-test-banner-value = Value {$value}
+# Панель під час тесту.
+wg-mapping-test-banner-title = Тестування «{$name}»
+wg-mapping-test-banner-back = До мапування
+wg-mapping-test-banner-back-key = До мапування ({$key})
+wg-mapping-test-banner-time = Залишилося часу: {$time}
+wg-mapping-test-banner-value = Вартість: {$value}
 
-cmd-wg_mappingmode_list-testing = {"    "}testing for {$minutes} min: {$testers}
-wg-mapping-screen-bar-test-downloading = Test map waits until the download finishes
+cmd-wg_mappingmode_list-testing = {"    "}тестування триває {$minutes} хв: {$testers}
+wg-mapping-screen-bar-test-downloading = Тест мапи стане доступним після завершення завантаження

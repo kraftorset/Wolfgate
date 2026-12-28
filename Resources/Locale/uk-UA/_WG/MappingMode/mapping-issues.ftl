@@ -1,88 +1,94 @@
-## Issues checker: one title and one fix hint per rule in WGMappingIssueCatalog.
+## Перевірка мапи: заголовок і підказка для кожного правила з WGMappingIssueCatalog.
 
-## Ship rules
+## Правила для кораблів
 
-wg-mapping-issue-ship-grid-count = A ship is one grid on one level; this map has {$grids} {$grids ->
-        [one] grid
-       *[other] grids
-    } on {$levels} {$levels ->
-        [one] level
-       *[other] levels
+wg-mapping-issue-ship-grid-count = Корабель має складатися з однієї сітки на одному рівні. На цій мапі: {$grids} {$grids ->
+        [one] сітка
+        [few] сітки
+        [many] сіток
+       *[other] сітки
+    }, {$levels} {$levels ->
+        [one] рівень
+        [few] рівні
+        [many] рівнів
+       *[other] рівня
     }.
-wg-mapping-issue-ship-grid-count-hint = Delete the other grids and levels, or export as a map instead.
+wg-mapping-issue-ship-grid-count-hint = Видаліть зайві сітки й рівні або експортуйте як мапу.
 
-wg-mapping-issue-ship-no-name = The grid has no name of its own.
-wg-mapping-issue-ship-no-name-hint = Name the grid in its properties; the export uses the map name while it is unnamed.
+wg-mapping-issue-ship-no-name = Сітка не має власної назви.
+wg-mapping-issue-ship-no-name-hint = Назвіть сітку у властивостях. Без власної назви під час експорту використовується назва мапи.
 
-wg-mapping-issue-ship-no-floor = No floor tile a crew could stand on.
-wg-mapping-issue-ship-no-floor-hint = Lay plating or a floor; a ship with only space tiles can't be boarded.
+wg-mapping-issue-ship-no-floor = Немає підлоги, на якій може стояти екіпаж.
+wg-mapping-issue-ship-no-floor-hint = Покладіть обшивку або підлогу. На корабель, що складається лише з клітинок космосу, не можна піднятися.
 
-wg-mapping-issue-ship-no-console = No shuttle console.
-wg-mapping-issue-ship-no-console-hint = Anchor a shuttle console; without one the ship can't be flown.
+wg-mapping-issue-ship-no-console = Немає консолі шатла.
+wg-mapping-issue-ship-no-console-hint = Закріпіть консоль шатла, щоб екіпаж міг пілотувати корабель.
 
-wg-mapping-issue-ship-no-dock = No docking port.
-wg-mapping-issue-ship-no-dock-hint = Place a shuttle airlock on the hull so the ship can dock with a station.
+wg-mapping-issue-ship-no-dock = Немає стикувального порту.
+wg-mapping-issue-ship-no-dock-hint = Розмістіть на корпусі шлюз шатла, щоб корабель міг стикуватися зі станцією.
 
-wg-mapping-issue-ship-no-thruster = No thruster.
-wg-mapping-issue-ship-no-thruster-hint = Place at least one thruster facing out from the hull.
+wg-mapping-issue-ship-no-thruster = Немає рушія.
+wg-mapping-issue-ship-no-thruster-hint = Установіть хоча б один рушій, спрямований назовні від корпусу.
 
-wg-mapping-issue-ship-no-gyroscope = No gyroscope.
-wg-mapping-issue-ship-no-gyroscope-hint = Place a gyroscope; without one the ship can't turn.
+wg-mapping-issue-ship-no-gyroscope = Немає гіроскопа.
+wg-mapping-issue-ship-no-gyroscope-hint = Установіть гіроскоп, щоб корабель міг повертати.
 
-wg-mapping-issue-ship-no-power-source = No power source.
-wg-mapping-issue-ship-no-power-source-hint = Place a generator, APU, solar panels or an IRE to feed the power net.
+wg-mapping-issue-ship-no-power-source = Немає джерела живлення.
+wg-mapping-issue-ship-no-power-source-hint = Під’єднайте до мережі генератор, допоміжну силову установку, сонячні панелі або IRE.
 
-wg-mapping-issue-ship-no-apc = No APC.
-wg-mapping-issue-ship-no-apc-hint = Place an APC and wire it; machines and lights draw from it.
+wg-mapping-issue-ship-no-apc = Немає контролера живлення.
+wg-mapping-issue-ship-no-apc-hint = Установіть і під’єднайте контролер живлення. Від нього живитимуться машини й освітлення.
 
-wg-mapping-issue-ship-no-battery = No SMES or substation.
-wg-mapping-issue-ship-no-battery-hint = Place an SMES or a substation between the power source and the APC.
+wg-mapping-issue-ship-no-battery = Немає накопичувача SMES або підстанції.
+wg-mapping-issue-ship-no-battery-hint = Установіть SMES або підстанцію між джерелом живлення й контролером.
 
-wg-mapping-issue-ship-no-atmos = No air alarm or gas pipes.
-wg-mapping-issue-ship-no-atmos-hint = The ship keeps the air it is saved with; add a distribution loop if the crew needs more.
+wg-mapping-issue-ship-no-atmos = Немає повітряної тривоги або газових труб.
+wg-mapping-issue-ship-no-atmos-hint = Корабель збереже повітря, яке в ньому було під час збереження. Якщо екіпажу потрібно більше повітря, додайте розподільний контур.
 
-wg-mapping-issue-ship-no-spawn-point = No spawn point.
-wg-mapping-issue-ship-no-spawn-point-hint = Place a spawn point marker where the crew should appear.
+wg-mapping-issue-ship-no-spawn-point = Немає точки появи.
+wg-mapping-issue-ship-no-spawn-point-hint = Розмістіть позначку точки появи там, де має з’являтися екіпаж.
 
-wg-mapping-issue-ship-gun-off-hardpoint = {$name} has no compatible hardpoint on its tile.
-wg-mapping-issue-ship-gun-off-hardpoint-hint = Anchor a hardpoint of the right class and size under the gun; fire control refuses it otherwise.
+wg-mapping-issue-ship-gun-off-hardpoint = Для «{$name}» на цій клітинці немає сумісного кріплення.
+wg-mapping-issue-ship-gun-off-hardpoint-hint = Закріпіть під гарматою кріплення відповідного класу й розміру. Без нього система керування вогнем її не прийме.
 
-wg-mapping-issue-ship-appraisal-zero = The ship appraises at nothing.
-wg-mapping-issue-ship-appraisal-zero-hint = Add the parts a ship sells for; an empty grid can't be priced.
+wg-mapping-issue-ship-appraisal-zero = Оціночна вартість корабля дорівнює нулю.
+wg-mapping-issue-ship-appraisal-zero-hint = Додайте деталі, які формують вартість корабля. Порожню сітку не можна оцінити.
 
-wg-mapping-issue-ship-price-floor = The price {$price} is under the floor of {$floor} (appraisal {$appraisal}).
-wg-mapping-issue-ship-price-floor-hint = Raise the price to at least the floor, or the shipyard check refuses the vessel.
+wg-mapping-issue-ship-price-floor = Ціна {$price} нижча за мінімум {$floor} (оціночна вартість: {$appraisal}).
+wg-mapping-issue-ship-price-floor-hint = Підніміть ціну до мінімального рівня, інакше перевірка верфі відхилить корабель.
 
-## Map rules
+## Правила для мап
 
-wg-mapping-issue-map-level-empty = Level {$depth} has no grid.
-wg-mapping-issue-map-level-empty-hint = Build on the level or remove it.
+wg-mapping-issue-map-level-empty = На рівні {$depth} немає сітки.
+wg-mapping-issue-map-level-empty-hint = Збудуйте щось на рівні або видаліть його.
 
-wg-mapping-issue-map-doubled = {$count} × {$name} anchored on one tile.
-wg-mapping-issue-map-doubled-hint = Erase the extra copies; doubled walls and cables break construction and power.
+wg-mapping-issue-map-doubled = На одній плитці закріплено {$count} × {$name}.
+wg-mapping-issue-map-doubled-hint = Видаліть зайві копії. Подвоєні стіни й кабелі порушують будівництво та живлення.
 
-wg-mapping-issue-map-anchored-no-tile = {$name} is anchored over space.
-wg-mapping-issue-map-anchored-no-tile-hint = Lay a tile under it or erase it; it falls off the grid when it loads.
+wg-mapping-issue-map-anchored-no-tile = «{$name}» закріплено в космосі.
+wg-mapping-issue-map-anchored-no-tile-hint = Покладіть плитку під об’єкт або видаліть його. Під час завантаження він відпаде від сітки.
 
-wg-mapping-issue-map-loose-entity = {$name} is off the grid, loose in space.
-wg-mapping-issue-map-loose-entity-hint = Move it onto a grid or erase it; a ship file never holds it.
+wg-mapping-issue-map-loose-entity = «{$name}» перебуває поза сіткою, у відкритому космосі.
+wg-mapping-issue-map-loose-entity-hint = Перемістіть об’єкт на сітку або видаліть. У файлі корабля він не збережеться.
 
-wg-mapping-issue-map-unsaved = {$name} won't be saved with the map. {$spawner ->
-        [none] No spawner places it.
-       *[other] Place a "{$spawner}" instead.
+wg-mapping-issue-map-unsaved = «{$name}» не збережеться з мапою. {$spawner ->
+        [none] Для цього об’єкта немає точки появи.
+       *[other] Замість нього розмістіть «{$spawner}».
     }
-wg-mapping-issue-map-unsaved-hint = Mobs and other save:false prototypes are dropped by the map file; use a spawner marker.
+wg-mapping-issue-map-unsaved-hint = Моби й інші прототипи з save:false не потрапляють у файл мапи. Використайте позначку спавнера.
 
-wg-mapping-issue-map-denied = {$name} isn't allowed in mapping mode.
-wg-mapping-issue-map-denied-hint = Erase it; it is removed when the map is opened again.
+wg-mapping-issue-map-denied = «{$name}» не дозволено в режимі мапування.
+wg-mapping-issue-map-denied-hint = Видаліть цей об’єкт. Його все одно буде вилучено, коли мапу відкриють знову.
 
-wg-mapping-issue-map-lint = {$name} ({$id}) can't be mapped here.
-wg-mapping-issue-map-lint-hint = The repository's map check refuses it, so the export is refused too. Erase or replace it.
+wg-mapping-issue-map-lint = «{$name}» ({$id}) не можна розмістити на цій мапі.
+wg-mapping-issue-map-lint-hint = Перевірка мапи в репозиторії відхиляє цей об’єкт, тому експорт неможливий. Видаліть або замініть його.
 
-## Closing note of a capped list
+## Примітка в кінці обмеженого списку
 
-wg-mapping-issue-more = {$count} more {$count ->
-        [one] issue
-       *[other] issues
-    } not shown.
-wg-mapping-issue-more-hint = Fix the ones above and check again.
+wg-mapping-issue-more = Ще {$count} {$count ->
+        [one] проблему
+        [few] проблеми
+        [many] проблем
+       *[other] проблеми
+    } не показано.
+wg-mapping-issue-more-hint = Виправте наведені вище проблеми й повторіть перевірку.

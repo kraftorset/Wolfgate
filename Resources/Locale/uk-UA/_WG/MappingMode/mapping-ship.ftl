@@ -1,33 +1,35 @@
-## Ship downloads
+## Завантаження корабля
 
-wg-mapping-ship-library-download = Ship
-wg-mapping-ship-library-download-tooltip = Download this version as a ship: its grid file and a generated vessel prototype.
-wg-mapping-ship-library-download-latest-tooltip = Download the newest version as a ship: its grid file and a generated vessel prototype.
-wg-mapping-ship-library-no-ship-tooltip = This version isn't one grid saved as a ship. Press to see why.
-wg-mapping-ship-library-version = {$text}, ship grid
-wg-mapping-ship-no-grid = That version has no grid, so it can't download as a ship.
-wg-mapping-ship-several-grids = That version has {$count} grids. A ship is one grid: delete or merge the others and save again, or use Download for the whole map.
-wg-mapping-ship-no-grid-file = That version was saved before ship grids were. Open it and save it again.
+wg-mapping-ship-library-download = Корабель
+wg-mapping-ship-library-download-tooltip = Завантажити цю версію як корабель: файл сітки та згенерований прототип.
+wg-mapping-ship-library-download-latest-tooltip = Завантажити найновішу версію як корабель: файл сітки та згенерований прототип.
+wg-mapping-ship-library-no-ship-tooltip = Цю версію не збережено як корабель з однією сіткою. Натисніть, щоб дізнатися причину.
+wg-mapping-ship-library-version = {$text}, сітка корабля
+wg-mapping-ship-no-grid = У цій версії немає сітки, тож завантажити її як корабель неможливо.
+wg-mapping-ship-several-grids = Кількість сіток у цій версії: {$count}. Для корабля потрібна одна сітка. Видаліть або об’єднайте решту та збережіть знову. Кнопка «Завантажити» збереже всю мапу.
+wg-mapping-ship-no-grid-file = Цю версію збережено до появи підтримки сіток кораблів. Відкрийте її та збережіть знову.
 
-## Generated vessel prototype
+## Згенерований прототип корабля
 
-wg-mapping-ship-vessel-header-made = Vessel prototype made in mapping mode from "{$name}". Check every field before it goes in the game.
-wg-mapping-ship-vessel-header-grid = Grid: put {$download} at {$path}
-wg-mapping-ship-vessel-header-prototype = Prototype: put this file, {$download}, at {$path}
-wg-mapping-ship-vessel-header-guesses = Guessed from the grid ({$tiles} tiles), not set by the mapper: {$fields}. Check them.
-wg-mapping-ship-vessel-header-set = Set by the mapper in the export wizard: {$fields}.
-wg-mapping-ship-vessel-header-taken = The id {$id} is already a vessel in the game. Rename it.
-wg-mapping-ship-vessel-description = Describe the ship here.
+wg-mapping-ship-vessel-header-made = Прототип корабля створено з «{$name}» в режимі мапування. Перевірте кожне поле перед додаванням до гри.
+wg-mapping-ship-vessel-header-grid = Сітка: покладіть {$download} у {$path}
+wg-mapping-ship-vessel-header-prototype = Прототип: покладіть цей файл ({$download}) у {$path}
+wg-mapping-ship-vessel-header-guesses = Поля, автоматично визначені за сіткою ({$tiles} плиток): {$fields}. Перевірте їх.
+wg-mapping-ship-vessel-header-set = Поля, задані в майстрі експорту: {$fields}.
+wg-mapping-ship-vessel-header-taken = У грі вже є корабель з ідентифікатором {$id}. Змініть ідентифікатор.
+wg-mapping-ship-vessel-description = Опишіть корабель тут.
 
-## Grids list
+## Список сіток
 
-wg-mapping-ship-menu-grids-none = No grids on any level.
-wg-mapping-ship-menu-grids-count = {$count ->
-    [one] 1 grid across your levels
-   *[other] {$count} grids across your levels
-}
-wg-mapping-ship-menu-grid-row = Level {$depth}, {$name}: {$tiles} tiles, {$entities} entities
-wg-mapping-ship-menu-goto = Go to
-wg-mapping-ship-menu-next-grid = Next grid
-wg-mapping-ship-menu-next-grid-tooltip = Go to the next grid, top level first, largest first.
-wg-mapping-ship-goto-not-yours = That grid isn't in your session.
+wg-mapping-ship-menu-grids-none = На жодному рівні немає сіток.
+wg-mapping-ship-menu-grids-count = На ваших рівнях {$count ->
+    [one] {$count} сітка
+    [few] {$count} сітки
+    [many] {$count} сіток
+   *[other] {$count} сітки
+}.
+wg-mapping-ship-menu-grid-row = Рівень {$depth}, {$name}. Плиток: {$tiles}, сутностей: {$entities}
+wg-mapping-ship-menu-goto = Перейти
+wg-mapping-ship-menu-next-grid = Наступна сітка
+wg-mapping-ship-menu-next-grid-tooltip = Перейти до наступної сітки. Спочатку йдуть верхні рівні, а на кожному рівні — найбільші сітки.
+wg-mapping-ship-goto-not-yours = Ця сітка не належить до вашої сесії.

@@ -2,14 +2,14 @@
 
 wg-mapping-quickselect-default-set = Типовий
 wg-mapping-quickselect-slot-number = {$number}
-wg-mapping-quickselect-slot-empty = Порожньо. Додайте записи кнопкою ★ або меню правою кнопкою миші запису.
+wg-mapping-quickselect-slot-empty = Порожньо. Додайте об’єкт кнопкою ★ або через його контекстне меню.
 wg-mapping-quickselect-slot-tooltip = {$name} ({$id})
     Натискання: розмістити. Перетягування: поміняти місцями. Права кнопка миші: більше.
 wg-mapping-quickselect-slot-missing = {$id} більше не існує.
 wg-mapping-quickselect-unknown = {$id} більше не існує.
 
-wg-mapping-quickselect-added = Додано до слота {$slot}.
-wg-mapping-quickselect-already = Вже є у слоті {$slot}.
+wg-mapping-quickselect-added = Додано до комірки {$slot}.
+wg-mapping-quickselect-already = Вже є в комірці {$slot}.
 wg-mapping-quickselect-page-full = Ця сторінка заповнена.
 
 wg-mapping-quickselect-set-tooltip = Набір швидкого вибору
@@ -34,12 +34,12 @@ wg-mapping-quickselect-page-delete = Видалити сторінку {$number}
 wg-mapping-quickselect-page-last = Останню сторінку не можна видалити.
 wg-mapping-quickselect-pages-full = Набір може мати щонайбільше {$max} сторінок.
 
-wg-mapping-quickselect-picks = Додати вибір
-wg-mapping-quickselect-picks-tooltip = Помістити на цю сторінку те, що захоплює піпетка.
+wg-mapping-quickselect-picks = Додати вибране
+wg-mapping-quickselect-picks-tooltip = Додати до поточної сторінки все, що вибрано піпеткою.
 
 wg-mapping-quickselect-slot-remove = Видалити
 wg-mapping-quickselect-slot-rename = Перейменувати
-wg-mapping-quickselect-slot-rename-title = Назвати цей слот
+wg-mapping-quickselect-slot-rename-title = Назвати цю комірку
 wg-mapping-quickselect-slot-clear-label = Використати початкову назву
 wg-mapping-quickselect-slot-move = Перемістити на сторінку {$number}
-wg-mapping-quickselect-name-ok = OK
+wg-mapping-quickselect-name-ok = Гаразд

@@ -207,9 +207,9 @@ public sealed class WGMappingUnsavedTest
             Assert.That(client.LastResult?.Success, Is.False);
             Assert.That(loc.GetString("wg-mapping-mode-unsaved-spawner",
                     ("name", "Unsaved Mob B"), ("spawner", "Wide Spawner")),
-                Is.EqualTo("Unsaved Mob B won't be saved with the map. Place Wide Spawner instead."));
+                Is.EqualTo("«Unsaved Mob B» не збережеться разом із мапою. Замість цього розмістіть «Wide Spawner»."));
             Assert.That(loc.GetString("wg-mapping-mode-unsaved-none", ("name", "Unsaved Mob C")),
-                Is.EqualTo("Unsaved Mob C won't be saved with the map. Nothing spawns it yet; it needs a spawner prototype."));
+                Is.EqualTo("«Unsaved Mob C» не збережеться разом із мапою. Для цієї сутності ще немає прототипу точки появи."));
         });
 
         await Disable(pair);
