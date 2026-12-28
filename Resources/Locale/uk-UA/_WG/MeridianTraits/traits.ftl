@@ -1,29 +1,29 @@
-trait-wg-deaf-name = Deaf
-trait-wg-deaf-desc = You are incurably deaf. You hear no sound and no radio, and catch only some of what is said near you.
+trait-wg-deaf-name = Глухота
+trait-wg-deaf-desc = Ви невиліковно глухі. Не чуєте звуків і рації, а з розмов поруч уловлюєте лише окремі слова.
 
-trait-wg-pseudobulbar-affect-name = Pseudobulbar Affect
-trait-wg-pseudobulbar-affect-desc = Now and then you burst out laughing and can't stop it.
+trait-wg-pseudobulbar-affect-name = Псевдобульбарний афект
+trait-wg-pseudobulbar-affect-desc = Час від часу ви вибухаєте сміхом і не можете зупинитися.
 
-trait-wg-illuminated-name = Illuminated
-trait-wg-illuminated-desc = You give off a soft glow. It won't replace a flashlight.
+trait-wg-illuminated-name = Сяйво
+trait-wg-illuminated-desc = Ви випромінюєте м’яке світло. Ліхтарик воно не замінить.
 
-trait-wg-fragility-name = Fragility
-trait-wg-fragility-desc = Bruises and burns hurt you more than most. You take 25% more blunt and heat damage.
+trait-wg-fragility-name = Вразливість до ударів і жару
+trait-wg-fragility-desc = Забої й опіки завдають вам більше шкоди. Ви отримуєте на 25% більше ушкоджень від ударів і нагрівання.
 
-trait-wg-rad-fiend-name = Rad Fiend
-trait-wg-rad-fiend-desc = Radiation does you no harm.
+trait-wg-rad-fiend-name = Стійкість до радіації
+trait-wg-rad-fiend-desc = Радіація вам не шкодить.
 
-trait-wg-hardened-soles-name = Hardened Soles
-trait-wg-hardened-soles-desc = You're used to going barefoot. Glass shards and other floor hazards don't hurt you.
+trait-wg-hardened-soles-name = Загартовані підошви
+trait-wg-hardened-soles-desc = Ви звикли ходити босоніж. Уламки скла та інші небезпечні предмети на підлозі вам не шкодять.
 
-trait-wg-canine-traits-name = Canine Traits
-trait-wg-canine-traits-desc = You act like a dog and bark now and then when you talk.
+trait-wg-canine-traits-name = Собачі риси
+trait-wg-canine-traits-desc = Ви поводитеся як собака й час від часу гавкаєте під час розмови.
 
-trait-wg-avian-traits-name = Avian Traits
-trait-wg-avian-traits-desc = You act like a bird and squawk now and then when you talk.
-wg-squawk-1 = Bawk!
-wg-squawk-2 = Squawk!
-wg-squawk-3 = Brawk!
+trait-wg-avian-traits-name = Пташині риси
+trait-wg-avian-traits-desc = Ви поводитеся як птах і час від часу скрикуєте під час розмови.
+wg-squawk-1 = Карк!
+wg-squawk-2 = Кряк!
+wg-squawk-3 = Кра-а!
 
-trait-wg-reptilian-traits-name = Reptilian Traits
-trait-wg-reptilian-traits-desc = You hissss your s's like a reptilian.
+trait-wg-reptilian-traits-name = Риси рептилії
+trait-wg-reptilian-traits-desc = Ви розтягуєте звук «с-с-с», як рептилія.

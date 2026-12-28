@@ -38,7 +38,7 @@ public sealed class WGMeleeModeHudTest
         await client.WaitAssertion(() =>
         {
             Assert.That(hud.HudVisible, "The panel shows in combat mode.");
-            Assert.That(hud.HudMode, Is.EqualTo("Slash"), "A blade starts on Slash.");
+            Assert.That(hud.HudMode, Is.EqualTo("Різальний"), "A blade starts on Slash.");
         });
 
         // What a click on the panel sends.
@@ -46,7 +46,7 @@ public sealed class WGMeleeModeHudTest
         await pair.RunTicksSync(pair.SecondsToTicks(1f));
         await server.WaitAssertion(() => Assert.That(server.System<WGMeleeCombatSystem>().CurrentMode(body, knife).ID,
             Is.EqualTo("WGMeleeModeStab"), "The click cycles the mode on the server."));
-        await client.WaitAssertion(() => Assert.That(hud.HudMode, Is.EqualTo("Stab"), "The panel follows the mode."));
+        await client.WaitAssertion(() => Assert.That(hud.HudMode, Is.EqualTo("Колючий"), "The panel follows the mode."));
 
         await server.WaitPost(() => server.System<SharedCombatModeSystem>().SetInCombatMode(body, false));
         await pair.RunTicksSync(pair.SecondsToTicks(1f));
