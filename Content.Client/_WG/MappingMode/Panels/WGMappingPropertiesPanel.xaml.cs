@@ -52,7 +52,7 @@ public sealed partial class WGMappingPropertiesPanel : BoxContainer
         var names = _placement.AllModeNames;
         for (var i = 0; i < names.Length; i++)
         {
-            PlacementModeMenu.AddItem(names[i], i);
+            PlacementModeMenu.AddItem(Loc.GetString("wg-mapping-screen-placement-mode", ("mode", names[i])), i);
         }
 
         PlacementModeMenu.OnItemSelected += args =>

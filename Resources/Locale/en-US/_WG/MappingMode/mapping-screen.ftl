@@ -65,7 +65,28 @@ wg-mapping-screen-nothing-selected = Nothing selected
 wg-mapping-screen-kind-entity = Entity {$id}
 wg-mapping-screen-kind-tile = Tile {$id}
 wg-mapping-screen-kind-decal = Decal {$id}
-wg-mapping-screen-rotation = Facing {$direction}
+wg-mapping-screen-rotation = Facing: { $direction ->
+    [North] North
+    [East] East
+    [South] South
+    [West] West
+   *[other] {$direction}
+}
+wg-mapping-screen-placement-mode = { $mode ->
+    [Default] Default
+    [AlignWall] Along wall
+    [AlignWallProper] Flush with wall
+    [AlignTileAny] Any tile
+    [AlignTileNonDense] Non-dense tile
+    [AlignTileEmpty] Empty tile
+    [AlignTileDense] Dense tile
+    [AlignSimilar] Match nearby objects
+    [PlaceNearby] Nearby
+    [PlaceFree] Free placement
+    [SnapgridCenter] Snap-grid centre
+    [WGAlignWorldTile] World tile
+   *[other] {$mode}
+}
 wg-mapping-screen-rotation-degrees = Rotation {$degrees}°
 wg-mapping-screen-session = {$name} · code {$code}
 

@@ -65,7 +65,28 @@ wg-mapping-screen-nothing-selected = Нічого не виділено
 wg-mapping-screen-kind-entity = Сутність {$id}
 wg-mapping-screen-kind-tile = Плитка {$id}
 wg-mapping-screen-kind-decal = Декаль {$id}
-wg-mapping-screen-rotation = Напрямок: {$direction}
+wg-mapping-screen-rotation = Напрямок: { $direction ->
+    [North] На північ
+    [East] На схід
+    [South] На південь
+    [West] На захід
+   *[other] {$direction}
+}
+wg-mapping-screen-placement-mode = { $mode ->
+    [Default] Типово
+    [AlignWall] Уздовж стіни
+    [AlignWallProper] Упритул до стіни
+    [AlignTileAny] Будь-яка плитка
+    [AlignTileNonDense] Прохідна плитка
+    [AlignTileEmpty] Порожня плитка
+    [AlignTileDense] Суцільна плитка
+    [AlignSimilar] Як сусідній об’єкт
+    [PlaceNearby] Поблизу
+    [PlaceFree] Вільне розміщення
+    [SnapgridCenter] Центр сітки прив’язки
+    [WGAlignWorldTile] Плитка світу
+   *[other] {$mode}
+}
 wg-mapping-screen-rotation-degrees = Кут: {$degrees}°
 wg-mapping-screen-session = {$name} · код {$code}
 
