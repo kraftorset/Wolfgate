@@ -1,28 +1,27 @@
-wg-ship-ai-job = Ship AI
-wg-ship-ai-job-description = Be the AI in your crew's ship. Fly it, fire its guns, work its doors and drive its cyborg.
-wg-ship-ai-job-supervisors = the ship's owner. On your own ship, nobody
+wg-ship-ai-job = ШІ корабля
+wg-ship-ai-job-description = Станьте ШІ корабля свого екіпажу. Пілотуйте корабель, стріляйте з його гармат, керуйте дверима й корабельним кіборгом. Кіборг починає зміну з модулями, які ви придбали на сторінці «Модулі кіборга» у вкладці «Аугментації» персонажа.
+wg-ship-ai-job-supervisors = власник корабля. На власному кораблі ви нікому не підпорядковуєтеся
 
-wg-ship-ai-sell-verb = Sell Ship
-wg-ship-ai-sell-title = Sell your ship
-wg-ship-ai-sell-offer = { $station } pays { $price } for { $ship }, after tax.
-wg-ship-ai-sell-help = Your core is part of the ship, so this ends your round as its AI. The money goes to your character's account.
-wg-ship-ai-sell-button = Sell
-wg-ship-ai-sell-warning = The ship, its cyborg and everything aboard are gone, and so is your core.
-wg-ship-ai-sell-not-owner = You can only sell a ship whose deed is in your core, from its own helm.
-wg-ship-ai-sell-not-buyer = Only the player who bought this ship can sell it from the helm. You can still fly it and run it.
-wg-ship-ai-sell-no-shipyard = Dock at a station with a shipyard or used ship salesman that serves you, then try again.
-wg-ship-ai-sell-company = This ship belongs to a company, so it can't be sold.
-wg-ship-ai-sell-no-deposits = The bank isn't taking deposits, so you wouldn't be paid. Your ship stays yours.
-wg-ship-ai-sell-no-account = The bank can't reach your account, so you wouldn't be paid. Your ship stays yours.
-wg-ship-ai-sell-refused = The shipyard turned the sale down.
-wg-ship-ai-sell-done = You sold { $ship } to { $station } for { $price }. Your round as its AI is over.
-wg-ship-ai-sell-unpaid = You sold { $ship } to { $station }, but the bank turned your payment away. Tell an admin. Your round as its AI is over.
-wg-ship-ai-ship-sold = Your ship was sold, and its AI core with it. Your round as its AI is over.
+wg-ship-ai-sell-verb = Продати корабель
+wg-ship-ai-sell-title = Продаж корабля
+wg-ship-ai-sell-offer = Станція «{ $station }» пропонує { $price } за «{ $ship }» після вирахування податку.
+wg-ship-ai-sell-help = Ядро продадуть разом із кораблем, і ваша зміна в ролі його ШІ завершиться. Гроші надійдуть на рахунок персонажа.
+wg-ship-ai-sell-button = Продати
+wg-ship-ai-sell-warning = Після продажу зникнуть корабель, ваше ядро, кіборг і все на борту.
+wg-ship-ai-sell-not-owner = Ви можете продати лише корабель, документ на який міститься у вашому ядрі. Зробіть це з консолі керування цим кораблем.
+wg-ship-ai-sell-not-buyer = Продати цей корабель з консолі керування може лише гравець, який його купив. Ви й далі можете ним керувати.
+wg-ship-ai-sell-no-shipyard = Пристикуйтеся до станції з доступною корабельнею або продавцем уживаних кораблів і спробуйте ще раз.
+wg-ship-ai-sell-company = Цей корабель належить компанії. Продати його неможливо.
+wg-ship-ai-sell-no-deposits = Банк не приймає внесків, тож ви не отримаєте грошей. Корабель залишається у вас.
+wg-ship-ai-sell-no-account = Банк не може отримати доступ до вашого рахунку, тож ви не отримаєте грошей. Корабель залишається у вас.
+wg-ship-ai-sell-refused = Корабельня відмовила в продажі.
+wg-ship-ai-sell-done = Ви продали «{ $ship }» станції «{ $station }» за { $price }. Ваша зміна в ролі ШІ корабля завершилася.
+wg-ship-ai-sell-unpaid = Ви продали «{ $ship }» станції «{ $station }», але банк відхилив виплату. Повідомте адміністратора. Ваша зміна в ролі ШІ корабля завершилася.
+wg-ship-ai-ship-sold = Корабель продали разом із ядром ШІ. Ваша зміна в ролі його ШІ завершилася.
 
-ent-WGAiDeedCard = AI deed card
-    .desc = An identification card from a ship's AI core. It holds the deed to the ship.
+ent-WGAiDeedCard = картка ШІ з правом власності
+    .desc = Посвідчення з ядра корабельного ШІ. Містить документ про право власності на корабель.
 
-wg-ship-ai-core-fixed = The ship's deed is locked inside. The core can't be unbolted.
-wg-ship-ai-deed-kept = This deed is kept in the ship's AI core and can't be copied.
+wg-ship-ai-deed-kept = Документ про право власності зберігається в ядрі ШІ корабля. Скопіювати його неможливо.
 
-laws-ui-no-laws = You have no laws. A law board used on this ship can still give you some.
+laws-ui-no-laws = У вас немає законів. Їх можна призначити, застосувавши до корабля плату законів.

@@ -1,76 +1,74 @@
-  # Beginner's Guide
+  # Посібник новачка
 
-  Starting out (even with some knowledge of operations on other forks) can be intimidating, with all of our unique content.
-  With zero hours, you only have access to a few roles: TSF Contractor, PDV Freeman, and MMC Employee.
+  У Wolfgate багато власних механік, тож спочатку буває складно, навіть якщо ви грали на інших форках.
+  Без ігрового часу доступні лише кілька ролей, зокрема «Підрядник TSF», «Вільна людина PDV» і «Працівник MMC».
 
-  This guide aims to help you through your first shift, get accustomed to Wolfgate gameplay, and get some more money in your account.
+  Цей посібник допоможе провести першу зміну, освоїтися у Wolfgate й заробити перші талери.
 
-  For who your character is and why they are here, read [Welcome to Colossus](lore:BasicLore) in the lore book.
+  Про те, хто ваш персонаж і чому він тут, читайте у книзі лору на сторінці [«Ласкаво просимо до сектора Колосс»](lore:BasicLore).
 
-  ## Making your first character
+  ## Створення першого персонажа
 
-  Making a character is not very different from making a character on any other fork. Choose a species, pick a name, etcetera.
-  However, Wolfgate has some additional considerations:
+  Почніть з імені та виду персонажа, як і на інших форках. У Wolfgate є кілька додаткових налаштувань:
 
-  ### Job Loadouts
-  Every job has a large loadout, which can be scary when opening the menu for the first time. However, most of the options available are purely cosmetic; The most important ones to gameplay are:
-  - Your sidearm
-  - PDA cartridges
-  - Implanters
-  - Tools
-  - Glasses
-  - Belt
+  ### Спорядження за посадою
+  Меню спорядження велике, але більшість його пунктів впливають лише на зовнішність. На ігровий процес найбільше впливають:
+  - Особиста зброя
+  - Картриджі для КПК
+  - Імплантери
+  - Інструменти
+  - Окуляри
+  - Пояс
 
-  Almost all loadout items are obtainable in-game, whether through vendors or lathes, so don't stress if you forgot insulated gloves or engineering goggles. Just buy some from a vendor on station.
+  Майже все початкове спорядження можна купити або виготовити в грі. Якщо забули взяти ізольовані рукавички чи інженерні окуляри, пошукайте їх у торгових автоматах на станції.
 
-  ### Physical Traits
+  ### Фізичні риси
 
-  Traits are small perks that you can add to your character. While most forks have traits that are largely cosmetic or negative (like accents and disabilities), in Wolfgate there are "Physical" traits with more gameplay impact.
-  These traits range from small health buffs, to faster do-afters, to bionics. However, you can only take a limited amount of positive buffs before needing to take other negative perks.
-  **Note: Bionic parts are vulnerable to EMP. Watch out for EMP weapons while rocking cool speed legs.**
+  Риси дають персонажеві невеликі особливості. На інших форках це часто косметичні або негативні зміни, як-от акцент чи порушення здоров’я. У Wolfgate окремо є фізичні риси, які впливають на гру.
+  Вони можуть додавати трохи здоров’я, пришвидшувати тривалі дії або давати біонічні кінцівки. Якщо хочете більше переваг, доведеться взяти й кілька недоліків.
+  **Біонічні кінцівки вразливі до ЕМІ. Пам’ятайте про це, коли вирушаєте в бій із біонічними ногами.**
 
-  ### Bank
+  ### Банк
 
-  Every character has their own bank account. This is split into two pools: Your regular bank (which can be used to purchase anything) and your savings account (which is prioritized for loadout costs and other meta items, like safety deposit boxes).
-  New characters start with 75k in their regular bank account.
-  Thalers can be acquired in many ways, usually by selling items on sellpads or by asking for payment from whoever employs you.
-  Thaler bills can then be taken to an ATM (found on most stations), inserted, and then deposited through the ATM UI.
-  As your regular bank account fills up, more of your deposits transfer instead to your saving account. This usually softcaps your regular bank from having billions of thalers, but you don't usually need more than a million thalers to access all in-game content.
+  Кожен персонаж має поточний та ощадний рахунки. З поточного можна оплачувати будь-які покупки, а з ощадного насамперед списуються витрати на початкове спорядження й покупки, що зберігаються між змінами, як-от сейфові скриньки.
+  Новий персонаж має 75 000 талерів на поточному рахунку.
+  Щоб заробити, продавайте товари на торгових платформах або просіть оплати в роботодавця.
+  Готівку можна внести в банкомат. Вставте купюри й виберіть поповнення рахунку. Банкомати є на більшості станцій.
+  Що більше грошей на поточному рахунку, то більша частка внеску йде на ощадний. Так на поточному рахунку зазвичай не накопичуються мільярди. Для доступу до всіх можливостей гри здебільшого вистачає мільйона талерів.
 
-  ## Spawning In
+  ## Початок зміни
 
-  When first spawning in (usually as a TSF Contractor, PDV Freeman or MMC Employee), you will likely be faced with a spawnroom. Around the various stations are vendors. Some important pickups include tools and a weapon.
-  After getting your bearings, locate a shipyard console (usually blue colored). **You will not be able to use your faction's shipyard unless you are a military role.** Use a Scrapyard or regular shipyard instead.
-  You will spawn in with all your loadout items, along with a survival box containing multiple essentials: A pocket oxygen tank, food, a mass scanner, a crowbar, a space and epinephrine pen, and two flares.
+  Підрядник ТСФ, вільна людина ПДВ або працівник ММК зазвичай з’являється у стартовому приміщенні. На станціях є торгові автомати. Насамперед знайдіть інструменти й зброю.
+  Коли зорієнтуєтеся, знайдіть консоль корабельні. Зазвичай вона синя. **Фракційна корабельня доступна лише військовим цієї фракції.** На цивільній посаді скористайтеся звичайною корабельнею або корабельнею брухту.
+  На початку зміни ви отримуєте вибране спорядження й коробку для виживання. У ній є кишеньковий кисневий балон, їжа, сканер маси, ломик, ін’єктори для виживання в космосі й з епінефрином, а також два фаєри.
 
-  ### Using a Shipyard Console
+  ### Як користуватися консоллю корабельні
 
-  To use a shipyard console, take your ID out of your PDA (usually with alt-click) and put it inside the console. Opening the UI, there are multiple available ships; Take whichever one seems best, though if you're unsure a mining ship is always viable.
-  After buying your ship (and optionally renaming it), eject your card, and check your mass scanner for your ship's location. Make your way to the dock, and settle in.
+  Дістаньте ID-картку з КПК, зазвичай натиснувши на нього з Alt, і вставте її в консоль. У вікні консолі виберіть корабель. Якщо не знаєте, з чого почати, беріть шахтарський.
+  Купіть корабель, за бажанням перейменуйте його й заберіть картку. Сканер маси покаже, де корабель пристиковано. Ідіть до доку й підніміться на борт.
 
-  ### Vessels
+  ### Кораблі
 
-  Almost all ships have complimentary space suits inside. If not, just buy one from a vendor on-station. Ships require fuel depending on their generator, so either get ready to mine some or buy spare from a vendor. When you're all geared up, head to the ship's
-  shuttle console, swipe your ID to unlock it, and then prepare for flight.
-  All ships require thrusters and gyroscopes to fly, which also require power; If any get destroyed, you may lose functionality. If you do lose any whether through combat or unfortunate accidents, you can buy replacements, build new ones yourself, or salvage spares from
-  abandoned ships.
+  На більшості кораблів уже є скафандри. Якщо ваш корабель без скафандра, купіть його на станції. Деяким генераторам потрібне паливо. Запас можна купити або видобути.
+  Коли підготуєтеся до польоту, піднесіть ID-картку до консолі шатла, щоб її розблокувати.
 
-  At this point, you should read up on the shuttle piloting section of this guidebook, and optionally the gunnery section as well.
+  Для польоту потрібні справні рушії, гіроскопи й живлення. Якщо щось знищили в бою або пошкодили в аварії, купіть деталі, виготовте їх або зніміть із покинутих кораблів.
 
-  ### Making a Profit
+  Тепер варто прочитати розділ про пілотування, а за потреби й розділ про корабельну артилерію.
 
-  Assuming you've bought a mining ship, one surefire way to make some cash is to go out and find asteroids, in asteroid clusters or in the outer reaches of the sector. Mining is simple; Use ship-based mining equipment or destroy asteroid rock yourself with proper equipment,
-  then collect the resulting ores via an ore bag or ship-mounted ore magnet. After getting your first batch of resources, dump them into an ore processor before selling the refined sheets via a sellpad or through arranging a deal with other players.
+  ### Як заробити
 
-  Some tips for optimal mining:
-  - Most ore or material related objects have magnets that can automatically collect loose pieces of ore. They can speed up material collection between lathes and storage.
-  - While manual mining is cheaper, watch out for rock golems, crabs and other anomalies that can occasionally appear. Always mine armed.
-  - Ship-based mining is a lot faster than manual mining, but requires more equipment to get started. Ask another miner for advice, or join their crew!
+  Якщо купили шахтарський корабель, шукайте астероїди в скупченнях або на околицях сектора. Розбивайте породу відповідними інструментами чи корабельним обладнанням.
+  Зберіть руду в мішок або корабельним магнітом. Переробіть її на листи й продайте їх на торговій платформі або іншому гравцеві.
 
-  Using your acquired thalers, buy better equipment, mine more, or experiment with other roles!
+  Кілька порад щодо видобутку:
+  - Багато пристроїв для руди й матеріалів мають магніти, які автоматично підбирають розсипану руду. Це пришвидшує перенесення матеріалів між верстатами й сховищами.
+  - Ручний видобуток дешевший, але іноді трапляються кам’яні големи, краби та інші аномалії. Беріть із собою зброю.
+  - Корабельний видобуток значно швидший, але потребує більше обладнання. Запитайте поради в іншого шахтаря або приєднайтеся до його екіпажу.
 
-  ## Round End
+  На зароблені талери можна купити краще спорядження, розширити видобуток або спробувати себе в іншій ролі.
 
-  Before entering cryosleep or otherwise disconnecting after a run, make sure to dock your ship to a station with a shipyard console and sell it. This will give back roughly 75% of the value on the ship. Also, make sure to deposit all your thalers at an ATM
-  so that they aren't lost!
+  ## Кінець зміни
+
+  Перш ніж іти в кріосон чи виходити з гри після рейсу, пристикуйте корабель до станції з корабельнею та продайте його. Ви повернете приблизно 75% його вартості. Внесіть готівку в банкомат, щоб зберегти її до наступної зміни.
 

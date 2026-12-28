@@ -1,32 +1,32 @@
-  # The Monolith Beckons
+  # Моноліт кличе
 
-Like many others before and after you, you've come to this sector for many things. You came for glory, The Monolith, war or money. You're here for a reason, it's time to get started.
+Як і багато інших до вас, ви прибули до цього сектора. Когось вабить слава, когось Моноліт, війна чи гроші. Хоч би чого ви шукали, час братися до справи.
 
-[color=#33bbff]If you'd like a hand, ask on the radio, or talk to somebody.[/color]
-The [color=#dd0000]Station Traffic Control[/color] or [color=#009933]Colonial Liaison[/color] should be able to help, they're commonly found on the CO.
+[color=#33bbff]Якщо потрібна допомога, запитайте по рації або поговоріть із кимось.[/color]
+Допомогти можуть [color=#dd0000]диспетчер руху[/color] чи [color=#009933]зв’язковий колонії[/color]. Зазвичай їх можна знайти на Колоніальному аванпості.
 
-## Economy
+## Заробіток
   <Box>
     <GuideEntityEmbed Entity="ComputerBankATM"/>
     <GuideEntityEmbed Entity="SpaceCash1000"/>
     <GuideEntityEmbed Entity="ComputerShipyard"/>
   </Box>
-  Any money that you make is **yours**, and will be available in future shifts if deposited at a [color=#44cc00]Galactic Bank ATM[/color] on Colonial Outpost or Tinnia's Rest.
+  Усі зароблені гроші — **ваші**. Щоб зберегти готівку до наступних змін, внесіть її через [color=#44cc00]банкомат Галактичного банку[/color] на Колоніальному аванпості або в Прихистку Тіннії.
 
-To make money, why not:
-- Join a ship's crew? Ask on the radio if anyone needs extra crew, and work to help your captain.
-- Get a job on station? Ask the [color=#009933]Colonial Liaison[/color] (follow the SR signs) if anything needs doing.
-- Use a [color=#cccc00]shipyard console[/color] to purchase your own ship.
+Як заробити:
+- Приєднайтеся до екіпажу. Запитайте по рації, чи комусь потрібні люди, і допомагайте своєму капітану.
+- Знайдіть роботу на станції. Запитайте [color=#009933]зв’язкового колонії[/color], чи є робота. До нього ведуть покажчики SR.
+- Купіть свій корабель через [color=#cccc00]консоль корабельні[/color].
 
-## Amenities
+## Припаси й послуги
   <Box>
     <GuideEntityEmbed Entity="VendingMachineAstroVend"/>
     <GuideEntityEmbed Entity="VendingMachineAmmo"/>
     <GuideEntityEmbed Entity="MachineCryoSleepPod"/>
   </Box>
-  Some provisions (e.g. air tanks, salvage equipment) are available from vendors on Colonial Outpost, but most amenities (medical services, food) should be offered by players on shuttles or at the Trade Depot.
+  Частину припасів, як-от балони з повітрям і спорядження утилізатора, можна придбати в автоматах на Колоніальному аванпості. По їжу та медичну допомогу зазвичай звертаються до гравців на шатлах або Торговому складі.
 
-Be sure to stock up at the Trade Depot if going out on an extended voyage, and take advantage of the [color=#33bbff]medical insurance tracker[/color] in your loadout, or from the NanoMed vendor in medbay.
+Перед тривалим рейсом запасіться всім потрібним на Торговому складі. Скористайтеся [color=#33bbff]медичним маяком[/color] зі свого спорядження або придбайте його в автоматі NanoMed у медвідсіку.
 
-Shifts on the Colossus Sector typically last for [color=#33bbff]six hours[/color].
-If you need to end your shift early or take a break, use the [color=#33bbff]cryo sleep chambers[/color] in the medbay on Colonial Outpost.
+Зміна в секторі Колосс зазвичай триває [color=#33bbff]шість годин[/color].
+Якщо хочете завершити її раніше або зробити перерву, скористайтеся [color=#33bbff]кріокамерою[/color] в медвідсіку Колоніального аванпосту.

@@ -1,9 +1,9 @@
-  # Flight
+  # Політ
 
   <Box>
-    <GuideEntityEmbed Entity="CEActionZFlightToggle" Caption="The flight action"/>
+    <GuideEntityEmbed Entity="CEActionZFlightToggle" Caption="Дія польоту"/>
   </Box>
 
-  Certain winged specieses are capable of flying on planets. This allows them to somewhat freely move up and down the planet's air, at the cost of significant stamina draw.
+  Деякі крилаті види можуть літати на планетах. Вони набирають і скидають висоту майже вільно, але витрачають чимало витривалості.
 
-  The stamina draw of flight can be described with the following function: **baseDrain * (mass / 70)** (where baseDrain is your species's base stamina drain and mass is your own weight).
+  Витрати витривалості в польоті обчислюються за формулою **baseDrain * (mass / 70)**, де baseDrain — базові витрати для вашого виду, а mass — маса персонажа.

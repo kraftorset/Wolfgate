@@ -1,14 +1,13 @@
-
-  # Industry
+  # Промислові компоненти
 
   <Box>
-    <GuideEntityEmbed Entity="CameraEconomy1" Caption="photonic flash camera"/>
-    <GuideEntityEmbed Entity="ComponentBrickEconomy1" Caption="basic components"/>
-    <GuideEntityEmbed Entity="CapacitorEconomy2" Caption="industrial advanced capacitor"/>
+    <GuideEntityEmbed Entity="CameraEconomy1" Caption="Фотонна камера зі спалахом"/>
+    <GuideEntityEmbed Entity="ComponentBrickEconomy1" Caption="Базові компоненти"/>
+    <GuideEntityEmbed Entity="CapacitorEconomy2" Caption="Поліпшений промисловий конденсатор"/>
   </Box>
 
-  Among your travels, you may encounter various industrial components.
-  These can be found on wrecks, salvaged from advanced machines, or produced using specialized equipment.
-  They can be sold, or more commonly, used for creating advanced machines like thrusters, shield generators, and processing equipment.
-  Basic components can be bought from a cargo terminal, while more advanced ones may require visiting an industrial point of interest like a faction base.
+  Під час подорожей вам траплятимуться промислові компоненти.
+  Їх можна знайти серед уламків, зняти зі складного обладнання або виготовити на спеціалізованих верстатах.
+  Компоненти можна продати. Частіше з них виготовляють складні пристрої, як-от рушії, генератори щитів та обладнання для переробки.
+  Базові компоненти продаються через вантажний термінал. По поліпшені, можливо, доведеться злітати до промислового об’єкта, наприклад на базу однієї з фракцій.
 

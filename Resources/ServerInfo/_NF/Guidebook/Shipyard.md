@@ -1,45 +1,45 @@
-  # Colossus Shipyards
+  # Корабельні Колосса
 
-To assist in developing the Colossus Sector, shuttles from SHM or various corporations can be rented for use.
-All rentals last for one shift. Rented shuttles return to the corporate parent company at the end of shift.
-The value of shuttles is returned to the purchaser when ended through a ship console.
-To avoid losses, **make sure you end your rental before ending your shift**.
+Для роботи в секторі Колосс можна придбати шатли SHM та інших корпорацій на одну зміну.
+Наприкінці зміни ці шатли повертаються компаніям-власникам.
+Якщо здати шатл через консоль корабельні, ви отримаєте гроші назад.
+Щоб повернути гроші, **здайте шатл до кінця зміни**.
 
-## Shipyard Console
+## Консоль корабельні
   <Box>
     <GuideEntityEmbed Entity="PassengerIDCard"/>
     <GuideEntityEmbed Entity="SpaceCash1000"/>
     <GuideEntityEmbed Entity="ComputerShipyard"/>
   </Box>
-  To rent a ship:
-- Eject the ID card from your PDA.
-- Insert the ID card into an unused [color=#cccc00]shipyard console[/color].
-- Use the shipyard console to bring up its interface.
-- Select the ship you would like to rent.
-- Press the Purchase button on the console.
-- Press the Eject button to remove your ID from the console.
-- Reinsert your ID card into your PDA.
+  Щоб отримати корабель:
+- Дістаньте ID-картку з КПК.
+- Вставте її у вільну [color=#cccc00]консоль корабельні[/color].
+- Відкрийте вікно консолі.
+- Виберіть корабель.
+- Натисніть «Купити».
+- Дістаньте ID-картку з консолі.
+- Вставте ID-картку назад у КПК.
 
-Congratulations, you're now the Captain of your own ship!
+Тепер ви капітан власного корабля.
 
-To end your rental:
-- Make sure your rented ship is docked with Colonial Outpost.
-- Make sure nobody is aboard the ship.
-- Eject the ID card **used to purchase the ship** from your PDA.
-- Insert the ID card into an unused [color=#cccc00]shipyard console[/color].
-- Use the shipyard console to bring up its interface.
-- Press the Sell button on the console. The value will be deposited into your bank account.
-- Press the Eject button to remove your ID from the console.
-- Reinsert your ID card into your PDA.
+Щоб здати корабель:
+- Пристикуйте його до Колоніального аванпосту.
+- Переконайтеся, що на борту нікого немає.
+- Дістаньте з КПК ID-картку, **яку використали для купівлі корабля**.
+- Вставте її у вільну [color=#cccc00]консоль корабельні[/color].
+- Відкрийте вікно консолі.
+- Виберіть продаж. Гроші надійдуть на ваш банківський рахунок.
+- Дістаньте ID-картку з консолі.
+- Вставте ID-картку назад у КПК.
 
-## Provisions
+## Спорядження
   <Box>
     <GuideEntityEmbed Entity="LockerCaptain"/>
     <GuideEntityEmbed Entity="SuitStorageBase"/>
     <GuideEntityEmbed Entity="LockerParamedic"/>
   </Box>
-  Ships come equipped with the tools and supplies needed to perform one or more tasks in the Colossus Sector (e.g. mining, research, medical, food services).
+  На кожному кораблі є спорядження й припаси для роботи в секторі Колосс, як-от для видобутку, досліджень, медичної допомоги або приготування їжі.
 
-Ships, especially larger ones, work best with a crew. Refer to the **Hiring** section for more info.
-Space is a lonely, dangerous place, and you'll have a much better time when you work with a crew.
+Особливо на великих кораблях робота йде краще з екіпажем. Як його зібрати, описано в розділі **«Наймання екіпажу»**.
+У космосі самотньо й небезпечно. Разом з екіпажем упоратися легше.
 

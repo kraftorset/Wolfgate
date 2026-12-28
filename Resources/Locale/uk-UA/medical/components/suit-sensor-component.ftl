@@ -1,21 +1,21 @@
 ﻿## Modes
 
-suit-sensor-mode-off = Off
-suit-sensor-mode-binary = Binary
-suit-sensor-mode-vitals = Vitals
-suit-sensor-mode-cords = Coordinates
+suit-sensor-mode-off = Вимкнено
+suit-sensor-mode-binary = Живий чи мертвий
+suit-sensor-mode-vitals = Життєві показники
+suit-sensor-mode-cords = Координати
 
 ## Popups
-suit-sensor-mode-state = Suit sensors: {$mode}
+suit-sensor-mode-state = Датчики костюма: {$mode}
 
 ## Components
 
-suit-sensor-component-unknown-name = Unknown
-suit-sensor-component-unknown-job = No job
+suit-sensor-component-unknown-name = Невідомо
+suit-sensor-component-unknown-job = Без посади
 
 ## Examine
 
-suit-sensor-examine-off = Its sensors appear to be [color=darkred]disabled[/color].
-suit-sensor-examine-binary = Its binary life sensors appear to be enabled.
-suit-sensor-examine-vitals = Its vital tracker appears to be enabled.
-suit-sensor-examine-cords = Its vital tracker and tracking beacon appear to be enabled.
+suit-sensor-examine-off = Схоже, датчики [color=darkred]вимкнено[/color].
+suit-sensor-examine-binary = Схоже, датчики показують, чи живий власник.
+suit-sensor-examine-vitals = Схоже, датчики передають життєві показники.
+suit-sensor-examine-cords = Схоже, датчики передають життєві показники й координати.

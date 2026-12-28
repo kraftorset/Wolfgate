@@ -1,36 +1,36 @@
 <Document>
-  # Starting Equipment
+  # Початкове спорядження
   <Box>
     <GuideEntityEmbed Entity="NFClothingBackpack"/>
   </Box>
-  In the bag on your person you will find the following equipment:
+  У своєму наплічнику ви знайдете:
 
-  -A [color=#028ed9]survival box[/color], containing equipment to help you survive emergency scenarios
-  -A [color=#CC6633]traffic control key[/color], which can be slotted into your radio headset to use the traffic control radio channel
-  -A [color=#33bbff]medical implant[/color]. If you inject it, when you get incapacitated, it'll tell your location to medics. Click the implanter to equip it in your hand, and click it again to inject it into your body.
+  - [color=#028ed9]Коробку для виживання[/color] зі спорядженням на випадок надзвичайної ситуації.
+  - [color=#CC6633]Ключ каналу керування рухом[/color]. Вставте його в гарнітуру, щоб спілкуватися на цьому каналі.
+  - [color=#33bbff]Медичний імплант[/color]. Якщо ви знепритомнієте, він передасть медикам ваше місцеперебування. Візьміть імплантер у руку й натисніть на нього, щоб установити імплант.
 
-  Find your headset by opening your inventory (backpack icon, bottom left corner).
+  Гарнітура є в інвентарі. Щоб відкрити його, натисніть значок наплічника внизу ліворуч.
 
-# Suit Sensors
+# Датчики костюма
   <Box>
     <GuideEntityEmbed Entity="ClothingUniformJumpsuitColorGrey"/>
   </Box>
-  Suit sensors give your vital status and position to anyone with a [color=#55bbff]crew monitoring console[/color], typically used by medical personnel.
+  Датчики костюма передають ваші життєві показники та місцеперебування на [color=#55bbff]консоль моніторингу екіпажу[/color], якою зазвичай користуються медики.
 
-  The sensor options are the following:
+  Доступні режими датчиків:
 
-  -Off: Disables tracking - you will not be listed
-  -Binary: Shows you as Alive or Dead with no position
-  -Vitals: Shows your vital status (Good, Okay, Poor, Bad, Critical) with no position
-  -Coordinates: Shows your vital status and current position on a crew monitor
+  - «Вимкнено». Вас не видно на моніторі екіпажу.
+  - «Живий чи мертвий». Видно, чи ви живі, без координат.
+  - «Життєві показники». Видно стан здоров’я, від доброго до критичного, без координат.
+  - «Координати». Видно і життєві показники, і ваше місцеперебування.
 
-  To change your suit sensors:
+  Щоб змінити режим:
 
-  -Right-click your jumpsuit
-  -Hover over "Sensor >"
-  -Left-click your new setting
+  - Натисніть на комбінезон правою кнопкою миші.
+  - Наведіть курсор на підменю датчиків.
+  - Виберіть потрібний режим лівою кнопкою миші.
 
-  In general, set your sensors to Coordinates if you'd like medics to come get you in a crisis.
+  Якщо хочете, щоб медики знайшли вас у надзвичайній ситуації, увімкніть «Координати».
 
 </Document>
 

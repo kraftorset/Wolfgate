@@ -1,31 +1,30 @@
-  # Cargo Hauling
+  # Вантажні перевезення
 
-One of the ways you can make money in the Colossus Sector is by moving shipments of [color=peru]trading crates[/color].
+Один зі способів заробити в секторі Колосс — перевозити [color=peru]торгові ящики[/color].
 
   <Box>
     <GuideEntityEmbed Entity="CrateTradeSecureNormal"/>
     <GuideEntityEmbed Entity="CrateTradeContrabandSecure1"/>
   </Box>
 
-You can find these by:
-  * Buying them at [color=peru]cargo request computers[/color] at the [color=darkgreen]Trade Outpost[/color]
-  * Salvaging them from [color=#88b0d1]space wrecks[/color]
-  * Finding [color=#9C8245]Phaethon Dynasty supply crates[/color] to be smuggled (ask around to find out how)
+Де їх знайти:
+  * Купіть на [color=peru]консолі замовлення вантажів[/color] на [color=darkgreen]Торговому аванпості[/color].
+  * Зберіть серед [color=#88b0d1]космічних уламків[/color].
+  * Знайдіть [color=#9C8245]ящики з припасами Династії Фаетон[/color] для контрабанди. Розпитайте інших гравців, де їх шукати.
 
-Each trading crate will have a destination symbol on the right side of the crate. Examining the crate (Shift+Click) shows the name of the station it should be delivered to.
+На правому боці кожного торгового ящика є знак пункту призначення. Щоб дізнатися назву станції, огляньте ящик, натиснувши на нього з Shift.
 
-Selling a crate at its destination station will result in receiving more money than the crate's worth, while selling it at other stations will result in less.
+На станції призначення за ящик заплатять більше, ніж він коштує. На інших станціях заплатять менше.
 
-## Express Deliveries
+## Термінові доставки
 
-Some crates are labelled as [color=yellow]express deliveries[/color].  These provide a bonus if delivered *to the destination* on time.
+Деякі ящики позначені як [color=yellow]термінові[/color]. За вчасну доставку *саме до пункту призначення* ви отримаєте доплату.
 
   <Box>
     <GuideEntityEmbed Entity="CrateTradeSecureHigh"/>
     <GuideEntityEmbed Entity="CrateTradeContrabandSecure2"/>
   </Box>
 
-To make deliveries in time, make sure to keep your cargo bay organized so the crates for each destination can be removed from the cargo bay in order.
+Щоб встигати вчасно, розкладайте ящики у вантажному відсіку так, щоб діставати їх у порядку зупинок.
 
-Remember, more hands make light work, so crew up to help deliveries run smoothly!
-
+З екіпажем розвантаження йде швидше. Візьміть когось у рейс.

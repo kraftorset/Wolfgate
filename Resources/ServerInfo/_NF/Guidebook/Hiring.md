@@ -1,47 +1,47 @@
-  # Hiring Crew
+  # Наймання екіпажу
   <Box>
     <GuideEntityEmbed Entity="ComputerStationRecords"/>
-    <GuideEntityEmbed Entity="ClothingHeadsetGrey" Caption="headset"/>
+    <GuideEntityEmbed Entity="ClothingHeadsetGrey" Caption="Гарнітура"/>
     <GuideEntityEmbed Entity="IntercomCommon"/>
   </Box>
-  As the Captain of an Independent Colossus Vessel, you have the authority to hire and fire crew members, and to delegate work.
-There are two ways to hire crew:
-- Use [color=#a4885c]Crew Setup[/color] to form a crew and post for recruits. Players that join later can spawn in on your ship.
-- Invite other players to join your crew through in-game communications.
+  Капітан незалежного корабля в секторі Колосс може наймати й звільняти членів екіпажу та розподіляти між ними роботу.
+Є два способи зібрати екіпаж:
+- Створіть екіпаж і відкрийте набір у меню [color=#a4885c]«Налаштування екіпажу»[/color]. Гравці, які приєднаються пізніше, зможуть почати зміну на вашому кораблі.
+- Запросіть гравців до екіпажу засобами ігрового зв’язку.
 
-A ship with an AI core can have a player as its AI. Add a [color=#a4885c]Ship AI[/color] opening in Crew Setup, and the core is kept for whoever takes it. Without one, ghosts can take the core.
+Якщо на кораблі є ядро ШІ, його роль може взяти гравець. Додайте вакансію [color=#a4885c]«ШІ корабля»[/color] у налаштуваннях екіпажу. Ядро буде зарезервоване за тим, хто займе посаду. Без вакансії ядро можуть зайняти привиди.
 
-A cyborg, an IPC, a Synth or anyone with a synthetic body can also move into an empty core, if you give them leave. They come back to their own body afterwards. Right-click the core to send them back yourself.
+З вашого дозволу в порожнє ядро може перейти кіборг, IPC, синт або будь-хто із синтетичним тілом. Згодом вони повернуться у власне тіло. Щоб повернути їх самостійно, натисніть на ядро правою кнопкою миші.
 
-Crew membership is informal - you don't need to sign any forms, but roleplay is welcome!
-It's a good idea to make sure your crew understand:
-- What you expect of them (What tasks should they do? Who do they report to or work with?)
-- What they can expect from you (An hourly wage? A split of rewards? The promise of adventure?).
+Оформлювати членство в екіпажі документами не потрібно, але рольова гра вітається.
+Переконайтеся, що екіпаж знає:
+- Чого ви від нього чекаєте, які завдання треба виконувати й кому доповідати.
+- Що ви пропонуєте натомість, наприклад погодинну платню, частку винагороди чи обіцянку пригод.
 
-## Playing the Ship's AI
-With 50 hours of play you can start as the AI of your own ship. Lead a Ship crew in Crew Setup, pick the job Ship AI and buy a ship with an AI core. You wake up in the core, and you own the ship. When you pick a type for its cyborg, the cyborg modules your character bought and switched on go in, as far as they fit that type and its spare slots.
-- You can fly, shoot, work doors and run the ship's consoles from the core. To refuel, trade or take contracts, drive the ship's cyborg from Remote Devices.
-- You have no laws, unless someone uses a law board on your ship.
-- The deed is on a card inside your core, and stays there when the core is moved. If the core is destroyed the card drops, and whoever holds it owns the ship.
-- An intellicard takes you out of the core but leaves the card there. You don't own the ship until you're back in it.
-- To sell the ship, dock at a station with a shipyard, make sure nobody else is aboard and use [color=#a4885c]Sell Ship[/color] on the helm. If the shift is ended early, you can also sell it from the shift-end panel, wherever it is; everyone else aboard is moved to the station first. Your core goes with the ship, so your round as its AI ends. Only the player who bought the ship can sell it.
-- To leave for good, right-click your core, or yourself while you are out in the cyborg, and pick [color=#a4885c]Leave Core[/color]. A window tells you what happens first. Your core then stays empty for the rest of the round.
+## Як грати за ШІ корабля
+Після 50 годин гри ви можете почати зміну як ШІ власного корабля. Очольте корабельний екіпаж у меню налаштувань, виберіть посаду «ШІ корабля» й купіть корабель із ядром ШІ. Ви почнете гру в ядрі й будете власником судна. Коли виберете тип корабельного кіборга, він отримає ті з придбаних і ввімкнених модулів вашого персонажа, які сумісні з цим типом і поміщаються у вільні гнізда.
+- З ядра ви можете пілотувати, стріляти, керувати дверима й користуватися консолями корабля. Щоб заправитися, торгувати або брати контракти, перейдіть у корабельного кіборга через меню «Доступні пристрої».
+- У вас немає законів, якщо тільки хтось не застосує до корабля плату законів.
+- Документ про право власності міститься на картці всередині ядра. Картка залишається в ядрі, навіть коли його переносять. Якщо ядро знищать, картка випаде. Корабель належатиме тому, хто її тримає.
+- Інтелікартка переносить вас із ядра, але картка з документом залишається там. Корабель знову буде вашим, коли ви повернетеся в ядро.
+- Щоб продати корабель, пристикуйтеся до станції з корабельнею, переконайтеся, що на борту більше нікого немає, і виберіть [color=#a4885c]«Продати корабель»[/color] на консолі керування. Якщо зміна завершиться достроково, корабель можна продати з панелі завершення зміни незалежно від його місцеперебування. Решту екіпажу спочатку перемістять на станцію. Ядро продадуть разом із кораблем, і ваша зміна в ролі його ШІ закінчиться. Продати корабель може лише гравець, який його купив.
+- Щоб вийти назавжди, натисніть правою кнопкою миші на ядро або на себе під час керування кіборгом і виберіть [color=#a4885c]«Покинути ядро»[/color]. Вікно підтвердження покаже, чи ви повернетеся у своє тіло, чи станете привидом і чи зможуть інші привиди зайняти ядро.
 
-## Power for the AI Core
-An AI core runs on the ship's power, from an APC cable within three tiles. When that fails it runs on its own [color=#a4885c]power cell[/color], for about 30 minutes on the one it comes with. The cell charges again while the ship powers the core.
-- To swap the cell, open the core's panel with a [color=#a4885c]screwdriver[/color] and use the new cell on the core. The AI's own cyborg can do it.
-- The core beeps when its cell is down to 10%.
-- With no power at all the AI falls asleep. It hears what is said beside the core and can answer in a few words. Power or a charged cell wakes it.
-- An EMP puts it to sleep while the pulse lasts.
+## Живлення ядра ШІ
+Ядро ШІ живиться від корабельної мережі через кабель контролера живлення в межах трьох клітинок. Якщо живлення зникне, ядро перейде на власний [color=#a4885c]елемент живлення[/color]. Штатного елемента вистачає приблизно на 30 хвилин. Коли корабель знову живить ядро, елемент заряджається.
+- Щоб замінити елемент, відкрийте панель ядра [color=#a4885c]викруткою[/color] і застосуйте до ядра новий елемент живлення. ШІ може зробити це своїм кіборгом.
+- Ядро подає звуковий сигнал, коли заряд падає до 10%.
+- Без живлення ШІ засинає. Він чує, що кажуть поруч із ядром, і може відповісти кількома словами. Живлення від мережі або заряджений елемент його розбудить.
+- ЕМІ присипляє ШІ на час дії імпульсу.
 
-## Moving an AI Core
-An AI starts with its core bolted to the floor, and nobody can unwrench it then. The AI lets go with its [color=#a4885c]Floor Bolts[/color] action, from the core or from its cyborg. It can't do that while it is asleep. An empty core holds on to nothing. Examine a core to see whether its bolts are on.
+## Як перенести ядро ШІ
+На початку ядро ШІ прикручене до підлоги, і відкрутити його не можна. ШІ послаблює кріплення дією [color=#a4885c]«Кріплення до підлоги»[/color] з ядра або кіборга. Уві сні ця дія недоступна. Порожнє ядро не утримує себе на місці. Огляньте ядро, щоб перевірити, чи затягнуто кріплення.
 
-With the bolts off, use a [color=#a4885c]wrench[/color] on the core. It takes 10 seconds, a buzzer sounds and the AI is warned. It can still switch its bolts on to stop you. The cores of TSFMC, PDV and Cent-Sec stations need their faction's access.
+Коли кріплення послаблено, скористайтеся [color=#a4885c]гайковим ключем[/color]. Дія триває 10 секунд. Ядро подає звуковий сигнал, а ШІ отримує попередження. Він ще може затягнути кріплення й перервати дію. Для ядер на станціях КМП ТСФ, ПДВ і служби безпеки Целестінуса потрібен доступ відповідної фракції.
 
-Loose, the core runs on its cell. The AI sees and speaks around the core and works nothing. Wrenched down on its own ship, it has everything back. On another ship it can work what any AI there could, but it doesn't own that ship. The bolts stay off until the AI switches them on again.
+Відкріплене ядро працює від елемента живлення. ШІ бачить і чує, що відбувається поруч, може говорити, але не може керувати обладнанням. Прикрутіть ядро на його кораблі, і всі функції відновляться. На іншому кораблі ШІ може керувати обладнанням, доступним будь-якому ШІ, але не отримує права власності на судно. Кріплення лишаються послабленими, доки ШІ сам їх не затягне.
 
-## Being the Captain
-As a Captain, remember:
-- You're responsible for the well-being of your crew.
-- A Captain's only as good as their word!
+## Що означає бути капітаном
+Пам’ятайте:
+- Ви відповідаєте за добробут екіпажу.
+- Капітан вартий стільки, скільки варте його слово.

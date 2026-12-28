@@ -1,25 +1,25 @@
-  # Central Galactic Bank
+  # Центральний галактичний банк
 
-As a contractor in the galaxy, you are licensed under the Central Galactic Bank. This permits you access to a persistent bank account.
-Money that you **deposit** at an [color=#44cc00]ATM[/color] on the Colonial Outpost or any other ATM will be stored in your account.
+Як підрядник ви зареєстровані в Центральному галактичному банку. Це дає вам доступ до рахунку, який зберігається між змінами.
+Гроші, які ви **внесете** через [color=#44cc00]банкомат[/color] на Колоніальному аванпості чи деінде, надійдуть на ваш рахунок.
 
-## ATMs
+## Банкомати
   <Box>
     <GuideEntityEmbed Entity="ComputerBankATM"/>
     <GuideEntityEmbed Entity="SpaceCash1000"/>
   </Box>
-  You can access your personal bank account at any time to withdraw your hard-earned [color=#44cc00]Thalers[/color] at any [color=#44cc00]Galactic Bank ATM[/color].
+  Ви можете будь-коли зняти зароблені [color=#44cc00]талери[/color] зі свого рахунку через будь-який [color=#44cc00]банкомат Галактичного банку[/color].
 
-Any ATM that you find that isn't directly labelled **withdraw only** lets you withdraw and deposit cash.
-Make sure you deposit your cash and sell off your ship before ending your shift!
+Через банкомат можна вносити й знімати готівку, крім банкоматів, які позначені як **лише для зняття**.
+Перед кінцем зміни внесіть готівку на рахунок і продайте свій корабель.
 
-## Account Access
+## Доступ до рахунку
   <Box>
     <GuideEntityEmbed Entity="VendingMachineAstroVend"/>
     <GuideEntityEmbed Entity="ComputerCargoOrders"/>
     <GuideEntityEmbed Entity="VendingMachineAmmo"/>
   </Box>
-  Your bank account can be used through [color=#44cc00]Galactic Bank ATMs[/color], [color=#44cc00]cargo computers[/color], and [color=#44cc00]vending machines[/color].
+  Можна користуватися рахунком через [color=#44cc00]банкомати Галактичного банку[/color], [color=#44cc00]вантажні консолі[/color] й [color=#44cc00]торгові автомати[/color].
 
-When trading with other people, you'll usually deal in stacks of [color=#44cc00]Thalers[/color].
-Be sure to deposit these at an [color=#44cc00]ATM[/color] before ending your shift.
+З іншими гравцями зазвичай розраховуються готівковими [color=#44cc00]талерами[/color].
+Перед кінцем зміни внесіть їх на рахунок через [color=#44cc00]банкомат[/color].

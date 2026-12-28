@@ -1,33 +1,33 @@
-  # Piloting
+  # Пілотування
   <Box>
     <GuideEntityEmbed Entity="ComputerShuttle"/>
   </Box>
-  To move a shuttle, you first need to click on the [color=#a4885c]shuttle console[/color] in its cockpit. After clicking the shuttle console, you should see a radar view of the space around your shuttle.
+  Щоб керувати шатлом, відкрийте [color=#a4885c]консоль шатла[/color] в кабіні. На екрані з’явиться радар, який показує простір навколо.
 
-Newly purchased shuttles start docked with Colonial Outpost. To undock, follow these steps:
+Щойно придбаний шатл пристиковано до Колоніального аванпосту. Щоб відстикуватися:
 
-- Tell people you are undocking using the shortband channel ([color=#CC6633]:d[/color]). Include your ship's callsign, which can be found on the NAV screen (e.g. "[color=#CC6633]:d Sabine CIV-123 undocking.[/color]")
-- Click on the DOCK tab, disconnect any airlocks that are docked to the station.
-- Return to the NAV tab.
+- Повідомте про відстикування короткохвильовим каналом ([color=#CC6633]:ш (:d)[/color]). Назвіть позивний корабля, указаний на екрані NAV. Наприклад: [color=#CC6633]:ш «Сабіна» CIV-123 відстиковується.[/color]
+- Перейдіть у вкладку DOCK і від’єднайте всі шлюзи, пристиковані до станції.
+- Поверніться у вкладку NAV.
 
-- To move a shuttle, the default controls (for a QWERTY keyboard) are:
+- Типові клавіші керування шатлом для розкладки QWERTY:
 
--[color=#028ed9][keybind="ShuttleStrafeUp"/][/color] & [color=#028ed9][keybind="ShuttleStrafeDown"/][/color]: Move forward and backward.
--[color=#028ed9][keybind="ShuttleStrafeLeft"/][/color] & [color=#028ed9][keybind="ShuttleStrafeRight"/][/color]: Move left and right.
--[color=#028ed9][keybind="ShuttleRotateLeft"/][/color] & [color=#028ed9][keybind="ShuttleRotateRight"/][/color]: Rotate left and right.
--[color=#028ed9][keybind="ShuttleBrake"/][/color]: Slow down.
--[color=#028ed9][keybind="ShuttleBrake"/][/color] + [color=#028ed9]any input[/color]: Move and rotate slowly.
+- [color=#028ed9][keybind="ShuttleStrafeUp"/][/color] і [color=#028ed9][keybind="ShuttleStrafeDown"/][/color] — рух уперед і назад.
+- [color=#028ed9][keybind="ShuttleStrafeLeft"/][/color] і [color=#028ed9][keybind="ShuttleStrafeRight"/][/color] — рух ліворуч і праворуч.
+- [color=#028ed9][keybind="ShuttleRotateLeft"/][/color] і [color=#028ed9][keybind="ShuttleRotateRight"/][/color] — поворот ліворуч і праворуч.
+- [color=#028ed9][keybind="ShuttleBrake"/][/color] — гальмування.
+- [color=#028ed9][keybind="ShuttleBrake"/][/color] + [color=#028ed9]будь-яка клавіша руху чи повороту[/color] — повільний рух і поворот.
 
-# Docking
+# Стикування
   <Box>
     <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
   </Box>
-  **Before docking your ship with:**
-- **[color=#979797]Another ship[/color]**, it is best practice to announce your intention to dock over the traffic channel ([color=#CC6633]:d[/color]).
-- **[color=#ffd700]Colonial Outpost[/color]**, stop 200m out, request permission to dock from the Station Traffic Controller (STC) over the traffic radio channel ([color=#CC6633]:d[/color]).
-- **[color=#ffa500]Another station[/color]**, docks are first come, first serve. Be courteous and leave space where possible.
+  **Перед стикуванням:**
+- **[color=#979797]З іншим кораблем[/color]** — повідомте про намір пристикуватися каналом керування рухом ([color=#CC6633]:ш (:d)[/color]).
+- **[color=#ffd700]З Колоніальним аванпостом[/color]** — зупиніться за 200 м і попросіть у диспетчера станції дозволу на стикування короткохвильовим каналом ([color=#CC6633]:ш (:d)[/color]).
+- **[color=#ffa500]З іншою станцією[/color]** — доки займають у порядку прибуття. Зважайте на інших і за можливості лишайте вільне місце.
 
-To dock the ship:
-- Pilot towards the target so a set of its airlocks are nearby a set of airlocks of the target.
-- When very close, click on the DOCK tab for a closer view.
-- When next to the airlock, you can click "Dock" when highlighted to attach to the target.
+Щоб пристикувати корабель:
+- Підведіть корабель так, щоб його стикувальні шлюзи опинилися поруч зі шлюзами об’єкта, до якого стикуєтесь.
+- Коли підійдете впритул, перейдіть у вкладку DOCK, щоб краще бачити шлюзи.
+- Підведіть корабель до потрібного шлюзу й натисніть «Пристикувати», коли кнопка стане доступною.
