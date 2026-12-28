@@ -58,3 +58,6 @@ wg-docking-tube-examine-filling = The passage is out and [color=yellow]filling w
 wg-docking-tube-examine-out = The passage is [color=lime]out[/color].
 wg-docking-tube-examine-leaking = The passage is [color=red]tearing off[/color].
 wg-docking-tube-examine-torn = Its red lamps are lit and it throws sparks: the passage is [color=red]torn[/color]. It has to be welded before it extends again.
+
+wg-docking-tube-stalled = Корпус переходу втратив живлення. Перехід не рухатиметься, доки живлення не відновиться.
+wg-docking-tube-refuse-grip = Перехід зачепився за інший корабель. Спершу від’єднайте його.

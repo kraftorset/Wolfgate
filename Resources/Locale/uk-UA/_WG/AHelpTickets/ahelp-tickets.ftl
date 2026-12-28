@@ -256,3 +256,12 @@ wg-id-provide-printed = Карта зникла, тому нові ID та КП�
 }
 wg-id-provide-returned = Його ID, вставлена назад у КПК, тепер у нього в руках.
 wg-id-provide-new-pda = Його ID тепер у нього в руках, у новому КПК, бо старого вже немає.
+
+## Панель гравця
+wg-ahelp-assist-section = Допомога
+wg-ahelp-assist-unstick = Звільнити
+wg-ahelp-assist-unstick-tooltip = Переміщує гравця з місця, де він застряг, на найближчу вільну підлогу.
+wg-ahelp-assist-id = Видати ID/КПК
+wg-ahelp-assist-id-tooltip = Знаходить ID гравця, повертає його в КПК і кладе в руки. Якщо картку втрачено, друкує нову пару.
+wg-ahelp-assist-loadout = Видати спорядження
+wg-ahelp-assist-not-in-body = Для цього гравець має бути в мережі й у своєму тілі.

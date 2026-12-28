@@ -15,3 +15,5 @@ cmd-wg_physcensus-total = {$total} рухливих тіл, підрахован
 cmd-wg_physcensus-buckets = За категоріями:
 cmd-wg_physcensus-moving = Прототипи, що рухаються найбільше:
 cmd-wg_physcensus-awake = Прототипи, що найчастіше не сплять:
+cmd-wg_entcensus-maps = Найбільші мапи:
+cmd-wg_entcensus-map = {"  "}{$name}: {$total} (активних: {$active}, призупинених: {$paused})

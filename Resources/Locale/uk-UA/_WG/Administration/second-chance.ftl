@@ -15,7 +15,6 @@ wg-second-chance-failed = {$player} прийняв другий шанс, але
 wg-second-chance-error-no-body = У цього гравця немає тіла чи привида, щоб запропонувати другий шанс.
 
 ## Player Panel
-wg-player-panel-second-chance = Другий шанс
 
 ## Player prompt
 wg-second-chance-prompt-title = Другий шанс

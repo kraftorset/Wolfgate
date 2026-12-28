@@ -225,3 +225,4 @@ wg-visor-glyph-battery = Батарея
 wg-visor-glyph-power = Символ живлення
 wg-visor-glyph-trace = Пульсова крива
 wg-visor-glyph-static = Перешкоди
+wg-visor-own-tooltip-bare = Закриває очі й рот та лежить поверх морди. Зніми позначку, щоб повернути власне обличчя.

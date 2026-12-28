@@ -197,3 +197,6 @@ trader-repair-fine = З { THE($vehicle) } усе гаразд, нічого ла
 trader-repair-quote = { CAPITALIZE(THE($vehicle)) }, повний ремонт: { $cost }.
 trader-repair-done = { CAPITALIZE(THE($vehicle)) } готовий до роботи.
 trader-devour-start = { CAPITALIZE(THE($trader)) } схиляється над { THE($target) } і починає їсти.
+
+trader-litter-card-warning = Якщо нікому не потрібна ця ID-картка, я її викину.
+trader-litter-clear-emote = прибирає залишки з прилавка.

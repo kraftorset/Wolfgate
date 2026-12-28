@@ -92,3 +92,5 @@ cmd-economyreport-character = { $character } ({ $player }): чиста змін�
 cmd-economyreport-companies = Компанії:
 cmd-economyreport-company = { $name }: чиста зміна { $net }, залишок { $balance }
 cmd-economyreport-alerts = Сповіщень про швидкі надходження за раунд: { $count }
+
+wg-bank-ledger-section = Банк

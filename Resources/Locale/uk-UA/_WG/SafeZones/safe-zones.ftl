@@ -28,3 +28,4 @@ wg-safe-zone-unlocked-popup = Guns free. Hold your fire in the safe zone.
 # On every radar, for a ship a station has warned or is towing.
 wg-safe-zone-iff-warned = WARNED - {$name}
 wg-safe-zone-iff-held = UNDER TOW - {$name}
+wg-safe-zone-deed-boarded = Ти намагався прорізати собі шлях на корабель у нашій безпечній зоні.
