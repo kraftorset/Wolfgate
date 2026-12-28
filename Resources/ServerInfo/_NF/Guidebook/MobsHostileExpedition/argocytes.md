@@ -1,205 +1,205 @@
-  # Argocytes
-  
-  A distant relative of Xenos, Argocytes are known throughout the sector for their ability to eat and digest almost anything, from organic matter to reinforced plastitanium vault walls. Just like Xenos, this species is well-acclimated to hostile environments: neither the vacuum of space nor the extreme heat and pressure of a planet consumed by plasma fire can kill these creatures.
+  # Аргоцити
 
-  From our observations, we know Argocytes live in large hives, and have two specialized morphotypes: "Stalkers" and "Guardians". Stalkers are the hive's scouts and workers, hunting for sustenance and digging tunnels with their sharp claws and teeth. Guardians are builders and soldiers, defending and maintaining the hive and accompanying stalkers when the hive needs to settle new areas.
-  
-  This species has fluorosulfuric acid for blood. Argocytes can be butchered for xeno meat (questionably edible), and their stomachs may contain reclaimable construction materials.
-  
+  Аргоцити — далекі родичі ксеносів. У всьому секторі вони відомі здатністю їсти й перетравлювати майже все, від органіки до укріплених пластитанових стін сховищ. Як і ксеноси, вони пристосовані до ворожих умов. Ані вакуум космосу, ані надмірна спека й тиск планети, охопленої плазмовою пожежею, їх не вбивають.
+
+  За нашими спостереженнями аргоцити живуть великими вуликами й поділяються на два морфотипи: «Переслідувачів» і «Вартових». Переслідувачі розвідують місцевість, полюють і риють тунелі гострими кігтями й зубами. Вартові будують, доглядають та охороняють вулик і супроводжують переслідувачів, коли вулику потрібна нова територія.
+
+  Замість крові в аргоцитів фторсульфонова кислота. З туші можна дістати ксеном’ясо сумнівної їстівності, а в шлунку можуть бути придатні до повторного використання будівельні матеріали.
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Known Variants
-  # "Slurva"
-  
-  The first lifecycle stage of the Stalker morphotype. A pathetic creature, incapable of doing much. It is better to kill it now before it has a chance to mature.
-  
+
+  # Відомі різновиди
+  # «Слиза»
+
+  Перша стадія розвитку переслідувача. Нікчемна істота, майже ні на що не здатна. Краще знищити її, доки не виросла.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteSlurvaExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 15 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3 m/s (3 m/s)**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 3 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 15 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3 м/с (3 м/с)**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 3 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Skitter"
-  
-  The second lifecycle stage of the Stalker morphotype. Still small, these creatures tend to travel in small packs for safety.
-  
+
+  # «Верть»
+
+  Друга стадія розвитку переслідувача. Вони ще малі й заради безпеки пересуваються невеликими зграями.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteSkitterExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 30 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 30 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Swiper"
-  
-  The third lifecycle stage of the Stalker morphotype. Roaming scavengers, usually out on reconnaissance or gathering materials.
-  
+
+  # «Хапун»
+
+  Третя стадія розвитку переслідувача. Ці падальники блукають у пошуках матеріалів або розвідують місцевість.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteSwiperExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 40 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 8 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 40 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 8 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Glider"
-  
-  The fourth lifecycle stage of the Stalker morphotype. Born and bred hunters, these stalk and prey upon smaller wildlife.
-  
+
+  # «Планер»
+
+  Четверта стадія розвитку переслідувача. Природжені мисливці, які вистежують і ловлять дрібніших тварин.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteGliderExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (4.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 10 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (4,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 10 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Crawler"
-  
-  The fifth lifecycle stage of the Stalker morphotype. These deadly pack animals ambush and maul unsuspecting travelers.
-  
+
+  # «Повзун»
+
+  П’ята стадія розвитку переслідувача. Небезпечні зграйні тварини, які нападають на подорожніх із засідки.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteCrawlerExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 60 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 5 m/s (5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 12 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 60 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 5 м/с (5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 12 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Founder"
-  
-  The last known lifecycle stage of the Stalker morphotype. Most often seen in mature hives preparing for an expansion.
-  
+
+  # «Засновник»
+
+  Остання відома стадія розвитку переслідувача. Найчастіше трапляється у зрілих вуликах, що готуються заселити нові території.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteFounderExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 150 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (4.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 150 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (4,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Barrier"
-  
-  The first lifecycle stage of the Guardian morphotype. Equally as pathetic as the "Slurva". Not yet fully formed, its protective plates are still soft.
-  
+
+  # «Заслон»
+
+  Перша стадія розвитку вартового. Такий самий безпорадний, як «Слиза». Захисні пластини ще не сформувалися й залишаються м’якими.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteBarrierExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 35 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 3 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 35 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 3 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Molder"
-  
-  The second lifecycle stage of the Guardian morphotype. Usually seen building and repairing structures in the hive.
-  
+
+  # «Формувальник»
+
+  Друга стадія розвитку вартового. Зазвичай будує й ремонтує споруди вулика.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteMolderExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 80 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 8 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 80 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 8 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Pouncer"
-  
-  The third lifecycle stage of the Guardian morphotype. Provides rapid response for minor threats to the hive.
-  
+
+  # «Стрибун»
+
+  Третя стадія розвитку вартового. Швидко реагує на дрібні загрози вулику.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocytePouncerExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 10 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 10 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Harvester"
-  
-  A mutation that develops in the third lifecycle stage of the Guardian morphotype. "Harvesters" use their highly caustic saliva to break down and process materials for the hive.
-  
+
+  # «Збирач»
+
+  Мутація, що розвивається на третій стадії вартового. «Збирачі» розщеплюють і переробляють матеріали для вулика їдкою слиною.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteHarvesterExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 90 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 8 [color=orange]Caustic[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 90 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 8 [color=orange]хімічні опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Enforcer"
-  
-  The fourth lifecycle stage of the Guardian morphotype. The main guards of the hive, these fend off would-be attackers.
-  
+
+  # «Охоронець»
+
+  Четверта стадія розвитку вартового. Основна охорона вулика, яка відбиває напади.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteEnforcerExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 140 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Leviathing"
-  
-  The final known lifecycle stage of the Guardian morphotype. These hulking beasts lead attacks on the hive's enemies.
-  
+
+  # «Левіатан»
+
+  Остання відома стадія розвитку вартового. Ці велетні очолюють напади на ворогів вулика.
+
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteLeviathingExpeditions"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 500 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 25 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 500 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 25 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Mission Objectives
-  ## Elimination
+
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobArgocyteLeviathingExpeditions"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]leviathing[/color] within given time constraints to earn a monetary reward.
-  
-  ## Destruction
+  Здолайте небезпечного [color=#a4885c]левіатана[/color] за відведений час, щоб отримати грошову винагороду.
+
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="ArgocyteEgg"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]argocyte eggs[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]яєць аргоцитів[/color] за відведений час, щоб отримати грошову винагороду.

@@ -1,187 +1,182 @@
-  # Diona
+  # Діона
 
   <Box>
     <GuideEntityEmbed Entity="MobDiona" Caption=""/>
   </Box>
 
-  They can wear shoes and are not slowed by Kudzu.
-  They get hungry and thirsty slower.
-  Being so sturdy, they can withstand the shock from FTL jumps without falling to the ground.
-  Their "blood" is tree sap and can't be metabolised from Iron. E-Z Nutrient restores it, and it regenerates while they stand in bright light.
-  Being plants, Weed Killer poisons them, while Robust Harvest heals them (but not without risk when overused!)
+  Діони можуть носити взуття, а кудзу їх не сповільнює.
+  Вони повільніше відчувають голод і спрагу.
+  Завдяки міцній будові витримують поштовх від FTL-стрибка й не падають.
+  Замість крові в них деревний сік. Залізо його не відновлює. Допомагає «E-Z Nutrient», а на яскравому світлі сік відновлюється сам.
+  Як рослинам, гербіцид їм шкодить, а «Robust Harvest» лікує. Передозування небезпечне.
 
-  They take [color=#1e90ff]30% less Blunt damage, 20% less Slash damage, and 10% less Piercing damage[/color];
-  but [color=#ffa500]50% more Heat damage, 20% more Shock damage, and they can easily
-  catch on fire when receiving enough Heat damage from \*any\* source.[/color]
+  Діони отримують [color=#1e90ff]на 30% менше тупих, на 20% менше різаних і на 10% менше колотих пошкоджень[/color], але [color=#ffa500]на 50% більше теплових і на 20% більше електричних. Від достатньої кількості теплових пошкоджень із \*будь-якого\* джерела вони легко займаються.[/color]
 
-  ## Make Like A Tree And Leave
+  ## Перетворення на дерево
   <Box>
     <GuideEntityEmbed Entity="FloraTree" Caption=""/>
   </Box>
-  Being exposed to too much Robust Harvest will cause a Diona to grow out of control, turning into an immobile tree (dropping all their equipment).
-  Cutting down the tree will "restore" the Diona to their mobile state.
+  Від надлишку «Robust Harvest» діона неконтрольовано розростається в нерухоме дерево й скидає спорядження.
+  Якщо зрубати дерево, діона знову зможе рухатися.
 
-  ## Diona Nymphs
+  ## Німфи діони
   <Box>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
   </Box>
-  After death, a Diona can voluntarily destroy their own body, releasing their "internal organs" as three Nymphs,
-  with the player taking control of the Brain Nymph.
-  It can talk but has no hands or inventory, and can't do much.
+  Після смерті діона може добровільно зруйнувати тіло й випустити внутрішні органи у вигляді трьох німф. Гравець керуватиме мозковою німфою.
+  Вона може говорити, але не має рук та інвентаря, тож її можливості обмежені.
 
-  After 10 minutes, a Nymph can reform into a whole Diona. On its own it becomes a new randomised body with a random name,
-  and there will be little to no evidence beyond their word about who they were before. With its other two Nymphs beside it,
-  it comes back with its own name and look.
+  Через 10 хвилин німфа може зібратися в цілу діону. Якщо вона сама, то отримає випадкове тіло й ім’я. Підтвердити її попередню особу майже неможливо, крім як із її слів. Якщо поряд обидві інші німфи, повернуться власне ім’я й зовнішність.
 
-  ## Coming Back As Yourself
+  ## Повернення у власній подобі
 
-  With your other two nymphs beside you, reforming gives you your own name and look back.
+  Щоб після відновлення повернути своє ім’я й зовнішність, станьте поруч із двома іншими своїми німфами.
 
-  - Both have to be alive, on the floor and within 2 tiles of you. They are used up.
-  - The 10 minute wait stays the same, and you don't get your gear back.
-  - If they live but aren't there, the first press of Reform only warns you. Press again within 15 seconds to come back as a stranger.
-  - Nymphs fit in a bag, so a friend can bring them to you. Another Diona's nymphs don't count.
-  - A nymph that someone else plays is theirs. You can't use it up.
-  - You can't do it while a clone of you is alive, and you can't be cloned while the body you came back in is.
+  - Обидві мають бути живими й стояти на підлозі в межах 2 клітинок від вас. Під час відновлення їх буде використано.
+  - Очікування все одно триває 10 хвилин. Спорядження не повернеться.
+  - Якщо німфи живі, але їх немає поруч, перше натискання дії відновлення лише попередить вас. Натисніть знову впродовж 15 секунд, щоб повернутися в чужій подобі.
+  - Німфи вміщаються в сумці, тож друг може їх принести. Німфи іншої діони не підходять.
+  - Німфа, якою керує інший гравець, належить йому. Використати її не можна.
+  - Відновлення недоступне, якщо ваш клон живий. Поки живе відновлене тіло, клонування також недоступне.
 
-  ## Taking Root
+  ## Укорінення
 
-  Use Take Root on soil, on soft planet ground or in an empty planter, in bright light. It takes 5 seconds.
+  На яскравому світлі застосуйте дію укорінення на ґрунті, м’якій поверхні планети чи в порожній грядці. Це триває 5 секунд.
 
-  - You can't walk, but you can talk and use your hands.
-  - In the light you slowly gain food and water, and mend 1 point of bruises or cuts every 10 seconds. It never mends burns, and nothing mends while you bleed.
-  - A planter uses up its own water and nutrients for you. When either runs out it does you no good. Nothing can be planted in it while you stand there.
-  - Anyone can water you with a bucket of clean water.
-  - Fire does you twice the harm, and so does weed killer splashed on you.
-  - Use the action again or click the alert to pull free. That takes 10 seconds. Anything that moves you tears you loose at once.
+  - Ходити не можна, але можна говорити й користуватися руками.
+  - На світлі ви повільно поповнюєте запаси їжі й води та відновлюєте 1 од. тупих або різаних пошкоджень кожні 10 секунд. Опіки не загоюються. Під час кровотечі відновлення не працює.
+  - Грядка витрачає на вас власну воду й поживні речовини. Коли щось із цього закінчиться, користі від грядки не буде. Поки ви в ній, нічого посадити не можна.
+  - Будь-хто може полити вас із відра чистої води.
+  - Вогонь завдає вдвічі більше шкоди. Гербіцид теж, якщо його на вас вилити.
+  - Застосуйте дію знову або натисніть сповіщення, щоб витягнути коріння. Це триває 10 секунд. Примусове переміщення одразу вирве вас із землі.
 
-  ## Bearing Fruit
+  ## Плодоношення
 
-  Use a packet of seeds on yourself to swallow it. After 20 minutes in bright light you have two or three of its fruit.
+  Застосуйте пачку насіння до себе, щоб проковтнути його. Після 20 хвилин на яскравому світлі дозріють два чи три плоди.
 
-  - Common food crops only, and one graft at a time.
-  - It costs about a third of a full stomach and a fifth of your water. It waits while you are hungry, thirsty or in the dark.
-  - Ripe fruit hangs in your branches for all to see, unless a helmet covers it.
-  - Right-click yourself to pick the fruit, to let others pick it, or to shed the graft.
-  - Fire and death destroy it. The fruit and its slices have no seeds and sell for nothing.
+  - Підходять лише звичайні харчові культури. Можна мати одну щепу.
+  - На ріст іде приблизно третина запасу їжі й п’ята частина води. Ріст зупиняється, якщо ви голодні, спраглі або в темряві.
+  - Стиглі плоди видно на гілках, якщо їх не закриває шолом.
+  - Натисніть на себе правою кнопкою миші, щоб зірвати плід, дозволити іншим збирати плоди або скинути щепу.
+  - Вогонь і смерть знищують щепу. Плоди та їхні скибки не мають насіння й не продаються.
 
-  ## The Seasons
+  ## Пори року
 
-  Right-click yourself to turn to spring, summer, autumn or winter. Turning takes 30 seconds, and you keep a season for at least 10 minutes.
+  Натисніть на себе правою кнопкою миші й виберіть весну, літо, осінь чи зиму. Перехід триває 30 секунд, а пора року зберігається щонайменше 10 хвилин.
 
-  - Spring: others can ask to tap your sap, which closes one bleeding wound.
-  - Summer: in bright light you are faster and need no food or water, but heat hurts you more. With two or more extra nymphs you still get hungry, only more slowly.
-  - Autumn: crops near you grow faster and you drop leaves for beds and campfires. You catch fire twice as easily.
-  - Winter: the cold does nothing to you and heat hurts you less, but you are slow and bear no fruit. You don't mend by yourself, and neither beds, roots nor light bring anything back. Only medicine and treatment help.
+  - Весна. Інші можуть попросити у вас соку, який закриває одну кровоточиву рану.
+  - Літо. На яскравому світлі ви швидші й не потребуєте їжі чи води, але спека шкодить сильніше. З двома чи більше додатковими німфами ви все одно голоднієте, хоча повільніше.
+  - Осінь. Рослини поруч ростуть швидше, а ви скидаєте листя для підстилки й багаття. Займаєтеся вдвічі легше.
+  - Зима. Холод не шкодить, а спека завдає менше пошкоджень. Ви повільні й не плодоносите. Самостійне відновлення, грядки, укорінення й світло не лікують. Допоможуть лише ліки й медичні процедури.
 
-  ## The Root Road
+  ## Шлях корінням
 
-  Use Plant a Cutting on a world's open soil, away from ships and buildings. It costs sap and water and grows into a tree in 10 minutes. You can have four.
+  Посадіть живець на відкритому ґрунті планети, подалі від кораблів і споруд. На це витрачаються сік і вода. Дерево виросте за 10 хвилин. Можна мати до чотирьох дерев.
 
-  - Right-click one of your trees to travel to another on the same world. You sink for 15 seconds, then the far tree shakes for 5 before you rise.
-  - Any hit stops you, and you can't start within 30 seconds of being hurt. The road rests for 3 minutes after each trip.
-  - You take what you wear and carry. Nobody else can come along, alive or dead.
-  - Your trees show on that world's radar, and anyone can cut or burn them.
-  - Anyone can knock on a tree and speak. For 15 seconds you hear what they say and which tree it was.
+  - Натисніть правою кнопкою миші на своє дерево, щоб перейти до іншого на тій самій планеті. Ви занурюєтеся на 15 секунд. Дерево на іншому кінці тремтить 5 секунд, перш ніж ви з’явитеся.
+  - Будь-яке влучання перериває перехід. Починати його не можна впродовж 30 секунд після поранення. Між переходами має минути 3 хвилини.
+  - Ви берете те, що вдягли й несете. Інші, живі чи мертві, не можуть іти з вами.
+  - Дерева видно на радарі цієї планети. Будь-хто може їх зрубати або спалити.
+  - Будь-хто може постукати по дереву й заговорити. Упродовж 15 секунд ви чутимете, що говорять, і знатимете, біля якого дерева.
 
-  ## Sending One Out
+  ## Відправлення німфи
 
-  Right-click yourself to let your stomach or your lungs climb down as a nymph. Stand still for 10 seconds. You see, hear and speak through it.
+  Натисніть на себе правою кнопкою миші, щоб випустити шлунок або легені у вигляді німфи. Стійте нерухомо 10 секунд. Ви бачитимете, чутимете й говоритимете через німфу.
 
-  - Your body stands there with its eyes shut. Any harm to it, or anyone moving it, brings you back.
-  - The nymph has 30 health and no hands. It can carry one small thing, and it chirps once a minute.
-  - It has to stay within 150 tiles.
-  - Without your stomach you can't eat or drink. Without your lungs you tire twice as fast.
-  - If it dies you are stunned for 5 seconds and need 20 minutes of bright light to grow another.
+  - Тіло залишається стояти із заплющеними очима. Пошкодження або переміщення тіла повертає вас назад.
+  - Німфа має 30 од. здоров’я, не має рук, носить один дрібний предмет і цвірінькає раз на хвилину.
+  - Вона має лишатися в межах 150 клітинок.
+  - Без шлунка не можна їсти й пити. Без легень ви втомлюєтеся вдвічі швидше.
+  - Якщо німфа загине, вас оглушить на 5 секунд. Відростити нову можна за 20 хвилин на яскравому світлі.
 
-  ## Something In The Machine
+  ## Щось усередині автомата
 
-  Walk a nymph you sent out up to a vending machine, a jukebox, an arcade cabinet, a toilet or a disposal unit and right-click it to climb inside. It takes 5 seconds, and everyone near sees it go in.
+  Підведіть випущену німфу до торгового автомата, музичного автомата, аркадного автомата, унітаза чи сміттєприймача. Натисніть правою кнопкою миші, щоб залізти всередину. Це триває 5 секунд і помітно всім поблизу.
 
-  - You see and hear the room, and everything you say is said by the machine. The chat adds that something rustles inside.
-  - You can rattle the machine, and push out the one small thing the nymph carried in. You can't touch what the machine sells.
-  - Anyone can shake the machine with an empty hand for 2 seconds. Then the nymph falls out, dazed for 3 seconds.
-  - Up close the machine shows leaves in its slot, and the nymph still chirps once a minute.
-  - In a toilet or a disposal unit it goes wherever the next flush goes.
+  - Ви бачите й чуєте, що діється в приміщенні. Ваш голос лунає з автомата. У чаті зазначається, що всередині щось шарудить.
+  - Можна потрясти автомат і виштовхнути дрібний предмет, який німфа принесла. До товарів автомата доступу немає.
+  - Будь-хто може струсити автомат порожньою рукою за 2 секунди. Німфа випаде й буде приголомшена на 3 секунди.
+  - Зблизька видно листя у щілині. Німфа далі цвірінькає раз на хвилину.
+  - З унітаза або сміттєприймача німфа поїде туди, куди її змиє наступний потік.
 
-  ## Throwing A Nymph
+  ## Кидання німфи
 
-  Right-click yourself to pluck your stomach, your lungs or an extra nymph. You hold it in your hand. Use it there to tell it to fetch or to cling, then throw it, or give it to a friend to throw.
+  Натисніть на себе правою кнопкою миші, щоб узяти в руку шлунок, легені чи додаткову німфу. Застосуйте її в руці, щоб наказати принести предмет або вчепитися. Тоді киньте її самі або передайте другові.
 
-  - Fetch: it grabs a small loose thing up to 6 tiles away and runs back to you with it. Throw it at a person and it takes their hat. It leaves helmets, masks, ID cards, weapons and pockets alone.
-  - Cling: it wraps itself round someone's leg for up to 15 seconds. They walk 25% slower until anyone pulls it off, which takes a second.
-  - It does one trick a minute, and nobody gets it on their leg twice in 3 minutes.
-  - Anyone can snatch it, pet it, or put it in a bag and name a price. It gets away as soon as it touches the floor.
-  - While your stomach is out you can't eat or drink, and while your lungs are out you tire twice as fast. If either dies you are stunned for 5 seconds and need 20 minutes of bright light. An extra nymph costs you none of that.
-  - If you can't get it back, right-click yourself to give it up. That counts as losing it.
+  - Принести. Німфа хапає невеликий вільний предмет у межах 6 клітинок і біжить назад до вас. Якщо кинути її в людину, вона забере головний убір. Шоломи, маски, ID-картки, зброю й кишені не чіпає.
+  - Вчепитися. Німфа обвиває чиюсь ногу до 15 секунд. Людина ходить на 25% повільніше, доки хтось не зніме німфу. Це займає секунду.
+  - Німфа виконує один трюк за хвилину. За одну ногу вона не чіпляється двічі впродовж 3 хвилин.
+  - Будь-хто може її схопити, погладити чи покласти в сумку й призначити ціну. На підлозі вона одразу втікає.
+  - Без шлунка не можна їсти й пити, а без легень ви втомлюєтеся вдвічі швидше. Якщо хтось із них загине, вас оглушить на 5 секунд і знадобляться 20 хвилин яскравого світла. Втрата додаткової німфи цих наслідків не має.
+  - Якщо не можете повернути німфу, натисніть правою кнопкою миші на себе, щоб відмовитися від неї. Це зараховується як втрата.
 
-  ## Three Nymphs In A Coat
+  ## Три німфи в плащі
 
-  You died, came apart, and have to wait 10 minutes for a body. Find a long coat meanwhile, such as a trench coat or a lab coat, and lay it on the floor with your other two nymphs beside you. Use Get into the Coat on it. In 5 seconds you are a person, more or less.
+  Після смерті й розпаду тіла на відновлення треба чекати 10 хвилин. Тим часом знайдіть довгий одяг, наприклад плащ чи лабораторний халат. Покладіть його на підлогу поряд з іншими двома німфами й застосуйте дію залізання в плащ. За 5 секунд ви будете більш-менш схожі на людину.
 
-  - You walk, talk and have one hand for one small or normal thing. An ID card in the hand opens doors as always. You can wear a soft hat. You can't run, climb, throw, shoot or fight, and you can't inject, cuff or search anyone.
-  - Your name is the coat's. Up close people see that there are too many feet, anyone can open the coat in 3 seconds, and a scanner says nymph.
-  - Any shove, hit, slip, fire or jump of the ship brings you down. All three of you roll out, dazed for 3 seconds, and share the damage.
-  - A nymph that another player is in can come along if they agree. You can also let ghosts be your middle and your legs. They can talk, and any of them can climb out.
-  - The 10 minutes run on. Climb out before you reform.
+  - Можна ходити, говорити й носити в одній руці один дрібний або звичайний предмет. ID-картка в руці відчиняє двері як завжди. Можна носити м’який головний убір. Бігати, лазити, кидати, стріляти, битися, колоти шприцом, заковувати чи обшукувати інших не вийде.
+  - Ваше ім’я — назва одягу. Зблизька видно, що ніг забагато. Будь-хто може відкрити плащ за 3 секунди. Сканер показує німфу.
+  - Поштовх, удар, ковзання, вогонь або стрибок корабля збивають вас з ніг. Усі троє викочуються, приголомшені на 3 секунди, й ділять пошкодження.
+  - Німфа, якою керує інший гравець, може приєднатися за згодою. Можна також дозволити привидам керувати тулубом і ногами. Вони можуть говорити й вилізти будь-коли.
+  - Відлік 10 хвилин триває. Перш ніж відновитися, вилізьте з плаща.
 
-  ## A Bigger Gestalt
+  ## Більший гештальт
 
-  You start the shift with one extra nymph. In bright light, with food and water, you bud another every 25 minutes, or every 15 while rooted. You can have three.
+  Ви починаєте зміну з однією додатковою німфою. На яскравому світлі, маючи їжу й воду, ви вирощуєте нову кожні 25 хвилин, а вкорінившись — кожні 15. Можна мати до трьох.
 
-  - Each makes you taller, 5% slower and half again as hungry.
-  - Right-click yourself to give each a post. A branch is a third hand. Bark takes 35 damage of blows, cuts and shots for you, then drops off and needs 10 minutes to heal before it can be bark again.
-  - A nurse can be sent to someone who bleeds. It holds their wounds shut for 10 minutes and walks home. It doesn't close them.
-  - Fire shakes them all loose. Right-click one to take it back in.
+  - Кожна додає зросту, сповільнює на 5% і збільшує голод наполовину.
+  - Натисніть на себе правою кнопкою миші, щоб призначити кожній роль. Гілка стає третьою рукою. Кора витримує 35 од. пошкоджень від ударів, порізів і пострілів. Тоді вона відпадає й відновлюється за 10 хвилин.
+  - Німфу-доглядальницю можна відправити до того, хто спливає кров’ю. Вона притискає рани на 10 хвилин, а потім іде додому. Самі рани вона не загоює.
+  - Від вогню додаткові німфи відпадають усі. Натисніть на німфу правою кнопкою миші, щоб забрати її назад.
 
-  ## A Ship That Takes Root
+  ## Корабель, що пускає коріння
 
-  Right-click yourself aboard a ship to plant a heart root. If the ship isn't yours, an owner aboard has to agree.
+  На кораблі натисніть на себе правою кнопкою миші, щоб посадити серцевинний корінь. Якщо корабель чужий, потрібна згода його власника, який перебуває на борту.
 
-  - The wood spreads one tile every 45 seconds, up to 80, toward where you last led it.
-  - Where a covered tile is blown open it grows a floor back, and then a root wall if a wall stood there. Nothing heals within 30 seconds of a hit.
-  - In the light it turns stale breath back into air.
-  - Give it 20 units of water every 10 minutes and light on a third of its tiles. Without them it stops, and then dies back.
-  - Feed it produce or wood to mend it. Pull it up where you don't want it.
-  - It burns, and weed killer or a welder clears it. If the heart dies, all of it withers within 5 minutes, floors and walls too.
+  - Деревина поширюється на клітинку кожні 45 секунд, до 80 клітинок, у вказаному вами напрямку.
+  - У пробоїні на вкритій клітинці відростає підлога. Якщо там була стіна, за нею виростає й коренева стіна. Упродовж 30 секунд після влучання нічого не відновлюється.
+  - На світлі коріння очищує видихнуте повітря.
+  - Йому потрібні 20 од. води кожні 10 хвилин і світло на третині клітинок. Без них ріст припиняється, а згодом коріння відмирає.
+  - Для відновлення підгодовуйте його врожаєм чи деревиною. Де воно заважає, виривайте.
+  - Коріння горить. Його можна прибрати гербіцидом або зварювальним апаратом. Якщо серцевина загине, за 5 хвилин зів’януть і підлоги, і стіни.
 
-  ## Lending An Arm
+  ## Позичена рука
 
-  Right-click someone who has lost an arm to offer them one of yours. If they agree it takes hold in 10 seconds, and you have one hand until it comes back.
+  Натисніть правою кнопкою миші на людину без руки й запропонуйте їй свою. За згоди рука приживеться за 10 секунд. У вас до її повернення буде одна рука.
 
-  - It has to be your own wooden arm, with no augment in it.
-  - You still move it. You get six buttons: wave, point, thumbs up, tap, hold on tight for 5 seconds, and let go. They share a 10 second wait, and need you on the same ship or world.
-  - Hold on and let go don't work for 30 seconds after the wearer was hurt.
-  - The wearer can slap the arm, and it behaves for 5 minutes. Either of you can end the loan with a right-click.
-  - It comes home as a nymph with 30 health. If you are far away, someone has to carry it to you.
-  - Fire hurts it twice, and weed killer makes it drop off. If it is destroyed, yours needs 20 minutes of bright light to grow back. If you die, it withers after 10 minutes.
+  - Позичати можна лише власну дерев’яну руку без аугментації.
+  - Ви й далі нею рухаєте. Доступні шість дій: помахати, вказати, показати великий палець, постукати, міцно схопитися на 5 секунд і відпустити. Вони мають спільну паузу в 10 секунд. Ви обоє маєте бути на одному кораблі чи світі.
+  - Схопитися і відпустити не можна впродовж 30 секунд після поранення носія.
+  - Носій може ляснути руку, і вона слухатиметься 5 хвилин. Будь-хто з вас може завершити позику правою кнопкою миші.
+  - Рука повертається німфою з 30 од. здоров’я. Якщо ви далеко, її має хтось принести.
+  - Від вогню рука одержує подвійну шкоду, а від гербіциду відпадає. Якщо її знищити, нова відросте за 20 хвилин яскравого світла. Якщо ви загинете, рука зів’яне через 10 хвилин.
 
-  ## Becoming The Room
+  ## Стати кімнатою
 
-  Use Become the Room to let your vines run over the floor, the tables and the walls, a tile a second, up to 40 tiles within 5 of you.
+  Запустіть відповідну дію, щоб пустити пагони по підлозі, столах і стінах. Вони поширюються на клітинку за секунду, до 40 клітинок у межах 5 від вас.
 
-  - Your hands reach everything the vines touch, as long as you see it and no wall, door or window is in between. Use machines, open doors that would open for you, pick things up and set them down across the room.
-  - You can't reach people, what they carry, or anything at all in combat mode. You can pat them on the head.
-  - You feel it when someone steps on you.
-  - You can't move. Use it again to pull the vines in, which takes 10 seconds and gives you the sap back.
-  - Each tile cut or burned costs a unit of sap and 1 damage. Fire and weed killer run along the vines to you, and three hits on your body make all of it wither.
-  - On someone else's ship an owner aboard has to agree. You can't start within 30 seconds of being hurt.
+  - Ви дістаєте руками до всього, чого торкаються пагони, якщо бачите предмет і між вами немає стіни, дверей чи вікна. Можна керувати машинами, відчиняти доступні вам двері й перекладати речі по кімнаті.
+  - Не можна діяти на людей або їхні речі. У бойовому режимі дія взагалі недоступна. Погладити людину по голові можна.
+  - Ви відчуваєте, коли хтось наступає на пагони.
+  - Рухатися не можна. Щоб втягнути пагони й повернути сік, застосуйте дію ще раз. Це триває 10 секунд.
+  - Кожна зрізана чи спалена клітинка коштує 1 од. соку й завдає 1 од. пошкодження. Вогонь і гербіцид поширюються пагонами до вас. Три влучання по тілу змушують усі пагони зів’янути.
+  - На чужому кораблі потрібна згода власника, який є на борту. Після поранення треба зачекати 30 секунд.
 
-  ## Your Council
+  ## Ваша рада
 
-  You are several minds, and two of them can be other players. Right-click yourself and open Your Council to open a seat. Ghosts can then take it.
+  У вас кілька розумів. Двома з них можуть керувати інші гравці. Натисніть на себе правою кнопкою миші, відкрийте раду й звільніть місце. Його зможе зайняти привид.
 
-  - A mind in a seat sees and hears what you do. It talks inside your head, or out loud through your mouth under its own name.
-  - You can hush a seat for 5 minutes or empty it at any time. You can also speak to your council alone.
-  - A mind can walk the nymph it belongs to when you send that out, while you stay in your body.
-  - Seats don't open within 5 minutes of being hurt, and nobody who died in the last 30 minutes can take one. If you die or go into cryosleep, they are ghosts again.
+  - Розум у раді бачить і чує те саме, що й ви. Він говорить у вас у голові або вголос вашим ротом під власним ім’ям.
+  - Можна заглушити місце на 5 хвилин або звільнити його будь-коли. Ви також можете говорити лише з радою.
+  - Розум може керувати своєю німфою, коли ви її випустите. Ви при цьому залишаєтесь у тілі.
+  - Після поранення місця не відкриваються 5 хвилин. Їх не може зайняти ніхто, хто помер за останні 30 хвилин. Після вашої смерті або кріосну члени ради знову стають привидами.
 
-  You can hand the body itself to one of them.
+  Ви можете передати комусь із них керування тілом.
 
-  - Lend it for a time, or until you take it back. You sit in a seat, see everything, and can take it back at any moment. It comes back by itself if either of you loses connection or the body is failing.
-  - Give It for Good. They have it for the rest of the round, you sit in their seat, and only they can let you back. They can't pass it on to anyone else or send you away.
-  - Whoever has your body can't use your bank, deposit boxes, papers or PDA, sell your ship, deal with traders, or put the body in cryosleep. They can't take off your ID card or PDA either.
-  - They do have your ID card on them, so they can open your doors and fly your ship.
-  - The body consents only to what both of you do, and to nothing while one of you is disconnected.
+  - Позичте тіло на певний час або доки самі його не заберете. Ви бачите все з місця в раді й можете повернутися будь-коли. Тіло автоматично повернеться, якщо хтось із вас від’єднається або тіло почне відмовляти.
+  - Можна віддати тіло назавжди до кінця раунду. Ви займете місце іншого розуму. Лише він може повернути вас. Він не може передати тіло третьому чи вигнати вас.
+  - Той, хто керує тілом, не може користуватися вашим банком, сейфовими скриньками, документами чи КПК, продавати корабель, торгувати чи вкладати тіло в кріосон. Зняти ID-картку або КПК також не вдасться.
+  - Ваша ID-картка лишається при тілі, тож новий керівник може відчиняти доступні вам двері та пілотувати корабель.
+  - Тіло погоджується лише на те, на що погоджуєтеся обоє. Якщо хтось від’єднався, воно не дає згоди ні на що.

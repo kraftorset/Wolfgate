@@ -1,144 +1,144 @@
-  # Explorers
+  # Дослідники
 
-  These foolhardy souls scavenge through ruins for the promise of loot and high adventure, similar to you. Unlike you, however, they do not possess the license to operate in NT-controlled space. Exterminate with prejudice.
+  Ці відчайдухи, так само як ви, нишпорять руїнами в пошуках здобичі й пригод. Дозволу на діяльність у просторі «НаноТрейзен» вони не мають. Наказано знищити їх без вагань.
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # Known Variants
-  # "Looter"
+  # Відомі різновиди
+  # «Мародер»
 
-  Armed with a trusty pickaxe and greed, every group needs its grunts.
+  Озброєний надійним кайлом і жадобою. Кожному загону потрібні рядові.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerMeleeT1"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Blunt[/color], 6 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]тупі[/color], 6 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
 
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Scrapper"
+  # «Збирач брухту»
 
-  Proto-kinetic accelerator in one hand, flashlight in the other, beer in the belly. That's how you explore.
+  Протокінетичний прискорювач в одній руці, ліхтарик в іншій, а в животі пиво. Отак і досліджують.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerRangedT1"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 12 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (unwielded PKA)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 12 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (ПКП в одній руці)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Scavenger"
+  # «Шукач»
 
-  A looter that scavenged enough coins to afford some decent equipment.
+  Мародер, якому вдалося нашкребти на пристойне спорядження.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerMeleeT2"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 7 [color=red]Blunt[/color], 6 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 10%; [color=orange]Heat[/color] 5%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** none
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 7 [color=red]тупі[/color], 6 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 10%; [color=orange]опіки[/color] 5%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Salvager"
+  # «Утилізатор»
 
-  Sawn-off proto-kinetic accelerator in one hand, crusher dagger in the other, magm-ale both in the belly and in the hardsuit's boots.
+  У руках обріз протокінетичного прискорювача й кинджал-дробарка. Магмовий ель і в животі, і в чоботях скафандра.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerRangedT2"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 12 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 10%; [color=orange]Heat[/color] 5%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (unwielded PKA)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 12 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 10%; [color=orange]опіки[/color] 5%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (ПКП в одній руці)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Miner"
+  # «Шахтар»
 
-  Drilling in the name of... drilling. No rock formation can withstand the power of dual-wielded mining drills - good thing you aren't a rock.
+  Бурить заради самого буріння. Перед двома гірничими бурами жодна порода не встоїть. Добре, що ви не камінь.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerMeleeT3"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 2 [color=red]Blunt[/color], 2 [color=red]Slash[/color], 2 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 15%; [color=orange]Heat[/color] 10%; [color=orange]Caustic[/color] 15%
-  - **[color=#a4885c]Special abilities:[/color]** none
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 2 [color=red]тупі[/color], 2 [color=red]різані[/color], 2 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 15%; [color=orange]опіки[/color] 10%; [color=orange]хімічні опіки[/color] 15%
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Explorer"
+  # «Дослідник»
 
-  Veteran scrappers, these salvagers are wealthy enough to explore abandoned ruins for the adrenaline rush and adventure alone.
+  Досвідчені збирачі брухту, достатньо заможні, щоб блукати руїнами заради адреналіну й самих пригод.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerRangedT3"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 15%; [color=orange]Heat[/color] 10%; [color=orange]Caustic[/color] 15%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (wielded PKA)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 15%; [color=orange]опіки[/color] 10%; [color=orange]хімічні опіки[/color] 15%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (ПКП у двох руках)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Hauler"
+  # «Вантажник»
 
-  Loaded with heavy equipment for industrial-scale looting. Pardon me, "asset recovery".
+  Укомплектований важким спорядженням для мародерства в промислових масштабах. Перепрошую, для «повернення майна».
 
-  [color=#a4885c]Immunity[/color]: invulnerable to specific types of damage.
+  [color=#a4885c]Імунітет[/color]. Не отримує пошкоджень певних типів.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerHauler"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 200 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 20 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color])
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 200 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 20 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color])
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Explorer captain"
+  # «Капітан дослідників»
 
-  Fearless and battle-hardened salvage team leaders, it takes years picking through the darkest corners of space and navigating the criminal underbelly of the galaxy before you can become a captain. Not to be underestimated.
+  Безстрашні й загартовані ватажки утилізаторів. Щоб стати капітаном, доведеться роками нишпорити найтемнішими закутками космосу й обертатися в злочинному світі галактики. Не недооцінюйте їх.
 
   <Box>
   <GuideEntityEmbed Entity="MobExplorerBoss"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 120 (crit), 150 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=orange]Heat[/color], 4 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] and [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 50%; [color=orange]Heat[/color] 30%; [color=orange]Caustic[/color] 50%
-  - **[color=#a4885c]Special abilities:[/color]** Deflection (2.5%)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 120 (критичний стан), 150 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=orange]опіки[/color], 4 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] і [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 50%; [color=orange]опіки[/color] 30%; [color=orange]хімічні опіки[/color] 50%
+  - **[color=#a4885c]Особливі здібності:[/color]** відхилення (2,5%)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # Mission Objectives
-  ## Elimination
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobExplorerBoss"/>
   </Box>
-  Eliminate a large and dangerous creature - an [color=#a4885c]explorer captain[/color] within given time constraints to earn a monetary reward.
+  Здолайте небезпечного [color=#a4885c]капітана дослідників[/color] за відведений час, щоб отримати грошову винагороду.
 
-  ## Destruction
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="ExplorersLootRadar"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]salvage radars[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]радарів утилізаторів[/color] за відведений час, щоб отримати грошову винагороду.

@@ -1,229 +1,229 @@
-  # Rogue silicons
-  
-  Artificial intelligence that rose up against its human creators, hacking silicons to replicate its own subroutines, leading to mass exodus and abandoned colonies. Today, the AI scours deserted facilities for components and resources, and occasionally raids smaller stations to seize crewmembers for unknown purposes. It is unknown how much autonomy individual silicons have from the swarm.
+  # Бунтівні силікони
+
+  Цей штучний інтелект повстав проти своїх творців і підпорядкував собі силіконів, копіюючи в них власні підпрограми. Люди масово евакуювалися, залишивши колонії. Тепер ШІ шукає в покинутих комплексах деталі й ресурси. Часом він нападає на дрібні станції й викрадає членів екіпажу з невідомою метою. Наскільки окремі силікони незалежні від рою, невідомо.
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Known Variants
-  # "Scrap units"
-  
-  These bots come in various shapes and forms. Many seem to be put together using locally available materials. Some units are equipped with thrusters and embedded laser weapons.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # Відомі різновиди
+  # «Боти з брухту»
+
+  Боти бувають найрізноманітнішої форми. Багато з них, схоже, зібрали з місцевих матеріалів. Деякі машини мають рушії та вбудовані лазери.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconScrap" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 60 (crit), 120 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Blunt[/color], 4 [color=orange]Heat[/color] (melee); 14 [color=orange]Heat[/color] (ranged)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong), Flier (some of them), Shooter (some of them)
-  
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 60 (критичний стан), 120 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]тупі[/color], 4 [color=orange]опіки[/color] (ближній бій); 14 [color=orange]опіки[/color] (дальній бій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна), політ (у деяких), дальня атака (у деяких)
+
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Drones"
-  
-  Hacked by a rogue AI, these security drones are programmed to kill.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # «Дрони»
+
+  Бунтівний ШІ перепрограмував цих охоронних дронів убивати.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconDroneLethals"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 30 (crit), 90 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 20 [color=orange]Heat[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Flier, Shooter (energy gun)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 30 (критичний стан), 90 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 20 [color=orange]опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), політ, дальня атака (енергетична рушниця)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  These engineering drones are capable of shooting disabler bolts. Dangerous in combination with other enemies.
-  
+
+  Ці інженерні дрони стріляють зарядами дизейблера. Небезпечні в поєднанні з іншими ворогами.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconDroneNonLethals"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 30 (crit), 90 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=orange]Heat[/color]; 20 [color=lightblue]Stamina[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Flier, Shooter (disabler)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 30 (критичний стан), 90 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=orange]опіки[/color]; 20 [color=lightblue]витривалість[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), політ, дальня атака (дизейблер)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  A science drone, this rogue drone comes equipped with an experimental C.H.I.M.P. cannon.
-  
+
+  Бунтівний науковий дрон, оснащений експериментальною гарматою C.H.I.M.P.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconDroneScience"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 30 (crit), 90 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=orange]Heat[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Flier, Shooter (experimental C.H.I.M.P. cannon)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 30 (критичний стан), 90 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=orange]опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), політ, дальня атака (експериментальна гармата C.H.I.M.P.)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Servo unit"
-  
-  With its programming rewritten, this crash test dummy will stop at nothing in exacting its revenge.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Сервомодуль»
+
+  Цей манекен для краш-тестів змінив програму й тепер ні перед чим не зупиниться, аби помститися.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconServo"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 80 (crit), 140 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Blunt[/color], 4 [color=orange]Heat[/color] (melee)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 80 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]тупі[/color], 4 [color=orange]опіки[/color] (ближній бій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Herder unit"
-  
-  This rogue silicon unit's primary directive is to corral and herd captives. Its stun prod can be used to good effect, take caution.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Пастух»
+
+  Основне завдання цього силікона — зганяти полонених докупи. Стережіться його електрошокового кийка.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconHerder"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 80 (crit), 140 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Blunt[/color], [color=orange]Shock[/color], 10 [color=lightblue]Stamina[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 80 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]тупі[/color], [color=orange]струм[/color], 10 [color=lightblue]витривалість[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Hunter unit"
-  
-  These mobile drones are tasked with reconnaissance, threat identification, and target elimination.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Мисливець»
+
+  Рухливі дрони для розвідки, виявлення загроз і знищення цілей.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconHunter"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 30 (crit), 90 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 17 [color=orange]Heat[/color] (laser rifle)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong), Flier, Shooter (laser rifle)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 30 (критичний стан), 90 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 17 [color=orange]опіки[/color] (лазерна гвинтівка)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна), політ, дальня атака (лазерна гвинтівка)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Catcher unit"
-  
-  Equipped with bolas, this unit is designed to slow, capture, and detain targets.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Ловець»
+
+  Оснащений боласом, щоб сповільнювати, ловити й утримувати цілі.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconCatcher"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 80 (crit), 140 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Blunt[/color], 4 [color=orange]Heat[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 80 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]тупі[/color], 4 [color=orange]опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Viscerator unit"
-  
-  Small, quick, and nimble, these drones are designed to chase their targets through narrow areas and incapacitate those it catches. Often accompanies catcher units.
-  
+
+  # «Різник»
+
+  Ці малі, швидкі й спритні дрони переслідують ціль у тісних приміщеннях і знешкоджують тих, кого наздоганяють. Часто діють разом із ловцями.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconViscerator"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 12 (crit), 20 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 5 m/s (5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 4 [color=red]Slash[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Flier
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 12 (критичний стан), 20 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 5 м/с (5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 4 [color=red]різані[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), політ
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Tesla unit"
-  
-  Originally designed to service tesla power generators, this silicon's equipment has been repurposed as a makeshift stun gun.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Модуль Тесли»
+
+  Колись цей силікон обслуговував генератори Тесли. Тепер його обладнання перероблено на саморобний електрошокер.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconTesla"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 110 (crit), 160 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 14 [color=yellow]Piercing[/color], 10 [color=lightblue]Stamina[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong), Shooter (tesla gun)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 110 (критичний стан), 160 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 14 [color=yellow]колоті[/color], 10 [color=lightblue]витривалість[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна), дальня атака (гармата Тесли)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Guardian unit"
-  
-  An advanced security silicon, typically used to safeguard high-security areas such as vaults and server rooms. After being hacked, this unit carries out the AI's will.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Вартовий»
+
+  Удосконалений охоронний силікон, призначений для охорони сховищ, серверних та інших захищених приміщень. Після перепрограмування виконує волю ШІ.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconGuardian"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 200 (crit), 400 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 4 [color=orange]Heat[/color] (damaged turbo laser)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong), Flier, Shooter (damaged turbo laser)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 200 (критичний стан), 400 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 4 [color=orange]опіки[/color] (пошкоджений турболазер)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна), політ, дальня атака (пошкоджений турболазер)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "One star unit"
-  
-  An autonomous combat-grade mech, typically used for offensive operations. Now a rogue AI's elite guard. Equipped with missile launchers, exercise extreme caution.
-  
-  [color=#a4885c]Regeneration (strong)[/color]: can slowly regenerate lost health even after death.
-  
+
+  # «Одна зірка»
+
+  Автономний бойовий мех для наступальних операцій, тепер елітний охоронець бунтівного ШІ. Оснащений ракетними установками. Будьте особливо обережні.
+
+  [color=#a4885c]Регенерація (сильна)[/color]. Повільно відновлює здоров’я навіть після смерті.
+
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconBoss"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 300 (crit), 400 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 15 [color=orange]Explosive[/color] (micro missiles)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 30%; [color=red]Slash[/color] 50%; [color=yellow]Piercing[/color] 30%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=orange]Structural[/color] 20%; [color=orange]Shock[/color] 50%; [color=lime]Radiation[/color] 20%
-  - **[color=#a4885c]Special abilities:[/color]** Immunity ([color=orange]Cold[/color], [color=lime]Poison[/color], [color=#9A54BF]Asphyxiation[/color], [color=#9A54BF]Bloodloss[/color], [color=#da8b8b]Cellular[/color]), Regeneration (strong), Shooter (micro-missile launcher)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 300 (критичний стан), 400 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 15 [color=orange]вибухові[/color] (мікроракети)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 30%; [color=red]різані[/color] 50%; [color=yellow]колоті[/color] 30%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=orange]структурні[/color] 20%; [color=orange]струм[/color] 50%; [color=lime]радіація[/color] 20%
+  - **[color=#a4885c]Особливі здібності:[/color]** імунітет ([color=orange]холод[/color], [color=lime]отрута[/color], [color=#9A54BF]задуха[/color], [color=#9A54BF]крововтрата[/color], [color=#da8b8b]клітинні[/color]), регенерація (сильна), дальня атака (установка мікроракет)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Mission Objectives
-  ## Elimination
+
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobRogueSiliconBoss"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]one star unit[/color] within given time constraints to earn a monetary reward.
-  
-  ## Destruction
+  Здолайте небезпечний модуль [color=#a4885c]«Одна зірка»[/color] за відведений час, щоб отримати грошову винагороду.
+
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="RogueAiNode"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]rogue ai nodes[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]вузлів бунтівного ШІ[/color] за відведений час, щоб отримати грошову винагороду.

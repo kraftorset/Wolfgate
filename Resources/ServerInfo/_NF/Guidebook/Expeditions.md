@@ -1,34 +1,34 @@
-  # Salvage Expeditions
+  # Експедиції утилізаторів
   <Box>
   <GuideEntityEmbed Entity="ComputerSalvageExpedition"/>
   <GuideEntityEmbed Entity="TelecomServerFilledShuttle"/>
   </Box>
 
-  When going on expedition, your ship will jump to a planet and you need to complete an objective in a limited time.
-  When that time runs out, the ship jumps back, **whether you're on it or not**.
+  Під час експедиції ваш корабель стрибне до планети. На виконання завдання буде обмежений час.
+  Коли час спливе, корабель стрибне назад, **навіть якщо вас немає на борту**.
 
-  Ships purchased at Colonial Outpost **cannot** go on expedition, but *any purchased at **Expeditionary Lodge** can*.
-  You will need to use the [color=#a4885c]salvage console[/color] onboard.
+  Кораблі з Колоніального аванпосту **не можуть** вирушати в експедиції. Для цього підійде *будь-який корабель із* **Експедиційної бази**.
+  Скористайтеся [color=#a4885c]консоллю утилізації[/color] на борту.
 
-  To go on an expedition:
-  - Pilot your ship so there is 200 m of empty space in each direction.
-  - Use the [color=#a4885c]salvage console[/color].
-  - Pick one of the five missions offered to you.
-  - Note the enemy, conditions, total time, and objectives for the mission.
-  - Buckle into a seat to avoid falling down.
+  Щоб вирушити в експедицію:
+  - Виведіть корабель у місце, де в кожен бік є 200 м вільного простору.
+  - Відкрийте [color=#a4885c]консоль утилізації[/color].
+  - Виберіть одне з п’яти запропонованих завдань.
+  - Зверніть увагу на ворогів, умови, відведений час і мету.
+  - Пристебніться в кріслі, щоб не впасти.
 
-  Tips for expeditions:
-  - Start with easier missions and progress to harder ones as you get better equipped.
-  - Different enemy types have different strengths and weaknesses. Vary your loadout to best deal with each.
-  - If you don't think you can win a fight, don't take it.
+  Кілька порад:
+  - Починайте з простіших завдань. За складніші беріться, коли матимете краще спорядження.
+  - У різних ворогів різні сильні й слабкі сторони. Добирайте спорядження під кожного противника.
+  - Якщо не впевнені, що подужаєте бій, оминіть його.
 
-  When you arrive on-site, you'll be told which direction the objective is in.
-  There'll be a building in that direction; break in and complete your objective.
-  Note: North is towards the top of the screen in default rotation (default keybinding: [color=#028ed9][keybind="CameraReset"/][/color]).
+  Після прибуття вам повідомлять, у якому напрямку шукати ціль.
+  Ідіть до будівлі в зазначеному напрямку, потрапте всередину й виконайте завдання.
+  За стандартного повороту камери північ угорі екрана. Скидання повороту: [color=#028ed9][keybind="CameraReset"/][/color].
 
-  While planetside you will be unable to communicate via radio with the wider Colossus Sector, and unless you have a [color=#a4885c]handicomms radio[/color] on hand, you won't be able to effectively communicate with your team.
+  На поверхні планети не вийде зв’язатися рацією з рештою сектора Колосс. Без [color=#a4885c]портативної рації[/color] також буде важко підтримувати зв’язок з екіпажем.
 
-  # Being Prepared
+  # Підготовка
   <Box>
   <GuideEntityEmbed Entity="MobBloodCultistZealotMelee"/>
   <GuideEntityEmbed Entity="MobFleshGolemExpeditions"/>
@@ -36,43 +36,43 @@
   <GuideEntityEmbed Entity="MobCarpHolo"/>
   <GuideEntityEmbed Entity="MobRogueSiliconHunter"/>
   </Box>
-  During missions planetside, you will encounter dangers ranging from inhospitable environments to hostile wildlife and even bloodthirsty cultists or relentless automatons. If you want to survive a mission with your loot in hand, you've got to be prepared for the challenges ahead. You will need the right gear and the knowledge of how and when that gear should be used. And most importantly, you will need the help of your crewmates.
+  На планетах небезпечні не лише умови довкілля. Вам траплятимуться ворожі тварини, кровожерні культисти й невтомні автомати. Щоб повернутися живими та зі здобиччю, підготуйте спорядження, навчіться ним користуватися й заручіться допомогою екіпажу.
 
-  # Gear
-  ## Environmental Hazards
-  The first hazard you will encounter on the planet is *the planet itself*. Planetary environments are diverse: the atmosphere and temperature can vary - both can be dangerous. The [color=#a4885c]salvage console[/color] will give you a rough idea of what conditions on the planet are in the [color=#a4885c]Modifiers[/color] section of the mission description. This information will help you to decide what environmental protection gear you need, if any.
+  # Спорядження
+  ## Небезпеки довкілля
+  Перша небезпека на планеті — *сама планета*. Склад атмосфери й температура бувають дуже різними, і те й інше може вам зашкодити. [color=#a4885c]Консоль утилізації[/color] показує приблизні умови у розділі [color=#a4885c]«Модифікатори»[/color] в описі завдання. За цими даними підберіть захисне спорядження.
 
   <Box>
   <GuideEntityEmbed Entity="FloorLiquidPlasmaEntity"/>
   <GuideEntityEmbed Entity="FloorLavaEntity"/>
   </Box>
-  **[color=#a4885c]Biomes:[/color]**
-  - **Grassland/Caves/Shadow:** no hazards have been observed so far.
-  - **Snow:** liquid plasma pools can be encountered in this biome. Touching one will set you on fire.
-  - **Lava:** lava pools can be encountered in this biome. Touching one will set you on fire.
+  **[color=#a4885c]Біоми:[/color]**
+  - **Рівнина, печери, тінь:** небезпек поки не помічено.
+  - **Сніг:** трапляються калюжі рідкої плазми. Від контакту з ними персонаж займеться.
+  - **Лава:** трапляються лавові калюжі. Від контакту з ними персонаж займеться.
 
-If you *do* get set on fire, remember to **click the [color=#ee0000]fire icon[/color]** to stop, drop and roll. It may take **multiple tries** to put yourself out.
+Якщо персонаж *зайнявся*, **натисніть [color=#ee0000]значок вогню[/color]**, щоб він упав і перекотився. Щоб загасити вогонь, може знадобитися **кілька спроб**.
 
   <Box>
   <GuideEntityEmbed Entity="ClothingMaskGas"/>
   <GuideEntityEmbed Entity="AirTankFilled"/>
   </Box>
-  **[color=#a4885c]Air quality modifiers:[/color]**
-  - **None:** the air is safe to breathe without internals on.
-  - **Dangerous atmosphere:** ranges from a toxic atmosphere to none at all. Internals must be on, and an EVA suit or hardsuit in extreme cases.
-  - **Volatile atmosphere:** the atmosphere has gaseous plasma in it. Internals must be on. Depending on the other gases present, the atmosphere may combust and engulf the entire planet.
+  **[color=#a4885c]Модифікатори атмосфери:[/color]**
+  - **Немає:** можна безпечно дихати без дихального апарата.
+  - **Небезпечна атмосфера:** може бути токсичною або взагалі бути відсутньою. Увімкніть дихальний апарат. У найгірших умовах потрібен скафандр для виходу в космос або захисний скафандр.
+  - **Займиста атмосфера:** у повітрі є газоподібна плазма. Увімкніть дихальний апарат. Залежно від інших газів атмосфера може зайнятися й охопити вогнем усю планету.
 
   <Box>
   <GuideEntityEmbed Entity="ClothingOuterWinterMiner"/>
   <GuideEntityEmbed Entity="ClothingOuterHardsuitEVA"/>
   <GuideEntityEmbed Entity="ClothingOuterHardsuitBasic"/>
   </Box>
-  **[color=#a4885c]Temperature modifiers:[/color]**
-  - **None:** the temperature on the planet is warm, no special equipment is needed.
-  - **Low temperature:** cold, but bearable. Reptilians are advised to wear a winter coat or hardsuit.
-  - **Extreme cold:** temperatures are close to absolute zero, a hardsuit is required.
-  - **High temperature:** unpleasantly hot, roughly 150 centigrade. Heat-resistant gear or a hardsuit are needed.
-  - **Extreme heat:** temperatures are very high, a hardsuit is mandatory.
+  **[color=#a4885c]Модифікатори температури:[/color]**
+  - **Немає:** на планеті тепло, спеціальне спорядження не потрібне.
+  - **Низька температура:** холодно, але терпимо. Рептиліям краще вдягнути зимову куртку чи скафандр.
+  - **Сильний холод:** температура близька до абсолютного нуля. Потрібен скафандр.
+  - **Висока температура:** спекотно, приблизно 150 °C. Потрібне жаростійке спорядження або скафандр.
+  - **Сильна спека:** без скафандра не обійтися.
 
   <Box>
   <GuideEntityEmbed Entity="Flare"/>
@@ -80,14 +80,14 @@ If you *do* get set on fire, remember to **click the [color=#ee0000]fire icon[/c
   <GuideEntityEmbed Entity="FlashlightLantern"/>
   <GuideEntityEmbed Entity="Floodlight"/>
   </Box>
-  **[color=#a4885c]Time of day:[/color]**
-  - **Morning/Day/Evening times:** the ambient light on the planet is sufficient, no need for light sources.
-  - **Night time:** complete darkness, light sources are required for navigating the planet.
+  **[color=#a4885c]Час доби:[/color]**
+  - **Ранок, день, вечір:** природного освітлення вистачає, ліхтарі не потрібні.
+  - **Ніч:** цілковита темрява. Щоб орієнтуватися, візьміть джерела світла.
 
-  **[color=#a4885c]Time constraints:[/color]**
-  - **Rush:** you will have less time to complete the expedition. Set your priorities in advance, and avoid being slowed down too much with heavy gear.
+  **[color=#a4885c]Обмеження часу:[/color]**
+  - **Поспіх:** часу на експедицію буде менше. Заздалегідь визначте пріоритети й не обтяжуйте себе зайвим спорядженням.
 
-  ## Tools
+  ## Інструменти
   <Box>
   <GuideEntityEmbed Entity="Pickaxe"/>
   <GuideEntityEmbed Entity="Crowbar"/>
@@ -101,11 +101,11 @@ If you *do* get set on fire, remember to **click the [color=#ee0000]fire icon[/c
   <GuideEntityEmbed Entity="Multitool"/>
   <GuideEntityEmbed Entity="RadioHandheld"/>
   </Box>
-  Salvaging often requires digging through layers of rocks to reach an abandoned facility, as well as deconstructing walls and windows, to gain entrance to the ruins. You may need to pry open unpowered airlocks or dismantle valuable machinery to take back. Tools can make hard tasks easier, like using a crowbar to pry open airlocks (much faster than using your hands), or make impossible tasks possible, like mining through rocks with a drill. Also, tools like a handheld radio can provide a way for crewmates to talk without a telecommunication server.
+  Щоб потрапити до покинутого комплексу, утилізаторам часто доводиться прорубувати шари породи, розбирати стіни й вікна. Може знадобитися відкрити знеструмлені шлюзи або розібрати цінне обладнання й забрати його. Ломом відчиняти шлюзи набагато швидше, ніж руками, а буром можна пройти крізь камінь. Портативна рація дає змогу спілкуватися з екіпажем без телекомунікаційного сервера.
 
-  For more details see the Guidebook entries on [Engineering](Engineering) and [Construction](Construction).
+  Докладніше читайте в розділах [Інженерія](Engineering) й [Будівництво](Construction).
 
-  ## Medicine
+  ## Медицина
   <Box>
   <GuideEntityEmbed Entity="EmergencyMedipen"/>
   <GuideEntityEmbed Entity="Brutepack"/>
@@ -117,52 +117,52 @@ If you *do* get set on fire, remember to **click the [color=#ee0000]fire icon[/c
   <GuideEntityEmbed Entity="RegenerativeMesh"/>
   <GuideEntityEmbed Entity="Tourniquet"/>
   </Box>
-  You will get hurt. Knowing the basics of medical care and having supplies at hand can make the difference between life and death for you or your crewmates.
+  На експедиції легко дістати поранення. Знання першої допомоги в грі й запас медикаментів можуть врятувати вас або члена екіпажу.
 
-  Before going on expedition, consider buying medical supplies for the types of damage you're likely to receive ([color=red]brute[/color] and [color=#ffa500]burn[/color]), and supplies to stop [color=red]bleeding[/color], like [color=#a4885c]gauze[/color] or [color=#a4885c]epinephrine[/color]. Basic medications can be bought from vending machines. More efficient, advanced ones are harder to obtain, but most of the time they can be bought from other players providing medical services.
+  Перед експедицією придбайте засоби від імовірних пошкоджень — [color=red]травм[/color] і [color=#ffa500]опіків[/color], а також засоби від [color=red]кровотечі[/color], як-от [color=#a4885c]марля[/color] чи [color=#a4885c]епінефрин[/color]. Базові ліки є в торгових автоматах. Дієвіші ліки дістати важче, але зазвичай їх продають інші гравці, які надають медичні послуги.
 
-  Remember, having medical supplies at hand is only half the job! Remember to [learn the basics of medical care](MedicalDoctor).
+  Медикаменти — це лише половина справи. [Опануйте основи медичної допомоги](MedicalDoctor).
 
-  ## Armor
+  ## Броня
   <Box>
   <GuideEntityEmbed Entity="ClothingHeadHelmetBasic"/>
   <GuideEntityEmbed Entity="ClothingOuterArmorBulletproof"/>
   <GuideEntityEmbed Entity="ClothingOuterArmorReflective"/>
   <GuideEntityEmbed Entity="RiotShield"/>
   </Box>
-  Most of the time, you can't avoid getting hit. Wearing armor reduces damage taken, keeping you in action for longer, and giving you a chance to go and heal. Since different types of enemies do different types of damage, choosing your armor wisely will significantly increase your chances of survival.
+  У бою не завжди можна уникнути влучання. Броня зменшує пошкодження й дає час відступити та вилікуватися. Противники завдають різних видів пошкоджень, тож правильно підібрана броня помітно підвищує шанси вижити.
 
-  Here are some examples for your consideration:
-  - [Syndicate naval forces](MobsExpeditionGuideSyndicate) use firearms that deal [color=yellow]piercing[/color] damage. Wearing armor with high pierce resistance (like a bulletproof vest) is a good choice.
-  - [Rogue silicons](MobsExpeditionGuideSilicons) mostly deal [color=#ffa500]heat[/color] damage: wearing a reflective vest is a good choice.
+  Кілька прикладів:
+  - [Флотські сили Синдикату](MobsExpeditionGuideSyndicate) користуються вогнепальною зброєю, яка завдає [color=yellow]колотих[/color] пошкоджень. Тут варто вдягти броню з високим захистом від проколів, наприклад бронежилет.
+  - [Збунтовані синтетики](MobsExpeditionGuideSilicons) здебільшого завдають [color=#ffa500]теплових[/color] пошкоджень. Проти них стане в пригоді відбивний жилет.
 
-  ## Teamwork
+  ## Спільна робота
   <Box>
-  <GuideEntityEmbed Entity="GuidebookMemeNpcGood" Caption="the good,"/>
-  <GuideEntityEmbed Entity="GuidebookMemeNpcBad" Caption="the bad,"/>
-  <GuideEntityEmbed Entity="GuidebookMemeNpcUgly" Caption="the ugly"/>
-  <GuideEntityEmbed Entity="GuidebookMemeNpcThatGuy" Caption="and that guy"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcGood" Caption="Хороший,"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcBad" Caption="поганий,"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcUgly" Caption="злий"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcThatGuy" Caption="і ще оцей"/>
   </Box>
-  By far, your best bet at surviving expeditions is your crewmates. You might *know* how to heal yourself, but you *can't* if you're unconscious.
+  Найкраща запорука виживання в експедиції — ваші товариші по екіпажу. Можна *знати*, як себе вилікувати, але *не мати змоги* це зробити, якщо ви непритомні.
 
   <Box>
   <GuideEntityEmbed Entity="TelecomServerFilledShuttle"/>
   <GuideEntityEmbed Entity="EncryptionKeyCommon"/>
   </Box>
   <Box>
-  <GuideEntityEmbed Entity="ClothingHeadsetGrey" Caption="headset"/>
+  <GuideEntityEmbed Entity="ClothingHeadsetGrey" Caption="Гарнітура"/>
   <GuideEntityEmbed Entity="EncryptionKeyMedical"/>
   <GuideEntityEmbed Entity="MedicalTrackingImplanter"/>
   </Box>
 
-  Communication is crucial. Make sure to keep in contact with your teammates to know what they're doing and when they need help. You'll need either a headset and a [color=#a4885c]telecommunication server[/color] with [color=#a4885c]encryption keys[/color] installed, or [color=#a4885c]handheld radios[/color] on each crewmate (make sure they're on!).
+  Тримайте зв’язок з екіпажем, щоб знати, хто чим займається і кому потрібна допомога. Для цього потрібні гарнітури з [color=#a4885c]телекомунікаційним сервером[/color], у який вставлено [color=#a4885c]ключі шифрування[/color], або ввімкнені [color=#a4885c]портативні рації[/color] в кожного члена екіпажу.
 
-  Having a [color=#a4885c]medical encryption key[/color] installed in your headset will tell you when anyone with a [color=#a4885c]medical tracking implanter[/color] installed goes down in combat. Leave no friend behind!
+  Якщо в гарнітурі є [color=#a4885c]медичний ключ шифрування[/color], ви отримаєте повідомлення, коли хтось із [color=#a4885c]медичним маяком[/color] знепритомніє в бою. Своїх не залишайте!
 
-  ## Know Your Enemy
+  ## Знайте свого ворога
   <Box>
   <GuideEntityEmbed Entity="ClothingEyesHudMedical"/>
   <GuideEntityEmbed Entity="ClothingEyesHudDiagnostic"/>
   </Box>
-  Adaptability is key: strategies and tactics that work against [xenos](MobsExpeditionGuideXenos) might not work well against [mercenaries](MobsExpeditionGuideMercenaries), and vice versa. The Guidebook entries on hostile entities may provide some insight into what to expect planetside, but they *cannot* replace firsthand experience. Instead, descend to the planet, salvage what you can, and face danger head-on. The riches won't wait around forever!
+  Пристосовуйтеся до противника. Те, що допомагає проти [ксеносів](MobsExpeditionGuideXenos), може не спрацювати проти [найманців](MobsExpeditionGuideMercenaries), і навпаки. У довіднику про ворожих істот можна дізнатися, чого чекати на поверхні, але він *не замінить* досвіду. Спускайтеся на планету, збирайте вціліле й пам’ятайте, що здобич вас не чекатиме.
 

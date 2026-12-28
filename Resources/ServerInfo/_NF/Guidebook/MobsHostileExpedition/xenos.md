@@ -1,143 +1,143 @@
-  # Xenos
-  
-  Xenos, occasionally referred to as simply "Aliens", are extraterrestrial lifeforms that use other living beings as hosts for development during their lifecycle. With black carapaces and wicked sharp claws, powerful night vision, and the ability to see people through walls, xenos are extremely dangerous. They are intelligent and capable of communicating to one another via hivemind. They hunt using co-operative tactics, and pose a massive threat to stations and planetside facilities if left unchecked.
-  
-  This species has fluorosulfuric acid for blood. Can be butchered for xeno meat.
-  
+  # Ксеноси
+
+  Ксеноси, яких часом називають просто «чужими», використовують інших істот як носіїв у своєму життєвому циклі. Чорні панцирі, гострі кігті, добрий нічний зір і здатність бачити людей крізь стіни роблять їх украй небезпечними. Вони розумні й спілкуються через колективний розум. Полюють спільно. Без протидії стають серйозною загрозою станціям і наземним об’єктам.
+
+  Замість крові в ксеносів фторсульфонова кислота. Їх можна розібрати на ксеном’ясо.
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Known Variants
-  # "Burrower"
-  
-  A young stage of development, burrowers stay close to their nests and dig underground to stay in relative safety.
-  
+
+  # Відомі різновиди
+  # «Землекоп»
+
+  Молода стадія розвитку. Землекопи тримаються біля гнізд і риють ходи під землею, де їм відносно безпечно.
+
   <Box>
   <GuideEntityEmbed Entity="MobXeno"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=red]Brute[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=red]фізичні[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Drone"
-  
-  The backbone of any xeno hive, drones serve as workers and nurses. They shape the environment to suit the hive's needs and care for unhatched eggs.
-  
+
+  # «Дрон»
+
+  Основа кожного вулика ксеносів. Дрони працюють і доглядають потомство. Вони облаштовують територію під потреби вулика й доглядають яйця.
+
   <Box>
   <GuideEntityEmbed Entity="MobXenoDrone"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 70 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.5 m/s (3 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=red]Brute[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 70 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,5 м/с (3 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=red]фізичні[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Praetorian"
-  
-  Praetorians are larger than the smaller drones, with their robust body designed for protection and strength. Their impressive size also enables them to efficiently transport large prey back to the hive.
-  
+
+  # «Преторіанець»
+
+  Більший і міцніший за дрона. Будова тіла дає йому захист і силу. Завдяки розмірам преторіанець може відносити до вулика велику здобич.
+
   <Box>
   <GuideEntityEmbed Entity="MobXenoPraetorian"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 10 [color=red]Brute[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 10 [color=red]фізичні[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Ravager"
-  
-  Ravagers are large, vicious killers that specialize in brutal, high-damage hit-and-run attacks.
-  
+
+  # «Спустошувач»
+
+  Великий лютий хижак, який завдає сильного удару й одразу відступає.
+
   <Box>
   <GuideEntityEmbed Entity="MobXenoRavager"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 150 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.2 m/s (2.3 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 14 [color=red]Brute[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 150 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,2 м/с (2,3 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 14 [color=red]фізичні[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Runner"
-  
-  Built for speed, the Runner is a very fast caste that excels at hit and run tactics and individual combat. Its lightweight frame leaves it vulnerable, though.
-  
+
+  # «Бігун»
+
+  Дуже швидка каста, пристосована до раптових нападів із відступом і бою сам на сам. Через легку будову їх легко поранити.
+
   <Box>
   <GuideEntityEmbed Entity="MobXenoRunner"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 6 m/s (2.7 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 3 [color=red]Brute[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 6 м/с (2,7 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 3 [color=red]фізичні[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Spitter"
-  
-  The Spitter, a master of ranged combat among Xenos, spits globs of caustic saliva that can incapacitate foes with ease. With a quick flick of its elongated tongue, the Spitter unleashes a stream of corrosive goo that can burn through armor and sizzle flesh.
-  
+
+  # «Плювач»
+
+  Умілий боєць на відстані. Плювач випускає згустки їдкої слини, які легко знешкоджують ворогів. Рухом довгого язика він спрямовує струмінь їдкого слизу, що пропалює броню й обпікає плоть.
+
   <Box>
   <GuideEntityEmbed Entity="MobXenoSpitter"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 75 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4 m/s (4 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=orange]Caustic[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (acid)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 75 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4 м/с (4 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=orange]хімічні опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (кислота)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Xeno turret"
-  
-  The Xeno turret is an odd, immobile creature that secretes and spits the same caustic saliva as the Spitter.
-  
+
+  # «Турель ксеносів»
+
+  Дивна нерухома істота, яка виділяє й випльовує ту саму їдку слину, що й плювач.
+
   <Box>
   <GuideEntityEmbed Entity="WeaponTurretXeno"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 75 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 0 m/s (0 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=orange]Caustic[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Turret, Shooter (acid)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 75 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 0 м/с (0 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=orange]хімічні опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** турель, дальня атака (кислота)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Queen"
-  
-  Responsible for both laying eggs and providing direction to her children, the Queen is the most important member of a Xeno hive. If she dies, the hive will lose all direction.
-  
+
+  # «Королева»
+
+  Королева відкладає яйця й керує своїми дітьми. Це найважливіша особина вулика. Якщо вона загине, вулик залишиться без керівництва.
+
   <Box>
   <GuideEntityEmbed Entity="MobXenoQueen"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 250 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 3.8 m/s (2.8 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 20 [color=red]Brute[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 250 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 3,8 м/с (2,8 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 20 [color=red]фізичні[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Mission Objectives
-  ## Elimination
+
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobXenoQueen"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]queen[/color] within given time constraints to earn a monetary reward.
-  
-  ## Destruction
+  Здолайте небезпечну [color=#a4885c]королеву[/color] за відведений час, щоб отримати грошову винагороду.
+
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="XenoWardingTower"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]xeno warding towers[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]сторожових веж ксеносів[/color] за відведений час, щоб отримати грошову винагороду.

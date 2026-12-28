@@ -1,48 +1,48 @@
-  # Canine
+  # Псові
 
-  Canines are dogs of every kind, sturdy and thick in the fur, who live by the company they keep. They howl to each other across a ship, stand guard, and carry their friends home.
+  Псові — міцні, густошерсті собаки найрізноманітніших порід. Вони тримаються своїх: перегукуються виттям через увесь корабель, стоять на варті й витягають друзів із біди.
 
-  Your snout is a marking, not part of the face you were born with, so pick the one you want in character setup and change it whenever you like. Masks don't hide it. You speak Canilunzt, as the Vulpkanin do.
+  Морда — це елемент зовнішності. Виберіть її в редакторі персонажа й змінюйте, коли захочете. Маска її не приховає. Псові, як і вульпканіни, розмовляють канілунцтом.
 
   <Box>
-    <GuideEntityEmbed Entity="WGMobCanine" Caption="Canine"/>
+    <GuideEntityEmbed Entity="WGMobCanine" Caption="Псовий"/>
   </Box>
 
-  ## Living as One
+  ## Життя псового
 
-  - Chocolate, tea, coffee, onion and garlic poison you. Raw meat is safe.
-  - You see in dog colours, so red and green look alike. You can turn this off in the accessibility options.
-  - Your fur slows down heat loss, so you last longer in the cold.
-  - You take 10% more Heat damage.
+  - Шоколад, чай, кава, цибуля й часник для вас отруйні. Сире м’ясо безпечне.
+  - Ви бачите кольори по-собачому. Червоний і зелений здаються однаковими. Це можна вимкнути в параметрах доступності.
+  - Шерсть сповільнює втрату тепла, тож ви довше витримуєте холод.
+  - Ви отримуєте на 10% більше пошкоджень від спеки.
 
-  ## Pack and Duty
+  ## Зграя та обов’язок
 
-  Canines and Vulpkanin have the same build and the same language, and most get along, but they are two peoples. A Canine is brought up to choose: a crew, a ship, a handful of people who are theirs. Once chosen, those people are fed first, watched over while they sleep and looked for when they go missing. A Canine without anyone to look after is thought of as unlucky, not free.
+  Псові й вульпканіни мають однакову статуру й мову, і більшість із них добре ладнає. Утім, це два народи. Псових змалку вчать обирати своїх: екіпаж, корабель, кількох близьких людей. Своїх годують першими, охороняють, поки ті сплять, і шукають, якщо вони зникли. Псовому, якому ні про кого дбати, співчувають.
 
-  They come in every size and coat, and their names are short, handed down or taken from the work they do. If you would rather play yours as close kin of the Vulpkanin, that is just as welcome, and Vulpkanin names are fine.
+  Псові бувають різного зросту й масті. Їхні імена короткі, успадковані або взяті з ремесла. Можна відігравати свого персонажа як близького родича вульпканінів і вибрати відповідне ім’я.
 
-  ## The Long Howl
+  ## Протяжне виття
 
-  Use **Long Howl** and stand still for two seconds. Everyone within about 80 tiles hears it and learns which way you are, enemies too. Walls muffle it, and it doesn't cross open space. You need a free mouth and air around you, and two minutes pass before you can do it again.
+  Застосуйте дію **Long Howl** і дві секунди стійте нерухомо. Усі в межах приблизно 80 клітинок, зокрема й вороги, почують виття і дізнаються, звідки воно лунає. Стіни приглушують виття, відкритим космосом воно не поширюється. Потрібні вільна паща й повітря. Наступне виття доступне через дві хвилини.
 
-  Other Canines also get your name, or what your covered face shows of it. When you hear one howl, click the howl alert within 20 seconds to answer. The one who called learns which way you are, and so does anyone near enough to hear you.
+  Інші псові також дізнаються ваше ім’я або те, як ви їм відомі з прихованим обличчям. Коли почуєте когось зі своїх, натисніть сповіщення про виття впродовж 20 секунд, щоб відповісти. Той, хто завив першим, і всі в межах чутності знатимуть напрямок до вас.
 
-  ## Your Pack
+  ## Ваша зграя
 
-  Right-click someone and choose **Ask into Your Pack**. If they agree, they are yours until the round ends or one of you leaves the body you agreed in. You can have three at a time. Either of you can end it by right-clicking yourself.
+  Натисніть правою кнопкою миші на когось і виберіть **Ask into your pack**. Якщо людина погодиться, вона буде у вашій зграї до кінця раунду або доки хтось із вас не залишить тіло, в якому дав згоду. У зграї може бути до трьох інших учасників. Кожен із вас може припинити цей зв’язок, натиснувши правою кнопкою миші на себе.
 
-  When one of them goes down within 20 tiles, an arrow shows you which way they lie. Right-click them and choose **Drag by the Collar** to take them in your teeth and run, with your hands free and without slowing down. Your mouth has to be free, so take off your mask first. While you drag you only mumble, you can't eat or put on a mask or hat, and your hands are good for doors and nothing else. A shove makes you let go. You also let go when you click the mouth alert, when you fall, and when they are back on their feet.
+  Якщо хтось зі зграї впаде в межах 20 клітинок, стрілка покаже напрямок до нього. Натисніть на нього правою кнопкою миші й виберіть **Drag by the collar**, щоб схопити зубами й бігти, не сповільнюючись і не займаючи рук. Паща має бути вільною, тож спершу зніміть маску. Поки тягнете когось, ви говорите нерозбірливо, не можете їсти, надягати маску чи головний убір, а руками можете лише відчиняти двері. Ви випустите людину, якщо вас штовхнуть, ви впадете, вона підведеться або ви натиснете сповіщення про зайняту пащу.
 
-  ## Good Catch
+  ## Ловіння на льоту
 
-  When someone throws a small thing at you, use **Good Catch** in the half second before it reaches you and you snap it out of the air. You can also right-click a small thing and take it in your mouth. Use **Good Catch** again to drop it. Drop it beside whoever threw it within three minutes, and they see that you brought it back.
+  Коли хтось кидає у вас невеликий предмет, застосуйте **Good Catch** за пів секунди до зіткнення, щоб зловити його пащею. Можна також натиснути правою кнопкою миші на невеликий предмет і взяти його в пащу. Застосуйте **Good Catch** ще раз, щоб випустити предмет. Якщо зробити це поруч із тим, хто кинув його, впродовж трьох хвилин, він отримає сповіщення, що ви повернули предмет.
 
-  You mumble and can't eat with your mouth full, and anyone who looks at you sees what you carry. It falls out when you are shoved, go down, are cuffed or climb into something, and anyone beside you can take it out in two seconds. You never bite down on anything sharp, lit or armed, or on ammunition, medicine, bags, boxes, cash, ID cards, PDAs, organs or limbs. A tennis ball goes in your mouth the same way, and you can chew it.
+  Із зайнятою пащею ви говорите нерозбірливо й не можете їсти. Під час огляду інші бачать, що ви несете. Предмет випаде, якщо вас штовхнуть, ви впадете, вас закують у кайданки або ви залізете в якийсь об’єкт. Будь-хто поруч може забрати предмет із вашої пащі за дві секунди. Ви не берете до пащі гострі, запалені чи активовані предмети, боєприпаси, ліки, сумки, ящики, гроші, ID-картки, КПК, органи чи кінцівки. Тенісний м’ячик можна і носити, і жувати.
 
-  ## On Guard
+  ## На варті
 
-  Stand within two tiles of a door or a person, right-click them and choose **Stand Guard Here**. After ten seconds without moving your ears are up. When someone runs within seven tiles, even behind a wall, you hear a quiet growl of your own and learn which side it came from. You never learn who it is or how far away.
+  Станьте в межах двох клітинок від дверей або людини, натисніть на них правою кнопкою миші й виберіть **Stand guard here**. Після десяти секунд без руху ваші вуха насторожаться. Якщо хтось пробіжить у межах семи клітинок, навіть за стіною, ви тихо загарчите й визначите напрямок кроків. Хто це і на якій відстані, ви не дізнаєтеся.
 
-  Your pack and the one you guard don't set it off. Neither does anyone who walks slowly, goes barefoot on silent paws, crawls or floats. A step, a hit, a fight or using your hands ends it, and so does a gunshot close by, which also leaves your ears ringing unless they are protected.
+  На своїх зі зграї й того, кого охороняєте, ви не реагуєте. Так само не почуєте тих, хто йде повільно, крадеться босоніж на тихих лапах, повзе чи ширяє. Крок, удар, бій або дія руками перервуть варту. Постріл поруч також перериває її та спричиняє дзвін у вухах, якщо вони не захищені.
 
-  **Bark** while you stand guard, and everyone in your pack within 20 tiles gets a warning with the way to you, and so does the one you guard. It doesn't carry through space, and you aren't told who heard it.
+  Застосуйте **Bark** на варті, щоб попередити членів зграї в межах 20 клітинок і того, кого охороняєте. Вони також дізнаються, звідки пролунав гавкіт. Космосом він не поширюється, і ви не знатимете, хто його почув.

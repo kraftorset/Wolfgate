@@ -1,46 +1,46 @@
 
-  # Smuggling Prevention
+  # Протидія контрабанді
 
-  As a marine in the TSFMC, part of your job is to prevent the smuggling of Phaethon Dynasty supply crates.
+  Одне із завдань морпіха ТСФ — перешкоджати незаконному перевезенню ящиків із припасами Династії Фаетон.
 
-  Smugglers use [color=#9ef5ff]dead drops[/color], objects where the Phaethon Dynasty leaves notes with clues to the location of [color=#9c8245]drop pods[/color] filled with supplies.
+  Контрабандисти користуються [color=#9ef5ff]тайниками[/color]. У них Династія Фаетон залишає записки з підказками, де шукати [color=#9c8245]десантні капсули[/color] з припасами.
 
-  Remember:
-  - These are spread across the seedier points of interest across the sector.
-  - Use any clue you might find lying around.
-  - Ask around to see if the public's seen suspicious activity.
-  - Be on the lookout for strange traffic patterns.
+  Пам’ятайте:
+  - Тайники розкидані по злачних місцях сектора.
+  - Скористайтеся всіма підказками, які трапляться.
+  - Розпитайте місцевих, чи помічали вони щось підозріле.
+  - Стежте, чи не літають кораблі незвичними маршрутами.
 
-  As TSFMC marines, part of your job is to prevent smuggling, and to prosecute anyone supporting the Phaethon Dynasty.
+  Морпіхи ТСФ мають перешкоджати контрабанді й притягати до відповідальності тих, хто підтримує Династію Фаетон.
 
-  Smuggled goods fenced through the Underground also pay for the guns of the [Ashfall Reavers](lore:WGLoreReavers).
+  На гроші з продажу контрабанди через Підпілля також купують зброю [рейвери «Ешфол»](lore:WGLoreReavers).
 
-  Do not allow the TSF's control of Colossus to waver, doing a poor job counter-smuggling will fund the Phaethon Dynasty Vanguard.
+  Не втрачайте контролю ТСФ над Колоссом. Що більше контрабанди ви пропустите, то більше коштів отримає Авангард Династії Фаетон.
 
   <Box>
-    <GuideEntityEmbed Entity="CrateTradeContrabandSecure1" Caption="contraband crate"/>
+    <GuideEntityEmbed Entity="CrateTradeContrabandSecure1" Caption="Контрабандний ящик"/>
   </Box>
 
-  ## Notifications
+  ## Сповіщення
 
-  When a note is taken from a [color=#9ef5ff]dead drop[/color], a [color=#9C8245]drop pod[/color] is teleported into the sector. This [color=#9C8245]drop pod[/color] contains Phaethon Dynasty supply crates, which the Sultanate is paying civilians to distribute.
+  Коли хтось забирає записку з [color=#9ef5ff]тайника[/color], до сектора телепортується [color=#9C8245]десантна капсула[/color]. У [color=#9C8245]капсулі[/color] лежать ящики з припасами Династії Фаетон. Султанат платить цивільним за їх доставку.
 
-  With bluespace technology, **we can get signatures when these notes are taken**, and, with some delay, get **the approximate location of a [color=#9c8245]drop pod[/color]**.
+  Блюспейсні технології дають змогу **зафіксувати сигнатуру, щойно заберуть записку**, а згодом приблизно **визначити місце появи [color=#9c8245]капсули[/color]**.
 
-  Due to the nature of bluespace, **these notifications are not completely reliable**, but that is no excuse for laziness. Remain vigilant.
+  Через особливості блюспейсу **сповіщення можуть помилятися**. Це не привід утрачати пильність.
 
-  ## Forensics
+  ## Криміналістика
 
-   A [color=#5d8c45]contraband forensics module[/color] comes standard in a TSF marine's uplink. **Using these allows you to gather data from dead drops or drop pods and it will be translated into UN Military Credits.**
+  [color=#5d8c45]Модуль криміналістики контрабанди[/color] є у стандартному аплінку морпіха ТСФ. **Збирайте ним дані з тайників і капсул, щоб отримувати військові кредити ООН.**
 
-  [color=#5d8c45]Scanning[/color] active or previously used [color=#9ef5ff]dead drops[/color], and Phaethon Dynasty [color=#9c8245]drop pods[/color] credits the TSF's bank with thalers and rewards the marine with UNMC.
+  За [color=#5d8c45]сканування[/color] активних або вже використаних [color=#9ef5ff]тайників[/color] і [color=#9c8245]капсул[/color] Династії Фаетон на рахунок ТСФ надходять талери, а морпіх отримує військові кредити ООН.
 
-  **If you're first to a [color=#9ef5ff]dead drop[/color], you can intercept the supplies and bring them back to Halcyon for a much bigger reward, so get moving!**
+  **Хто дістанеться [color=#9ef5ff]тайника[/color] першим, зможе перехопити припаси й доправити їх на «Гальсіон» за значно більшу винагороду. Не зволікайте!**
 
   <Box>
-    <GuideEntityEmbed Entity="ContrabandForensicsModule" Caption="forensics module"/>
+    <GuideEntityEmbed Entity="ContrabandForensicsModule" Caption="Модуль криміналістики"/>
     <GuideEntityEmbed Entity="FederationMilitaryCredit"/>
   </Box>
 
-  **Remember to use any DNA you find to track down and prosecute the smugglers.** Those supporting the Phaethon Dynasty must be brought to justice. 
+  **Використовуйте знайдені зразки ДНК, щоб виявити контрабандистів і притягти їх до відповідальності.** Ті, хто підтримує Династію Фаетон, мають відповісти за це.
 

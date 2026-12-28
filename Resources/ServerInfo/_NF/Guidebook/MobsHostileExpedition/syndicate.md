@@ -1,122 +1,122 @@
-  # Syndicate Naval Forces
+  # Морські сили Синдикату
 
-  In the far-off Rogue Space, a coalition of corporate entities allied against TSF intrusions into Rogue Space
-  In the expansive Rogue Space, a covert force known as the Spinward Syndicate came into existence a few decades ago, guided by Cybersun Industries. It is a diverse coalition of groups united in their determination to challenge the dominance of the TSF in the region. The Syndicate's United Naval (SUN) branch primarily consists of Gorlex Marauders and is responsible for undermining the TSF's expansion in the Rogue Frontier.
+  У далекому Незалежному космосі коаліція корпорацій об’єдналася проти вторгнень ТСФ.
+  Кілька десятиліть тому під проводом «Кіберсан Індастріз» у Незалежному космосі виникла таємна організація «Синдикат Спінварда». Це коаліція різних груп, які прагнуть кинути виклик пануванню ТСФ у регіоні. До Об’єднаних морських сил Синдикату (SUN) здебільшого входять мародери «Горлекса». Їхнє завдання — стримувати розширення ТСФ у Незалежному прикордонні.
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # Known Variants
-  # "Syndicate deckhand"
+  # Відомі різновиди
+  # «Палубник Синдикату»
 
-  Lowest ranking member of the Syndicate Naval Forces. Your regular "Johnny-on-the-spot" for menial tasks.
+  Найнижча посада в морських силах Синдикату. Хлопець на побігеньках, якому доручають чорну роботу.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalDeckhandA"/>
   <GuideEntityEmbed Entity="MobSyndicateNavalDeckhandVoid"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=yellow]Piercing[/color] (.35 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 30%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%; [color=yellow]Explosion[/color] 10% (armor vest)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (Viper)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=yellow]колоті[/color] (.35 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 30%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%; [color=yellow]вибух[/color] 10% (бронежилет)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (Viper)
 
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate engineer"
+  # «Інженер Синдикату»
 
-  On a shuttle, the engineer has the annoying job of making sure absolutely everything is running correctly. Syndicate shuttles are no different.
+  На шатлі інженер має невдячне завдання стежити, щоб усе без винятку працювало. Це стосується й шатлів Синдикату.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalEngineerA"/>
   <GuideEntityEmbed Entity="MobSyndicateNavalEngineerVoid"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 10 [color=yellow]Piercing[/color] (shotgun cartridge)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 30%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%; [color=yellow]Explosion[/color] 10% (armor vest)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (Shotgun)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 10 [color=yellow]колоті[/color] (набій дробовика)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 30%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%; [color=yellow]вибух[/color] 10% (бронежилет)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (дробовик)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate saboteur"
+  # «Диверсант Синдикату»
 
-  Specialist trained in the art of sabotaging NT shuttles and facilities. Equipped with EMP rounds, take caution.
+  Фахівець із диверсій на кораблях і об’єктах «НаноТрейзен». Має боєприпаси з ЕМІ. Будьте пильні.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalSaboteurA"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 0; EMP rounds (discharges batteries)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 30%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%; [color=yellow]Explosion[/color] 10% (armor vest)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (Viper)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 0; набої з ЕМІ (розряджають елементи живлення)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 30%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%; [color=yellow]вибух[/color] 10% (бронежилет)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (Viper)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate medic"
+  # «Медик Синдикату»
 
-  Medical specialist. Knows how to treat patients humanely and how to treat prisoners inhumanely. Uses darts laced with harmful chemicals - impedrezene or chloral hydrate.
+  Медичний фахівець. Знає, як поводитися людяно з пацієнтами й нелюдяно з полоненими. Стріляє дротиками з ігровими реагентами — імпедрезеном або хлоралгідратом.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalMedicA"/>
   <GuideEntityEmbed Entity="MobSyndicateNavalMedicVoid"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 6 [color=yellow]Piercing[/color], 6 [color=lime]Poison[/color] (syndicate dart)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] 20%; [color=red]Slash[/color] 15%; [color=yellow]Piercing[/color] 35%; [color=orange]Heat[/color] 15%; [color=orange]Caustic[/color] 25% (armored medical gown)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (syndicate dart)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 6 [color=yellow]колоті[/color], 6 [color=lime]отрута[/color] (дротик Синдикату)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] 20%; [color=red]різані[/color] 15%; [color=yellow]колоті[/color] 35%; [color=orange]опіки[/color] 15%; [color=orange]хімічні опіки[/color] 25% (броньований медичний халат)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (дротик Синдикату)
 
   <GuideReagentEmbed Reagent="Impedrezene"/>
   <GuideReagentEmbed Reagent="ChloralHydrate"/>
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate operative"
+  # «Оперативник Синдикату»
 
-  "Everything is a nail if you have a hammer." In this case, everything is a target because he has an SMG and an itchy trigger finger.
+  «Коли в тебе молоток, усе схоже на цвях». У цього оперативника є пістолет-кулемет, палець свербить на спуску, а довкола самі мішені.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalOperatorA"/>
   <GuideEntityEmbed Entity="MobSyndicateNavalOperatorVoid"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=yellow]Piercing[/color] (.35 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color] and [color=red]Slash[/color] 10%; [color=yellow]Piercing[/color] 60%; [color=orange]Heat[/color] 10%; [color=yellow]Explosion[/color] 20% (bulletproof vest)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (SMG)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=yellow]колоті[/color] (.35 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color] і [color=red]різані[/color] 10%; [color=yellow]колоті[/color] 60%; [color=orange]опіки[/color] 10%; [color=yellow]вибух[/color] 20% (куленепробивний жилет)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (пістолет-кулемет)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate grenadier"
+  # «Гренадер Синдикату»
 
-  "Huh? Say it louder! I can't hear you!" Equipped with the infamous China Lake, grenadiers have immense destructive capability, and should be priority targets.
+  «Га? Кажи голосніше! Не чую!» Гренадери з сумнозвісним China Lake можуть завдати величезної шкоди, тож проти них треба діяти першими.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalGrenadierA"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** Varied [color=yellow]Explosion[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 10%; [color=orange]Heat[/color] 25%; [color=yellow]Explosion[/color] 85% (syndicate bomb suit)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (China Lake)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** Різні [color=yellow]вибух[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 10%; [color=orange]опіки[/color] 25%; [color=yellow]вибух[/color] 85% (вибухозахисний костюм Синдикату)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (China Lake)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate chemwarrior"
+  # «Боєць хімзахисту Синдикату»
 
-  Carrying tanks filled with dangerous chemicals, chemwarriors attack their enemies with a noxious spray.
+  Ці бійці носять резервуари з небезпечними реагентами й обприскують супротивників їдкою рідиною.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalChemwarriorA"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** varied
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (spray nozzle)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** різні
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (розпилювач)
 
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
@@ -124,71 +124,71 @@
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalChemwarriorB"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** varied
-  - **[color=#a4885c]Damage resistances:[/color]** [color=yellow]Piercing[/color] 60%; [color=orange]Heat[/color] 40%; [color=yellow]Caustic[/color] 60% (syndicate bio suit)
-  - **[color=#a4885c]Damage weaknesses:[/color]** [color=red]Slash[/color] 20%; [color=yellow]Explosion[/color] 40%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (spray nozzle)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** різні
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=yellow]колоті[/color] 60%; [color=orange]опіки[/color] 40%; [color=yellow]хімічні опіки[/color] 60% (костюм біозахисту Синдикату)
+  - **[color=#a4885c]Вразливість до пошкоджень:[/color]** [color=red]різані[/color] 20%; [color=yellow]вибух[/color] 40%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (розпилювач)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate second officer"
+  # «Старпом Синдикату»
 
-  The captain's right hand is entrusted with relaying the captain's orders to the crew and ensuring they are carried out promptly. Carries a laser pistol for self-defense.
+  Права рука капітана: передає накази екіпажу й стежить, щоб їх виконували вчасно. Для самозахисту носить лазерний пістолет.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalSecondOfficerA"/>
   <GuideEntityEmbed Entity="MobSyndicateNavalSecondOfficerVoid"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 17 [color=orange]Heat[/color] (advanced laser pistol)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 30%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%; [color=yellow]Explosion[/color] 10% (armor vest)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (advanced laser pistol)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 17 [color=orange]опіки[/color] (удосконалений лазерний пістолет)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 30%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%; [color=yellow]вибух[/color] 10% (бронежилет)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (удосконалений лазерний пістолет)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate captain"
+  # «Капітан Синдикату»
 
-  The executive officer in lieu of the commander, syndicate captains ensure operations onboard go smoothly. Equipped with a 357_magnum revolver.
+  Капітан підміняє командира й відповідає за злагоджену роботу на борту. Має револьвер .357 Magnum.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalCaptainA"/>
   <GuideEntityEmbed Entity="MobSyndicateNavalCaptainVoid"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 35 [color=yellow]Piercing[/color] (.45 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color], [color=yellow]Piercing[/color] and [color=orange]Heat[/color] 30%;  [color=orange]Caustic[/color] 25%; [color=yellow]Explosion[/color] 10% (syndicate's armored coat)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (python revolver)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 35 [color=yellow]колоті[/color] (.45 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color], [color=yellow]колоті[/color] і [color=orange]опіки[/color] 30%;  [color=orange]хімічні опіки[/color] 25%; [color=yellow]вибух[/color] 10% (броньоване пальто Синдикату)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (револьвер Python)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # "Syndicate commander"
+  # «Командир Синдикату»
 
-  A regional commander of Syndicate operations, this officer holds ultimate local command and responsibility. Armed with an assault rifle and heavily armored.
+  Керує операціями Синдикату в регіоні. На ньому остаточна влада й відповідальність за дії на місці. Носить важку броню й штурмову гвинтівку.
 
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalCommanderA"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 35 [color=yellow]Piercing[/color] (.30 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color], [color=yellow]Piercing[/color] 40%; [color=orange]Heat[/color] 80%; [color=orange]Caustic[/color] 50%; [color=lime]Radiation[/color] 99%; [color=yellow]Explosion[/color] 80% (syndicate's elite hardsuit)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (akm)
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 35 [color=yellow]колоті[/color] (.30 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color], [color=yellow]колоті[/color] 40%; [color=orange]опіки[/color] 80%; [color=orange]хімічні опіки[/color] 50%; [color=lime]радіація[/color] 99%; [color=yellow]вибух[/color] 80% (елітний скафандр Синдикату)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (АКМ)
 
   [bold][color=#a4885c]________________________________________________________________________[/color]
 
-  # Mission Objectives
-  ## Elimination
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobSyndicateNavalCommanderA"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]syndicate commander[/color] within given time constraints to earn a monetary reward.
+  Здолайте небезпечного [color=#a4885c]командира Синдикату[/color] за відведений час, щоб отримати грошову винагороду.
 
-  ## Destruction
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="CybersunDataMiner"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]cybersun data miners[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]пристроїв видобутку даних «Кіберсан»[/color] за відведений час, щоб отримати грошову винагороду.

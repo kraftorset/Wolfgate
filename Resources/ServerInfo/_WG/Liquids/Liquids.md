@@ -1,4 +1,4 @@
-# Pools and open water
+# Басейни й відкрита вода
 
 <Box>
 <GuideEntityEmbed Entity="WGBasinShallowTile"/>
@@ -8,49 +8,49 @@
 <GuideEntityEmbed Entity="FloorDrain"/>
 </Box>
 
-## Building a pool
-Print pool tiles at a cutter machine and lay them edge to edge. Each shallow tile holds 500 units (0.5 m), each standard recessed tile holds 1,000 units (1 m) and each deep tile holds 1,500 units (1.5 m).
+## Будівництво басейну
+Виготовте плитки басейну на різальному верстаті й укладіть їх упритул. Мілка плитка вміщує 500 од. (0,5 м), стандартна заглиблена — 1000 од. (1 м), глибока — 1500 од. (1,5 м).
 
-Mix depths to build a wading shelf beside a swimming lane. The deep end fills first. With one deep tile and one shallow tile, the first 1,000 units fill the deep end to swimming depth. The next 1,000 cover the shelf and bring both ends to the rim.
+Поєднуйте плитки різної глибини, щоб поряд із доріжкою для плавання зробити мілку полицю. Спочатку наповнюється глибока частина. Якщо є одна глибока й одна мілка плитка, перші 1000 од. наповнять глибоку до рівня плавання. Наступні 1000 од. вкриють полицю й наповнять обидві частини до країв.
 
-Click the floor with an open bucket to pour its contents. An empty bucket draws from the pool. You can draw at the far end as soon as the water reaches it. Anything you add mixes throughout the pool. Watch the rim when you top it up.
+Щоб вилити воду, натисніть на підлогу відкритим відром. Порожнім відром можна зачерпнути воду з басейну. Зачерпнути її на дальньому кінці можна, щойно вона туди дістанеться. Усе додане змішується в межах басейну. Доливаючи, стежте за рівнем біля краю.
 
-Pool tile styles can share the same pool. Hold your movement key toward the deck for a second to climb out, even when the pool is empty. Let go to cancel. A pool ladder makes the climb faster.
+В одному басейні можна поєднати плитки різних видів. Щоб вибратися навіть із порожнього басейну, утримуйте клавішу руху в бік бортика протягом секунди. Відпустіть клавішу, щоб скасувати дію. Драбиною можна вилізти швидше.
 
-Dropped gear splashes and settles in the pool. You can still pick it up through the liquid. Wood planks, flotation vests and sealed water bottles less than half full bob on the surface.
+Впущені речі падають у басейн із плескотом і осідають. Їх усе одно можна підібрати крізь воду. Дошки, рятувальні жилети й закриті пляшки з водою, наповнені менш ніж наполовину, плавають на поверхні.
 
-At one metre of water you start swimming and spending stamina. Move to the shallow end before you tire out or you can drown. Only the open sea lets you dive to the seabed.
+За глибини один метр ви починаєте плисти й витрачати витривалість. Перейдіть на мілководдя, перш ніж виб’єтеся із сил, інакше можете потонути. Пірнати до дна можна лише у відкритому морі.
 
-Put a drain at the deepest point to empty the entire pool. A drain on a shelf stops drawing when the shelf dries out. Rain fills uncovered pools. To fish through lake ice, work a hole with a pickaxe or a prying tool.
+Щоб спорожнити весь басейн, установіть злив у найглибшому місці. Злив на полиці перестає працювати, коли полиця висихає. Дощ наповнює басейни без накриття. Щоб рибалити крізь лід, зробіть ополонку кайлом або ломом.
 
-A hole in the pool floor drains the connected pool. Patch the hole to stop the leak. In vacuum, volatile ingredients evaporate and cool the rest of the mixture.
+Крізь пробоїну в підлозі витікає вода з усього з’єднаного басейну. Залатайте її, щоб зупинити витік. У вакуумі леткі складники випаровуються й охолоджують залишок суміші.
 
-Cold water can freeze solid. You can walk on it, but you cannot swim or draw liquid until it thaws. Restore warm air to thaw a frozen pool.
+Холодна вода може замерзнути. Льодом можна ходити, але плисти або зачерпувати рідину не вийде, доки він не розтане. Щоб розморозити басейн, відновіть подачу теплого повітря.
 
-Clean water rinses blood from your boots and stops you tracking it across the floor. Wade deeper to wash your outer clothing. Swim for a few seconds to rinse your gloves and anything in your hands.
+Чиста вода змиває кров із чобіт, тож ви більше не залишите кривавих слідів. Зайдіть глибше, щоб відмити верхній одяг. Поплавайте кілька секунд, щоб сполоснути рукавички й усе, що тримаєте в руках.
 
-## Chemical projectors
+## Хімічні розпилювачі
 <Box>
 <GuideEntityEmbed Entity="WGChemicalProjector"/>
 <GuideEntityEmbed Entity="WGChemicalProjectorMilitary"/>
 </Box>
 
-A spray bottle spreads mist across a path. A projector delivers a focused jet to the first obstacle or the point you aim at. Each shot costs five units. Keep clear of the splash where it lands.
+Пляшка з розпилювачем розсіює туман уздовж траєкторії. Хімічний розпилювач випускає зосереджений струмінь у першу перешкоду або в точку прицілювання. Кожен постріл витрачає п’ять одиниць. Тримайтеся подалі від бризок у місці влучання.
 
-Use pure water to pressure-wash a surface with a direct hit. A heavy splash can leave you soaked for minutes. Direct acid hits burn immediately. Rinse the surface or remove contaminated clothing to stop the remaining acid from burning you.
+Щоб змити забруднення з поверхні, спрямуйте в неї струмінь чистої води. Від сильних бризок ви можете залишатися мокрими кілька хвилин. Пряме влучання кислотою одразу завдає опіків. Сполосніть поверхню або зніміть забруднений одяг, щоб залишки кислоти не обпікали далі.
 
-## Crossing Neris
-Neris lies southwest of Kyphrus between Aerumna and Thrascias. Land on the central island and walk north to the comms outpost. Repair the wrecked mass transceiver with five steel sheets, a screwdriver and a welder to restore radio across the planet.
+## Переправа на Нерісі
+Неріс лежить на південний захід від Кіфруса, між Аерумною та Траскіасом. Сядьте на центральному острові й вирушайте на північ до поста зв’язку. Відремонтуйте розбитий масовий приймач-передавач п’ятьма листами сталі, викруткою і зварювальним апаратом, щоб відновити радіозв’язок на планеті.
 
-Look for the island refuge to the northwest and a second island to the southeast. Cross the beach and wade over pale sand and rocky reefs. The dark channels and trenches beyond the reef are deep enough to swim in.
+Шукайте острівний притулок на північному заході й другий острів на південному сході. Пройдіть пляжем і перейдіть убрід піщані мілини й кам’янисті рифи. За рифом є темні протоки й западини, де вже треба плисти.
 
-You can pick up dropped gear while wading. In deep water, most loose gear sinks. Watch for its outline through the water and dive to get it back. A lit flare on the seabed can mark the spot.
+На мілководді впущене спорядження можна підібрати. На глибині більшість вільних предметів тоне. Шукайте їхні обриси крізь воду й пірнайте по них. Запалений фаєр на дні допоможе позначити місце.
 
-A rested human can tread water for about a minute without gear. Watch how high the water rises around your shoulders and get back to the shallows before you tire out. Without an air supply you will start to drown.
+Відпочила людина без спорядження може триматися на воді приблизно хвилину. Стежте, наскільки високо піднімається вода біля плечей, і повертайтеся на мілководдя, доки маєте сили. Без запасу повітря ви почнете тонути.
 
-Look for the wooden pontoon offshore. Rest on the deck, fish from the edge or pick up a mask and tank. At night, disturbed plankton leave a blue-green trail behind swimmers.
+Неподалік від берега шукайте дерев’яний понтон. На ньому можна відпочити, порибалити з краю або взяти маску з балоном. Уночі збурений планктон залишає синьо-зелений слід за плавцями.
 
-## Going below
+## Занурення
 <Box>
 <GuideEntityEmbed Entity="WGLifeJacket"/>
 <GuideEntityEmbed Entity="ClothingShoesFlippers"/>
@@ -58,38 +58,38 @@ Look for the wooden pontoon offshore. Rest on the deck, fish from the edge or pi
 <GuideEntityEmbed Entity="OxygenTankFilled"/>
 </Box>
 
-When you dive without air, you automatically hold your breath. A rested human can manage about 20 seconds without gear. Treading water and holding your breath use the same stamina, so leave enough to swim back to shore. If you run out, you start to drown.
+Коли ви пірнаєте без запасу повітря, персонаж автоматично затримує дихання. Відпочила людина без спорядження витримує близько 20 секунд. Плавання й затримка дихання витрачають ту саму витривалість. Залиште сили, щоб повернутися на берег. Коли витривалість вичерпається, ви почнете тонути.
 
-For longer dives, fit your mask and switch on internals before you leave the surface. In deep water, look for the down arrow on your action bar. Use it to dive. Underwater, the arrow points up. Hover over it to check the depth. Move clear of the pontoon before using it to surface. Swim onto a shallow reef or sandbar and you stand up automatically if the water above you is clear. You can also right-click yourself to swim up or down.
+Для довшого занурення надягніть маску й увімкніть дихальний апарат, перш ніж пірнати. У глибокій воді на панелі дій з’явиться стрілка вниз. Натисніть її, щоб пірнути. Під водою стрілка вказує вгору. Наведіть курсор, щоб побачити глибину. Перед спливанням відпливіть з-під понтона. На мілкому рифі або піщаній косі ви автоматично станете на ноги, якщо шлях угору вільний. Також можна натиснути на себе правою кнопкою миші й вибрати, куди плисти.
 
-Follow schools of fish around the reef. While diving or wading, stand over shells, seaweed or coral and right-click yourself to gather a specimen. Leave the patch to regrow for five minutes. Watch for chemical clouds in the current. Fresh blood attracts trench predators.
+Пливіть за зграями риб біля рифу. Пірнаючи чи йдучи вбрід, станьте над мушлями, водоростями чи коралами й натисніть на себе правою кнопкою миші, щоб зібрати зразок. Залиште ділянку відновлюватися на п’ять хвилин. Остерігайтеся хімічних хмар у течії. Свіжа кров приваблює глибинних хижаків.
 
-## Recovering cargo
+## Підйом вантажу
 <Box>
 <GuideEntityEmbed Entity="WGLiftBag"/>
 <GuideEntityEmbed Entity="WGReefSample"/>
 </Box>
 
-Take the orange lift bag from the pontoon. Dive alongside the deck. The wreck is eight tiles east and the research station is eight tiles west. Keep your internals on even after pumping out a room.
+Візьміть помаранчевий підйомний мішок із понтона. Пірніть біля настилу. Уламки лежать за вісім клітинок на схід, а дослідна станція — за вісім клітинок на захід. Не вимикайте дихальний апарат, навіть якщо воду з приміщення вже відкачано.
 
-Seal the southwest breach with the folded inflatable door. Leave it shut so the main pump can drain the lab.
+Перекрийте південно-західну пробоїну складаними надувними дверима. Залиште їх зачиненими, щоб головна помпа осушила лабораторію.
 
-Use the red door on the southeast side to enter. Click the doors to operate them. Close the outer door behind you and wait for the small chamber's pump to stop before opening the inner door. On the way out, close the inner door before opening the outer one.
+Увійдіть червоними дверима з південно-східного боку. Щоб керувати дверима, натисніть на них. Зачиніть зовнішні двері й дочекайтеся зупинки помпи малої камери, перш ніж відчиняти внутрішні. На виході зачиніть внутрішні двері перед відкриттям зовнішніх.
 
-The pumps only remove water. The seabed atmosphere is nitrogen, so even a dry room can have too little oxygen. Use the gas analyzer to check the air and pressure. The lab has an oxygen canister on the west side. Keep using internals until the air is breathable.
+Помпи видаляють лише воду. Біля дна атмосфера азотна, тому навіть у сухому приміщенні може бракувати кисню. Перевірте повітря й тиск газоаналізатором. На західному боці лабораторії є киснева каністра. Не вимикайте дихальний апарат, доки повітря не стане придатним для дихання.
 
-Use the bag on a loose item or a closed, unoccupied crate on the seabed. Check that the water overhead is clear. Surface beside the load, tow it onto the pontoon and right-click the cargo to cut the bag away. Each bag has gas for one lift.
+Застосуйте мішок до вільного предмета чи закритого порожнього від пасажирів ящика на дні. Перевірте, чи немає над ним перешкод. Спливіть поряд із вантажем, підтягніть його на понтон і натисніть правою кнопкою миші на вантаж, щоб відрізати мішок. Газу в кожному мішку вистачає на один підйом.
 
-## Keeping a ship afloat
+## Як утримати корабель на плаву
 <Box>
 <GuideEntityEmbed Entity="WGBilgePumpMachineCircuitboard"/>
 <GuideEntityEmbed Entity="WGBilgePump"/>
 </Box>
 
-Land on the island for a dry approach. Over deep water, a sealed ship can float. Open decks and breaches let water in. Shut bulkheads to protect the cabins, patch the hull and run the floor drains.
+Щоб підійти по сухому, сідайте на острів. Над глибокою водою герметичний корабель може триматися на плаву. Крізь відкриті палуби й пробоїни потрапляє вода. Зачиніть перебірки, щоб захистити каюти, залатайте корпус і відкрийте підлогові зливи.
 
-Print a bilge pump board at a circuit imprinter. Install it in a machine frame with a matter bin, a manipulator, five lengths of cable and two steel sheets. Anchor the pump in the compartment and supply 1 kW. Examine it to check its status.
+Надрукуйте плату осушувальної помпи на принтері плат. Установіть її в каркас машини разом із бункером матерії, маніпулятором, п’ятьма відрізками кабелю та двома листами сталі. Закріпіть помпу у відсіку й забезпечте 1 кВт живлення. Щоб перевірити стан помпи, огляньте її.
 
-One pump removes 500 units of floodwater per second. It takes two seconds to empty one fully flooded tile. Shut doors isolate compartments, so give each room a pump. Use a floor drain for pools and spills.
+Одна помпа відкачує 500 од. води за секунду. Повністю затоплену клітинку вона осушує за дві секунди. Зачинені двері ізолюють відсіки, тож поставте помпу в кожному приміщенні. Для басейнів і розлитих рідин використовуйте підлоговий злив.
 
-If the ship stays half full for about three seconds it can sink with everyone on board. Get your internals on early. You can repair and drain a wreck on the seabed, but the ship stays there. Check the air before taking off your mask.
+Якщо корабель приблизно три секунди лишається наполовину затопленим, він може піти на дно разом з усіма на борту. Вчасно ввімкніть дихальні апарати. Під водою уламки можна відремонтувати й осушити, але корабель залишиться на дні. Перш ніж знімати маску, перевірте повітря.

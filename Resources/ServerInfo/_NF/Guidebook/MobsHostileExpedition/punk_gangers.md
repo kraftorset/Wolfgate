@@ -1,106 +1,106 @@
-  # Punks
-  
-  Undesirable squatters in abandoned NT property, these punks wreak havoc, litter the surroundings, indulge in substance abuse, and generally damage property in the name of having a good time.
-  
+  # Панки
+
+  Ці небажані мешканці займають закинуті об’єкти «НаноТрейзен». Вони бешкетують, смітять, зловживають речовинами й псують майно, аби розважитися.
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Known Variants
-  # "Punks"
-  
-  "Criminally-inclined individuals", as NT Security documents call them, these are armed with a variety of weapons. These weapons range from makeshift shivs and machined truncheons to rusty pistols and shotguns. Some may be armored, so plan appropriately.
-  
+
+  # Відомі різновиди
+  # «Панки»
+
+  У документах служби безпеки «НаноТрейзен» їх називають «особами зі злочинними нахилами». Їхнє озброєння різне, від саморобних заточок і кийків до іржавих пістолетів та дробовиків. Деякі носять броню.
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerMeleeT1" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 12 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 12 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerMeleeT2" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%; [color=orange]Explosion[/color] 10% (punk armor)
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%; [color=orange]вибух[/color] 10% (броня панків)
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerMeleeT3" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 18 [color=red]Blunt[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] 10%; [color=yellow]Piercing[/color] 60%; [color=orange]Heat[/color] 10%; [color=orange]Explosion[/color] 20% (punk heavy armor)
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 18 [color=red]тупі[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] 10%; [color=yellow]колоті[/color] 60%; [color=orange]опіки[/color] 10%; [color=orange]вибух[/color] 20% (важка броня панків)
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerPistol" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=yellow]Piercing[/color] (.35 round)
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (mk58)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=yellow]колоті[/color] (.35 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (mk58)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerShotgun" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 10-60 [color=yellow]Piercing[/color] (10 per shotgun pellet)
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (shotgun)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 10-60 [color=yellow]колоті[/color] (10 за дробинку)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (дробовик)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerSmg" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=yellow]Piercing[/color] (.35 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%; [color=orange]Explosion[/color] 10% (punk armor)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (drozd)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=yellow]колоті[/color] (.35 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%; [color=orange]вибух[/color] 10% (броня панків)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака («Дрозд»)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Punk gang leader"
-  
-  It takes a formidable figure to lead a pack of street trash. These leaders usually wield scavenged SMGs and wear armor taken from unfortunate security forces. Usually high on meth and booze.
-  
+
+  # «Ватажок банди панків»
+
+  Щоб очолити зграю вуличних покидьків, треба бути грізним. Ватажки зазвичай мають підібрані пістолети-кулемети й броню, зняту з нещасливих охоронців. Здебільшого вони під дією метамфетаміну й алкоголю.
+
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerLeader" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 140 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 17 [color=orange]Heat[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] 10%; [color=yellow]Piercing[/color] 60%; [color=orange]Heat[/color] 10%; [color=orange]Explosion[/color] 20% (punk heavy armor)
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (laser rifle)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 140 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 17 [color=orange]опіки[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] 10%; [color=yellow]колоті[/color] 60%; [color=orange]опіки[/color] 10%; [color=orange]вибух[/color] 20% (важка броня панків)
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (лазерна гвинтівка)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Mission Objectives
-  ## Elimination
+
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobPunkGangerLeader"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]punk gang leader[/color] within given time constraints to earn a monetary reward.
-  
-  ## Destruction
+  Здолайте небезпечного [color=#a4885c]ватажка банди панків[/color] за відведений час, щоб отримати грошову винагороду.
+
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="PunkPartySupplies"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]party supplies[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]припасів для вечірок[/color] за відведений час, щоб отримати грошову винагороду.

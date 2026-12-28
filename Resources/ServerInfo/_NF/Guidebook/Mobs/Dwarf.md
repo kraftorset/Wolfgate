@@ -1,10 +1,10 @@
-  # Dwarves
+  # Дворфи
 
   <Box>
     <GuideEntityEmbed Entity="MobDwarf" Caption=""/>
   </Box>
 
-  An industrious species, dwarves are similar to humans in most respect, but tolerate alcohol better and are healed by it. They suffocate twice as fast.
+  Дворфи — працьовитий народ, багато в чому схожий на людей. Алкоголь вони переносять краще, і він їх лікує. Від задухи вони потерпають удвічі швидше.
 
   <Box>
     <GuideEntityEmbed Entity="WallRockChromiteDiamond" Caption=""/>
@@ -12,44 +12,44 @@
     <GuideEntityEmbed Entity="WallRockBluespace" Caption=""/>
   </Box>
 
-  A dwarf instinctively knows where the choice ore veins are, and can sense the presence of ore up to 5 meters away.
+  Дворф відчуває багаті жили й розпізнає наявність руди на відстані до 5 метрів.
 
-  ## Mining by Hand
+  ## Ручний видобуток
 
-  Break a vein with a pickaxe, a mining drill or a crusher in your own hands and you get a quarter more ore out of it. A ship's drill, a mining laser, an exosuit, explosives or a shot from a kinetic accelerator give you nothing extra. Neither do the boulders a mining laser cracks off an asteroid, rock on a ship or on a piece of one, or rock near an anomaly.
+  Розбивайте жилу кайлом, гірничим буром або дробаркою у власних руках, щоб отримати на чверть більше руди. Корабельний бур, гірничий лазер, екзокостюм, вибухівка й постріл із кінетичного прискорювача бонусу не дають. Так само він не діє на брили, відколоті лазером від астероїда, на породу на кораблі чи його уламку та поблизу аномалії.
 
-  ## Sounding the Rock
+  ## Простукування породи
 
-  Right-click natural rock and choose **Sound the Rock**, with a pickaxe or nothing in your hand. Keep still for three seconds and you hear where the nearest vein beyond your sight lies, up to 14 tiles off: which way, roughly how far, and what it rings like. Gold, silver, copper and lithium ring soft. Iron, uranium and bananium ring hard. Quartz, plasma, diamond, bluespace and salt sing. Coal thuds.
+  Натисніть правою кнопкою миші на природну породу й виберіть **Sound the Rock**, тримаючи кайло або з порожніми руками. Стійте нерухомо три секунди. Якщо в межах 14 клітинок за межами видимості є жила, ви почуєте напрямок, приблизну відстань і характер звуку. Золото, срібло, мідь і літій дзвенять м’яко. Залізо, уран і бананіум — різко. Кварц, плазма, алмаз, блюспейс і сіль співають. Вугілля відгукується глухим стуком.
 
-  It says nothing about walls, ships or people. The knock carries ten tiles, so others know you are there, and your ears need 20 seconds before the next one. You can knock on one rock at a time, and breaking off early still costs five seconds.
+  Стіни, кораблі й люди так не виявляються. Стук чути за десять клітинок, тож інші знатимуть, де ви. Перед наступною спробою зачекайте 20 секунд. Одночасно можна простукувати одну скелю. Якщо перервати дію, все одно доведеться зачекати п’ять секунд.
 
-  ## Stone Ale
+  ## Кам’яний ель
 
-  Put empty glass bottles in a [brewing keg](WGFarming), then a lump of ore for each. Fifteen minutes later you have a bottle of stone ale.
+  Покладіть порожні скляні пляшки в [діжку для бродіння](WGFarming) й додайте по грудці руди на пляшку. За п’ятнадцять хвилин отримаєте кам’яний ель.
 
-  - **Iron stout** keeps you full for longer.
-  - **Silver ale** slowly clears poison.
-  - **Gold ale** dulls pain, so wounds slow you less.
+  - **Залізний стаут** довше підтримує ситість.
+  - **Срібний ель** поступово виводить отруту.
+  - **Золотий ель** притуплює біль, тож рани менше сповільнюють рух.
 
-  It works as well as a cup of tea and takes a hot drink's place, so the two never add up. You are drunk for as long as it works. Anyone else who drinks it only gets drunk and spits grit.
+  Напій діє як чашка чаю й займає місце гарячого напою, тож ефекти не сумуються. Ви лишаєтеся напідпитку, поки діє ефект. Інші види від такого напою лише сп’яніють і виплюнуть пісок.
 
-  ## Maker's Mark
+  ## Клеймо майстра
 
-  When you have built, printed or forged something of metal, right-click it with a lit welder in your hand and choose **Strike Your Mark**. It takes five seconds, and you have five minutes from when you made it. Anyone who looks closely then reads your name on it, and another dwarf can tell how old the work is.
+  Побудувавши, надрукувавши чи викувавши щось із металу, візьміть запалений зварювальний апарат. Натисніть на виріб правою кнопкою миші й виберіть **Strike Your Mark**. Дія триває п’ять секунд і доступна впродовж п’яти хвилин після виготовлення. Під час огляду всі прочитають ваше ім’я, а інший дворф зможе визначити вік виробу.
 
-  A mark is your real name, so you can't strike one while a mask or a false ID hides it, or once your body has been scrambled into somebody else's likeness. At a lathe, what you queued yourself is yours. A batch that others added to is nobody's. Each thing takes one mark, for good, and it changes no price. Sheets and other stacks take none.
+  У клеймі зазначається справжнє ім’я. Його не можна поставити під маскою чи з чужою ID-карткою, а також якщо ваше тіло набуло чужої подоби. Виріб із верстата вважається вашим, якщо ви самі додали його в чергу. Спільна партія не належить нікому. На виріб можна назавжди поставити одне клеймо. Воно не змінює ціни. Листи й інші предмети в стосах клеймувати не можна.
 
-  ## Working the Forge
+  ## Робота в кузні
 
-  At a forge, with a hammer in one hand and the metal in the other, right-click it and open **Work the Forge**. You can make steel and silver tankards, nameplates, door knockers, wrenches, screwdrivers and wirecutters, from two or four sheets each.
+  Станьте біля кузні з молотом в одній руці й металом в іншій. Натисніть на кузню правою кнопкою миші й виберіть **Work the Forge**. Можна викувати сталеві й срібні кухлі, таблички, дверні молотки, гайкові ключі, викрутки й кусачки. На виріб іде два або чотири листи.
 
-  The metal on the forge heats up and cools, ten times in about 45 seconds. Use the hammer on the forge when it glows brightest. Only your first blow for each glow counts. Five good blows make the piece, and nine make fine work, which anyone can see. Fewer than five, or walking off, letting go of the hammer or going down, ruins it and half the metal.
+  Метал нагрівається й охолоджується десять разів приблизно за 45 секунд. Бийте молотом по кузні, коли метал світиться найяскравіше. Зараховується лише перший удар за спалах. П’ять влучних ударів завершують виріб, а дев’ять роблять його добірним. Це видно під час огляду. Якщо влучите менше п’яти разів, відійдете, випустите молот чи впадете, виріб і половина металу пропадуть.
 
-  Nothing you make here is worth its metal, and the tools are no better than printed ones.
+  Вироби коштують менше за витрачений метал, а ковані інструменти працюють так само, як надруковані.
 
-  ## Heels In
+  ## Упертися
 
-  Use **Heels In** and then start a job within 30 seconds. Hits and shoves can't break that one job, take the tool out of your hand or push you away from it, and you can't move until it is done. A shove still tires you and breaks your pull on anything. It works on the later steps of a building, on repairs, on patching a ship with a repair tool, on digging and on sounding rock. It doesn't work on people, loose items, weapons, doors or bombs, on starting a new structure, or on taking anything apart.
+  Застосуйте **Heels In** і почніть роботу впродовж 30 секунд. Удари й поштовхи не перервуть цю дію, не виб’ють інструмент із рук і не відштовхнуть вас. Рухатися до кінця роботи не можна. Поштовх усе одно витрачає витривалість і перериває перетягування предметів. Діє на пізніх етапах будівництва, під час ремонту, латання корабля ремонтним інструментом, копання й простукування породи. Не діє на людей, вільні предмети, зброю, двері й бомби, а також на початок будівництва чи розбирання.
 
-  You still take every bit of the damage. A stun, a fall, handcuffs, an explosion that throws you or someone dragging you off ends it. So can you, with the same action, but then you can't start another job for 20 seconds. There are two minutes between uses.
+  Ви отримуєте всі пошкодження. Оглушення, падіння, кайданки, вибух, що відкидає вас, або перетягування переривають роботу. Можна скасувати її тією самою дією, але наступну не вдасться почати впродовж 20 секунд. Між застосуваннями має минути дві хвилини.

@@ -1,138 +1,138 @@
-  # Mercenaries
-  
-  A mercenary, merc, soldier of fortune, hired gun, dog of war. An *arguably* professional soldier whose loyalty can be bought: they will carry out any task as long as the pay is good. Mercenaries are often favored by many corporations as deniable assets for covert operations.
+  # Найманці
 
-  The mercenaries you'll encounter were paid by unknown outside corporations, and are targeted for termination.
-  
+  Найманець, солдат удачі, наймана рушниця, пес війни. *Начебто* професійний боєць, чию відданість можна купити. За добру платню береться за будь-яке завдання. Корпорації часто наймають їх для таємних операцій, щоб за потреби заперечити свою причетність.
+
+  Найманців, які вам трапляться, оплачує невідома зовнішня корпорація. На цих бійців видано наказ про ліквідацію.
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Known Variants
-  # "Mercenary soldiers"
-  
-  Low-ranking soldiers armed with a variety of surplus weapons.
-  
+
+  # Відомі різновиди
+  # «Рядові найманці»
+
+  Рядові бійці з різноманітною списаною зброєю.
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenarySoldierKnife" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 8 [color=red]Slash[/color], 2 [color=yellow]Piercing[/color] (hatchet)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 8 [color=red]різані[/color], 2 [color=yellow]колоті[/color] (сокирка)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenarySoldierPistol" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 16 [color=yellow]Piercing[/color] (.35 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (mk58)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 16 [color=yellow]колоті[/color] (.35 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (mk58)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenarySoldierNovalite" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 17 [color=yellow]Piercing[/color] (.20 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (Novalite C1)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 17 [color=yellow]колоті[/color] (.20 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (Novalite C1)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Mercenary breachers"
-  
-  Shock troopers that specialize in using the element of surprise and swift, aggressive action to achieve their objectives.
-  
+
+  # «Штурмовики-найманці»
+
+  Ударні бійці, які виконують завдання завдяки раптовості й швидким агресивним діям.
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenaryBreacherMachete" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)[bold]
-  - **[color=#a4885c]Damage (type):[/color]** 15 [color=red]Slash[/color] (machete)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** none
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)[bold]
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 15 [color=red]різані[/color] (мачете)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** немає
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenarySoldierRevolver" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 17 [color=yellow]Piercing[/color] (.20 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (double Argenti revolvers)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 17 [color=yellow]колоті[/color] (.20 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (два револьвери Argenti)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenaryBreacherShotgun" Caption=""/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 10 [color=yellow]Piercing[/color] (shotgun cartridge)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (shotgun)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 10 [color=yellow]колоті[/color] (набій дробовика)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (дробовик)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Mercenary specialists"
-  
-  Experienced mercenaries, specialists are practised and proficient in combat or support roles, possibly both.
-  
+
+  # «Фахівці-найманці»
+
+  Досвідчені найманці з навичками бою, підтримки або обох напрямів.
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenarySpecialistMedic"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 14 [color=orange]Heat[/color] (retro laser pistol); 5 [color=red]Blunt[/color], 5 [color=red]Slash[/color], 5 [color=yellow]Piercing[/color] (circular saw)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (retro laser pistol)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 14 [color=orange]опіки[/color] (ретро-лазерний пістолет); 5 [color=red]тупі[/color], 5 [color=red]різані[/color], 5 [color=yellow]колоті[/color] (циркулярна пилка)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (ретро-лазерний пістолет)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenarySpecialistAssault"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 14 [color=orange]Heat[/color] (retro laser pistol); 5 [color=red]Blunt[/color], 5 [color=red]Slash[/color], 5 [color=yellow]Piercing[/color] (circular saw)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (retro laser pistol)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 14 [color=orange]опіки[/color] (ретро-лазерний пістолет); 5 [color=red]тупі[/color], 5 [color=red]різані[/color], 5 [color=yellow]колоті[/color] (циркулярна пилка)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (ретро-лазерний пістолет)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Mercenary captain"
-  
-  The leaders of these bands of brigands, a mercenary captain is both cruel and lethally effective. Exercise caution.
-  
+
+  # «Капітан найманців»
+
+  Ватажок загону найманців водночас жорстокий і смертоносний. Будьте обережні.
+
   <Box>
   <GuideEntityEmbed Entity="MobMercenaryCaptain"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 100 (crit), 130 (death)
-  - **[color=#a4885c]Run (walk) speed:[/color]** 4.5 m/s (2.5 m/s)
-  - **[color=#a4885c]Damage (type):[/color]** 35 [color=yellow]Piercing[/color] (.45 round)
-  - **[color=#a4885c]Damage resistances:[/color]** [color=red]Blunt[/color], [color=red]Slash[/color] and [color=yellow]Piercing[/color] 25%; [color=orange]Heat[/color] 20%; [color=orange]Caustic[/color] 10%
-  - **[color=#a4885c]Special abilities:[/color]** Shooter (N2524 pattern repeater)
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 100 (критичний стан), 130 (смерть)
+  - **[color=#a4885c]Швидкість бігу (ходьби):[/color]** 4,5 м/с (2,5 м/с)
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 35 [color=yellow]колоті[/color] (.45 набій)
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** [color=red]тупі[/color], [color=red]різані[/color] і [color=yellow]колоті[/color] 25%; [color=orange]опіки[/color] 20%; [color=orange]хімічні опіки[/color] 10%
+  - **[color=#a4885c]Особливі здібності:[/color]** дальня атака (багатозарядна гвинтівка зразка N2524)
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Mission Objectives
-  ## Elimination
+
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobMercenaryCaptain"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]mercenary captain[/color] within given time constraints to earn a monetary reward.
-  
-  ## Destruction
+  Здолайте небезпечного [color=#a4885c]капітана найманців[/color] за відведений час, щоб отримати грошову винагороду.
+
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="MercenaryCounterfeitCache"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]counterfeit caches[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]тайників із підробками[/color] за відведений час, щоб отримати грошову винагороду.

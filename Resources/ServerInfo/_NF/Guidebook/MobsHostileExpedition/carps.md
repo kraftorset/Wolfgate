@@ -1,144 +1,144 @@
-  # Carps
-  
-  Space Carp are alien lifeforms that travel through space in schools. In the event a space station is in the path of a traveling school, anyone unlucky enough to be outside of the station's walls will be attacked.
-  
+  # Космічні коропи
+
+  Космічні коропи — інопланетні істоти, які мандрують космосом зграями. Якщо на шляху зграї опиниться станція, вона нападе на всіх, хто опинився ззовні.
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Known Variants
-  # "Carp"
-  
-  A variant of the common space carp, evolved to "swim" through gravity. Equally dangerous.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # Відомі різновиди
+  # «Короп»
+
+  Різновид космічного коропа, який пристосувався «плавати» в умовах гравітації. Такий самий небезпечний, як звичайний.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobCarp"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s**[color=#a4885c]\*[/color]**
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=red]Slash[/color], 5 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Flier
-  
-  **[color=#a4885c]\*[/color]** - *an average human can run at 4.5 m/s and walk at 2.5 m/s.*
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с**[color=#a4885c]\*[/color]**
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=red]різані[/color], 5 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** політ
+
+  **[color=#a4885c]\*[/color]** — *звичайна людина бігає зі швидкістю 4,5 м/с і ходить зі швидкістю 2,5 м/с.*
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Magicarp"
-  
-  A lesser version of spaceproof giant carp. It does not possess magical abilities.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # «Магікороп»
+
+  Дрібніша версія велетенського космічного коропа. Магічних здібностей не має.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobCarpMagic"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=red]Slash[/color], 5 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Flier
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=red]різані[/color], 5 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** політ
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Holocarp"
-  
-  Carp made out of holographic energies. Sadly for you, it is very much real.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
-  [color=#a4885c]Incorporeal[/color]: can only be damaged by melee attacks or energy weapons.
-  
+
+  # «Голокороп»
+
+  Короп із голографічної енергії. На жаль, цілком справжній.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
+  [color=#a4885c]Безтілесність[/color]. Пошкодити істоту можна лише в ближньому бою або енергетичною зброєю.
+
   <Box>
   <GuideEntityEmbed Entity="MobCarpHolo"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=red]Slash[/color], 5 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Flier, Incorporeal
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=red]різані[/color], 5 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** політ, безтілесність
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Rainbowcarp"
-  
-  "Wow such a shiny fishie!" you might say. Reasonable, but these are deadly nonetheless.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # «Веселковий короп»
+
+  «Ого, яка блискуча рибка!» Так, але від цього вона не менш смертоносна.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobCarpRainbow"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 5 [color=red]Slash[/color], 5 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Flier
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 5 [color=red]різані[/color], 5 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** політ
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Sharkminnow"
-  
-  A dangerous shark from the blackness of endless space, who loves to drink blood.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # «Акулка»
+
+  Небезпечна акула з темряви космосу, яка полюбляє кров.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobShark"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 80 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 7 [color=red]Slash[/color], 5 [color=#9A54BF]Bloodloss[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Flier
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 80 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 7 [color=red]різані[/color], 5 [color=#9A54BF]крововтрата[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** політ
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Snake"
-  
-  A small but menacing poisonous snake, distant relative of purple snake from Kepler-283c.
-  
-  [color=#a4885c]Small[/color]: creature is small enough to pass under tables and airlocks.
-  
+
+  # «Змія»
+
+  Невелика, але небезпечна отруйна змія. Далека родичка фіолетової змії з Кеплера-283c.
+
+  [color=#a4885c]Малий розмір[/color]. Істота пролазить під столами й шлюзами.
+
   <Box>
   <GuideEntityEmbed Entity="MobSnake"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 50 (death)
-  - **[color=#a4885c]Run speed:[/color]** 4.5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 3 [color=red]Slash[/color], 3 [color=#9A54BF]Bloodloss[/color], 4 [color=lime]Poison[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Small, Poison
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 50 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 4,5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 3 [color=red]різані[/color], 3 [color=#9A54BF]крововтрата[/color], 4 [color=lime]отрута[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** малий розмір, отрута
+
   <GuideReagentEmbed Reagent="Toxin"/>
-  
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # "Space Dragon"
-  
-  A flying leviathan, loosely related to space carps. Capable of rending doors with its powerful jaws and known to eat its victims whole.
-  
-  [color=#a4885c]Flier[/color]: creature levitates above the ground and can bypass low obstacles such as tables, machine frames, or railings without being blocked or slowed down.
-  
+
+  # «Космічний дракон»
+
+  Летючий велетень, далекий родич космічних коропів. Може розірвати двері міцними щелепами й ковтає жертв цілими.
+
+  [color=#a4885c]Політ[/color]. Істота ширяє над підлогою й пролітає над низькими перешкодами, як-от столами, каркасами машин або поруччям, без сповільнення.
+
   <Box>
   <GuideEntityEmbed Entity="MobDragon"/>
   </Box>
-  - **[color=#a4885c]Health thresholds:[/color]** 200 (death)
-  - **[color=#a4885c]Run speed:[/color]** 5 m/s
-  - **[color=#a4885c]Damage (type):[/color]** 15 [color=red]Slash[/color], 15 [color=yellow]Piercing[/color]
-  - **[color=#a4885c]Damage resistances:[/color]** none
-  - **[color=#a4885c]Special abilities:[/color]** Flier
-  
+  - **[color=#a4885c]Пороги здоров’я:[/color]** 200 (смерть)
+  - **[color=#a4885c]Швидкість бігу:[/color]** 5 м/с
+  - **[color=#a4885c]Пошкодження (тип):[/color]** 15 [color=red]різані[/color], 15 [color=yellow]колоті[/color]
+  - **[color=#a4885c]Стійкість до пошкоджень:[/color]** немає
+  - **[color=#a4885c]Особливі здібності:[/color]** політ
+
   [bold][color=#a4885c]________________________________________________________________________[/color]
-  
-  # Mission Objectives
-  ## Elimination
+
+  # Цілі завдання
+  ## Ліквідація
   <Box>
   <GuideEntityEmbed Entity="MobDragon"/>
   </Box>
-  Eliminate a large and dangerous creature - a [color=#a4885c]space dragon[/color] within given time constraints to earn a monetary reward.
-  
-  ## Destruction
+  Здолайте небезпечного [color=#a4885c]космічного дракона[/color] за відведений час, щоб отримати грошову винагороду.
+
+  ## Знищення
   <Box>
   <GuideEntityEmbed Entity="CarpStatue"/>
   </Box>
-  Destroy a certain number of [color=#a4885c]carp statues[/color] within given time constraints to earn a monetary reward.
+  Знищте вказану кількість [color=#a4885c]статуй коропів[/color] за відведений час, щоб отримати грошову винагороду.

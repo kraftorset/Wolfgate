@@ -1,5 +1,5 @@
-# Hunting
-Each world has its own game, and tracking it takes patience. A clean kill gives finer meat. A good hunter kills cleanly and wastes nothing: the meat feeds the table, the pelts fetch a fair price, and even the bones go back into the garden.
+# Полювання
+На кожній планеті є своя дичина. Щоб її вистежити, потрібне терпіння. Чиста здобич дає краще м’ясо. Добрий мисливець не марнує здобутого: м’ясо йде на стіл, за шкури добре платять, а кістки стають добривом.
 
 <Box>
 <GuideEntityEmbed Entity="WGGameSaiga"/>
@@ -8,43 +8,43 @@ Each world has its own game, and tracking it takes patience. A clean kill gives 
 <GuideEntityEmbed Entity="WGGameDirebear"/>
 </Box>
 
-## What's Out There
-**Prey** runs. Saiga, wild goats, badgers, raccoons and giant moles bolt the moment you get close, so creep up quietly or bring something with reach.
+## Які тварини трапляються
+**Дичина** тікає. Сайгаки, дикі кози, борсуки, єноти й велетенські кроти кидаються навтьоки, щойно ви наблизитесь. Підкрадайтеся або використовуйте ігрову зброю, що дістає здалеку.
 
-**Predators** hunt you right back. Wolves and hyenas run in packs, bobcats strike from cover, rous and mossbacks won't back down from a fight, and a direbear is best hunted with friends.
+**Хижаки** самі можуть полювати на вас. Вовки й гієни бігають зграями, рисі нападають з укриття, велетенські гризуни й мохоспини не відступають. На лютого ведмедя йдіть разом із друзями.
 
-Each world has its own game, suited to its climate:
-- **Cold tundra and northern forests**: wolves, wild goats, saiga, badgers and the odd direbear.
-- **Woodland**: badgers, raccoons, bobcats, saiga and the rare direbear.
-- **Dunes and badlands**: hyenas, giant moles, wild goats and bobcats.
-- **Ash fields**: rous, rodents of unusual size.
-- **Shores**: mossbacks and raccoons.
+На кожному світі живе дичина, пристосована до місцевого клімату:
+- **Холодна тундра й північні ліси** — вовки, дикі кози, сайгаки, борсуки та зрідка люті ведмеді.
+- **Ліси** — борсуки, єноти, рисі, сайгаки й поодинокі люті ведмеді.
+- **Дюни й пустища** — гієни, велетенські кроти, дикі кози й рисі.
+- **Попелясті поля** — гризуни незвичного розміру.
+- **Узбережжя** — мохоспини та єноти.
 
-## A Clean Kill
-Butcher a carcass with a knife, as you would any animal. You'll get its meat, a pelt or hide, and usually some bones. Badgers, moles and direbears give a slab of fat as well.
+## Як дістати кращу здобич
+Розберіть тушу ножем, як і будь-яку іншу тварину. Отримаєте м’ясо, шкуру й зазвичай кістки. Борсуки, кроти й люті ведмеді також дають шмат сала.
 
-How it died matters. Bring it down cleanly, without battering it more than you need to, and you're told it was a clean kill. A clean kill gives finer meat, the animal's heart and liver, and from some animals a prized cut: a saiga backstrap, a goat shank, a bobcat loin or a direbear haunch. A messy kill spoils some of the meat and leaves little offal worth taking.
+Має значення, як загинула тварина. Якщо не завдати зайвих ушкоджень, гра повідомить, що здобич чиста. Ви отримаєте краще м’ясо, серце й печінку, а з деяких тварин і цінні шматки: спинну вирізку сайгака, козячу гомілку, поперекову вирізку рисі або окіст лютого ведмедя. Від зайвих ушкоджень частина м’яса псується, а придатних потрухів лишається мало.
 
-## In the Kitchen
-See [Cooking](WGCooking) for the prep board and the hearth.
-- **Game meat** fries or bakes into game steaks, or chops into mince for stews.
-- **Tough meat** from goats, wolves and moles comes out chewy if you fry it. Bake it or stew it instead.
-- **Prized cuts** sear into prime steaks.
-- **Heart and liver** make hunter's stews. Stew a heart with potato wedges for hunter's heart stew, or a liver with sliced onion for liver and onion stew.
-- **Fat** renders down into tallow in the oven.
+## На кухні
+Про дошку для підготовки й плиту читайте в розділі [Кулінарія](WGCooking).
+- **Дичину** можна смажити чи запікати на стейки або подрібнити на фарш для рагу.
+- **Жорстке м’ясо** кіз, вовків і кротів після смаження важко жувати. Краще запекти або протушкувати його.
+- **Цінні шматки** можна обсмажити на добірні стейки.
+- **Серце й печінка** годяться для мисливського рагу. Протушкуйте серце зі скибками картоплі, а печінку — з нарізаною цибулею.
+- **Сало** можна витопити в духовці.
 
-Game steaks, prime steaks, jerky and dried fish all count as home cooking.
+Стейки з дичини, добірні стейки, в’ялене м’ясо й сушена риба вважаються домашньою їжею.
 
-## The Racks
+## Коптильня й стійка для дублення
 <Box>
 <GuideEntityEmbed Entity="WGHuntSmokingRack"/>
 <GuideEntityEmbed Entity="WGHuntTanningRack"/>
 </Box>
-- The **smoking rack** smokes meat into jerky and fish fillets into dried fish. Neither ever goes stale, so they're just the thing for a long trip. It needs no power.
-- The **tanning rack** tans pelts and hides into leather.
-- Bones ground in a nutrient mixer make quality fertilizer. See [Farming](WGFarming).
+- У **коптильні** м’ясо перетворюється на в’ялене м’ясо, а рибне філе — на сушену рибу. Вони не черствіють, тож годяться в довгу дорогу. Коптильні не потрібне живлення.
+- На **стійці для дублення** шкури перетворюють на шкіру.
+- Кістки можна подрібнити в змішувачі поживних речовин, щоб отримати якісне добриво. Дивіться [Фермерство](WGFarming).
 
-Both racks are sold at the Homestead Supply vendor, and you can build them from the construction menu.
+Стійки продаються в автоматі «Домашні товари». Обидві також можна зробити через меню будівництва.
 
-## Selling
-The outpost order board often wants pelts and jerky, and the packing table packs leather into fabric crates.
+## Продаж
+На дошці замовлень аванпосту часто шукають шкури й в’ялене м’ясо. На пакувальному столі можна спакувати шкіру в ящики з тканиною.

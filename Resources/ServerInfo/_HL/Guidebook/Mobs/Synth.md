@@ -1,55 +1,55 @@
-  # Synths
+  # Синти
 
   <Box>
     <GuideEntityEmbed Entity="MobSynth" Caption=""/>
   </Box>
 
-  [color=#ffa500]Warning! This species is not recommended for new players due to major gameplay changes![/color]
+  [color=#ffa500]Цей вид суттєво змінює ігровий процес. Новачкам його не рекомендовано.[/color]
 
-  Synths are a species of artificial humanoids vaguely resembling bipedal lizards, who are maintained through a combination of known complex machinery and organic flesh treatment methods.
+  Синти — штучні гуманоїди, віддалено схожі на двоногих ящірок. Для їх обслуговування застосовують і складне обладнання, і методи лікування органічних тканин.
 
-  ## Racial Features
+  ## Особливості виду
 
-  - They can speak and understand Andromeda Standard and the [color=#6174ff]Encoded Audio Language[/color], which they share with cyborgs, AIs, IPCs and Protogens.
-  - They rely on an internal battery, which can be [color=yellow]replaced via surgery[/color]. Mechanical functions will be [color=yellow]impaired[/color] if it reaches 0% charge.
-  - They never go hungry or thirsty. Food is still useful: the nutriment in it [color=yellow]recharges the battery[/color].
-  - They do not repair themselves. A welder, a wrench or a cable coil fixes most damage: see [Synths and You](WGSynthsAndYou).
-  - They run on hydraulic fluid, which refills slowly by itself. Losing too much of it [color=red]shuts the chassis down[/color].
-  - Syringes [color=red]will not work[/color] on a Synth. Reagents have to be swallowed instead.
-  - To refill a Synth faster, use a [color=yellow]hydraulic fluid pack[/color], an IV or the autodoc.
-  - They receive [color=#8147ff]40% more Shock damage[/color], [color=#B9BF93]25% less Blunt damage[/color], [color=#B9BF93]10% less Slash damage[/color], [color=#ffa500]5% more Piercing damage[/color], [color=#B9BF93]15% less Heat damage[/color], [color=#1e90ff]40% less Cold damage[/color], and [color=#B9BF93]20% less Radiation damage[/color].
-  - Attacks do a Synth [color=#B9BF93]no Poison damage[/color], but poison it [color=red]swallows[/color] still hurts. It is [color=#C8FF75]not immune to Cellular damage[/color].
-  - Vacuum [color=red]hurts[/color] a Synth. They don't need air, but low pressure deals Blunt damage without a pressure suit.
-  - They have a built-in radio on [color=#1fb0ff]Trinary[/color] ([color=#1fb0ff]:\][/color]), the channel all machine people share.
-  - They can give readings, offer someone a line on their headset, keep a service record and fit limb kits: see [Machine Systems](WGMachineSystems).
-  - EMPs are [color=red]dangerous[/color] but not lethal, capable of [color=yellow]completely depleting their internal battery[/color], and they also cause temporary movement impairment and blindness.
+  - Синти говорять андромедською стандартною та [color=#6174ff]кодованою звуковою мовою[/color], спільною з кіборгами, ШІ, IPC й протогенами.
+  - Працюють від внутрішнього елемента живлення, який можна [color=yellow]замінити хірургічно[/color]. За заряду 0% [color=yellow]погіршується робота механізмів[/color].
+  - Не відчувають голоду й спраги. Їжа все одно корисна: поживні речовини [color=yellow]підзаряджають елемент живлення[/color].
+  - Не відновлюються самі. Більшість пошкоджень можна виправити зварювальним апаратом, гайковим ключем чи котушкою кабелю. Дивіться [«Синти й ти»](WGSynthsAndYou).
+  - Використовують гідравлічну рідину, яка повільно поповнюється сама. Якщо втратити її забагато, [color=red]шасі вимкнеться[/color].
+  - Шприци на синтів [color=red]не діють[/color]. Реагенти треба ковтати.
+  - Щоб швидше поповнити рідину, використайте [color=yellow]пакет гідравлічної рідини[/color], крапельницю або автодок.
+  - Отримують [color=#8147ff]на 40% більше електричних пошкоджень[/color], [color=#B9BF93]на 25% менше тупих[/color], [color=#B9BF93]на 10% менше різаних[/color], [color=#ffa500]на 5% більше колотих[/color], [color=#B9BF93]на 15% менше від спеки[/color], [color=#1e90ff]на 40% менше від холоду[/color] й [color=#B9BF93]на 20% менше радіаційних пошкоджень[/color].
+  - Атаки [color=#B9BF93]не завдають синтам пошкоджень отрутою[/color], але [color=red]проковтнута[/color] отрута шкодить. [color=#C8FF75]Захисту від клітинних пошкоджень немає[/color].
+  - Вакуум [color=red]шкодить[/color] синтам. Їм не потрібне повітря, проте без герметичного скафандра низький тиск завдає тупих пошкоджень.
+  - Мають вбудовану рацію на [color=#1fb0ff]Трійковому каналі[/color] ([color=#1fb0ff]:\][/color]), спільному для машинних істот.
+  - Можуть передавати показники, надавати окрему лінію на гарнітурі, вести журнал обслуговування й установлювати комплекти на кінцівки. Дивіться [Системи машин](WGMachineSystems).
+  - ЕМІ [color=red]небезпечний[/color], хоча й не смертельний. Може [color=yellow]повністю розрядити внутрішній елемент живлення[/color], тимчасово погіршити рух і засліпити.
 
   <Box>
     <GuideEntityEmbed Entity="OrganSynthBrain" Scale="5" Caption=""/>
   </Box>
 
-  ## Central Computing Unit
+  ## Центральний обчислювальний блок
 
-  - Synth CCUs function similarly to positronic brains and can be [color=yellow]directly inserted into a cyborg chassis[/color]. MMI not supported, but due to having an integrated voice module, Synth CCUs can [color=yellow]communicate outside of a chassis[/color].
+  - CCU синта діє подібно до позитронного мозку. Його можна [color=yellow]вставити безпосередньо в шасі кіборга[/color]. MMI не підтримується, але завдяки вбудованому голосовому модулю CCU [color=yellow]може говорити поза шасі[/color].
 
-  ## Nanites
+  ## Наніти
 
-  - Nanites function as the most effective means of treatment for Synth injuries, despite a [color=red]dangerous OD at >10.5 units[/color], and can be [color=yellow]created via chemistry[/color] using an [color=yellow]electrolysis[/color] machine. [color=red]Warning! Nanites are incredibly lethal to organic species and should be handled with extreme caution![/color]
-  - Nanite fuel is a different reagent. It powers [color=yellow]nanite applicators[/color], repairs nothing when swallowed and [color=red]poisons whoever drinks it[/color], Synths included.
+  - Наніти найкраще усувають пошкодження синтів, але [color=red]понад 10,5 одиниці спричиняють небезпечне передозування[/color]. Їх можна [color=yellow]виготовити в хімічній лабораторії[/color] установкою [color=yellow]електролізу[/color]. [color=red]Для органічних видів наніти смертельно небезпечні.[/color]
+  - Паливо для нанітів — інший реагент. Воно живить [color=yellow]аплікатори нанітів[/color], але нічого не ремонтує в разі ковтання й [color=red]отруює всіх, хто його вип’є[/color], зокрема синтів.
 
-  ## A Visor of Your Own
+  ## Власний візор
 
-  Your face can be a screen that shows how you feel. Open the Visor tab in the character creator and tick Make My Own Visor. Until you do, you keep the look you have.
+  Замість обличчя можна мати екран, що показує настрій. У редакторі персонажа відкрийте вкладку візора й увімкніть власний візор. До цього зовнішність лишиться звичною.
 
-  - Draw its shape, pick what it is made of, and give each mood its eyes and mouth. It replaces your visor marking.
-  - [color=yellow]Hold a Mood[/color] puts one up, once every 3 seconds. A laugh, a cry, a scream or a growl shows for a few seconds by itself.
-  - It goes dark while you sleep or are knocked out. A mask or helmet over your face hides it.
+  - Намалюйте його форму, виберіть матеріал, а для кожного настрою — очі й рот. Новий візор замінить відповідний елемент зовнішності.
+  - [color=yellow]Утримання настрою[/color] показує вибраний настрій раз на 3 секунди. Сміх, плач, крик або гарчання автоматично відображаються кілька секунд.
+  - Візор гасне під час сну або непритомності. Маска чи шолом його приховують.
 
-  ## Chassis Fittings
+  ## Оснащення шасі
 
-  Synths and IPCs carry three working parts in the chest that no other machine person has: a spare bay, an energy coil and a converter. Both also run programs, and so do Protogens. They are on the [color=yellow]FITTINGS[/color] tab of the chassis panel.
+  У грудях синтів і IPC три особливі вузли: запасний відсік, енергетична котушка й перетворювач. Обидва види, як і протогени, можуть запускати програми. Вузли доступні у вкладці [color=yellow]оснащення[/color] панелі шасі.
 
-  A Synth's parts don't fit an IPC, and an IPC's don't fit a Synth. The exosuit fabricator prints both kinds. None of them works in any other body, a synthetic one included.
+  Деталі синта не підходять для IPC і навпаки. Обидва типи можна надрукувати на фабрикаторі екзокостюмів. В інших тілах ці деталі не працюють, навіть якщо тіло синтетичне.
 
   <Box>
     <GuideEntityEmbed Entity="WGSynthSpareCradle"/>
@@ -62,33 +62,33 @@
     <GuideEntityEmbed Entity="WGOrganIpcConverter"/>
   </Box>
 
-  ### Spare Bay
+  ### Запасний відсік
 
-  - The SPARE slot holds a red brick in a Synth and a blanking plate in an IPC. Open the bay, pull it and seat your kind of [color=yellow]cradle[/color] from the exosuit fabricator, then use one cyborg module on yourself.
-  - [color=yellow]Fold Tools[/color] brings the module's tools out on extra hands and leaves your own two free. The drop key folds them in.
-  - Only work modules fit. Sheets, cable, bandages and bags stay in the module: you carry those by hand.
-  - Tools draw 1 charge a second while out, so a standard cell lasts a Synth under 9 minutes and an IPC about 7.
-  - They fold in when you are cuffed, stunned, shoved, down or put inside something, and when the bay opens. An EMP [color=red]locks them in for 30 seconds[/color].
+  - У запасному відсіку синта стоїть червоний блок, а в IPC — заглушка. Відкрийте відсік, вийміть блок або заглушку і встановіть [color=yellow]тримач[/color] свого типу з фабрикатора екзокостюмів. Тоді застосуйте до себе один модуль кіборга.
+  - Дія [color=yellow]розкладання інструментів[/color] висуває їх на додаткових руках, залишаючи обидві ваші руки вільними. Клавіша скидання предмета складає їх.
+  - Підходять лише робочі модулі. Листи, кабель, бинти й сумки залишаються в модулі. Їх носіть руками.
+  - Висунуті інструменти споживають 1 од. заряду за секунду. Стандартного елемента вистачає синту менш ніж на 9 хвилин, IPC — приблизно на 7.
+  - Інструменти складаються, коли вас заковують, оглушують, штовхають, збивають з ніг, поміщають у контейнер або відкривають відсік. ЕМІ [color=red]блокує їх на 30 секунд[/color].
 
-  ### Energy Coil
+  ### Енергетична котушка
 
-  - The coil holds [color=yellow]20,000[/color] charge. Right-click an APC to draw 5,000 in 4 seconds. It comes out of that ship's power.
-  - Right-click a machine with no power and keep a free hand on it: it runs on your coil until you let go, move or are hurt. A console takes about 200 a second and an airlock 20. Anything over 1,000, every thruster and every ship weapon refuses.
-  - Right-click a tool, a suit, a cell, a cyborg or another machine person to charge it. The panel moves charge to your own cell.
-  - Weapons, and cells and magazines made for them, take half of what you spend, one a minute.
-  - Above half full the coil hums and glows. Shock then hurts [color=red]twice as much[/color], and an EMP or a pulled coil dumps the charge into you: 4 seconds stunned and two limbs shorted.
+  - У котушці вміщується [color=yellow]20 000[/color] од. заряду. Натисніть на контролер живлення правою кнопкою миші, щоб за 4 секунди взяти 5000 од. з корабельної мережі.
+  - Натисніть правою кнопкою миші на знеструмлений пристрій і тримайте на ньому вільну руку. Він працюватиме від котушки, доки ви не відпустите його, не поворухнетеся або не зазнаєте пошкоджень. Консоль споживає близько 200 од. за секунду, шлюз — 20. Пристрої зі споживанням понад 1000 од., рушії та корабельна зброя так не живляться.
+  - Натисніть правою кнопкою миші на інструмент, костюм, елемент живлення, кіборга чи іншу машинну істоту, щоб зарядити їх. Через панель можна перевести заряд на власний елемент.
+  - Зброя, а також її елементи живлення й магазини отримують половину витраченого заряду. Можна зарядити один предмет за хвилину.
+  - Коли котушка заповнена більш ніж наполовину, вона гуде й світиться. Електричні пошкодження зростають [color=red]удвічі[/color]. ЕМІ або вилучення котушки скидає заряд у ваше тіло, оглушує на 4 секунди й закорочує дві кінцівки.
 
-  ### Converter
+  ### Перетворювач
 
-  - Right-click sheets, iron ore, quartz, scrap or broken gear to feed it. You keep 70% of the metal, glass and plastic, up to 30 sheets. Every 10 sheets slow you by 3%.
-  - Hold a plain tool, light, cable or machine part and right-click it to learn it in 10 seconds. You remember 12 patterns for the shift, and they stay in the converter.
-  - Print from the panel for 40 charge and the usual material. You can walk and not run while it prints.
-  - What you print can't be sold as it is, and your converter won't take it back.
-  - A hit on your torso with the bay open [color=red]spills the store[/color]. So does pulling the converter.
+  - Натисніть правою кнопкою миші на металеві листи, залізну руду, кварц, брухт чи поламане спорядження, щоб переробити їх. Ви зберігаєте 70% металу, скла та пластику, до 30 листів. Кожні 10 листів сповільнюють вас на 3%.
+  - Візьміть простий інструмент, світильник, кабель чи деталь і натисніть на них правою кнопкою миші. За 10 секунд перетворювач запам’ятає креслення. До кінця зміни можна зберігати 12 креслень.
+  - Друкуйте через панель. Потрібні 40 од. заряду та звичайні матеріали. Під час друку можна ходити, але не бігати.
+  - Надрукований виріб не можна одразу продати, а перетворювач не прийме його назад.
+  - Від удару по тулубу з відкритим відсіком [color=red]висипаються запаси[/color]. Те саме стається, якщо вийняти перетворювач.
 
-  ### Software
+  ### Програми
 
-  The core of a Synth, an IPC or a Protogen runs programs. Nobody else's does, not even with a synthetic body.
+  Програми запускаються на ядрах синтів, IPC й протогенів. Інші персонажі не можуть їх запускати навіть у синтетичному тілі.
 
   <Box>
     <GuideEntityEmbed Entity="WGProgramStickBatch"/>
@@ -96,37 +96,37 @@
     <GuideEntityEmbed Entity="WGProgramStickHeatRouting"/>
   </Box>
 
-  - Your core has [color=yellow]four blocks[/color] of memory. Load a program from the panel in 5 seconds and close what you don't need. A reboot closes everything.
-  - A Protogen of flesh has no panel and uses the [color=yellow]Programs[/color] action. Batch and Two Hands work for it, Heat Routing and Brownout need a chassis.
-  - A Synth and an IPC start with Brownout. The rest come on data sticks: use one in your hand to read it in. Look in the robotics vendor, sheriff and mercenary lockers, and wrecks. Research on advanced tools lets the exosuit fabricator print Two Hands. What you know stays with your character for later shifts.
-  - Every program that runs but Brownout adds a quarter to your draw. In a Protogen of flesh each one [color=yellow]makes you hungry as fast again[/color], and they close when you starve.
-  - Programs stay with the core. If it is pulled they close, and it still knows them in its next body.
-  - [color=yellow]Batch[/color] (2 blocks): do one job with a tool or a material, and you go on to the next matching thing beside you, up to 12 times. Each costs its usual time and material. You stop when you move, are hit or put the tool away.
-  - [color=yellow]Two Hands[/color] (2 blocks): start a job, swap hands and start another. Both take half as long again.
-  - Batch and Two Hands know building, welding, mending and bolting down. They don't do people, doors, lockers, weapons or taking things apart, and combat mode stops them.
-  - [color=yellow]Heat Routing[/color] (1 block): overclock heat goes into an arm or leg you pick, which gives you about twice the time. Then [color=red]that limb's servos burn out[/color]. If the heat into it stops, no limb takes more for 3 minutes.
-  - [color=yellow]Brownout[/color] (1 block): you draw a quarter of your power while you stay still. A standard cell lasts a Synth 2 hours like that.
-  - To share a program, offer it. A Synth, an IPC or a Protogen on Trinary can ask you for it, and if you agree the copy takes a minute.
+  - Ядро має [color=yellow]чотири блоки[/color] пам’яті. Завантаження програми через панель триває 5 секунд. Закривайте зайві програми. Під час перезавантаження вони всі закриються.
+  - В органічного протогена панелі немає, він користується дією [color=yellow]«Програми»[/color]. «Серійна робота» й «Дві руки» йому доступні, а «Відведення тепла» і «Знижене споживання» потребують шасі.
+  - Синти й IPC починають зі «Зниженим споживанням». Решту шукайте на носіях даних. Скористайтеся носієм у руці, щоб зчитати програму. Огляньте торговий автомат робототехніки, шафи шерифа й найманців та уламки. Після дослідження вдосконалених інструментів фабрикатор екзокостюмів може надрукувати «Дві руки». Відомі програми зберігаються між змінами.
+  - Кожна активна програма, крім «Зниженого споживання», збільшує споживання на чверть. В органічного протогена кожна програма [color=yellow]подвоює швидкість появи голоду[/color]. Якщо він голодує, вони закриваються.
+  - Програми зберігаються на ядрі. Якщо його вийняти, програми закриються, але будуть доступні в наступному тілі.
+  - [color=yellow]Серійна робота[/color] (2 блоки). Виконайте дію інструментом чи матеріалом, і вона повториться на наступному придатному об’єкті поруч, до 12 разів. Кожне повторення потребує звичайного часу й матеріалів. Рух, удар чи зміна інструмента перервуть роботу.
+  - [color=yellow]Дві руки[/color] (2 блоки). Почніть роботу, перемкніть руку й почніть іншу. Обидві триватимуть у півтора раза довше.
+  - «Серійна робота» й «Дві руки» діють для будівництва, зварювання, ремонту й закріплення. Не діють на людей, двері, шафки, зброю та під час розбирання. Бойовий режим їх перериває.
+  - [color=yellow]Відведення тепла[/color] (1 блок). Тепло від розгону йде у вибрану кінцівку. Це дає приблизно вдвічі більше часу, після чого [color=red]серводвигуни кінцівки згорають[/color]. Якщо нагрівання припиниться, тепло не відводитиметься в кінцівки 3 хвилини.
+  - [color=yellow]Знижене споживання[/color] (1 блок). Нерухомий персонаж витрачає чверть звичайного заряду. Стандартний елемент живитиме синта 2 години.
+  - Щоб поділитися програмою, запропонуйте її. Синт, IPC чи протоген може попросити копію Трійковим каналом. За вашої згоди копіювання триває хвилину.
 
-  ### Being the Ship
+  ### Підключення до корабля
 
-  - Synths, IPCs and Protogens can do this with either biotype, and anyone else with a synthetic body.
-  - A Synth pays nothing more than its usual draw, and any other chassis 0.35 charge a second. A body of flesh comes back dazed: 10 seconds slower and short of breath.
-  - Buckle into a chair beside a ship's helm, right-click the helm and [color=yellow]plug in[/color]. It takes 8 seconds. The ship's owner has to give you leave once a shift.
-  - You see what the ship's cameras see, and 7 tiles round the helm. Hang more cameras to see more.
-  - Click doors your own ID card opens, and right-click them for their bolts. Click air alarms to change the air and APCs to read the power. Right-click lights to switch them.
-  - What you say aloud also comes from the loudspeaker nearest to where you look. Whisper to talk beside your body.
-  - You can't fly or shoot. It works on ships with a registered owner and no AI core, for one of you at a time.
-  - Your body [color=red]stays helpless in the chair[/color]. Anyone can pull the cable, which stuns you for 5 seconds. A hit on the helm, an EMP or a power cut throws you out for 10. Come Back takes 3 seconds.
+  - Це доступно синтам, IPC і протогенам обох біотипів та іншим персонажам із синтетичним тілом.
+  - Синт споживає звичайну кількість енергії, інше шасі — 0,35 од. заряду на секунду. В органічне тіло персонаж повертається приголомшеним і 10 секунд рухається повільніше та задихається.
+  - Пристебніться в кріслі біля консолі шатла, натисніть на консоль правою кнопкою миші й [color=yellow]під’єднайтеся[/color]. Дія триває 8 секунд. Раз за зміну потрібна згода власника корабля.
+  - Ви бачите те, що показують корабельні камери, і простір у межах 7 клітинок навколо консолі. Додайте камери, щоб бачити більше.
+  - Натискайте на двері, які відкриває ваша ID-картка. Правою кнопкою керуйте їхніми засувами. Через атмосферну сигналізацію можна змінити параметри повітря, через контролер живлення — перевірити мережу. Щоб перемикати світло, натискайте на нього правою кнопкою.
+  - Ваш голос також чути з гучномовця, найближчого до місця, куди ви дивитеся. Щоб говорити біля тіла, шепочіть.
+  - Пілотувати й стріляти не можна. Підключитися може один персонаж за раз до корабля із зареєстрованим власником і без ядра ШІ.
+  - Ваше тіло [color=red]безпорадно лишається в кріслі[/color]. Будь-хто може висмикнути кабель, і це оглушить вас на 5 секунд. Удар по консолі, ЕМІ або зникнення живлення від’єднають вас на 10 секунд. Повернення в тіло триває 3 секунди.
 
-  ### Moving Into an AI Core
+  ### Перехід у ядро ШІ
 
-  You can leave your body and become the AI of an empty core: right-click it and pick [color=yellow]Move Into the Core[/color]. An AI can fly and shoot, which a plugged-in Synth can't. Your body stays behind, helpless and using charge. [Machine Systems](WGMachineSystems) explains the rest.
+  Можна залишити тіло й стати ШІ в порожньому ядрі. Натисніть на ядро правою кнопкою миші й виберіть [color=yellow]перехід у ядро[/color]. ШІ може пілотувати й стріляти, на відміну від підключеного синта. Тіло залишиться безпорадним і витрачатиме заряд. Докладніше в розділі [Системи машин](WGMachineSystems).
 
-  ## With an Organic Body
+  ## Органічне тіло
 
-  A Synth with the Organic biotype has a body of flesh in place of the chassis. It eats, breathes and is treated with medicine, and it has no chassis panel and no fittings.
+  Синт органічного біотипу має живе тіло замість шасі. Він їсть, дихає й лікується звичайними ліками. Панелі шасі й оснащення немає.
 
-  - It can still plug into a ship and move into an AI core. The body it leaves for a core gets no hungrier, but it needs air and can bleed and die.
-  - It keeps its radio, its languages, the visor you made, programs, readings, lines on the radio and the service record. Limb kits go on cybernetic arms or legs.
-  - [Machine Systems](WGMachineSystems) says who has what.
+  - Він і далі може підключатися до корабля й переходити в ядро ШІ. Тіло, яке він залишив, не голодує, проте потребує повітря, може спливти кров’ю і померти.
+  - Рація, мови, власний візор, програми, вимірювання, лінії рації й журнал обслуговування зберігаються. Комплекти кінцівок установлюються на кібернетичні руки й ноги.
+  - Доступні можливості перелічено в розділі [Системи машин](WGMachineSystems).

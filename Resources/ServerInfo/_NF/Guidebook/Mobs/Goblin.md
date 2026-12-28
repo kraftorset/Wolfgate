@@ -1,65 +1,65 @@
-  # Goblins
+  # Гобліни
 
   <Box>
     <GuideEntityEmbed Entity="MobGoblin" Caption=""/>
   </Box>
 
-  Goblins are a race of humanoid beings. They tend to be small, very loud and fragile.
+  Гобліни — гуманоїди. Зазвичай вони дрібні, галасливі й тендітні.
 
-  ## Benefits
+  ## Переваги
 
-  - Due to their unusual dietary choices goblins take [color=lime]25% less Toxin damage[/color],
-  - When unarmed, their claws deal [color=red]Slash[/color] damage instead of Blunt.
-  - Smaller than humans.
-  - Can fit in duffelbags.
-  - Can eat almost any scrap: raw meat, chocolate, onion and garlic do them no harm.
-  - Their resilient goblinly nature makes them take 10% less blunt damage.
+  - Завдяки незвичному раціону гобліни отримують [color=lime]на 25% менше токсичних пошкоджень[/color].
+  - Без зброї їхні кігті завдають [color=red]різаних[/color] пошкоджень замість тупих.
+  - Менші за людей.
+  - Уміщаються в речових мішках.
+  - Можуть їсти майже всі покидьки. Сире м’ясо, шоколад, цибуля й часник їм не шкодять.
+  - Отримують на 10% менше тупих пошкоджень.
 
-  ## Special
+  ## Особливості
 
-  - Can rummage in disposal chutes to dig up trash.
-  - Can dive into toilets and mailing units because of their small size.
-  - Unique chants.
-  - Inherently speak in Goblin Cant.
+  - Можуть ритися в сміттєпроводах і діставати сміття.
+  - Через малий розмір можуть пірнати в унітази й поштові приймачі.
+  - Мають власні вигуки.
+  - Від народження розмовляють гоблінським жаргоном.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - Because of their small size they take [color=#ffa500]10% more Piercing damage[/color].
-  - Always triggers mousetraps, even when wearing shoes.
-  - They don't like to be sprayed with water or space cleaner.
+  - Через малий розмір отримують [color=#ffa500]на 10% більше колотих пошкоджень[/color].
+  - Завжди активують мишоловки, навіть узуті.
+  - Не люблять, коли їх обприскують водою чи космічним очищувачем.
 
-  ## Good Enough
+  ## Зійде й так
 
-  Right-click a piece of rubbish and choose **Rig a Tool** to make a wirecutter, a screwdriver, a wrench or a crowbar. It takes three pieces of rubbish within reach and 6 seconds.
+  Натисніть на шматок сміття правою кнопкою миші й виберіть **Rig a Tool**, щоб змайструвати кусачки, викрутку, гайковий ключ або лом. Потрібні три шматки сміття в межах досяжності й 6 секунд.
 
-  - Rigged tools work at about half speed. They fall to bits after 5 uses, or 10 minutes after you made them. Nobody pays for one.
-  - The rubbish has to be empty, and broken glass doesn't count. You can't do it in cuffs.
-  - Anyone can take one apart to get the rubbish back. One piece is ruined if the tool was used.
+  - Саморобний інструмент працює приблизно вдвічі повільніше. Він розвалиться після 5 застосувань або через 10 хвилин після виготовлення. Продати його не вийде.
+  - Сміття має бути порожнє. Бите скло не підходить. У кайданках майструвати не можна.
+  - Розібрати інструмент і повернути сміття може будь-хто. Якщо інструментом уже користувалися, один шматок утрачено.
 
-  Hold a tool, right-click another beside you and choose **Lash** to tie the two into one. It takes 6 seconds and a piece of rubbish.
+  Тримаючи інструмент, натисніть правою кнопкою миші на інший поруч і виберіть **Lash**, щоб зв’язати їх. Потрібні 6 секунд і шматок сміття.
 
-  - Use it in your hand to turn it round to the other tool. Both work a little slower than they do alone.
-  - It works for plain wirecutters, screwdrivers, wrenches, crowbars and bike horns, bought or rigged. The two have to do different jobs.
-  - Anyone can take it apart, and everything that went in comes out.
-  - Every tool you put together has a quirk of its own. Look closely to find out which.
+  - Застосуйте зв’язку в руці, щоб перевернути її до іншого інструмента. Обидва працюють трохи повільніше, ніж окремо.
+  - Підходять звичайні кусачки, викрутки, гайкові ключі, ломи й велосипедні гудки, куплені чи саморобні. Вони мають виконувати різні завдання.
+  - Розібрати зв’язку може будь-хто. Усі складники повернуться.
+  - Кожна зв’язка має свою особливість. Огляньте її, щоб довідатися яку.
 
-  ## Haggling
+  ## Торг
 
-  Right-click a shopkeeper and choose **Haggle**. Say how many percent you want off, from 1 to 10. They offer you less, and you take it or push for more. The more you asked for, the easier it is to push too hard.
+  Натисніть на продавця правою кнопкою миші й виберіть **«Торгуватися»**. Назвіть бажану знижку від 1 до 10 відсотків. Продавець запропонує менше. Можна погодитися або попросити більше. Що вищу знижку просите, то легше перетиснути.
 
-  - The deal is for your next purchase from them within 15 minutes, and saves you 1,000 at most.
-  - It doesn't count for weapons, vehicles, ships or services, and it doesn't add to a discount you have already.
-  - Push too hard and they charge you 10% more for 15 minutes.
-  - Each shopkeeper hears you out once every 20 minutes. On a ship with an owner, the owner sets the prices.
+  - Знижка діє на наступну покупку в цього продавця впродовж 15 хвилин і заощаджує щонайбільше 1000.
+  - Зброя, транспорт, кораблі й послуги не враховуються. З іншою знижкою ця не сумується.
+  - Якщо перетиснете, ціни для вас виростуть на 10% на 15 хвилин.
+  - Кожен продавець вислухає вас раз на 20 хвилин. Якщо в корабля є власник, ціни встановлює він.
 
-  ## Bottom of the Bin Stew
+  ## Юшка з дна смітника
 
-  Boil five pieces of empty rubbish in a [pot of water](WGRecipesSoups) for a minute. It fills a goblin up like a plain soup, and the taste changes from one mouthful to the next. Anyone else gets a little sick from it.
+  Прокип’ятіть п’ять шматків порожнього сміття в [каструлі з водою](WGRecipesSoups) протягом хвилини. Гобліна юшка насичує як звичайний суп, а кожна ложка має інший смак. Іншим від неї трохи зле.
 
-  ## Digging to the Bottom
+  ## Пірнання на дно
 
-  Right-click a toilet or a disposal unit and choose **Dig to the Bottom**. You climb in head first for 15 seconds, and find something that was thrown out by mistake: cable, an empty power cell, a tool, a few coins, a toy or something odd.
+  Натисніть правою кнопкою миші на унітаз або сміттєприймач і виберіть **«Пірнути на дно»**. Ви залізете туди головою вперед на 15 секунд і знайдете щось викинуте помилково. Це може бути кабель, розряджений елемент живлення, інструмент, кілька монет, іграшка чи щось дивне.
 
-  - You can't see while you are in there, and everyone within 8 tiles hears you.
-  - Each bin has one find a round, for whoever gets there first. Bins that somebody built or moved have none, and neither do those of a ship that somebody owns or once owned.
-  - Afterwards you need 5 minutes before the next one.
+  - Усередині нічого не видно, а на відстані до 8 клітинок вас чути.
+  - У кожному сміттєприймачі одна знахідка на раунд. Вона дістанеться першому, хто її знайде. У побудованих або переміщених сміттєприймачах та на кораблях, що зараз належать або колись належали гравцеві, знахідок немає.
+  - Перед наступною спробою потрібно зачекати 5 хвилин.
