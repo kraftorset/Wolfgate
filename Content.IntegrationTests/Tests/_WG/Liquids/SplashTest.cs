@@ -170,7 +170,7 @@ public sealed class SplashTest
             Assert.That(em.GetComponent<WGCoatingComponent>(victim).Visible.Finish, Is.EqualTo(WGFinish.Acid));
             var examine = new ExaminedEvent(new FormattedMessage(), victim, user, true, false);
             em.EventBus.RaiseLocalEvent(victim, examine);
-            Assert.That(examine.GetTotalMessage().ToString(), Does.Contain("Acid is bubbling"));
+            Assert.That(examine.GetTotalMessage().ToString(), Does.Contain("бульбашиться кислота"));
 
             rinsed = Subject(4);
             removed = Subject(5);
@@ -941,16 +941,16 @@ public sealed class SplashTest
             Assert.That(solutions.TryGetSolution(cleaner, "spray", out _, out var mix));
             var coats = server.System<WGCoatingSystem>();
             coats.Stain(wearer, Color.Red, WGFinish.Blood, 1f);
-            Assert.That(Examine(wearer), Does.Contain("soaked in blood"));
-            Assert.That(Examine(coat), Does.Contain("soaked in blood"));
-            Assert.That(Examine(wearer, false), Does.Not.Contain("soaked in blood"));
+            Assert.That(Examine(wearer), Does.Contain("у рідині «кров»"));
+            Assert.That(Examine(coat), Does.Contain("у рідині «кров»"));
+            Assert.That(Examine(wearer, false), Does.Not.Contain("у рідині «кров»"));
             var click = new AfterInteractEvent(wearer, cleaner, wearer, pos.Offset(new Vector2(0.25f, 0f)), true);
             em.EventBus.RaiseLocalEvent(cleaner, click);
             Assert.That(click.Handled);
             Assert.That(mix!.Volume.Float(), Is.EqualTo(90f));
             Assert.That(em.HasComponent<WGCoatingComponent>(wearer), Is.False);
             Assert.That(em.HasComponent<WGCoatingComponent>(coat), Is.False);
-            Assert.That(Examine(wearer), Does.Not.Contain("soaked in blood"));
+            Assert.That(Examine(wearer), Does.Not.Contain("у рідині «кров»"));
             em.EventBus.RaiseLocalEvent(cleaner, new UseInHandEvent(wearer));
             Assert.That(mix.Volume.Float(), Is.EqualTo(90f), "Cooldown should prevent a second dose.");
 
@@ -963,8 +963,8 @@ public sealed class SplashTest
             for (var i = 0; i < 3; i++)
                 reactive.DoEntityReaction(wearer, new Solution("Ethanol", 10), ReactionMethod.Touch);
             Assert.That(em.GetComponent<WGCoatingComponent>(coat).Visible.Coverage, Is.LessThan(0.3f));
-            Assert.That(Examine(wearer), Does.Contain("damp with alcohol"));
-            Assert.That(Examine(coat), Does.Contain("damp with alcohol"));
+            Assert.That(Examine(wearer), Does.Contain("краплі рідини «спирт»"));
+            Assert.That(Examine(coat), Does.Contain("краплі рідини «спирт»"));
         });
         await pair.RunSeconds(12);
         await server.WaitAssertion(() =>

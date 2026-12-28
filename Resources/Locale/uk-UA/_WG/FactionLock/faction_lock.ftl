@@ -1,30 +1,30 @@
-wg-faction-lock-disallowed = Locked to {$locked}; this character cannot join {$attempted} (civilian factions remain open).
-wg-faction-lock-disallowed-command = Locked to {$locked}; this character can work on Caelestinus, but cannot hold one of its command posts.
-wg-faction-lock-locked-chat = This character is now locked to {$faction}. They may still join civilian factions (Vagrant, Caelestinus), except for the command posts of Caelestinus. An admin can reset the lock.
+wg-faction-lock-disallowed = Персонаж має фракційну прив’язку: {$locked}. Вступити до фракції «{$attempted}» не вийде. Цивільні фракції доступні.
+wg-faction-lock-disallowed-command = Персонаж має фракційну прив’язку: {$locked}. Він може працювати на Келестінусі, але не на командних посадах.
+wg-faction-lock-locked-chat = Персонажа прив’язано до фракції «{$faction}». Цивільні фракції («Волоцюги» й Келестінус) залишаються доступними, крім командних посад Келестінуса. Адміністратор може зняти прив’язку.
 
-wg-faction-lock-warning-title = Faction lock
+wg-faction-lock-warning-title = Фракційна прив’язка
 wg-faction-lock-warning-body = { $count ->
-    [one] {$character} has no faction lock. If you spawn as this job, the game locks the character to the faction of the job:
-   *[other] {$character} has no faction lock. Your job preferences include these faction jobs. If you spawn as one of these jobs, the game locks the character to the faction of that job:
+    [1] Персонаж «{$character}» ще не має фракційної прив’язки. Якщо ви почнете гру на цій посаді, його буде прив’язано до її фракції:
+   *[other] Персонаж «{$character}» ще не має фракційної прив’язки. Нижче наведено вибрані фракційні посади. Якщо почнете гру на одній із них, персонажа буде прив’язано до фракції цієї посади:
 }
 wg-faction-lock-warning-entry = - {$job} ({$faction})
-wg-faction-lock-warning-consequence = When the character has a lock, the character can only spawn as jobs of that faction, its allies, or civilian factions (Vagrant, Caelestinus). The character cannot hold the command posts of Caelestinus, such as Overseer. Only an admin can remove the lock.
-wg-faction-lock-warning-confirm = Continue and lock
-wg-faction-lock-warning-cancel = Cancel
+wg-faction-lock-warning-consequence = Після прив’язки персонаж може починати гру на посадах своєї фракції, її союзників або цивільних фракцій («Волоцюги» й Келестінус). Командні посади Келестінуса, зокрема посада наглядача, будуть недоступні. Зняти прив’язку може лише адміністратор.
+wg-faction-lock-warning-confirm = Продовжити й підтвердити прив’язку
+wg-faction-lock-warning-cancel = Скасувати
 
-wg-faction-lock-cmd-get-desc = Shows a player's per-character faction locks.
-wg-faction-lock-cmd-get-help = Usage: factionlock_get <player> [slot]
-wg-faction-lock-cmd-reset-desc = Clears a character's faction lock so they may join another faction.
-wg-faction-lock-cmd-reset-help = Usage: factionlock_reset <player> <slot>
-wg-faction-lock-cmd-set-desc = Sets a character's faction lock to a non-civilian faction id (e.g. TSF, PDV, MMC, TheViperGroup, USSP, WGAsf).
-wg-faction-lock-cmd-set-help = Usage: factionlock_set <player> <slot> <faction>
+wg-faction-lock-cmd-get-desc = Показує фракційні прив’язки персонажів гравця.
+wg-faction-lock-cmd-get-help = Використання: factionlock_get <гравець> [комірка]
+wg-faction-lock-cmd-reset-desc = Знімає фракційну прив’язку персонажа, щоб він міг вступити до іншої фракції.
+wg-faction-lock-cmd-reset-help = Використання: factionlock_reset <гравець> <комірка>
+wg-faction-lock-cmd-set-desc = Прив’язує персонажа до нецивільної фракції за її ідентифікатором (наприклад TSF, PDV, MMC, TheViperGroup, USSP, WGAsf).
+wg-faction-lock-cmd-set-help = Використання: factionlock_set <гравець> <комірка> <фракція>
 
-wg-faction-lock-cmd-player-not-found = Player '{$player}' not found.
-wg-faction-lock-cmd-invalid-slot = Slot '{$slot}' must be a non-negative integer.
-wg-faction-lock-cmd-slot-not-found = No character found in slot {$slot}.
-wg-faction-lock-cmd-invalid-faction = '{$faction}' is not a lockable faction id.
-wg-faction-lock-cmd-none = No faction locks recorded for {$player}.
-wg-faction-lock-cmd-entry = Slot {$slot} ({$name}): {$faction}
-wg-faction-lock-cmd-unlocked = Slot {$slot} ({$name}): unlocked
-wg-faction-lock-cmd-cleared = Cleared faction lock for {$player} slot {$slot} ({$name}).
-wg-faction-lock-cmd-set = Set faction lock for {$player} slot {$slot} ({$name}) to {$faction}.
+wg-faction-lock-cmd-player-not-found = Гравця «{$player}» не знайдено.
+wg-faction-lock-cmd-invalid-slot = Номер комірки «{$slot}» має бути невід’ємним цілим числом.
+wg-faction-lock-cmd-slot-not-found = У комірці {$slot} немає персонажа.
+wg-faction-lock-cmd-invalid-faction = До фракції «{$faction}» не можна прив’язати персонажа.
+wg-faction-lock-cmd-none = Гравець «{$player}» не має фракційних прив’язок.
+wg-faction-lock-cmd-entry = Комірка {$slot} ({$name}): {$faction}
+wg-faction-lock-cmd-unlocked = Комірка {$slot} ({$name}): без прив’язки
+wg-faction-lock-cmd-cleared = Знято фракційну прив’язку гравця «{$player}» у комірці {$slot} ({$name}).
+wg-faction-lock-cmd-set = Гравець «{$player}», комірка {$slot} ({$name}): встановлено прив’язку до фракції «{$faction}».

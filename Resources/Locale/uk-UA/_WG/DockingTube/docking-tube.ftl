@@ -1,63 +1,67 @@
-tiles-wg-docking-tube = umbilical floor
-wg-docking-tube-port-label = Umbilical
+tiles-wg-docking-tube = підлога стикувального переходу
+wg-docking-tube-port-label = Перехід
 
-wg-docking-tube-verb-extend = Extend Passage
-wg-docking-tube-verb-retract = Retract Passage
+wg-docking-tube-verb-extend = Висунути перехід
+wg-docking-tube-verb-retract = Втягнути перехід
 
-wg-docking-tube-extending = The passage starts to extend.
-wg-docking-tube-stopped-short = The passage stops after { $tiles ->
-    [one] one tile
-   *[other] {$tiles} tiles
-}: {$what} is in the way.
-wg-docking-tube-out = The passage is out and holds air. The hatch can be opened.
-wg-docking-tube-out-thin = The passage is out, but its air is too thin to breathe.
-wg-docking-tube-retracting = The passage starts to retract.
-wg-docking-tube-stowed = The passage is in.
-wg-docking-tube-repaired = The passage is welded back in.
+wg-docking-tube-extending = Перехід починає висуватися.
+wg-docking-tube-stopped-short = Перехід висунувся на { $tiles ->
+    [one] {$tiles} клітинку
+    [few] {$tiles} клітинки
+    [many] {$tiles} клітинок
+   *[other] {$tiles} клітинки
+}. На шляху перешкода: {$what}.
+wg-docking-tube-out = Перехід висунуто. Він утримує повітря, тож люк можна відчинити.
+wg-docking-tube-out-thin = Перехід висунуто, але повітря в ньому надто розріджене для дихання.
+wg-docking-tube-retracting = Перехід починає втягуватися.
+wg-docking-tube-stowed = Перехід втягнуто.
+wg-docking-tube-repaired = Перехід відновлено зварюванням.
 
-wg-docking-tube-blocked = The passage can't extend: {$what} is in the way.
-wg-docking-tube-what-own-hull = this ship's own hull
-wg-docking-tube-what-other-hull = another hull
-wg-docking-tube-what-asteroid = an asteroid
-wg-docking-tube-what-stuck = {$what}, which has nowhere to go,
+wg-docking-tube-blocked = Перехід не може висунутися. На шляху перешкода: {$what}.
+wg-docking-tube-what-own-hull = корпус цього корабля
+wg-docking-tube-what-other-hull = інший корпус
+wg-docking-tube-what-asteroid = астероїд
+wg-docking-tube-what-stuck = {$what} (немає куди посунути)
 
-wg-docking-tube-refuse-already-out = The passage is already out.
-wg-docking-tube-refuse-not-out = The passage is in, or on its way in.
-wg-docking-tube-refuse-torn = The passage is torn. Weld the housing first.
-wg-docking-tube-refuse-power = The housing has no power.
-wg-docking-tube-refuse-unbolted = The housing has to be bolted into a hull.
-wg-docking-tube-refuse-planet = The passage only extends in space.
-wg-docking-tube-refuse-jump = The passage can't extend during a jump.
-wg-docking-tube-refuse-protected = Nothing can be extended from this hull.
-wg-docking-tube-refuse-hatch = The hatch isn't shut. Something may be standing in it.
-wg-docking-tube-refuse-leaking = The passage is torn and about to go.
-wg-docking-tube-refuse-docked = The passage is docked. Undock it first.
-wg-docking-tube-refuse-inside = The passage can't retract: {$what} is inside.
-wg-docking-tube-refuse-built-on = The passage can't retract: someone built onto it.
-wg-docking-tube-refuse-unanchor = Retract the passage first.
-wg-docking-tube-refuse-panel = Close the maintenance panel first.
-wg-docking-tube-refuse-panel-out = The panel stays shut while the passage is out.
-wg-docking-tube-retract-stopped = The passage stops retracting and goes back out: {$what} is inside.
-wg-docking-tube-refuse-hop = Retract the docking umbilical first.
-wg-docking-tube-hatch-locked = The hatch stays shut until the passage is out.
+wg-docking-tube-refuse-already-out = Перехід уже висунуто.
+wg-docking-tube-refuse-not-out = Перехід уже втягнуто або він ще втягується.
+wg-docking-tube-refuse-torn = Перехід пошкоджено. Спершу заваріть корпус перехідника.
+wg-docking-tube-refuse-power = Корпус перехідника знеструмлено.
+wg-docking-tube-refuse-unbolted = Корпус перехідника треба закріпити на кораблі.
+wg-docking-tube-refuse-planet = Перехід можна висунути тільки в космосі.
+wg-docking-tube-refuse-jump = Під час стрибка висунути перехід неможливо.
+wg-docking-tube-refuse-protected = Із цього корпусу нічого не можна висунути.
+wg-docking-tube-refuse-hatch = Люк не зачинено. Можливо, щось заважає йому зачинитися.
+wg-docking-tube-refuse-leaking = Перехід пошкоджено. Він ось-ось відірветься.
+wg-docking-tube-refuse-docked = Перехід пристиковано. Спершу відстикуйте його.
+wg-docking-tube-refuse-inside = Перехід не може втягнутися. Усередині є перешкода: {$what}.
+wg-docking-tube-refuse-built-on = Перехід не може втягнутися. На ньому щось збудовано.
+wg-docking-tube-refuse-unanchor = Спершу втягніть перехід.
+wg-docking-tube-refuse-panel = Спершу закрийте службову панель.
+wg-docking-tube-refuse-panel-out = Службова панель заблокована, поки перехід висунуто.
+wg-docking-tube-retract-stopped = Перехід припиняє втягуватися й знову висувається. Усередині є перешкода: {$what}.
+wg-docking-tube-refuse-hop = Спершу втягніть стикувальний перехід.
+wg-docking-tube-hatch-locked = Люк заблоковано, поки перехід не висунуто.
 
-wg-docking-tube-jump-in = The ship is about to jump. The passage casts off and retracts.
-wg-docking-tube-warn-jump = A jump is about to tear the passage off! Get out!
-wg-docking-tube-warn-pull = The passage creaks and stretches. It is about to tear!
-wg-docking-tube-torn-hit = The passage is torn open!
-wg-docking-tube-torn-pull = The ships pull the passage apart!
-wg-docking-tube-torn-jump = The jump tears the passage off!
-wg-docking-tube-leaking = The passage is coming apart! Open the hatch or the port by hand. You have { $seconds ->
-    [one] one second
-   *[other] {$seconds} seconds
+wg-docking-tube-jump-in = Корабель ось-ось стрибне. Перехід відстикується й утягнеться.
+wg-docking-tube-warn-jump = Стрибок ось-ось відірве перехід! Вибирайтеся!
+wg-docking-tube-warn-pull = Перехід скрипить і розтягується. Він ось-ось розірветься!
+wg-docking-tube-torn-hit = Перехід розірвано!
+wg-docking-tube-torn-pull = Кораблі розривають перехід!
+wg-docking-tube-torn-jump = Стрибок відриває перехід!
+wg-docking-tube-leaking = Перехід руйнується! Відчиніть люк або стикувальний порт вручну. Залишилося { $seconds ->
+    [one] {$seconds} секунда
+    [few] {$seconds} секунди
+    [many] {$seconds} секунд
+   *[other] {$seconds} секунди
 }.
 
-wg-docking-tube-examine-stowed = The passage is [color=lightgray]in[/color].
-wg-docking-tube-examine-moving = The passage is [color=yellow]moving[/color].
-wg-docking-tube-examine-filling = The passage is out and [color=yellow]filling with air[/color].
-wg-docking-tube-examine-out = The passage is [color=lime]out[/color].
-wg-docking-tube-examine-leaking = The passage is [color=red]tearing off[/color].
-wg-docking-tube-examine-torn = Its red lamps are lit and it throws sparks: the passage is [color=red]torn[/color]. It has to be welded before it extends again.
+wg-docking-tube-examine-stowed = Перехід [color=lightgray]втягнуто[/color].
+wg-docking-tube-examine-moving = Перехід [color=yellow]рухається[/color].
+wg-docking-tube-examine-filling = Перехід висунуто. Він [color=yellow]наповнюється повітрям[/color].
+wg-docking-tube-examine-out = Перехід [color=lime]висунуто[/color].
+wg-docking-tube-examine-leaking = Перехід [color=red]ось-ось відірветься[/color].
+wg-docking-tube-examine-torn = Горять червоні лампи й сиплються іскри. Перехід [color=red]розірвано[/color]. Перед наступним висуванням його треба заварити.
 
 wg-docking-tube-stalled = Корпус переходу втратив живлення. Перехід не рухатиметься, доки живлення не відновиться.
 wg-docking-tube-refuse-grip = Перехід зачепився за інший корабель. Спершу від’єднайте його.
