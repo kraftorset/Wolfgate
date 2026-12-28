@@ -1,20 +1,20 @@
-  # Analysis Console
+  # Консоль аналізу
 
-  The Analysis Console is a device used to interface with artifacts. It can be used to check nodes, their triggers and effects, and extract points.
+  Консоль аналізу призначена для роботи з артефактами. На ній можна переглядати вузли, їхні тригери й ефекти, а також добувати очки.
 
   <Box>
-    <GuideEntityEmbed Entity="ComputerAnalysisConsole" Caption="Analysis Console"/>
+    <GuideEntityEmbed Entity="ComputerAnalysisConsole" Caption="Консоль аналізу"/>
   </Box>
 
-  The console displays detailed information about each node in the artifact’s tree structure. This includes:
-  - **ID:** Unique identifier for use with the Node Scanner.
-  - **Class:** The layer name, nodes on the same layer share it.
-  - **Status:**
-  - *[color=red]Locked[/color]* by default.
-  - *[color=plum]Active[/color]* when first triggered.
-  - *[color=lime]Unlocked[/color]* if a deeper node is reached (prevents manual activations).
-  - **Durability:** Number of manual activations available.
-  - **Effect:** What happens when the node activates or is manually triggered.
-  - **Triggers:** Required actions to unlock the node.
-  - **Server:** Choose the research server where extracted points are sent.
-  - **Extract Points:** Extracts points from nodes unlocked since the last extraction.
+  Консоль показує докладні відомості про кожен вузол у дереві артефакту:
+  - **ID:** унікальний ідентифікатор для сканера вузлів.
+  - **Клас:** назва рівня; вузли на одному рівні мають однаковий клас.
+  - **Стан:**
+  - *[color=red]Заблокований[/color]* — початковий стан.
+  - *[color=plum]Активний[/color]* — після першого спрацювання.
+  - *[color=lime]Відкритий[/color]* — коли відкрито глибший вузол (ручні активації недоступні).
+  - **Міцність:** кількість доступних ручних активацій.
+  - **Ефект:** що відбувається під час активації вузла або його ручного запуску.
+  - **Тригери:** дії, потрібні для відкриття вузла.
+  - **Сервер:** дослідницький сервер, на який надсилати здобуті очки.
+  - **Добути очки:** добуває очки з вузлів, відкритих після останнього добування.

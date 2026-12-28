@@ -1,86 +1,86 @@
 <Document>
-  # Cyborgs
-  Cyborgs are man-machine hybrids, purpose-built by the [textlink="robotics"  link="Robotics"] division of science for various duties across the station. Bound by strictly-followed [color=cyan]silicon laws[/color], they serve the crew unconditionally. [italic](Most of the time.)[italic]
+  # Кіборги
+  Кіборги — людино-машинні гібриди, створені підрозділом [textlink="робототехніки"  link="Robotics"] для різних завдань на станції. Вони неухильно дотримуються [color=cyan]законів кремнію[/color] і беззастережно служать екіпажу. [italic](Здебільшого.)[/italic]
 
-  ## Basic Components
+  ## Основні компоненти
   <Box>
-    <GuideEntityEmbed Entity="CyborgEndoskeleton" Caption="Cyborg Endoskeleton"/>
-    <GuideEntityEmbed Entity="ExosuitFabricator" Caption="Exosuit Fabricator"/>
+    <GuideEntityEmbed Entity="CyborgEndoskeleton" Caption="Ендоскелет кіборга"/>
+    <GuideEntityEmbed Entity="ExosuitFabricator" Caption="Фабрикатор екзокостюмів"/>
   </Box>
-  All cyborgs are built on an endoskeleton, which can be crafted at an [color=#a4885c]Exosuit Fabricator[/color]. Further assembly steps can be followed by [color=#a4885c]examining[/color] the endoskeleton. Once built, further upgrades like additional tools and a longer battery life can be unlocked with modules or improved power cells.
+  Усі кіборги складаються на ендоскелеті, який можна виготовити на [color=#a4885c]фабрикаторі екзокостюмів[/color]. Подальші кроки складання можна побачити, [color=#a4885c]оглянувши[/color] ендоскелет. Після складання кіборга можна покращити, додавши інструменти або встановивши потужнішу батарею.
 
-  Newly built cyborgs need a [color=#a4885c]brain[/color] able to interface with the electronic body. There are two main types, both of which are able to speak independently, should the chassis be decommissioned, exchanged, or otherwise suffer an unscheduled disassembly.
-  - The [color=#a4885c]Man-Machine Interface[/color] or MMI for short, is an apparatus able to facilitate communication between a biological brain and electronic components, enabling those suffering from major workplace accidents to continue serving their crew, long after their body is gone.
-  - The [color=#a4885c]Positronic Brain[/color] is an entirely artificial brain, capable of spontaneous neural activity. The time for the synthetic neurons to descramble can wildly vary, but they allow for the creation of cyborgs without having to extract a brain from a crew member.
+  Для роботи новозбудованому кіборгу потрібен [color=#a4885c]мозок[/color], здатний взаємодіяти з електронним тілом. Є два основні типи мозку. Обидва можуть самостійно говорити, якщо шасі виведуть з експлуатації, замінять або воно зазнає іншої незапланованої розбірки.
+  - [color=#a4885c]Інтерфейс людина-машина[/color], або ІЛМ, забезпечує зв'язок між біологічним мозком і електронними компонентами, дозволяючи постраждалим від серйозних нещасних випадків на роботі продовжувати служити екіпажу навіть після втрати тіла.
+  - [color=#a4885c]Позитронний мозок[/color] — повністю штучний мозок, здатний до спонтанної нейронної активності. Час, потрібний синтетичним нейронам для впорядкування, може сильно різнитися, зате кіборга можна створити без вилучення мозку члена екіпажу.
   <Box>
-    <GuideEntityEmbed Entity="MMIFilled" Caption="Man-Machine Interface"/>
-    <GuideEntityEmbed Entity="PositronicBrain" Caption="Positronic Brain"/>
+    <GuideEntityEmbed Entity="MMIFilled" Caption="Інтерфейс людина-машина"/>
+    <GuideEntityEmbed Entity="PositronicBrain" Caption="Позитронний мозок"/>
   </Box>
-  Both brains can be fabricated without requiring any additional research.
+  Обидва типи мозку можна виготовити без додаткових досліджень.
 
-  ## Cyborg types
-  Once created, a cyborg needs to specialize its chassis to a duty on the station. This determines what modules it starts with, which additional modules can be installed, and what [color=#a4885c]departmental radio channel[/color] it has access to. All cyborgs have access to the [color=#D381C9]Science[/color] and [color=green]station-wide[/color] radio channels, and to [color=#1fb0ff]Trinary[/color] ([color=#1fb0ff]:\][/color]), which IPCs, Synths, Protogens and ship AIs share. All cyborg types have [color=#a4885c]all-access[/color].
+  ## Типи кіборгів
+  Після створення кіборгу потрібно спеціалізувати його шасі для роботи на станції. Від цього залежить, з якими модулями він почне, які додаткові модулі можна встановити та до якого [color=#a4885c]радіоканалу відділу[/color] матиме доступ. Усі кіборги мають доступ до радіоканалів [color=#D381C9]науки[/color] й [color=green]станції[/color], а також до [color=#1fb0ff]триканального[/color] ([color=#1fb0ff]:\][/color]), спільного для IPC, синтів, протогенів і ШІ кораблів. Усі типи кіборгів мають [color=#a4885c]повний доступ[/color].
   <Box>
-    <GuideEntityEmbed Entity="BorgChassisGeneric" Caption="Generic"/>
-    <GuideEntityEmbed Entity="BorgChassisEngineer" Caption="Engineering"/>
-    <GuideEntityEmbed Entity="BorgChassisMining" Caption="Salvage"/>
-    <GuideEntityEmbed Entity="BorgChassisJanitor" Caption="Janitor"/>
-    <GuideEntityEmbed Entity="BorgChassisService" Caption="Service"/>
-    <GuideEntityEmbed Entity="BorgChassisMedical" Caption="Medical"/>
+    <GuideEntityEmbed Entity="BorgChassisGeneric" Caption="Універсальний"/>
+    <GuideEntityEmbed Entity="BorgChassisEngineer" Caption="Інженерний"/>
+    <GuideEntityEmbed Entity="BorgChassisMining" Caption="Утилізатор"/>
+    <GuideEntityEmbed Entity="BorgChassisJanitor" Caption="Прибиральник"/>
+    <GuideEntityEmbed Entity="BorgChassisService" Caption="Сервісний"/>
+    <GuideEntityEmbed Entity="BorgChassisMedical" Caption="Медичний"/>
   </Box>
   <Box>
-    *Examples of various cyborg types*
+    *Приклади різних типів кіборгів*
   </Box>
-  Once a cyborg chassis has been specialized, it cannot be changed. To change types, a new chassis must be constructed. The brain, power cell, and any modules *(if they are compatible with the new chassis)* can be carried over from the old chassis if desired.
+  Спеціалізоване шасі кіборга змінити не можна. Щоб змінити тип, потрібно збудувати нове шасі. За бажанням мозок, батарею та сумісні з новим шасі модулі можна перенести зі старого.
 
-  ## Moving Into an AI Core
-  A cyborg with a mind of its own can right-click an empty AI core and pick [color=#a4885c]Move Into the Core[/color]. After 10 seconds you are that core's AI, and your chassis lies empty where you left it. [color=#a4885c]Return to My Body[/color] takes you back, also from off the ship while the AI can reach your chassis. [Machine Systems](WGMachineSystems) explains the rest.
+  ## Перехід до ядра ШІ
+  Кіборг із власною свідомістю може клацнути правою кнопкою миші на порожньому ядрі ШІ й вибрати [color=#a4885c]Перейти до ядра[/color]. За 10 секунд ви станете ШІ цього ядра, а шасі залишиться там, де ви його покинули. Команда [color=#a4885c]Повернутися до мого тіла[/color] поверне вас назад; це можна зробити й поза кораблем, якщо ШІ має доступ до вашого шасі. Докладніше — у розділі [Системи машин](WGMachineSystems).
 
-  ## Modules
+  ## Модулі
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleTool" Caption="Tool Cyborg Module"/>
-    <GuideEntityEmbed Entity="WGBorgModuleGripper" Caption="Gripper Cyborg Module"/>
+    <GuideEntityEmbed Entity="BorgModuleTool" Caption="Інструментальний модуль кіборга"/>
+    <GuideEntityEmbed Entity="WGBorgModuleGripper" Caption="Модуль-захват кіборга"/>
   </Box>
-  Cyborgs do not have hands, and therefore cannot pick things up like most other players. Instead, their equipment is provided by various [color=#a4885c]modules[/color]. Every cyborg type starts with its own specific set of modules, but additional modules can be inserted as upgrades. These additional modules can be printed at the [color=#a4885c]Exosuit Fabricator[/color].
+  У кіборгів немає рук, тож вони не можуть підбирати предмети, як більшість гравців. Натомість обладнання надають різні [color=#a4885c]модулі[/color]. Кожен тип кіборга починає з власним набором модулів, але додаткові можна встановити як покращення. Їх друкують на [color=#a4885c]фабрикаторі екзокостюмів[/color].
 
-  The [color=#a4885c]gripper module[/color] has four hands that can pick things up and put them down. Two take power cells, cyborg modules, tanks and fuel, reactor parts, flatpacks, PDA cartridges, mech equipment, ship harpoons, tether installers, vehicle keys, licences and parts such as wheels and ammo boxes, safety deposit boxes, hand labelers, AI network devices, and presents and other sealed loot. One takes anything that stacks, such as sheets, machine parts, cash, and coils of rope, tow cable and power cord. One holds an ID card, which opens doors even while the module is put away. An empty hand shows what it takes.
+  У [color=#a4885c]модулі-захваті[/color] чотири руки, якими можна підбирати й класти предмети. Дві беруть батареї, модулі кіборгів, балони й пальне, деталі реактора, пласкі набори, картриджі КПК, обладнання мехів, корабельні гарпуни, установники прив'язки, ключі від транспорту, ліцензії й деталі на кшталт коліс та ящиків із набоями, сейфи, ручні маркувальники, мережеві пристрої ШІ, подарунки й інший запакований трофейний крам. Одна бере предмети, що складаються в стоси: листи, деталі машин, готівку, мотки мотузки, буксирного троса й кабелю живлення. Остання тримає ID-картку, якою можна відчиняти двері, навіть коли модуль прибрано. Порожня рука показує, що саме вона бере.
 
-  Engineering cyborgs also have a [color=#a4885c]construction module[/color]. Its steel, glass, plastic and rods refill from the power cell. It has hands for a circuit board, floor tiles, a flatpack, cyborg parts and brains, a beaker and a construction bag, and an RPED for machine parts. Alt-click the RPED or the bag to empty it onto the floor, which takes a moment.
+  Інженерні кіборги також мають [color=#a4885c]будівельний модуль[/color]. Його запаси сталі, скла, пластику й стрижнів поповнюються від батареї. У ньому є руки для плати, підлогових плиток, плаского набору, деталей кіборгів і мозку, мензурки та будівельної сумки, а також RPED для деталей машин. Клацніть по RPED або сумці середньою кнопкою миші, щоб висипати вміст на підлогу; це займає трохи часу.
 
-  Engineering and salvage cyborgs, and the cyborgs AI ships carry whatever type their AI picks, start with a [color=#a4885c]munitions module[/color]. Its two hands take ship magazines, missiles, torpedoes and shells, to load a gun or an ammo loader. Any other cyborg can have one printed. The medical cyborg's [color=#a4885c]treatment module[/color] has a hand for an implanter.
+  Інженерні й утилізаційні кіборги, а також кіборги кораблів зі штучним інтелектом, починають із [color=#a4885c]модуля боєприпасів[/color] (його тип вибирає ШІ). Дві руки модуля беруть корабельні магазини, ракети, торпеди й снаряди для заряджання гармати або зарядника. Іншим кіборгам такий модуль можна надрукувати. У [color=#a4885c]лікувальному модулі[/color] медичного кіборга є рука для імплантатора.
 
-  A cyborg can fit a module or a power cell into itself. Unlock the chassis, open its panel with a screwdriver, then use the held item on yourself, or right-click one lying next to you and choose [color=#a4885c]Install in Yourself[/color]. It takes five seconds of standing still. A new power cell takes the place of the old one, which ends up in a gripper hand if one is free.
+  Кіборг може встановити модуль або батарею в себе. Розблокуйте шасі, відкрийте панель викруткою, а потім використайте предмет у руці на собі або клацніть правою кнопкою миші по предмету поруч і виберіть [color=#a4885c]Встановити в себе[/color]. Потрібно п'ять секунд стояти нерухомо. Нова батарея замінить стару, яка опиниться в руці-захваті, якщо та вільна.
 
-  A cyborg can also build another one. The construction module's hand for cyborg parts takes the limbs, the flashes, a brain, and the network device that lets an AI use the chassis. The cable and tool modules do the wiring and the screws, and the gripper fits the power cell and extra modules. To work on a finished chassis, unlock it and open its panel, then close and lock it again. An AI can do this too with the cyborg it drives. Print the AI-Cyborg Network Device at an Exosuit Fabricator, an Autolathe or a Salvage Techfab and fit it like a brain, with a power cell. While the new cyborg is on the same ship or station as the AI's core, it shows up in the AI's Remote Devices. Take it over there once, and the AI can reach it away from its core too. An AI drives one cyborg at a time.
+  Кіборг також може збудувати іншого кіборга. Рука будівельного модуля для деталей кіборга бере кінцівки, спалахи, мозок і мережевий пристрій, що дає ШІ змогу керувати шасі. Кабельний та інструментальний модулі виконують монтаж проводів і закручування гвинтів, а захват встановлює батарею та додаткові модулі. Щоб працювати з готовим шасі, розблокуйте його й відкрийте панель, а після роботи закрийте та знову заблокуйте. ШІ може так само працювати з кіборгом, яким керує. Надрукуйте мережевий пристрій «ШІ-кіборг» на фабрикаторі екзокостюмів, автолаті або техфабі утилізаторів та встановіть його разом із батареєю, як мозок. Коли новий кіборг буде на тому самому кораблі чи станції, що й ядро ШІ, він з'явиться у віддалених пристроях ШІ. Один раз перейдіть до нього там — і ШІ зможе діставатися до кіборга навіть далеко від свого ядра. Одночасно ШІ керує лише одним кіборгом.
 
-  You can also buy modules for good in the character creator, on the Cyborg Modules page of the Augments tab. They go into your cyborg at the start of every shift, once you pick its type and as long as it has spare slots. If you start as the AI of a ship, they go into that ship's cyborg when you pick its type. You get one set a shift. You lose a module if it is sold or destroyed, if it is not in your cyborg at the end of the shift, or if your cyborg is dead or someone else is in it then. If the ship is sold with the cyborg aboard, you keep them. Anyone who takes one out of you can sell it for half its price.
+  Модулі також можна придбати назавжди у створювачі персонажа, на сторінці «Модулі кіборга» вкладки покращень. Вони встановлюватимуться на вашого кіборга на початку кожної зміни, щойно ви виберете його тип, якщо є вільні слоти. Якщо ви починаєте як ШІ корабля, модулі встановляться на кіборга цього корабля після вибору типу. За зміну видається один комплект. Ви втрачаєте модуль, якщо його продали чи знищили, якщо наприкінці зміни його немає у вашому кіборгу або якщо кіборг мертвий чи ним керує хтось інший. Якщо корабель продали разом із кіборгом на борту, модулі залишаються у вас. Той, хто витягне модуль із вашого кіборга, зможе продати його за половину ціни.
 
-  Civilian modules can be kept in a [textlink="safety deposit box" link="SafetyDepositBox"]. Hold the box in one loose gripper hand and the module in the other.
+  Цивільні модулі можна зберігати в [textlink="сейфі" link="SafetyDepositBox"]. Візьміть сейф в одну вільну руку-захват, а модуль — в іншу.
 
-  [color=#a4885c]Generic[/color] modules add versatility. They can be fitted into any chassis, granting useful tools such as crowbars, GPS, and the ability to interact with cables. **The generic cyborg chassis can fit up to seven additional modules.**
+  [color=#a4885c]Універсальні[/color] модулі додають різноманітних можливостей. Їх можна встановити на будь-яке шасі, отримавши корисні інструменти на кшталт ломів, GPS і засобів роботи з кабелями. **На універсальне шасі кіборга можна встановити до семи додаткових модулів.**
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleCable" Caption="Cable"/>
+    <GuideEntityEmbed Entity="BorgModuleCable" Caption="Кабелі"/>
     <GuideEntityEmbed Entity="BorgModuleGPS" Caption="GPS"/>
-    <GuideEntityEmbed Entity="BorgModuleFireExtinguisher" Caption="Fire Extinguisher"/>
+    <GuideEntityEmbed Entity="BorgModuleFireExtinguisher" Caption="Вогнегасник"/>
   </Box>
   <Box>
-    *Examples of generic modules*
+    *Приклади універсальних модулів*
   </Box>
 
-  For more specific needs, [color=#a4885c]specialized[/color] modules are available, granting capabilities like scanning anomalies, constructing walls, reviving crew mates, or cleaning a space lube spill. These modules are typically colored with the same palette as the department *(or occupation)* they relate to. These modules *(with exception to [color=#D381C9]science[/color] modules, which can fit any chassis,)* can only be fitted in their associated borg chassis. **The specialized borg chassis, being the engineering, janitorial, service, medical, and mining chassis, can fit up to five additional modules.**
+  Для конкретніших завдань є [color=#a4885c]спеціалізовані[/color] модулі, що дають змогу сканувати аномалії, будувати стіни, оживляти колег або прибирати космічне мастило. Зазвичай їх оформлено в кольорах відповідного відділу *(або професії)*. Такі модулі можна встановлювати лише на відповідні шасі кіборгів *(за винятком модулів [color=#D381C9]науки[/color], які підходять до будь-якого шасі)*. **На спеціалізовані шасі кіборгів — інженерне, прибиральника, сервісне, медичне й утилізаційне — можна встановити до п'яти додаткових модулів.**
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleAnomaly" Caption="Anomaly"/>
+    <GuideEntityEmbed Entity="BorgModuleAnomaly" Caption="Аномалія"/>
     <GuideEntityEmbed Entity="BorgModuleRCD" Caption="RCD"/>
-    <GuideEntityEmbed Entity="BorgModuleMining" Caption="Mining"/>
-    <GuideEntityEmbed Entity="BorgModuleCleaning" Caption="Cleaning"/>
-    <GuideEntityEmbed Entity="BorgModuleService" Caption="Service"/>
-    <GuideEntityEmbed Entity="BorgModuleTreatment" Caption="Treatment"/>
+    <GuideEntityEmbed Entity="BorgModuleMining" Caption="Утилізація"/>
+    <GuideEntityEmbed Entity="BorgModuleCleaning" Caption="Прибирання"/>
+    <GuideEntityEmbed Entity="BorgModuleService" Caption="Сервіс"/>
+    <GuideEntityEmbed Entity="BorgModuleTreatment" Caption="Лікування"/>
   </Box>
   <Box>
-    [italic]Examples of specialized modules. Note the housing and circuit board colors.
+    [italic]Приклади спеціалізованих модулів. Зверніть увагу на кольори корпусів і плат.[/italic]
   </Box>
-  The fire extinguisher and jetpack modules both come with a GPS, a mass scanner and a station map.
+  Модулі вогнегасника й реактивного ранця мають GPS, сканер маси та карту станції.
 
-  Additional modules with advanced or novel capabilities can be acquired through new [textlink="technologies"  link="Technologies"] researched by scientists.
+  Додаткові модулі з просунутими або новими можливостями можна отримати завдяки новим [textlink="технологіям"  link="Technologies"], які досліджують науковці.
 </Document>
 

@@ -1,45 +1,45 @@
 
-  # Xenoarchaeology
+  # Ксеноархеологія
 
-  Xenoarchaeology is a branch of Science focused on researching alien **artifacts**.
+  Ксеноархеологія — напрям науки, що займається дослідженням чужорідних **артефактів**.
 
-  Unlocking their secrets grants research points and reveals strange, potentially useful, or dangerous effects.
+  Розкриття їхніх таємниць дає очки досліджень і відкриває дивні, потенційно корисні або небезпечні ефекти.
 
-  Artifacts can be found by mining asteroids around the sector, bought from miners or salvagers, or assembled from **fragments**.
+  Артефакти можна знайти, видобуваючи ресурси на астероїдах сектору, купити в шахтарів чи утилізаторів або скласти з **уламків**.
 
-  ## Artifacts
+  ## Артефакти
   <Box>
     <GuideEntityEmbed Entity="ComplexXenoArtifact" Caption=""/>
     <GuideEntityEmbed Entity="ComplexXenoArtifactItem" Caption=""/>
   </Box>
 
-  Artifacts contain **nodes** arranged in **layers**.
-  - Unlocking a node unlocks connected nodes on upper layers.
-  - Each node has **triggers**, actions that must be performed near the artifact to unlock a node.
-  - When a node is unlocked, its **effect** will trigger, and the node becomes **[color=plum]Active[/color]**.
-  - Each node has **durability**: the number of times it can be manually activated after being unlocked.
-  - Higher nodes are harder to reach but give more **research points**.
-  - Unlocking all nodes provides no special bonus, but every node yields research points.
+  Артефакти містять **вузли**, розташовані на **рівнях**.
+  - Відкриття вузла відкриває пов'язані вузли на вищих рівнях.
+  - Кожен вузол має **тригери** — дії, які треба виконати біля артефакту, щоб відкрити вузол.
+  - Щойно вузол відкрито, спрацьовує його **ефект**, а сам вузол стає **[color=plum]активним[/color]**.
+  - Кожен вузол має **міцність** — кількість ручних активацій після відкриття.
+  - До вищих вузлів складніше дістатися, але вони дають більше **очок досліджень**.
+  - Відкриття всіх вузлів не дає особливого бонусу, проте кожен вузол приносить очки досліджень.
 
-  ## Equipment
+  ## Обладнання
   <Box>
-    <GuideEntityEmbed Entity="MachineArtifactAnalyzer" Caption="Analyzer"/>
-    <GuideEntityEmbed Entity="ComputerAnalysisConsole" Caption="Analysis Console"/>
-    <GuideEntityEmbed Entity="NodeScanner" Caption="Node Scanner"/>
+    <GuideEntityEmbed Entity="MachineArtifactAnalyzer" Caption="Аналізатор"/>
+    <GuideEntityEmbed Entity="ComputerAnalysisConsole" Caption="Консоль аналізу"/>
+    <GuideEntityEmbed Entity="NodeScanner" Caption="Сканер вузлів"/>
   </Box>
-  - **Artifact Analyzer:** Stationary device that scans artifacts, sending data to the Console.
-  - **[Analysis Console:](AnalysisConsole)** Stationary device that is used to display the node tree. Must be linked to an Analyzer with a multitool.
-  - **Node Scanner:** Small hand-held device. It shows the ID of the node being activated and whether the artifact is ready to trigger, so a scientist can work near the artifact without direct access to the console.
+  - **Аналізатор артефактів:** стаціонарний пристрій, що сканує артефакти й надсилає дані на консоль.
+  - **[Консоль аналізу:](AnalysisConsole)** стаціонарний пристрій для перегляду дерева вузлів. Її потрібно з'єднати з аналізатором за допомогою мультитула.
+  - **Сканер вузлів:** невеликий ручний пристрій. Він показує ID вузла, що активується, і готовність артефакту до спрацювання, щоб науковець міг працювати поруч з артефактом без прямого доступу до консолі.
 
   <Box>
-    <GuideEntityEmbed Entity="CrateArtifactContainer" Caption="Artifact Container"/>
+    <GuideEntityEmbed Entity="CrateArtifactContainer" Caption="Контейнер для артефактів"/>
   </Box>
-  - **Artifact Containers:** Safely store and transports artifacts and prevent nodes from triggering.
+  - **Контейнери для артефактів:** безпечно зберігають і перевозять артефакти та не дають вузлам спрацьовувати.
   <Box>
-    <GuideEntityEmbed Entity="MachineArtifactCrusher" Caption="Crusher"/>
+    <GuideEntityEmbed Entity="MachineArtifactCrusher" Caption="Дробарка"/>
   </Box>
-  - **Artifact Crusher:** Crushes artifacts into fragments. Four fragments can be rebuilt into a new artifact.
+  - **Дробарка артефактів:** дробить артефакти на уламки. З чотирьох уламків можна скласти новий артефакт.
   <Box>
-    <GuideEntityEmbed Entity="ArtifactFragment" Caption="Artifact Fragment"/>
+    <GuideEntityEmbed Entity="ArtifactFragment" Caption="Уламок артефакту"/>
   </Box>
-  - **Artifact Fragment:** Pieces of destroyed artifacts. Four fragments can be rebuilt into a new artifact using the craft menu.
+  - **Уламки артефактів:** частини знищених артефактів. Чотири уламки можна скласти в новий артефакт через меню створення.

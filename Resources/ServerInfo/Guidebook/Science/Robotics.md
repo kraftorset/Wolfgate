@@ -1,62 +1,62 @@
-  # Robotics
-  The science team has the ability to create several unique types of robots to suit the station's needs. In order to begin, you'll want to research [color=#a4885c]Robotics[/color] technology.
+  # Робототехніка
+  Науковці можуть створювати різні типи роботів для потреб станції. Для початку дослідіть технологію [color=#a4885c]робототехніки[/color].
 
-  ## Exosuit Fabricator
+  ## Фабрикатор екзокостюмів
 <Box>
-<GuideEntityEmbed Entity="ExosuitFabricator" Caption="Exosuit Fabricator"/>
+<GuideEntityEmbed Entity="ExosuitFabricator" Caption="Фабрикатор екзокостюмів"/>
 </Box>
-  The [color=#a4885c]Exosuit Fabricator[/color] is where you'll be printing out most of the parts for your creations, such as:
-  - [Cyborg](Cyborgs) limbs
-  - Mech parts and equipment
-  - Proximity sensors
+  У [color=#a4885c]фабрикаторі екзокостюмів[/color] друкують більшість деталей для ваших творінь, зокрема:
+  - кінцівки [Cyborg](Cyborgs)
+  - деталі й обладнання мехів
+  - датчики наближення
 
-  Operating the exosuit fabricator is the same as every other lathe on the station; simply click the fabricator to open the UI, then click the icon for whatever part you want to print.
-  - Are there no recipes? click the [color=#a4885c]sync[/color] button on the UI to check for any new blueprints. If, even then, nothing shows up, you've likely not researched the relevant technology yet!
-  - If a recipe appears grayed-out, it's likely due to a lack of materials. To insert new materials (either [color=#99A3A4]steel[/color], [color=#ECF0F1]plastic[/color], or [color=#AED6F1]glass[/color]), simply click the fabricator while holding said material.
+  Фабрикатор екзокостюмів працює так само, як інші верстати станції: натисніть на нього, щоб відкрити інтерфейс, а потім — на піктограму потрібної деталі.
+  - Немає рецептів? Натисніть кнопку [color=#a4885c]синхронізації[/color] в інтерфейсі, щоб перевірити нові креслення. Якщо й після цього нічого не з'явиться, імовірно, ви ще не дослідили потрібну технологію.
+  - Якщо рецепт неактивний, найімовірніше, бракує матеріалів. Щоб додати [color=#99A3A4]сталь[/color], [color=#ECF0F1]пластик[/color] або [color=#AED6F1]скло[/color], натисніть матеріалом у руці на фабрикатор.
 
-  Every station starts with a full suite of robotics equipment by default, but you can make another fabricator if [color=#a4885c]Robotics[/color] technology is available, which will allow you to make the respective circuit board.
+  На кожній станції вже є повний комплект обладнання для робототехніки. Якщо доступна технологія [color=#a4885c]робототехніки[/color], можна виготовити ще один фабрикатор і його плату.
 
-  ## Bots
+  ## Боти
 <Box>
-<GuideEntityEmbed Entity="MobCleanBot" Caption="Cleanbot"/>
-<GuideEntityEmbed Entity="MobMedibot" Caption="Medibot"/>
+<GuideEntityEmbed Entity="MobCleanBot" Caption="Бот-прибиральник"/>
+<GuideEntityEmbed Entity="MobMedibot" Caption="Медибот"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="MobHonkBot" Caption="Honkbot"/>
-<GuideEntityEmbed Entity="MobMimeBot" Caption="Mimebot"/>
+<GuideEntityEmbed Entity="MobHonkBot" Caption="Бот-гонк"/>
+<GuideEntityEmbed Entity="MobMimeBot" Caption="Бот-мім"/>
 </Box>
-  [color=#a4885c]Bots[/color] are small, simple automata which can perform simple tasks, such as cleaning. They don't use power cells, but are quite fragile. Making these will require parts which can be made at an exosuit fabricator.
+  [color=#a4885c]Боти[/color] — невеликі прості автомати, що виконують нескладні завдання, наприклад прибирання. Вони не використовують батарей, але досить крихкі. Для їх створення потрібні деталі з фабрикатора екзокостюмів.
 
-  To make a bot, open the [color=#a4885c]Construction Menu[/color] and go to the "Utilities" category  (or just search "bot") and you'll have the whole list of recipes. In order to assemble the bot, you must have the parts outlined by the recipe close to you and click [color=#a4885c]Build[/color], after a few seconds your newly created silicon servant should appear at your feet!
+  Щоб створити бота, відкрийте [color=#a4885c]меню конструювання[/color] та перейдіть до категорії "Utilities" (або просто знайдіть "bot"), щоб переглянути рецепти. Для складання покладіть поруч потрібні за рецептом деталі й натисніть [color=#a4885c]Побудувати[/color]. За кілька секунд ваш новий кремнієвий помічник з'явиться біля ніг!
 
-  ## Mechs
+  ## Мехи
 <Box>
 <GuideEntityEmbed Entity="MechRipley" Caption="Ripley APLU"/>
 <GuideEntityEmbed Entity="MechHonker" Caption="H.O.N.K."/>
 <GuideEntityEmbed Entity="MechHamtr" Caption="HAMTR"/>
 <GuideEntityEmbed Entity="MechVim" Caption="Vim"/>
 </Box>
-  [color=#a4885c]Mechs[/color] are giant behemoths of metal designed to carry out a variety of functions respective to their model. They are piloted by players and require power cells to function.
+  [color=#a4885c]Мехи[/color] — величезні металеві машини для різноманітних завдань залежно від моделі. Ними керують гравці, а для роботи потрібні батареї.
 
-  Each mech requires its own unique set of limbs and parts to create. These can be fabricated at the Exosuit Fabricator, the same as any other part, save for the required [color=#a4885c]circuit boards[/color], which are made at a [color=#a4885c]Circuit Board Imprinter[/color], which can normally be found in the [science](Science) department.
+  Для кожного меха потрібен окремий набір кінцівок і деталей. Їх, як і решту деталей, друкують на фабрикаторі екзокостюмів, а потрібні [color=#a4885c]плати[/color] виготовляють на [color=#a4885c]принтері плат[/color], який зазвичай є у відділі [science](Science).
 <Box>
-<GuideEntityEmbed Entity="RipleyCentralElectronics" Caption="Ripley central controls module"/>
+<GuideEntityEmbed Entity="RipleyCentralElectronics" Caption="Центральний модуль керування Ripley"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="RipleyPeripheralsElectronics" Caption="Ripley peripherals control module"/>
+<GuideEntityEmbed Entity="RipleyPeripheralsElectronics" Caption="Модуль периферійного керування Ripley"/>
 </Box>
 
-  For example, both of the circuit boards above are necessary to create a ripley mech, and cannot be used to make any other mech.
+  Наприклад, для створення меха Ripley потрібні обидві плати вище. Для інших мехів вони не підходять.
 
-  To start making a mech, print their harness in the fabricator and insert the limbs, you can [color=#a4885c]examine[/color] it to see how to proceed with construction once all limbs are in place.
-  - Every mech requires some combination of wires, tool usage, and their own unique circuit boards to construct after the chassis has been assembled. Most mechs have two or more unique circuit boards. For example, the [color=#a4885c]Ripley[/color] mech requires a [color=#a4885c]ripley controls module[/color] board and a [color=#a4885c]ripley peripherals module[/color] board.
-  - Mechs require large amounts of material to create - be sure to ask your fellow scientists and cargo personnel for any materials you're missing!
-  - The Vim exosuit requires a pair of borg legs and an EVA helmet, regular or syndicate, then a voice trigger and a power cell.
+  Щоб почати складання меха, надрукуйте його каркас на фабрикаторі та встановіть кінцівки. Коли всі кінцівки на місці, [color=#a4885c]огляньте[/color] каркас, щоб дізнатися подальші кроки.
+  - Після складання шасі для кожного меха потрібне певне поєднання дротів, роботи інструментами й особливих плат. Для більшості мехів потрібні дві або більше окремих плат. Наприклад, меху [color=#a4885c]Ripley[/color] потрібні плати [color=#a4885c]модуля керування Ripley[/color] та [color=#a4885c]модуля периферії Ripley[/color].
+  - Для створення мехів потрібно багато матеріалів — попросіть колег-науковців і працівників вантажного відділу допомогти з тим, чого бракує!
+  - Для екзокостюма Vim потрібні пара ніг кіборга, шолом для роботи у відкритому космосі (звичайний або синдикату), голосовий тригер і батарея.
 
-  ## Equipment
-    A mech is nothing more than an expensive hunk of metal without their exclusive tools. Equipment can be created at the fabricator, the same as any other part.
+  ## Обладнання
+    Без спеціальних інструментів мех — лише дорога купа металу. Обладнання, як і решту деталей, можна виготовити на фабрикаторі.
 <Box>
-<GuideEntityEmbed Entity="MechEquipmentGrabber" Caption="The Hydraulic Clamp, as an example."/>
+<GuideEntityEmbed Entity="MechEquipmentGrabber" Caption="Наприклад, гідравлічний затискач."/>
 </Box>
-  - To install equipment, just click on the mech with the equipment in your hand.
-  - To use equipment, perform the "Cycle Equipment" action until the tool you desire is equipped.
+  - Щоб встановити обладнання, натисніть ним у руці на меха.
+  - Щоб скористатися обладнанням, виконуйте дію "Перемкнути обладнання", доки не виберете потрібний інструмент.

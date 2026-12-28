@@ -1,22 +1,22 @@
-## Anomaly Scanner
+## Сканер аномалій
 
-The Anomaly Scanner is used to gather various information on anomalies. They can be found inside of the lockers in the science department.
+Сканер аномалій збирає різноманітні відомості про аномалії. Їх можна знайти в шафках наукового відділу.
 
 <Box>
 <GuideEntityEmbed Entity="AnomalyScanner"/>
 </Box>
 
-Scanning an anomaly shows the severity, general stability, approximate point output, reactions with particle types, and time until the next pulse. The reaction types, specifically, can be used in conjunction with the A.P.E. to manipulate anomalies.
+Сканування аномалії показує її небезпечність, загальну стабільність, приблизний приріст очок, реакцію на різні типи частинок і час до наступного імпульсу. Знання реакцій можна використати разом з A.P.E., щоб впливати на аномалії.
 
-## Anomaly Vessel
+## Посудина для аномалій
 
-The anomaly vessel is a machine that generates points from anomalies. Use the anomaly scanner on an empty vessel, and the anomaly that was last scanned will be synced with the vessel.
+Посудина для аномалій — машина, що здобуває очки з аномалій. Проскануйте порожню посудину сканером аномалій, щоб прив'язати до неї останню проскановану аномалію.
 
 <Box>
 <GuideEntityEmbed Entity="MachineAnomalyVessel"/>
 </Box>
 
-The amount of points a vessel generates per second is based on the severity, stability, and health of an anomaly. The higher each of these values, the higher the point output will be.
+Кількість очок, яку посудина здобуває за секунду, залежить від небезпечності, стабільності та здоров'я аномалії. Що вищі ці значення, то більше очок вона дає.
 
-Be careful: if an anomaly goes [color=#a4885c]supercritical[/color], the vessel it is linked to will explode. This may damage the station and nearby equipment.
+Будьте обережні: якщо аномалія стане [color=#a4885c]надкритичною[/color], прив'язана до неї посудина вибухне. Це може пошкодити станцію та обладнання поблизу.
 

@@ -1,6 +1,6 @@
-  # Mechs
+  # Мехи
 
-  Industrial Exoskeletons, Powered Armor, and Combat Frames.
+  Промислові екзоскелети, силова броня та бойові платформи.
 
   <Box>
     <GuideEntityEmbed Entity="MechGygax"/>
@@ -12,21 +12,21 @@
   </Box>
 
 
-  Mechs are giant behemoths of metal designed to carry out a variety of functions respective to their model and equipment. They are piloted by players and require power cells to function.
+  Мехи — величезні металеві машини для різноманітних завдань залежно від моделі й обладнання. Ними керують гравці, а для роботи потрібні батареї.
 
-  Each Mech requires its own set of limbs and parts to create. These are fabricated at the [color=lightblue]Exosuit Fabricator[/color], except for the circuit boards which are made at a [color=tan]Circuit Board Imprinter[/color].
+  Для кожного меха потрібен окремий набір кінцівок і деталей. Їх друкують на [color=lightblue]фабрикаторі екзокостюмів[/color], а плати виготовляють на [color=tan]принтері плат[/color].
 
-  Mechs within the same Series may share limbs but use a different chassis. For example, an S2 Mech can be constructed with either a Broadsword or Sabre harness, but both use the Broadsword's limbs. The same is true for their circuit boards.
+  Мехи однієї серії можуть мати спільні кінцівки, але різні шасі. Наприклад, мех S2 можна скласти на каркасі Broadsword або Sabre, але обидва використовують кінцівки Broadsword. Те саме стосується їхніх плат.
 
-  Once you have printed the harness, begin adding the limbs and follow the instructions by examining the under-construction Mech.
+  Надрукувавши каркас, установіть кінцівки й дотримуйтеся інструкцій, оглядаючи мех у процесі складання.
 
-  Once the Mech has finished construction, add whatever equipment you wish to it. Mechs are restricted by their Mounting slots in both capacity and type of equipment that can be mounted. For example, a Ripley cannot mount a RAVAGER-type Plasma Cannon.
+  Після завершення складання встановіть потрібне обладнання. Кількість і тип обладнання обмежені монтажними слотами меха. Наприклад, на Ripley не можна встановити плазмову гармату типу RAVAGER.
 
-  All Mechs operate using their equipped power cell/power cage while in operation. Using equipment and firing weapons induces additional drain. Power cells can be ejected from a mech using a crowbar.
+  Усі мехи працюють від установленої батареї або енергокліті. Використання обладнання й стрільба додатково витрачають заряд. Батарею можна вийняти з меха ломом.
 
-  All Mechs are also easily visible as radar signatures while in space.
+  У космосі всі мехи добре помітні на радарі.
 
-  ##Civilian Mechs
+  ##Цивільні мехи
   <Box>
     <GuideEntityEmbed Entity="MechRipley"/>
     <GuideEntityEmbed Entity="MechRipley2"/>
@@ -36,29 +36,29 @@
     <GuideEntityEmbed Entity="MechHonker"/>
   </Box>
 
-  These mechs can mount either Industrial or Clown equipment, or nothing at all.
+  На ці мехи можна встановлювати промислове або клоунське обладнання, або не встановлювати нічого.
 
- The Ripley, Ripley Mk2, and Clarke are designed for cargo and salvage applications, as their Hydraulic Clamp allows carrying crates, lockers, and many other heavy objects with ease, while the Exosuit Drill and Exosuit Proto-Kinetic Accelerator allow self-defense against ore creatures and expedition fauna.
+ Ripley, Ripley Mk2 і Clarke призначені для вантажних робіт та утилізації. Гідравлічний затискач дає змогу легко переносити ящики, шафки та інші важкі предмети, а бур екзокостюма й протокінетичний прискорювач екзокостюма допоможуть захиститися від рудних істот і фауни експедицій.
 
- The Ripley Mk2 is insulated against space, and can supply its operator with an endless supply of breathable atmosphere. Note that construction of a Ripley Mk2 requires an Exosuit Upgrade Kit.
+ Ripley Mk2 ізольований від космосу й безперервно забезпечує пілота придатною для дихання атмосферою. Для його складання потрібен комплект покращення екзокостюма.
   <Box>
     <GuideEntityEmbed Entity="RipleyUpgradeKit" Caption=""/>
   </Box>
 
-The Clarke has its own construction process, but it is equipped with space insulation, breathable atmosphere, and maneuvering jets for ease of use in space.
+Clarke складається за окремою процедурою, але має космічну ізоляцію, запас придатної для дихання атмосфери та маневрові двигуни для зручної роботи в космосі.
 
 
-  The Hamtr and Vim are made for the use of animals and critters. The Hamtr is only capable of mounting the Small Hydraulic Clamp.
+  Hamtr і Vim призначені для тварин та дрібних істот. На Hamtr можна встановити лише малий гідравлічний затискач.
 
-  The H.O.N.K mech is capable of mounting its associated Clowning implements, such as the Mech Horn, Banana Mortar, and Mousetrap Mortar.
+  На мех H.O.N.K. можна встановлювати клоунські пристрої, як-от меховий гудок, банановий міномет і міномет із мишоловками.
   <Box>
     <GuideEntityEmbed Entity="MechEquipmentHorn"/>
     <GuideEntityEmbed Entity="WeaponMechSpecialBananaMortar"/>
     <GuideEntityEmbed Entity="WeaponMechSpecialMousetrapMortar"/>
   </Box>
 
-##Camera Controls and Other Tricks
-- Mechs currently lock their rotation to the ship/station you enter them on, which will cause you to uncontrollably rotate in space. Press your Camera Reset keybind (Default: Numpad 8) to both reset your camera to point towards true North and unanchor it from the ship.
-- Camera Zoom controls can be used in S2/S4 Mechs to scale how far you can see down to normal zoom, when needed.
-- Mechs standing on a ship's lattice/tiles will survive an FTL jump even while exposed to space.
-- Power Cages can be inserted into Mechs instead of standard Power Cells. These are printable at a Mercenary Techfab or Military-Multipurpose Assembler with the applicable researched technology.
+##Керування камерою та інші хитрощі
+- Зараз мехи прив'язують обертання до корабля чи станції, на якій ви в них сіли, через що в космосі вас може неконтрольовано крутити. Натисніть клавішу скидання камери (за замовчуванням: Num 8), щоб повернути камеру на істинну північ і від'єднати її від корабля.
+- У мехах S2/S4 можна керувати масштабом камери, зменшуючи його до звичайного, коли потрібно.
+- Мехи на решітці чи плитах корабля переживуть стрибок FTL, навіть якщо перебувають у відкритому космосі.
+- Замість звичайних батарей у мехи можна вставити енергокліті. Їх можна надрукувати на найманському техфабі або військовому багатофункціональному складальнику, якщо досліджено відповідну технологію.

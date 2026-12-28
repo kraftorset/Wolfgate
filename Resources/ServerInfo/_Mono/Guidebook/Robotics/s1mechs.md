@@ -1,8 +1,8 @@
-#Series 1 Combat Mechs
+#Бойові мехи серії 1
 
-  The cheapest and most frequently deployed Mechs, most often used as a suit of Powered Armor for infantry conflicts and boarding actions.
+  Найдешевші й найчастіше розгорнуті мехи, які зазвичай використовують як силову броню в боях піхоти та під час абордажу.
 
-  All S1 Mechs are space insulated, provide breathable atmosphere, and have maneuvering jets.
+  Усі мехи S1 мають космічну ізоляцію, забезпечують придатну для дихання атмосферу й оснащені маневровими двигунами.
 
   <Box>
     <GuideEntityEmbed Entity="MechGygax"/>
@@ -11,47 +11,47 @@
 
 ##Gygax
 
-The Gygax is a fast, lightly-armored strike platform. It is vulnerable to handheld weaponry, but provides its operator protection from common combat injuries.
+Gygax — швидка ударна платформа з легким бронюванням. Вразлива до ручної зброї, але захищає пілота від типових бойових поранень.
 
 ##Durand
 
-The Durand is a slow, lumbering, heavily armored tank. It is vulnerable to concentrated fire but is durable enough to walk off injuries that would disable or destroy a Gygax.
+Durand — повільний, неповороткий, важкоброньований танк. Він вразливий до зосередженого вогню, але достатньо міцний, щоб витримати ураження, які вивели б з ладу або знищили Gygax.
 
-##Weaponry
+##Озброєння
   <Box>
     <GuideEntityEmbed Entity="WeaponMechCombatUltraRifle"/>
     <GuideEntityEmbed Entity="WeaponMechCombatShotgun" Caption="LBX AC-10"/>
     <GuideEntityEmbed Entity="WeaponMechCombatShotgunIncendiary"/>
     <GuideEntityEmbed Entity="WeaponMechCombatMissileRack8"/>
   </Box>
- - The Ultra AC-2 is a highly accurate light machine gun.
- - The LBX AC-10 is a light automatic shotgun that fires standard 12-guage buckshot.
- - The FNX-99 Hades Carbine is a light automatic shotgun that fires 12-gauge incendiary shells.
- - The SRM-8 Light Missile Rack is a self-loading unguided rocket launcher useful for breaching airlock doors.
+ - Ultra AC-2 — легкий кулемет із високою точністю.
+ - LBX AC-10 — легка автоматична рушниця, що стріляє звичайним картечним набоєм 12-го калібру.
+ - Карабін FNX-99 Hades — легка автоматична рушниця, що стріляє запалювальними набоями 12-го калібру.
+ - Легка ракетна установка SRM-8 — самозарядна некерована ракетна установка, корисна для прориву шлюзових дверей.
   <Box>
     <GuideEntityEmbed Entity="WeaponMechCombatDisabler"/>
     <GuideEntityEmbed Entity="WeaponMechCombatFlashbangLauncher"/>
   </Box>
-  - The CH-PD Disabler is a mech-mounted varient of the standard handheld Disabler.
-  - The SGL-6 Flashbang Launcher does exactly what you would expect, for a surprisingly low cost.
+  - CH-PD Disabler — встановлений на меху варіант звичайного ручного дизейблера.
+  - Гранатомет SGL-6 робить саме те, чого можна очікувати, і коштує на диво мало.
   <Box>
     <GuideEntityEmbed Entity="WeaponMechCombatFiredartLaser"/>
     <GuideEntityEmbed Entity="WeaponMechCombatSolarisLaser"/>
     <GuideEntityEmbed Entity="WeaponMechCombatImmolationGun"/>
   </Box>
-  - The CH-PS Firedart is the mech-mounted equivalent to a Makeshift Laser Pistol.
-  - The CH-LC Solaris is equivalent to a standard Laser Rifle.
-  - The ZFI Immolation Beam Gun is equivalent to a Laser Cannon.
+  - CH-PS Firedart — встановлений на меху аналог саморобного лазерного пістолета.
+  - CH-LC Solaris — аналог стандартної лазерної гвинтівки.
+  - Променева гармата ZFI Immolation — аналог лазерної гармати.
 
 
-##Syndicate Mechs
+##Мехи синдикату
 
-The [color=crimson]Syndicate[/color] created variations of the standard powered armor Mechs which were provided to Nuclear Operatives in their station-destroying operations. These can still rarely be found deployed in the Colossus Sector.
+ [color=crimson]Синдикат[/color] створив варіанти стандартних мехів-силової броні для ядерних оперативників у їхніх операціях зі знищення станцій. Зараз їх зрідка можна зустріти в секторі Колос.
 
   <Box>
     <GuideEntityEmbed Entity="MechGygaxSyndie"/>
     <GuideEntityEmbed Entity="MechMaulerSyndie"/>
   </Box>
 
-  These mechs are invariably better than the standard-issue versions, featuring significant improvements to armor plating and an expanded equipment capacity.
+  Ці мехи незмінно кращі за штатні моделі: вони мають значно посилене бронювання й більше місця для обладнання.
 

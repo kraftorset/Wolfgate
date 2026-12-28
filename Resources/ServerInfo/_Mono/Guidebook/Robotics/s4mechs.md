@@ -1,8 +1,8 @@
-  # Series 4 Combat Mechs
+  # Бойові мехи серії 4
 
- The very expensive finale to the Mechanized lineup in the Colossus Sector, S4 Mechs are exclusively usable in microgravity and mount weapons intended for use against ships.
+ Дуже дорогі мехи S4 — вершина механізованої лінійки сектору Колос. Вони призначені виключно для мікрогравітації та оснащуються зброєю проти кораблів.
 
- All S4 Mechs are space insulated, provide breathable atmosphere, and have maneuvering jets. They also all possess improved ocular processors and radar modules, allowing their operators to see further both visually and on the scanner.
+ Усі мехи S4 мають космічну ізоляцію, забезпечують придатну для дихання атмосферу й обладнані маневровими двигунами. Також у них удосконалені зорові процесори й радарні модулі, що дають пілотам змогу бачити далі як візуально, так і на сканері.
 
   <Box>
     <GuideEntityEmbed Entity="AFFlail" Scale="0.9"/>
@@ -12,35 +12,35 @@
 
 ##Flail
 
- The Flail is an extremely durable, very fast Armored Frame capable of fighting military-grade ships.
+ Flail — надзвичайно міцна й дуже швидка броньована платформа, здатна битися з військовими кораблями.
 
 ##Mace
 
- The Mace is a variant of the Flail that sacrifices half its Armor and all but one of its weapon mounts to go even faster.
+ Mace — варіант Flail, що втратив половину броні та всі кріплення зброї, крім одного, заради ще більшої швидкості.
 
 ##Spyglass
 
- The Spyglass is an EWAR variant of the Flail, which sacrifices Armor, Speed, and can only mount "Light" mech weapons in exchange for the ability to also mount EWAR modules.
+ Spyglass — варіант Flail для радіоелектронної боротьби. Він має менше броні й швидкості та підтримує лише "легку" зброю мехів, зате може встановлювати модулі РЕБ.
 
 
-##Heavy Mech Weapons
- All Heavy Mech weapons are incapable of operating while under Gravity.
+##Важка зброя мехів
+ Важка зброя мехів не працює під дією гравітації.
   <Box>
     <GuideEntityEmbed Entity="HeavyMechCannon" Caption="Metronome 220mm"/>
     <GuideEntityEmbed Entity="HeavyMechProjector" Caption="Ravager Plasma Cannon"/>
     <GuideEntityEmbed Entity="HeavyMechRPG" Caption="R-3 Bazooka"/>
   </Box>
- - The Metronome 220mm Heavy Burst Cannon is a mostly-accurate 3-round burst, long range autocannon. Max Range: ~800m.
- - The Ravager-type Plasma Cannon is an *extremely* damaging ship-destroying automatic cannon. Max Range: ~550m.
- - The R-3 Bazooka is a very slow firing short-ranged missile launcher with minimal target tracking. Max Range: ~256m.
+ - Важка скорострільна гармата Metronome 220 мм — довгобійна автоматична гармата, що стріляє чергами по три снаряди й має досить високу точність. Макс. дальність: ~800 м.
+ - Плазмова гармата типу Ravager — *надзвичайно* руйнівна автоматична гармата для знищення кораблів. Макс. дальність: ~550 м.
+ - Базука R-3 — повільна короткодійна ракетна установка з мінімальним наведенням на ціль. Макс. дальність: ~256 м.
 
-##EWAR Modules
- Electronic Warfare modules provide screening to other Mechs and small ships by emitting radar signatures that interfere with targeting.
+##Модулі РЕБ
+ Модулі радіоелектронної боротьби захищають інші мехи й малі кораблі, створюючи радарні сигнатури, що заважають наведенню.
 
   <Box>
     <GuideEntityEmbed Entity="EWACMechaJammer"/>
     <GuideEntityEmbed Entity="EWACMechaFlares"/>
   </Box>
-  - The E-58 "Blanket" Jammer launches a radar emitter producing a 40m radius radar jamming "blanket", somewhat obscuring Mechs and projectiles from radar observation.
-  - The E-58 "Spark" Jammer launches a series of small emitters that are visible from radar observation.
+  - Глушник E-58 "Blanket" запускає радарний випромінювач, що створює "ковдру" радіоперешкод радіусом 40 м і частково приховує мехи та снаряди від радарів.
+  - Глушник E-58 "Spark" запускає кілька малих випромінювачів, помітних на радарах.
 

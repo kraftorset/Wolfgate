@@ -1,18 +1,18 @@
-# Technologies
+# Технології
 
-All technologies have a cost and a tier requirement in order to be researched. Unlocking them adds a variety of recipes that can be printed at various lathes.
+Для дослідження кожної технології потрібні очки досліджень і відповідний рівень. Відкриття технології додає рецепти, за якими можна друкувати на різних верстатах.
 
-The different technologies and their respective discipline are listed below.
+Нижче наведено технології та відповідні їм напрями.
 
-## Industrial
+## Промисловий
 <GuideTechDisciplineEmbed Discipline="Industrial"/>
 
-## Arsenal
+## Арсенал
 <GuideTechDisciplineEmbed Discipline="Arsenal"/>
 
-## Experimental
+## Експериментальний
 <GuideTechDisciplineEmbed Discipline="Experimental"/>
 
-## Civilian Services
+## Цивільні служби
 <GuideTechDisciplineEmbed Discipline="CivilianServices"/>
 

@@ -1,39 +1,39 @@
-# Anomalous Research
+# Дослідження аномалій
 
-Anomalous Research is a subdepartment of Science focused around the containment and manipulation of various unique anomalies.
+Дослідження аномалій — підрозділ науки, що займається стримуванням і вивченням різноманітних унікальних аномалій.
 
-## Equipment
+## Обладнання
 <Box>
 <GuideEntityEmbed Entity="AnomalyScanner"/>
 <GuideEntityEmbed Entity="MachineAnomalyVessel"/>
 <GuideEntityEmbed Entity="MachineAPE"/>
 </Box>
 
-Scanners, vessels, and A.P.E.s are all used in the containment and observation of anomalies.
+Сканери, посудини та A.P.E. використовують для стримування й спостереження за аномаліями.
 
 <Box>
 <GuideEntityEmbed Entity="MachineAnomalyGenerator"/>
 </Box>
 
-The anomaly generator can produce a random anomaly somewhere on the station at the cost of bananium.
+Генератор аномалій може створити випадкову аномалію десь на станції за бананіум.
 
-## Anomalies
-Anomalies are static objects that appear on the station. They cannot be moved, and must be worked around, no matter their location.
+## Аномалії
+Аномалії — нерухомі об'єкти, що з'являються на станції. Перемістити їх не можна, тож доведеться працювати довкола них незалежно від місця появи.
 
 <Box>
 <GuideEntityEmbed Entity="AnomalyPyroclastic"/>
 </Box>
 
-Each anomaly has three main stats, two of which can be seen in anomaly scans:
+Кожна аномалія має три основні характеристики, дві з яких видно під час сканування:
 
-- [color=#a4885c]Severity:[/color] This is a numerical value corresponding to the danger of an anomaly.
-- [color=#a4885c]Stability:[/color] Shown as either decaying, stable, or growing; this is how frequently and widespread the effects will be.
-- [color=#a4885c]Health:[/color] Health is a hidden stat. It decreases when you use [color=#a4885c]containment particles[/color] on an anomaly. If you use too many, the anomaly will disappear.
+- [color=#a4885c]Небезпечність:[/color] числове значення, що показує рівень небезпеки аномалії.
+- [color=#a4885c]Стабільність:[/color] буває спадною, стабільною або зростаючою; від неї залежить частота й масштаб ефектів.
+- [color=#a4885c]Здоров'я:[/color] прихована характеристика. Зменшується, коли влучати в аномалію [color=#a4885c]частинками стримування[/color]. Якщо використати їх забагато, аномалія зникне.
 
-## Pulses and Supercritical Events
-The most dangerous effects of anomalies are seen during [color=#a4885c]pulses[/color] and [color=#a4885c]supercritical events[/color].
+## Імпульси й надкритичні події
+Найнебезпечніші ефекти аномалій виникають під час [color=#a4885c]імпульсів[/color] і [color=#a4885c]надкритичних подій[/color].
 
-Pulses are semi-regular bursts of anomalous effects. They're moderately dangerous, scaling with both the severity and stability of an anomaly.
+Імпульси — періодичні сплески аномальних ефектів. Вони помірно небезпечні; їхня сила залежить від небезпечності та стабільності аномалії.
 
-Supercritical events are only seen if an anomaly reaches 100% severity. If this happens, the anomaly will swell before disappearing into a catastrophic event. These should be avoided at all costs!
+Надкритична подія стається, лише якщо небезпечність аномалії сягає 100%. Тоді аномалія розростається, а потім зникає, спричинивши катастрофу. За будь-яку ціну не допускайте цього!
 

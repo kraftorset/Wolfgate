@@ -1,19 +1,18 @@
 # A.P.E.
 
-The Anomalous Particle Emitter is a machine used to interface with anomalies. It is the primary way of manipulating the stats of an anomaly.
+Аномальний випромінювач частинок — машина для взаємодії з аномаліями. Це основний засіб керування характеристиками аномалії.
 
 <Box>
 <GuideEntityEmbed Entity="MachineAPE"/>
 </Box>
 
-The A.P.E. can shoot four different kinds of anomalous particles: Delta, Epsilon, Sigma and Zeta. Each particle type has certain effects:
+A.P.E. може випускати чотири типи аномальних частинок: Delta, Epsilon, Sigma і Zeta. Кожен тип частинок має певний ефект:
 
-- [color=crimson]Danger:[/color] Increases the severity of an anomaly.
-- [color=plum]Unstable:[/color] Increases the instability of an anomaly.
-- [color=goldenrod]Containment:[/color] Increases anomaly stability at the cost of its health - if an anomaly is struck by too many containment particles, it will collapse, leaving behind an anomaly core.
-- [color=#6b75fa]Transformation:[/color] Increases anomaly severity with a chance of changing its behavior.
+- [color=crimson]Небезпека:[/color] підвищує небезпечність аномалії.
+- [color=plum]Нестабільність:[/color] підвищує нестабільність аномалії.
+- [color=goldenrod]Стримування:[/color] підвищує стабільність аномалії ціною її здоров'я. Якщо влучити в аномалію надто великою кількістю частинок стримування, вона зникне, залишивши ядро аномалії.
+- [color=#6b75fa]Перетворення:[/color] підвищує небезпечність аномалії та може змінити її поведінку.
 
-Which particle type corresponds to each effect is unique and can be learned by scanning the anomaly.
+Тип частинок, що відповідає кожному ефекту, визначається окремо для кожної аномалії. Його можна з'ясувати, просканувавши аномалію.
 
-The A.P.E. can also be locked by anyone with science access, which prevents it from being deconstructed, turned on or off, or having the particle type switched.
-
+A.P.E. також може заблокувати будь-хто з науковим доступом. Після цього машину не можна розібрати, увімкнути чи вимкнути або перемкнути тип частинок.

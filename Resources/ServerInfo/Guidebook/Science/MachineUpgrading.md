@@ -1,36 +1,36 @@
-# Machine Upgrading
+# Покращення машин
 
-Machines help the station run smoothly, and as a scientist, you can help them run even better!
+Машини допомагають станції працювати злагоджено, а науковці можуть зробити їх ще ефективнішими!
 
-## Parts
-<Box>Stock Parts:</Box>
+## Деталі
+<Box>Стандартні деталі:</Box>
 <Box>
 <GuideEntityEmbed Entity="CapacitorStockPart"/>
 <GuideEntityEmbed Entity="MatterBinStockPart"/>
 <GuideEntityEmbed Entity="MicroManipulatorStockPart"/>
 </Box>
-You can examine each machine part to see both the type and the rating, which range from 1 to 4.
+Огляньте деталь, щоб побачити її тип і рівень — від 1 до 4.
 
-Parts of higher levels can be researched as well as found through artifacts or salvage.
+Деталі вищих рівнів можна дослідити, а також знайти в артефактах чи під час утилізації.
 <Box>
 <GuideEntityEmbed Entity="AdvancedMatterBinStockPart"/>
 <GuideEntityEmbed Entity="SuperMatterBinStockPart"/>
 <GuideEntityEmbed Entity="BluespaceMatterBinStockPart"/>
 </Box>
-Machine Parts can be used to create many machines.
+Деталі машин використовують для створення багатьох машин.
 
-## Upgrading
-To know if a machine can be upgraded, you can examine it and check for the [color=#a4885c]lightning bolt[/color] icon in the lower right corner. Clicking on it will allow you to see what kinds of upgrades the machine has.
+## Покращення
+Щоб дізнатися, чи можна покращити машину, огляньте її та знайдіть піктограму [color=#a4885c]блискавки[/color] внизу праворуч. Натисніть її, щоб побачити доступні покращення.
 
-To check what parts a machine needs, you can examine its board. Try it here:
+Щоб дізнатися, які деталі потрібні машині, огляньте її плату. Спробуйте тут:
 <Box Orientation="Vertical">
 <GuideEntityEmbed Entity="ProtolatheMachineCircuitboard"/>
 <GuideEntityEmbed Entity="CloningPodMachineCircuitboard"/>
 <GuideEntityEmbed Entity="ThermomachineFreezerMachineCircuitBoard"/>
 </Box>
-You can use any rating part for any part requirement. Using higher rated parts will increase how effective the machine is.
+Для кожної вимоги до деталі підійде деталь будь-якого рівня. Деталі вищого рівня підвищують ефективність машини.
 
-If you want to upgrade an existing machine, simply deconstruct it with a screwdriver and crowbar, and replace the existing parts with parts of a higher level.
+Щоб покращити наявну машину, розберіть її викруткою та ломом і замініть деталі на деталі вищого рівня.
 
-You can also quickly upgrade machines by using an RPED, loading it with machine parts, and then clicking on a machine. It will quickly be upgraded with whatever parts were inserted.
+Також можна швидко покращити машину за допомогою RPED: завантажте в нього деталі машин і натисніть ним на машину. Її деталі заміняться на вставлені.
 <GuideEntityEmbed Entity="RPED"/>

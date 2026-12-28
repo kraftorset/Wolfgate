@@ -1,46 +1,46 @@
-  # Unlocking Nodes
+  # Відкриття вузлів
   <Box>
     <GuideEntityEmbed Entity="ComplexXenoArtifact" Caption=""/>
     <GuideEntityEmbed Entity="ComplexXenoArtifactItem" Caption=""/>
   </Box>
 
-  To activate and unlock nodes on an artifact, you should:
-  - Check a node on the **Analysis Console** to check its triggers and effects.
-  - Perform the **triggers** listed in the console. Some require direct interaction with the artifact, while others may only need the correct environment or a specific action performed nearby.
-  - Once a trigger is successfully performed, the artifact will respond with the message: *"It begins to shift in strange ways..."*. The **Node Scanner** will then indicate which specific nodes are being triggered.
+  Щоб активувати й відкрити вузли артефакту:
+  - Виберіть вузол на **консолі аналізу**, щоб переглянути його тригери й ефекти.
+  - Виконайте зазначені на консолі **тригери**. Деякі вимагають безпосередньої взаємодії з артефактом, інші — відповідного середовища або певної дії поблизу.
+  - Коли тригер спрацює, артефакт відповість повідомленням: *«Артефакт починає дивно змінюватися…»* Тоді **сканер вузлів** покаже, які саме вузли активуються.
 
-  Artifacts enter an unlocking state after the first trigger is met. During this state, any remaining triggers must be completed. The unlocking window initially lasts a few seconds and resets each time a new trigger is activated. This window grows longer with each additional node unlocked, giving more time to complete further triggers.
+  Після першого тригера артефакт переходить у стан відкриття. У цей час потрібно виконати решту тригерів. Спершу вікно відкриття триває кілька секунд і щоразу поновлюється після нового тригера. З кожним відкритим вузлом воно стає довшим, тож на наступні тригери буде більше часу.
 
-  Once all required triggers are completed successfully, the artifact will trigger it's effect and a popup will appear saying: *"It slows down, visibly changed."*, and the node will appear as **[color=plum]Active[/color]** on the Console.
+  Коли всі потрібні тригери спрацюють, артефакт активує свій ефект, а у сповіщенні з'явиться: *«Зміни сповільнюються. Артефакт помітно змінився.»* На консолі вузол відображатиметься як **[color=plum]активний[/color]**.
 
-  If an artifact fails to activate, it will stop resonating and display the message: *"It slows down before uneventfully stopping."* After this, it enters a cooldown period before it can be activated again.
+  Якщо артефакт не активується, він перестане резонувати й покаже повідомлення: *«Зміни сповільнюються й припиняються. Більше нічого не відбувається.»* Після цього почнеться перезарядка; знову активувати його можна буде пізніше.
 
-  The order of trigger activation **does not matter** for individual nodes. *However*, some triggers affect multiple nodes. As a rule of thumb, start with a trigger that is unique to the node you want to unlock. Activating a trigger for a different node during this phase prevents the target node from unlocking until the artifact’s cooldown ends.
+  Порядок активації тригерів для окремого вузла **не має значення**. *Однак* деякі тригери впливають на кілька вузлів. Зазвичай варто починати з тригера, унікального для потрібного вузла. Якщо на цьому етапі активувати тригер іншого вузла, цільовий вузол не відкриється до завершення перезарядки артефакту.
 
   <GuideReagentEmbed Reagent="Artifexium"/>
 
-  ## Active Nodes
-  Once unlocked, a node is considered active. Only the highest unlocked nodes in a tree’s layer are activatable, lower nodes in the same tree cannot be triggered anymore once a higher node has been activated.
+  ## Активні вузли
+  Відкритий вузол вважається активним. Активувати можна лише найвищі відкриті вузли дерева. Після активації вищого вузла нижчі вузли того самого дерева більше не спрацьовують.
 
-  Artifacts often have multiple trees. Layer precedence applies within each tree, but different trees operate independently. This means nodes in different trees can be activated simultaneously as long as they are the highest unlocked nodes in their respective trees.
+  Артефакти часто мають кілька дерев. Черговість рівнів діє в межах кожного дерева, а різні дерева працюють незалежно. Тому вузли з різних дерев можна активувати одночасно, якщо це найвищі відкриті вузли у відповідних деревах.
 
-  **Manual activation triggers all unlocked nodes at once and consumes durability.**
+  **Ручна активація запускає всі відкриті вузли одночасно й витрачає міцність.**
 
   <GuideReagentEmbed Reagent="ArtifactGlue"/>
 
-  ## Triggers
-  Examples include:
-  - Examining the artifact
-  - Playing an instrument
-  - Damaging or throwing it
-  - Exposing it to gases (plasma, tritium, etc.)
-  - Changing pressure or temperature
-  - Using tools (screwdriver, multitool, crowbar, wrench)
-  - Splashing reagents (blood, water, ammonia, etc.)
-  - Killing something nearby
+  ## Тригери
+  Наприклад:
+  - оглянути артефакт;
+  - зіграти на інструменті;
+  - пошкодити його або кинути;
+  - піддати дії газів (плазми, тритію тощо);
+  - змінити тиск або температуру;
+  - використати інструменти (викрутку, мультитул, лом, гайковий ключ);
+  - облити реагентами (кров'ю, водою, аміаком тощо);
+  - убити щось поблизу.
 
-  ## Effects
-  Effects can be:
-  - [color=green]Harmless:[/color] producing plants, animals, or junk
-  - [color=#00ccff]Helpful:[/color] charging batteries, creating instruments or money
-  - [color=red]Hazardous:[/color] anomalies, radiation, explosions, hostile fauna
+  ## Ефекти
+  Ефекти бувають:
+  - [color=green]Безпечні:[/color] поява рослин, тварин або мотлоху;
+  - [color=#00ccff]Корисні:[/color] заряджання батарей, створення інструментів або грошей;
+  - [color=red]Небезпечні:[/color] аномалії, радіація, вибухи, ворожі істоти.

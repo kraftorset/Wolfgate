@@ -1,10 +1,10 @@
-  # Series 2 Combat Mechs
+  # Бойові мехи серії 2
 
-  An expensive and adaptable selection, the S2 Armored Frames provide a stronger and faster combat platform compared to S1 mechs but find it difficult to maneuver indoors.
+  Дорогі й універсальні бойові платформи S2 міцніші та швидші за мехи S1, але їм важко маневрувати в приміщеннях.
 
-  S2 mechs are built for open space. Under gravity they can barely walk, so they are a poor choice on a planet or aboard a station.
+  Мехи S2 створені для відкритого космосу. Під дією гравітації вони ледве ходять, тому погано підходять для планет і станцій.
 
-  All S2 mechs are space insulated and provide breathable atmosphere, but the Sabre lacks maneuvering jets.
+  Усі мехи S2 мають космічну ізоляцію й забезпечують придатну для дихання атмосферу, але Sabre не має маневрових двигунів.
 
   <Box>
     <GuideEntityEmbed Entity="AFInterceptor"/>
@@ -13,31 +13,31 @@
 
 ##Broadsword
 
-The Broadsword is the standard S2 platform, capable of mounting "Light" mech weapons. It moves very fast in space, and is primarily useful for contesting lighter combat frames and spaceborn infantry.
+Broadsword — стандартна платформа S2, на яку можна встановити "легку" зброю мехів. Вона дуже швидка в космосі й найкраще підходить для бою з легшими платформами та космічною піхотою.
 
 ##Halberd
 
-The Halberd is a variant of the Broadsword, sacrificing some Armor and Speed for the ability to mount "Medium" mech weapons. It is still capable of moving fast in space, but is no longer able to outrun some ships.
+Halberd — варіант Broadsword, що жертвує частиною броні й швидкості заради можливості встановлювати "середню" зброю мехів. Він усе ще швидкий у космосі, але вже не може випередити деякі кораблі.
 
-##Light Mech Weapons
+##Легка зброя мехів
   <Box>
     <GuideEntityEmbed Entity="LightMechaSMG"/>
     <GuideEntityEmbed Entity="LightMechaAutocannon"/>
     <GuideEntityEmbed Entity="LightMechaShotgun"/>
   </Box>
- - The RAC-6 is a low-accuracy machine gun suitable for providing suppressive fire against infantry targets.
- - The LAC-29 is an accurate 20mm autocannon suitable for fighting other Armored Frames and doing light damage to Ships.
- - The SH-0.5 is a mech-scale shotgun effective against infantry and Armored Frames.
+ - RAC-6 — кулемет із невисокою точністю, придатний для придушувального вогню по піхоті.
+ - LAC-29 — точна 20-мм автоматична гармата для бою з іншими броньованими платформами й завдання невеликої шкоди кораблям.
+ - SH-0.5 — рушниця масштабу меха, ефективна проти піхоти й броньованих платформ.
 
-##Medium Mech Weapons
-Medium Mech Weapons cannot be fired while under the effects of Gravity.
+##Середня зброя мехів
+Середню зброю мехів не можна використовувати під дією гравітації.
 
   <Box>
     <GuideEntityEmbed Entity="MediumMechDMR"/>
     <GuideEntityEmbed Entity="MediumMechCoilgun"/>
     <GuideEntityEmbed Entity="MediumMechTOW"/>
   </Box>
-  - The DMR-90mm Autocannon is a dedicated anti-armor marksman rifle scaled up to Mech caliber, effective against Armored Frames and shuttle components.
-  - The CL-03 EMP Coilgun is a dedicated anti-ship weapon, capable of disabling electrical devices in a large radius.
-  - The ASM-55 TOW is a dedicated anti-ship weapon, firing long-range guided 150mm missiles that lock on to ships.
+  - Автоматична гармата DMR-90 мм — спеціальна протиброньова стрілецька зброя збільшеного калібру для мехів, ефективна проти броньованих платформ і компонентів шатлів.
+  - ЕМІ-койлган CL-03 — спеціальна протикорабельна зброя, здатна виводити з ладу електричні пристрої у великому радіусі.
+  - ASM-55 TOW — спеціальна протикорабельна зброя, що запускає далекобійні керовані ракети калібру 150 мм із захопленням корабля.
 

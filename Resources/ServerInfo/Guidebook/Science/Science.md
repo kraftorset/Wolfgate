@@ -1,34 +1,34 @@
-# Science
-[color=#c96dbf]Science[/color], often called Research and Development, is a job made up of both generating research points to unlock new technologies as well as using said technologies to produce new items at lathes to help out the sector.
+# Наука
+[color=#c96dbf]Наука[/color], або дослідження й розробки, охоплює здобуття очок досліджень для відкриття технологій і використання цих технологій для виготовлення на верстатах нових предметів на користь сектору.
   
-## Technologies
+## Технології
   <Box>
     <GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
     <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
   </Box>
-The most important thing inside your department is the R&D server, which stores unlocked technologies, and the R&D computer, which allows you to unlock [color=#a4885c]technologies[/color].
+Найважливіше обладнання відділу — сервер досліджень і розробок, що зберігає відкриті технології, та комп'ютер досліджень і розробок, на якому можна відкривати [color=#a4885c]технології[/color].
 
-Each technology costs [color=#a4885c]Research Points[/color] and unlocks recipes at lathes. Some technologies will also have prerequisites you have to unlock before you can research them.
+Кожна технологія коштує [color=#a4885c]очок досліджень[/color] і відкриває рецепти на верстатах. Для деяких технологій спершу потрібно відкрити попередні.
 
-[Click here to see a list of technologies.](Technologies).
+[Натисніть тут, щоб переглянути список технологій.](Technologies).
 
-## Disciplines
-Technologies are spread over 4 different Disciplines:
+## Напрями
+Технології поділено на чотири напрями:
   <Box>
-    <GuideEntityEmbed Entity="Wrench" Caption="Industrial"/>
-    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Experimental"/>
-    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Civil Services"/>
-    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Arsenal"/>
+    <GuideEntityEmbed Entity="Wrench" Caption="Промисловий"/>
+    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Експериментальний"/>
+    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Цивільні служби"/>
+    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Арсенал"/>
   </Box>
 
-<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Use your nearest R&D console to take note of which kind of research is locked behind each Discipline tree.
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Скористайтеся найближчою консоллю досліджень і розробок, щоб з'ясувати, які дослідження приховані за кожним деревом напряму.
 
-## Tiers
-Each Discipline tree has up to 3 tiers of technologies. At the start the only tier that is open and available for you is tier 1.
+## Рівні
+У кожному дереві напряму є до трьох рівнів технологій. Спочатку доступний лише перший рівень.
 
-In order to progress further, you have to research up to [color=brown]75%[/color] of the current tier to move to the next one. So in order to unlock T2 researches you need to research 75% of T1.
+Щоб перейти далі, дослідіть [color=brown]75%[/color] технологій поточного рівня. Наприклад, щоб відкрити дослідження другого рівня, потрібно дослідити 75% першого.
 
-## Lathes
+## Верстати
   <Box>
     <GuideEntityEmbed Entity="Protolathe"/>
     <GuideEntityEmbed Entity="CircuitImprinter"/>
@@ -38,5 +38,5 @@ In order to progress further, you have to research up to [color=brown]75%[/color
     <GuideEntityEmbed Entity="MedicalTechFab"/>
     <GuideEntityEmbed Entity="SecurityTechFab"/>
   </Box>
-At a lathe, you can choose a server to allow it print whatever recipes you have unlocked. Recipes require various materials (steel, glass, plastic, gold, plasma) which can be acquired from miners or salvagers.
+На верстаті можна вибрати сервер, щоб друкувати за відкритими рецептами. Рецепти потребують різних матеріалів (сталі, скла, пластику, золота, плазми), які можна отримати від шахтарів або утилізаторів.
 
