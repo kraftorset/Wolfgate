@@ -1,21 +1,21 @@
-ent-WGActionScratchToken = Scratch a Token
-    .desc = Hold steel and scratch a favour you owe into one sheet. It takes 5 seconds. You can have three unpaid tokens in a round, and one you lost still counts.
+ent-WGActionScratchToken = Видряпати борговий жетон
+    .desc = Візьміть сталь і видряпайте на одному листі, яку послугу пообіцяли. Це займає 5 секунд. За раунд можна мати три непогашені жетони, включно із загубленими.
 
-wg-owed-token-dialog-title = What do you owe?
-wg-owed-token-dialog-prompt = One favour, up to { $max } letters
+wg-owed-token-dialog-title = Яку послугу ви винні?
+wg-owed-token-dialog-prompt = Одна послуга, до { $max } літер
 
-wg-owed-token-made = You scratch your word into the metal.
-wg-owed-token-no-metal = You need a sheet of steel in your hand.
-wg-owed-token-too-many = You have given three tokens this round and settled none of them. Settle one first.
-wg-owed-token-nobody = You have no name to give for a debt.
+wg-owed-token-made = Ви видряпуєте обіцянку на металі.
+wg-owed-token-no-metal = Потрібно тримати сталевий лист.
+wg-owed-token-too-many = Ви вже видали три жетони за цей раунд. Спершу погасіть хоча б один борг.
+wg-owed-token-nobody = Ви не маєте імені, яким можна засвідчити борг.
 
 # $maker, $favour and $day are what was scratched in.
-wg-owed-token-examine = It reads: [color=white]{ $maker } owes the one who holds this: { $favour }[/color] ({ $day })
-wg-owed-token-examine-open = It is whole. The debt is open.
-wg-owed-token-examine-settled = It is bitten in half. The debt is settled.
+wg-owed-token-examine = Напис: [color=white]{ $maker } винен власникові жетона послугу: { $favour }[/color] ({ $day })
+wg-owed-token-examine-open = Жетон цілий. Борг ще не погашено.
+wg-owed-token-examine-settled = Жетон перекушено навпіл. Борг погашено.
 
-wg-owed-token-bite-verb = Bite in half
-wg-owed-token-bite-message = Do this once you have paid the favour. The debt is settled for good.
-wg-owed-token-not-held = Hold the token first.
-wg-owed-token-mask = Something covers your mouth.
-wg-owed-token-settled = { CAPITALIZE(THE($maker)) } bites the token in half. The debt is settled: { $favour }
+wg-owed-token-bite-verb = Перекусити навпіл
+wg-owed-token-bite-message = Зробіть це після того, як виконаєте обіцяну послугу. Борг буде погашено остаточно.
+wg-owed-token-not-held = Спершу візьміть жетон у руку.
+wg-owed-token-mask = Вам щось закриває рот.
+wg-owed-token-settled = { CAPITALIZE(THE($maker)) } перекушує жетон навпіл. Борг погашено: { $favour }

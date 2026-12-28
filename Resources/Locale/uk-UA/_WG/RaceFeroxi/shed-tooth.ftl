@@ -1,15 +1,15 @@
-ent-WGActionShedTooth = Shed a Tooth
-    .desc = Work a loose tooth out. It takes 5 seconds, and your bite does 4 damage instead of 7 for the next 10 minutes. The next one is loose after 20 minutes.
-ent-WGFeroxiTooth = shark's tooth
-    .desc = A big triangular tooth, shed by someone who has plenty more. String it on some cloth or cable to wear it, or tie it to a fishing rod as a lure.
-ent-WGFeroxiToothNecklace = tooth on a cord
-    .desc = A shark's tooth, strung to wear around the neck.
+ent-WGActionShedTooth = Вийняти зуб
+    .desc = Розхитайте й вийміть хиткий зуб. Це займає 5 секунд. Упродовж наступних 10 хвилин укус завдаватиме 4 одиниці шкоди замість 7. Наступний зуб розхитається за 20 хвилин.
+ent-WGFeroxiTooth = акулячий зуб
+    .desc = Великий трикутний зуб. Той, хто його скинув, має вдосталь інших. Почепіть його на тканинний шнурок або кабель чи прив’яжіть до вудки як приманку.
+ent-WGFeroxiToothNecklace = зуб на шнурку
+    .desc = Акулячий зуб на шнурку, який можна носити на шиї.
 
-wg-shed-tooth-start = You work at a loose tooth.
-wg-shed-tooth-done = It comes out. A new one is already behind it.
-wg-shed-tooth-too-soon = None of your teeth are loose.
-wg-shed-tooth-mark-verb = Scratch your name in
-wg-shed-tooth-mark-verb-message = Whoever looks at the tooth will see your name. It can't be undone.
-wg-shed-tooth-marked = You scratch your name into the tooth.
-wg-shed-tooth-strung = You string the tooth on a cord.
-wg-shed-tooth-examine = The name [color=white]{ $giver }[/color] is scratched into it.
+wg-shed-tooth-start = Ви розхитуєте зуб.
+wg-shed-tooth-done = Зуб виходить. За ним уже росте новий.
+wg-shed-tooth-too-soon = Жоден із ваших зубів не хитається.
+wg-shed-tooth-mark-verb = Видряпати своє ім’я
+wg-shed-tooth-mark-verb-message = Кожен, хто огляне зуб, побачить ваше ім’я. Стерти його буде неможливо.
+wg-shed-tooth-marked = Ви видряпуєте на зубі своє ім’я.
+wg-shed-tooth-strung = Ви нанизуєте зуб на шнурок.
+wg-shed-tooth-examine = На зубі видряпано ім’я [color=white]{ $giver }[/color].

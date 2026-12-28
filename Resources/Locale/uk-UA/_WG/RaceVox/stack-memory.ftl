@@ -1,17 +1,17 @@
-wg-stack-memory-examine = It keeps the last words a Vox heard. You can hold it and press it to listen.
+wg-stack-memory-examine = Модуль зберігає останні слова, які чув вокс. Щоб прослухати їх, візьміть модуль у руку й натисніть на нього.
 
-wg-stack-memory-pressed = You press the stack and hold it to your ear.
-wg-stack-memory-silent = The stack stays silent.
-wg-stack-memory-wait = The stack is still warm. Give it some time.
-wg-stack-memory-played = You have already heard what this stack had to say.
-wg-stack-memory-deaf = You can't hear anything.
+wg-stack-memory-pressed = Ви натискаєте на модуль і підносите його до вуха.
+wg-stack-memory-silent = Модуль мовчить.
+wg-stack-memory-wait = Модуль іще теплий. Дайте йому час.
+wg-stack-memory-played = Ви вже прослухали запис із цього модуля.
+wg-stack-memory-deaf = Ви нічого не чуєте.
 
-wg-stack-memory-ask-title = Your cortical stack
+wg-stack-memory-ask-title = Ваш кортикальний модуль
 wg-stack-memory-ask-text =
-    Someone holds your stack to their ear. They can hear the last words spoken near you before you died, up to five lines from your last minute.
-    Do you let them?
-wg-stack-memory-ask-accept = Let them listen
-wg-stack-memory-ask-deny = Stay silent
+    Хтось підносить ваш кортикальний модуль до вуха. Він може почути до п’яти останніх реплік, які пролунали поруч із вами в останню хвилину перед смертю.
+    Дозволити прослуховування?
+wg-stack-memory-ask-accept = Дозволити прослухати
+wg-stack-memory-ask-deny = Зберегти мовчання
 
-wg-stack-memory-begins = [italic]A dry croak comes out of the stack.[/italic]
-wg-stack-memory-line = [italic]{ $name }:[/italic] "{ $words }"
+wg-stack-memory-begins = [italic]З модуля лунає сухе каркання.[/italic]
+wg-stack-memory-line = [italic]{ $name }:[/italic] «{ $words }»

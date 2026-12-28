@@ -1,10 +1,10 @@
-ent-WGActionShutThroat = Shut Throat
-    .desc = Close your airway for up to 90 seconds, or open it again. Oxygen can't hurt you meanwhile, and you can only whisper. Running and fighting use it up twice as fast. It comes back while you breathe nitrogen.
+ent-WGActionShutThroat = Перекрити дихання
+    .desc = Перекрийте дихальні шляхи на час до 90 секунд або відкрийте їх знову. У цей час кисень вам не зашкодить, а говорити можна лише пошепки. Біг і сутички вичерпують запас удвічі швидше. Запас відновлюється, поки ви дихаєте азотом.
 
-wg-shut-throat-alert-name = Throat shut
-wg-shut-throat-alert-desc = You don't breathe until the time is up, and you can only whisper. Click to open your throat.
+wg-shut-throat-alert-name = Дихання перекрито
+wg-shut-throat-alert-desc = Ви затримуєте дихання й можете лише шепотіти. Натисніть, щоб відкрити дихальні шляхи.
 
-wg-shut-throat-started = You shut your throat.
-wg-shut-throat-let-go = You open your throat and breathe.
-wg-shut-throat-ran-out = Your throat opens by itself and you gasp for air.
-wg-shut-throat-too-little = You need to breathe more nitrogen before you can shut your throat again.
+wg-shut-throat-started = Ви перекриваєте дихальні шляхи.
+wg-shut-throat-let-go = Ви відкриваєте дихальні шляхи й вдихаєте.
+wg-shut-throat-ran-out = Дихальні шляхи відкриваються самі. Ви хапаєте повітря.
+wg-shut-throat-too-little = Перш ніж знову перекрити дихання, подихайте азотом.

@@ -1,19 +1,19 @@
-ent-WGActionTapHull = Tap the Hull
-    .desc = Knock on a wall or a shut door and listen for 3 seconds. You learn if there is air behind it, and if it is cold or burning hot. Everyone within 7 tiles hears the knock, on both sides.
+ent-WGActionTapHull = Простукати корпус
+    .desc = Постукайте по стіні або зачинених дверях і прислухайтесь упродовж 3 секунд. Ви визначите, чи є по той бік повітря і чи воно крижане або розпечене. Стукіт чутно з обох боків у радіусі 7 клітинок.
 
-wg-tap-hull-knock = Knock, knock, knock.
+wg-tap-hull-knock = Тук, тук, тук.
 
-wg-tap-hull-not-a-wall = You can only tap a wall or a shut door.
-wg-tap-hull-open = That door is open. Look through it.
-wg-tap-hull-crooked = Stand straight in front of it.
+wg-tap-hull-not-a-wall = Простукати можна лише стіну або зачинені двері.
+wg-tap-hull-open = Двері відчинені. Зазирніть за них.
+wg-tap-hull-crooked = Станьте прямо перед поверхнею.
 
-wg-tap-hull-solid = A dull thud. It is solid behind this.
-wg-tap-hull-space = No echo at all. There is only open space behind this.
-wg-tap-hull-no-air = No echo at all. There is a room behind this, with no air in it.
-wg-tap-hull-thin = A faint echo. There is very thin air behind this.
-wg-tap-hull-air = A clear echo. There is air behind this.
-wg-tap-hull-heavy = A deep hum. The air behind this is pressed in hard.
+wg-tap-hull-solid = Глухий стукіт. За поверхнею суцільна перешкода.
+wg-tap-hull-space = Відлуння немає. За поверхнею відкритий космос.
+wg-tap-hull-no-air = Відлуння немає. По той бік кімната без повітря.
+wg-tap-hull-thin = Слабке відлуння. По той бік дуже розріджене повітря.
+wg-tap-hull-air = Виразне відлуння. По той бік є повітря.
+wg-tap-hull-heavy = Низький гул. Повітря по той бік під високим тиском.
 
 # The line above, and what the metal feels like.
-wg-tap-hull-cold = { $line } The metal is freezing.
-wg-tap-hull-hot = { $line } The metal is burning hot.
+wg-tap-hull-cold = { $line } Метал крижаний.
+wg-tap-hull-hot = { $line } Метал розпечений.

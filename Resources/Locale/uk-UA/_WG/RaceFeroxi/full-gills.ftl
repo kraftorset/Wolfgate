@@ -1,10 +1,10 @@
-ent-WGActionCloseGills = Close Gills
-    .desc = Shut your gills over the water on you, and breathe from that instead of the air for a minute. You have to be soaked first, and it leaves you dry. It doesn't help against pressure, cold or gas that burns the skin. It can be done once every 5 minutes.
+ent-WGActionCloseGills = Закрити зябра
+    .desc = Затримайте воду в зябрах, щоб упродовж хвилини дихати нею. Спершу треба повністю змокнути. Після цього ви висохнете. Дія не захищає від тиску, холоду й газів, що обпікають шкіру. Можна застосовувати раз на 5 хвилин.
 
-wg-full-gills-alert-name = Full gills
-wg-full-gills-alert-desc = You breathe from the water in your gills, not from the air. Click to open them.
+wg-full-gills-alert-name = Зябра наповнені водою
+wg-full-gills-alert-desc = Ви дихаєте водою, яку затримали в зябрах. Натисніть, щоб відкрити зябра.
 
-wg-full-gills-started = You shut your gills over the water.
-wg-full-gills-let-go = You open your gills, and the last of the water runs out.
-wg-full-gills-ran-out = Your gills have run dry. You breathe the air again.
-wg-full-gills-too-dry = You are too dry. Get soaked in a pool, a shower or the rain first.
+wg-full-gills-started = Ви закриваєте зябра, затримавши в них воду.
+wg-full-gills-let-go = Ви відкриваєте зябра, і решта води витікає.
+wg-full-gills-ran-out = У зябрах скінчилася вода. Ви знову дихаєте повітрям.
+wg-full-gills-too-dry = Вам бракує води. Спочатку змокніть у басейні, під душем або під дощем.

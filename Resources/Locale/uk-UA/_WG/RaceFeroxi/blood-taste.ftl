@@ -1,14 +1,14 @@
-ent-WGActionTasteWater = Taste the Water
-    .desc = Taste the sea for blood. It tells you which way the freshest is, and roughly how far and how old. It reaches 20 tiles on your own level, and blood washes away after 30 seconds.
+ent-WGActionTasteWater = Скуштувати воду
+    .desc = Спробуйте морську воду на смак, щоб виявити кров. Ви відчуєте напрямок, приблизну відстань і давність найсвіжішого сліду. Діє в радіусі 20 клітинок на вашому рівні. За 30 секунд вода змиває слід.
 
-wg-blood-taste-none = You taste no blood in the water.
-wg-blood-taste-here = You taste { $age } blood. It is all around you.
-wg-blood-taste-found = You taste { $age } blood, { $distance } to the { $direction }.
-wg-blood-taste-fresh = fresh
-wg-blood-taste-thin = thin
-wg-blood-taste-old = old, faint
-wg-blood-taste-close = close by
-wg-blood-taste-off = some way off
-wg-blood-taste-far = far off
-wg-blood-taste-no-sea = You have to be swimming in the sea.
-wg-blood-taste-too-soon = Your tongue needs a moment.
+wg-blood-taste-none = Ви не відчуваєте крові у воді.
+wg-blood-taste-here = У воді довкола вас відчувається смак { $age } крові.
+wg-blood-taste-found = Ви відчуваєте смак { $age } крові. Слід { $distance }, напрямок — { $direction }.
+wg-blood-taste-fresh = свіжої
+wg-blood-taste-thin = розбавленої
+wg-blood-taste-old = старої, ледь відчутної
+wg-blood-taste-close = поряд
+wg-blood-taste-off = неподалік
+wg-blood-taste-far = далеко
+wg-blood-taste-no-sea = Для цього треба плисти в морі.
+wg-blood-taste-too-soon = Зачекайте, поки відновиться відчуття смаку.

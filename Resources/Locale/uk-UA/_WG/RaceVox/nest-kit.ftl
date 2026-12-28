@@ -1,11 +1,11 @@
-wg-nest-kit-not-sealed = This needs a small sealed room of up to 60 tiles. Shut the doors first.
-wg-nest-kit-pipes = There are pipes in the way.
+wg-nest-kit-not-sealed = Потрібна невелика герметична кімната площею до 60 клітинок. Спершу зачиніть двері.
+wg-nest-kit-pipes = На заваді стоять труби.
 
-wg-nest-alarm-crooked = Stand straight in front of the wall.
-wg-nest-alarm-taken = Something hangs there already.
-wg-nest-alarm-no-machines = Hang this on a wall of the nest's own room, with the doors shut.
+wg-nest-alarm-crooked = Станьте прямо перед стіною.
+wg-nest-alarm-taken = Тут уже щось висить.
+wg-nest-alarm-no-machines = Повісьте пристрій на стіну в кімнаті гнізда й зачиніть двері.
 
-wg-nest-alarm-vox-air = [color=#ffa500]There is Vox air in the nest. Anyone who breathes oxygen needs a mask and a tank.[/color]
-wg-nest-alarm-nobody = [color=#ec3a3a]There is too little oxygen in the nest for people and too much for a Vox. Everyone needs a mask.[/color]
-wg-nest-alarm-oxygen = There is still oxygen in the nest. A Vox needs a mask.
-wg-nest-alarm-nothing = It is linked to no nest, or there is no air at all.
+wg-nest-alarm-vox-air = [color=#ffa500]У гнізді атмосфера для воксів. Усім, хто дихає киснем, потрібні маска й балон.[/color]
+wg-nest-alarm-nobody = [color=#ec3a3a]У гнізді замало кисню для людей і забагато для воксів. Усім потрібні маски.[/color]
+wg-nest-alarm-oxygen = У гнізді ще є кисень. Воксам потрібна маска.
+wg-nest-alarm-nothing = Пристрій не під’єднано до гнізда або в ньому немає повітря.
