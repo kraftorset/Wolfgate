@@ -1,72 +1,72 @@
 # A ring on the floor, two people, a bell, and what the loser owes.
-wg-oni-ring-verbs = Call into the Ring
-wg-oni-ring-verb-carry = Loser Carries the Winner
-wg-oni-ring-verb-serve = Loser Serves the Winner a Drink
-wg-oni-ring-verb-title = Winner Takes a Title
-wg-oni-ring-verb-desc = Draw a ring and fight for up to 90 seconds. Blows between you two cost stamina and leave no wounds. Step out, fall or run dry and you lose. Both of you need empty hands or the same training weapon.
+wg-oni-ring-verbs = Викликати на ринг
+wg-oni-ring-verb-carry = Переможений несе переможця
+wg-oni-ring-verb-serve = Переможений подає переможцеві напій
+wg-oni-ring-verb-title = Переможець отримує титул
+wg-oni-ring-verb-desc = Накресліть ринг і бийтеся до 90 секунд. Удари між вами витрачають витривалість і не залишають ран. Вихід із рингу, падіння або вичерпана витривалість означають поразку. Вам обом потрібні порожні руки або однакова тренувальна зброя.
 
-wg-oni-ring-drawing = You begin to draw a ring for yourself and { THE($target) }.
+wg-oni-ring-drawing = Ви починаєте креслити ринг для себе й персонажа «{ THE($target) }».
 wg-oni-ring-called = { $forfeit ->
-    [Carry] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "call", "calls") } { THE($target) } into the ring! The loser carries the winner around the room.
-    [Serve] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "call", "calls") } { THE($target) } into the ring! The loser serves the winner a drink.
-   *[Title] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "call", "calls") } { THE($target) } into the ring! The winner takes a title.
+    [Carry] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "викликають", "викликає") } персонажа «{ THE($target) }» на ринг! Переможений пронесе переможця навколо кімнати.
+    [Serve] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "викликають", "викликає") } персонажа «{ THE($target) }» на ринг! Переможений подасть переможцеві напій.
+   *[Title] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "викликають", "викликає") } персонажа «{ THE($target) }» на ринг! Переможець отримає титул.
 }
-wg-oni-ring-bow = bows to { THE($target) }.
-wg-oni-ring-bell = Ding! Fight!
-wg-oni-ring-won = wins in the ring against { THE($target) }.
-wg-oni-ring-won-popup = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "beat", "beats") } { THE($target) }!
-wg-oni-ring-draw = Neither { THE($user) } nor { THE($target) } gives way. It's a draw.
-wg-oni-ring-light-only = One hand behind your back: light blows only against them.
+wg-oni-ring-bow = вклоняється персонажу «{ THE($target) }».
+wg-oni-ring-bell = Дзень! До бою!
+wg-oni-ring-won = перемагає персонажа «{ THE($target) }» на рингу.
+wg-oni-ring-won-popup = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "перемагають", "перемагає") } персонажа «{ THE($target) }»!
+wg-oni-ring-draw = Ні «{ THE($user) }», ні «{ THE($target) }» не поступаються. Нічия.
+wg-oni-ring-light-only = Одна рука за спиною. Проти цього суперника дозволені лише легкі удари.
 
 # What calls a bout off.
-wg-oni-ring-off = The bout is off.
-wg-oni-ring-not-in-it = Someone isn't standing in the ring. The bout is off.
-wg-oni-ring-armed = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "reach", "reaches") } for something that has no place in a ring. The bout is off!
-wg-oni-ring-real-blow = { CAPITALIZE(THE($user)) } drew blood. The bout is off!
-wg-oni-ring-outsider = { CAPITALIZE(THE($user)) } got in the way. The bout is off!
+wg-oni-ring-off = Поєдинок скасовано.
+wg-oni-ring-not-in-it = Хтось стоїть за межами рингу. Поєдинок скасовано.
+wg-oni-ring-armed = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тягнуться", "тягнеться") } до предмета, якому не місце на рингу. Поєдинок скасовано!
+wg-oni-ring-real-blow = { CAPITALIZE(THE($user)) } завдає кривавої рани. Поєдинок скасовано!
+wg-oni-ring-outsider = { CAPITALIZE(THE($user)) } втручається. Поєдинок скасовано!
 
 # Why there is no bout.
-wg-oni-ring-busy = You have a ring drawn already.
-wg-oni-ring-called-already = You called { THE($target) } a moment ago. Give it a minute.
-wg-oni-ring-unheard = { CAPITALIZE(THE($target)) } { CONJUGATE-BASIC($target, "take", "takes") } no notice.
-wg-oni-ring-unfit = You need to be on your feet and fresh, with nothing in your hands but a training weapon.
-wg-oni-ring-no-floor = There is no floor here to draw on.
-wg-oni-ring-spared = You were in the ring with { THE($target) } a while ago. Give it time.
-wg-oni-ring-too-late = You can't fight in the ring now.
-wg-oni-ring-uneven = You both need empty hands, or the same kind of training weapon.
+wg-oni-ring-busy = Ви вже накреслили ринг.
+wg-oni-ring-called-already = Ви щойно викликали персонажа «{ THE($target) }». Зачекайте хвилину.
+wg-oni-ring-unheard = { CAPITALIZE(THE($target)) } { CONJUGATE-BASIC($target, "ігнорують", "ігнорує") } виклик.
+wg-oni-ring-unfit = Треба стояти на ногах і мати сили. У руках — тільки тренувальна зброя або нічого.
+wg-oni-ring-no-floor = Тут немає підлоги, на якій можна накреслити ринг.
+wg-oni-ring-spared = Ви нещодавно билися з персонажем «{ THE($target) }». Зачекайте.
+wg-oni-ring-too-late = Зараз ви не можете битися на рингу.
+wg-oni-ring-uneven = Вам обом потрібні порожні руки або однакова тренувальна зброя.
 
-wg-oni-ring-alert-name = Called into the Ring
-wg-oni-ring-alert-carry = Click to accept. Blows in the ring cost stamina and leave no wounds. Step out, fall or run dry and you lose. The loser carries the winner once around the room. Leaving this costs nothing.
-wg-oni-ring-alert-serve = Click to accept. Blows in the ring cost stamina and leave no wounds. Step out, fall or run dry and you lose. The loser serves the winner a drink. Leaving this costs nothing.
-wg-oni-ring-alert-title = Click to accept. Blows in the ring cost stamina and leave no wounds. Step out, fall or run dry and you lose. The winner takes a title of their choice, which people see for 10 minutes. Leaving this costs nothing.
+wg-oni-ring-alert-name = Виклик на ринг
+wg-oni-ring-alert-carry = Натисніть, щоб прийняти виклик. Удари на рингу витрачають витривалість і не залишають ран. Вихід із рингу, падіння або вичерпана витривалість означають поразку. Переможений пронесе переможця раз навколо кімнати. Відмовитися можна без наслідків.
+wg-oni-ring-alert-serve = Натисніть, щоб прийняти виклик. Удари на рингу витрачають витривалість і не залишають ран. Вихід із рингу, падіння або вичерпана витривалість означають поразку. Переможений подасть переможцеві напій. Відмовитися можна без наслідків.
+wg-oni-ring-alert-title = Натисніть, щоб прийняти виклик. Удари на рингу витрачають витривалість і не залишають ран. Вихід із рингу, падіння або вичерпана витривалість означають поразку. Переможець обирає титул, який бачитимуть інші протягом 10 хвилин. Відмовитися можна без наслідків.
 
 # What the loser owes.
 wg-oni-forfeit-owed = { $forfeit ->
-    [Carry] You owe { THE($target) } a ride. Carry them once around the room.
-    [Serve] You owe { THE($target) } a drink. Serve them one.
-   *[Title] You owe { THE($target) } a title. Call them by the one they choose.
+    [Carry] Ви маєте пронести персонажа «{ THE($target) }» раз навколо кімнати.
+    [Serve] Ви маєте подати напій персонажу «{ THE($target) }».
+   *[Title] Ви маєте називати персонажа «{ THE($target) }» титулом, який він обере.
 }
 wg-oni-forfeit-due = { $forfeit ->
-    [Carry] { CAPITALIZE(THE($target)) } owes you a ride around the room.
-    [Serve] { CAPITALIZE(THE($target)) } owes you a drink.
-   *[Title] { CAPITALIZE(THE($target)) } owes you a title. Choose it.
+    [Carry] { CAPITALIZE(THE($target)) } має пронести вас раз навколо кімнати.
+    [Serve] { CAPITALIZE(THE($target)) } має подати вам напій.
+   *[Title] { CAPITALIZE(THE($target)) } має називати вас за титулом. Оберіть його.
 }
-wg-oni-forfeit-settled = { CAPITALIZE(THE($user)) } { CONJUGATE-HAVE($user) } paid up. { CAPITALIZE(THE($target)) } { CONJUGATE-BASIC($target, "call", "calls") } it even.
-wg-oni-forfeit-refused = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "refuse", "refuses") } to pay { THE($target) } what { SUBJECT($user) } lost!
-wg-oni-forfeit-refused-examine = { CAPITALIZE(SUBJECT($user)) } lost in the ring and wouldn't pay up.
-wg-oni-forfeit-alert-name = You Owe a Forfeit
-wg-oni-forfeit-alert-desc = You lost in the ring. Pay what you agreed to. Click to refuse. Nothing makes you pay, but for 10 minutes people see that you wouldn't.
-wg-oni-due-alert-name = You Are Owed a Forfeit
-wg-oni-due-alert-desc = You won in the ring. Click when you are satisfied, or to choose your title.
+wg-oni-forfeit-settled = { CAPITALIZE(THE($user)) } більше не { CONJUGATE-HAVE($user) } боргу. { CAPITALIZE(THE($target)) } { CONJUGATE-BASIC($target, "зараховують", "зараховує") } виконання умов.
+wg-oni-forfeit-refused = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "відмовляються", "відмовляється") } виконувати умову, яку { SUBJECT($user) } заборгував персонажу «{ THE($target) }»!
+wg-oni-forfeit-refused-examine = { CAPITALIZE(SUBJECT($user)) } відмовляється виконати умову після поразки на рингу.
+wg-oni-forfeit-alert-name = Борг після поєдинку
+wg-oni-forfeit-alert-desc = Ви програли на рингу. Виконайте умову, на яку погодилися. Натисніть, щоб відмовитися. Вас не примушуватимуть, але протягом 10 хвилин інші бачитимуть, що ви відмовилися.
+wg-oni-due-alert-name = Переможений вам винен
+wg-oni-due-alert-desc = Ви перемогли на рингу. Натисніть, коли суперник виконає умову, або щоб обрати свій титул.
 
 # A title from the ring.
-wg-oni-title-window = Your Title
-wg-oni-title-prompt = What should they call you for 10 minutes?
-wg-oni-title-taken = From now on it's "{ $title }" for { THE($user) }!
-wg-oni-title-dropped = You put down your title.
-wg-oni-title-empty = A title needs letters.
-wg-oni-title-not-owed = Nobody owes you a title now.
-wg-oni-title-examine = { CAPITALIZE(SUBJECT($user)) } won the title "{ $title }" in the ring.
-wg-oni-title-verb-remove = Remove the Title "{ $title }"
-wg-oni-title-alert-name = A Title from the Ring
-wg-oni-title-alert-desc = People see the title you won when they look at you. It fades 10 minutes after you took it. Click to put it down.
+wg-oni-title-window = Ваш титул
+wg-oni-title-prompt = Як вас називатимуть наступні 10 хвилин?
+wg-oni-title-taken = Відтепер персонажа «{ THE($user) }» величають «{ $title }»!
+wg-oni-title-dropped = Ви відмовляєтеся від титулу.
+wg-oni-title-empty = У титулі мають бути літери.
+wg-oni-title-not-owed = Тепер ніхто не винен вам титулу.
+wg-oni-title-examine = { CAPITALIZE(SUBJECT($user)) } носить титул «{ $title }», здобутий на рингу.
+wg-oni-title-verb-remove = Відмовитися від титулу «{ $title }»
+wg-oni-title-alert-name = Титул із рингу
+wg-oni-title-alert-desc = Під час огляду інші бачать титул, який ви здобули. Він зникає через 10 хвилин. Натисніть, щоб зректися його.

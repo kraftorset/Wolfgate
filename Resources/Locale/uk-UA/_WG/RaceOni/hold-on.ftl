@@ -1,35 +1,36 @@
 # An Oni takes hold of the deck, and others hang on to them through a crash.
-wg-oni-hold-verb = Hang On
-wg-oni-hold-verb-desc = A crash, a jump or rushing air won't move you while they have hold of the deck. You can't walk, fight or use anything. Click the alert to let go.
-wg-oni-hold-verb-release = Let Go
-wg-oni-hold-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "reach", "reaches") } for the deck. Get close and hang on!
-wg-oni-hold-set = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "take", "takes") } hold of the deck. Hang on!
-wg-oni-hold-clung = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hang", "hangs") } on to { THE($target) }. { $left ->
-    [0] No room for more.
-    [one] Room for one more.
-   *[other] Room for { $left } more.
+wg-oni-hold-verb = Ухопитися
+wg-oni-hold-verb-desc = Поки персонаж тримається за палубу, зіткнення, стрибок і потік повітря не зрушать вас із місця. Ви не можете ходити, битися чи користуватися предметами. Натисніть сповіщення, щоб відпустити.
+wg-oni-hold-verb-release = Відпустити
+wg-oni-hold-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тягнуться", "тягнеться") } до палуби. Підійдіть і хапайтеся!
+wg-oni-hold-set = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "хапаються", "хапається") } за палубу. Тримайтеся!
+wg-oni-hold-clung = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "чіпляються", "чіпляється") } за персонажа «{ THE($target) }». { $left ->
+    [0] Більше ніхто не вміститься.
+    [one] Є місце ще для { $left } персонажа.
+   *[other] Є місце ще для { $left } персонажів.
 }
 wg-oni-hold-endured = { $count ->
-    [0] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hold", "holds") } fast!
-    [one] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hold", "holds") } fast, with one person hanging on!
-   *[other] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hold", "holds") } fast, with { $count } people hanging on!
+    [0] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тримаються", "тримається") } міцно!
+    [one] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тримаються", "тримається") } міцно! За нього тримається { $count } персонаж.
+    [few] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тримаються", "тримається") } міцно! За нього тримаються { $count } персонажі.
+   *[other] { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тримаються", "тримається") } міцно! За нього тримаються { $count } персонажів.
 }
-wg-oni-hold-spent = { CAPITALIZE(POSS-ADJ($user)) } grip gives out!
-wg-oni-hold-dropped = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "let", "lets") } go of the deck.
-wg-oni-hold-released = You let go.
-wg-oni-hold-examine = { CAPITALIZE(SUBJECT($user)) } { CONJUGATE-HAVE($user) } hold of the deck. { $left ->
-    [0] Nobody else can hang on.
-    [one] Click to hang on. There is room for one more.
-   *[other] Click to hang on. There is room for { $left } more.
+wg-oni-hold-spent = { CAPITALIZE(POSS-ADJ($user)) } хват слабшає!
+wg-oni-hold-dropped = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "відпускають", "відпускає") } палубу.
+wg-oni-hold-released = Ви відпускаєте хват.
+wg-oni-hold-examine = { CAPITALIZE(SUBJECT($user)) } { CONJUGATE-HAVE($user) } міцний хват за палубу. { $left ->
+    [0] Більше ніхто не вміститься.
+    [one] Натисніть, щоб ухопитися. Є місце ще для { $left } персонажа.
+   *[other] Натисніть, щоб ухопитися. Є місце ще для { $left } персонажів.
 }
 
 # Why it doesn't work.
-wg-oni-hold-no-deck = There is no deck here to hold on to.
-wg-oni-hold-full = There is no room left to hang on.
-wg-oni-hold-cannot = You can't hang on now. Stand right beside them.
-wg-oni-hold-no-hand = You need a free hand to hang on.
+wg-oni-hold-no-deck = Тут немає палуби, за яку можна вхопитися.
+wg-oni-hold-full = Більше ніхто не вміститься.
+wg-oni-hold-cannot = Зараз ви не можете вхопитися. Станьте поруч.
+wg-oni-hold-no-hand = Щоб ухопитися, потрібна вільна рука.
 
-wg-oni-hold-alert-name = Holding Fast
-wg-oni-hold-alert-desc = You have hold of the deck. Each jolt costs 15 stamina for you and for everyone who hangs on. When you have none left, a breath pays for one. Click to let go.
-wg-oni-cling-alert-name = Hanging On
-wg-oni-cling-alert-desc = You hang on to someone who has hold of the deck. Click to let go.
+wg-oni-hold-alert-name = Ухопилися за палубу
+wg-oni-hold-alert-desc = Ви тримаєтеся за палубу. Кожен поштовх витрачає 15 од. витривалості у вас і в усіх, хто за вас тримається. Коли витривалість вичерпається, один подих дасть змогу витримати ще один поштовх. Натисніть, щоб відпустити.
+wg-oni-cling-alert-name = Тримаєтеся за оні
+wg-oni-cling-alert-desc = Ви тримаєтеся за персонажа, який ухопився за палубу. Натисніть, щоб відпустити.

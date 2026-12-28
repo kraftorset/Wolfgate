@@ -1,18 +1,18 @@
 # Carrying a crate or locker on the shoulder.
-wg-oni-shoulder-verb = Heave onto Your Shoulder
-wg-oni-shoulder-verb-desc = Carry this over railings and rubble. It takes 3 seconds and both hands, and you walk slowly and tire. A shove or a hard hit makes you drop it.
-wg-oni-shoulder-verb-down = Set It Down
-wg-oni-shoulder-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "get", "gets") } a grip on { THE($crate) } and { CONJUGATE-BASIC($user, "start", "starts") } to lift.
-wg-oni-shoulder-slipped = { CAPITALIZE(THE($crate)) } comes down with a thud.
-wg-oni-shoulder-spent = Worn out, the carrier lets { THE($crate) } down.
-wg-oni-shoulder-no-room = It doesn't fit there.
-wg-oni-shoulder-open = Set it down before you open it.
+wg-oni-shoulder-verb = Підняти на плече
+wg-oni-shoulder-verb-desc = Підніміть вантаж, щоб перенести його через поруччя й уламки. Це займає 3 секунди й потребує обох рук. Ви йдете повільніше й втомлюєтеся. Від поштовху чи сильного удару вантаж випаде.
+wg-oni-shoulder-verb-down = Поставити на підлогу
+wg-oni-shoulder-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "беруться", "береться") } за вантаж «{ THE($crate) }» і { CONJUGATE-BASIC($user, "починають", "починає") } піднімати.
+wg-oni-shoulder-slipped = «{ CAPITALIZE(THE($crate)) }» гупає об підлогу.
+wg-oni-shoulder-spent = Від утоми носій опускає вантаж «{ THE($crate) }».
+wg-oni-shoulder-no-room = Сюди не поміститься.
+wg-oni-shoulder-open = Перш ніж відкривати, поставте на підлогу.
 
 # Why a crate can't be lifted.
-wg-oni-shoulder-stuck = It won't budge.
-wg-oni-shoulder-refuse-open = Close it first.
-wg-oni-shoulder-refuse-anchored = It's fixed to the floor.
-wg-oni-shoulder-refuse-contract = That is sealed freight, from a contract or a bulk order. It has to be dragged.
-wg-oni-shoulder-refuse-big = That is too much to carry, even for you.
-wg-oni-shoulder-refuse-inside = The weight shifts. There's somebody in there.
-wg-oni-shoulder-refuse-dragged = Somebody else is dragging it.
+wg-oni-shoulder-stuck = Не зрушити.
+wg-oni-shoulder-refuse-open = Спочатку закрийте вантаж.
+wg-oni-shoulder-refuse-anchored = Вантаж закріплено до підлоги.
+wg-oni-shoulder-refuse-contract = Це опломбований вантаж за контрактом або гуртовим замовленням. Його треба тягнути.
+wg-oni-shoulder-refuse-big = Цей вантаж навіть вам не під силу.
+wg-oni-shoulder-refuse-inside = Вага зміщується. Усередині хтось є.
+wg-oni-shoulder-refuse-dragged = Вантаж уже хтось тягне.

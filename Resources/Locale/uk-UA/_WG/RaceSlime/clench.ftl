@@ -1,12 +1,12 @@
 # What can be seen inside a Slime Person, and firming up so that nobody reaches in unnoticed.
-wg-slime-belly-examine = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } something floating inside: { $items }.
-wg-slime-belly-id = ID card
-wg-slime-belly-pda = PDA
-wg-slime-belly-someone = someone
-wg-slime-belly-something = something shapeless
-wg-slime-firm-examine = { CAPITALIZE(POSS-ADJ($target)) } body is drawn tight and firm.
-wg-slime-firm-on = You firm up. Others have to work a hand in, and you can't reach inside either.
-wg-slime-firm-off = You let yourself go soft.
-wg-slime-firm-self = You're holding yourself firm. Go soft first to reach inside.
-wg-slime-firm-reach-start = { CAPITALIZE(POSS-ADJ($target)) } body is firm. You start to work your hand in.
-wg-slime-firm-reach-felt = { CAPITALIZE(THE($user)) } is working a hand into you!
+wg-slime-belly-examine = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } дещо, що плаває всередині: { $items }.
+wg-slime-belly-id = ID-картка
+wg-slime-belly-pda = КПК
+wg-slime-belly-someone = хтось
+wg-slime-belly-something = щось безформне
+wg-slime-firm-examine = { CAPITALIZE(POSS-ADJ($target)) } тіло стиснулося й затверділо.
+wg-slime-firm-on = Ви тверднете. Іншим тепер важко просунути у вас руку, а ви самі не можете дістатися всередину.
+wg-slime-firm-off = Ви розм’якшуєте тіло.
+wg-slime-firm-self = Ваше тіло затверділо. Спершу розм’якшіть його, щоб дістатися всередину.
+wg-slime-firm-reach-start = { CAPITALIZE(POSS-ADJ($target)) } тіло тверде. Ви починаєте просувати руку всередину.
+wg-slime-firm-reach-felt = { CAPITALIZE(THE($user)) } намагається просунути у вас руку!

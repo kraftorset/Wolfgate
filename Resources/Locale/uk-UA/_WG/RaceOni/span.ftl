@@ -1,31 +1,33 @@
 # An Oni holds two ships together with their arms and hands people across.
-wg-oni-span-arms = arms
-wg-oni-span-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "reach", "reaches") } for the other ship.
-wg-oni-span-set = { CAPITALIZE(THE($user)) } { CONJUGATE-HAVE($user) } a ship in each hand! Click { OBJECT($user) } to get across.
-wg-oni-span-off = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "let", "lets") } go of the ships.
-wg-oni-span-time = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "let", "lets") } go. That was all { SUBJECT($user) } had.
-wg-oni-span-spent = { CAPITALIZE(POSS-ADJ($user)) } arms give out!
-wg-oni-span-torn = The ships tear out of { POSS-ADJ($user) } hands!
-wg-oni-span-other = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "go", "goes") } with the other ship.
-wg-oni-span-too-far = The other ship is out of reach.
-wg-oni-span-passed = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hand", "hands") } { THE($target) } across.
-wg-oni-span-verb-pass = Be Handed Across
-wg-oni-span-verb-pass-desc = It takes a second. Whatever you drag comes along if there is room for it.
-wg-oni-span-examine = { CAPITALIZE(SUBJECT($user)) } { CONJUGATE-BASIC($user, "hold", "holds") } two ships together, for { $seconds } more { $seconds ->
-    [one] second
-   *[other] seconds
-}. Click to be handed across.
+wg-oni-span-arms = руки
+wg-oni-span-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тягнуться", "тягнеться") } до іншого корабля.
+wg-oni-span-set = { CAPITALIZE(THE($user)) } { CONJUGATE-HAVE($user) } по кораблю в кожній руці! Натисніть на { OBJECT($user) }, щоб перебратися.
+wg-oni-span-off = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "відпускають", "відпускає") } кораблі.
+wg-oni-span-time = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "відпускають", "відпускає") } кораблі. Більше { SUBJECT($user) } не витримає.
+wg-oni-span-spent = { CAPITALIZE(POSS-ADJ($user)) } руки не витримують!
+wg-oni-span-torn = Кораблі вириваються з { POSS-ADJ($user) } рук!
+wg-oni-span-other = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "лишаються", "лишається") } на іншому кораблі.
+wg-oni-span-too-far = До іншого корабля не дотягнутися.
+wg-oni-span-passed = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "переносять", "переносить") } персонажа «{ THE($target) }» на інший корабель.
+wg-oni-span-verb-pass = Перебратися на інший корабель
+wg-oni-span-verb-pass-desc = Це займає секунду. Те, що ви тягнете, також перенесуть, якщо є місце.
+wg-oni-span-examine = { CAPITALIZE(SUBJECT($user)) } { CONJUGATE-BASIC($user, "тримають", "тримає") } два кораблі разом ще { $seconds } { $seconds ->
+    [one] секунду
+    [few] секунди
+    [many] секунд
+   *[other] секунди
+}. Натисніть, щоб вас перенесли.
 
 # Why it doesn't work.
-wg-oni-span-no-hull = You need a ship's deck under your feet, right at its edge.
-wg-oni-span-no-other = No other ship is near enough with a free spot to stand on. The gap can be 2.5 tiles.
-wg-oni-span-moving = The ships have to lie still beside each other, with their engines off.
-wg-oni-span-protected = You can't hold on to this station.
-wg-oni-span-loose = One of these ships got out of an Oni's hands less than 30 seconds ago. Give it time to get clear.
-wg-oni-span-heavy = Both ships are too heavy for you.
-wg-oni-span-no-pass = You can't be handed across now. The way has to be free, and whatever you drag needs room. People have to ask for themselves, so nobody can be in your arms, on your back or in what you drag.
+wg-oni-span-no-hull = Треба стояти на самому краю палуби корабля.
+wg-oni-span-no-other = Поруч немає іншого корабля з вільним місцем для переходу. Максимальна відстань — 2,5 клітинки.
+wg-oni-span-moving = Кораблі мають нерухомо стояти поруч із вимкненими двигунами.
+wg-oni-span-protected = За цю станцію не можна вхопитися.
+wg-oni-span-loose = Один із цих кораблів вирвався з рук оні менш ніж 30 секунд тому. Дайте йому відійти.
+wg-oni-span-heavy = Обидва кораблі для вас надто важкі.
+wg-oni-span-no-pass = Зараз вас не можна перенести. Прохід має бути вільним, а для того, що ви тягнете, потрібне місце. Пасажири мають проситися самі. Не можна нести когось на руках, на спині чи всередині вантажу.
 
-wg-oni-span-alert-name = A Ship in Each Hand
-wg-oni-span-alert-desc = You hold two ships together. It costs 3 stamina a second, and more while they pull apart. Click to let go.
-wg-oni-span-choice-name = Which ship?
-wg-oni-span-choice-desc = Your grip broke. You are still on the ship you stood on. Click within 4 seconds to go with the other one.
+wg-oni-span-alert-name = По кораблю в кожній руці
+wg-oni-span-alert-desc = Ви тримаєте два кораблі разом. Це витрачає 3 од. витривалості за секунду, а коли кораблі розходяться — більше. Натисніть, щоб відпустити.
+wg-oni-span-choice-name = На якому кораблі лишитися?
+wg-oni-span-choice-desc = Ви втратили хват і залишилися на тому кораблі, на якому стояли. Натисніть упродовж 4 секунд, щоб перебратися на інший.

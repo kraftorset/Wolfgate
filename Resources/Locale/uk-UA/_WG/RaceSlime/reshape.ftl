@@ -1,24 +1,24 @@
 # A Slime Person's window for changing hair and height, and what others see of it.
-wg-slime-reshape-title = Reshape Yourself
-wg-slime-reshape-cost = Each change takes 15 seconds of standing still and some hunger. Everyone near sees it. You arrive as yourself again next round.
-wg-slime-reshape-hair = Hair
-wg-slime-reshape-search = Search
-wg-slime-reshape-hair-button = Pull into this style
-wg-slime-reshape-height = Height
-wg-slime-reshape-height-value = { $percent }% of your own height
-wg-slime-reshape-height-button = Stretch or settle
+wg-slime-reshape-title = Змінити форму
+wg-slime-reshape-cost = Щоб змінити форму, стійте нерухомо 15 секунд. Зміна підсилює голод, і її бачать усі поруч. На початку наступного раунду ви матимете звичний вигляд.
+wg-slime-reshape-hair = Зачіска
+wg-slime-reshape-search = Пошук
+wg-slime-reshape-hair-button = Зробити цю зачіску
+wg-slime-reshape-height = Зріст
+wg-slime-reshape-height-value = { $percent }% власного зросту
+wg-slime-reshape-height-button = Змінити зріст
 
-wg-slime-reshape-room = You need more room than this.
-wg-slime-reshape-hungry = You're too hungry to spare anything.
-wg-slime-reshape-covered = Something covers your hair. Take it off first.
+wg-slime-reshape-room = Тут замало місця.
+wg-slime-reshape-hungry = Ви надто голодні, щоб змінити форму.
+wg-slime-reshape-covered = Щось закриває волосся. Спочатку зніміть це.
 
-wg-slime-reshape-hair-start = You start to pull your hair into another shape.
-wg-slime-reshape-hair-start-others = { CAPITALIZE(THE($user)) } starts to pull { POSS-ADJ($user) } hair into another shape.
-wg-slime-reshape-hair-done = Your hair holds its new shape.
-wg-slime-reshape-hair-done-others = { CAPITALIZE(THE($user)) } has pulled { POSS-ADJ($user) } hair into another shape.
-wg-slime-reshape-height-start = You start to work your body into another height.
-wg-slime-reshape-height-start-others = { CAPITALIZE(POSS-ADJ($user)) } whole body starts to ripple and shift.
-wg-slime-reshape-taller = You stretch a little taller.
-wg-slime-reshape-taller-others = { CAPITALIZE(THE($user)) } stretches a little taller.
-wg-slime-reshape-shorter = You settle a little shorter.
-wg-slime-reshape-shorter-others = { CAPITALIZE(THE($user)) } settles a little shorter.
+wg-slime-reshape-hair-start = Ви починаєте змінювати форму зачіски.
+wg-slime-reshape-hair-start-others = { CAPITALIZE(THE($user)) } починає змінювати зачіску, і { POSS-ADJ($user) } волосся набуває іншої форми.
+wg-slime-reshape-hair-done = Волосся зберігає нову форму.
+wg-slime-reshape-hair-done-others = { CAPITALIZE(THE($user)) } завершує змінювати зачіску, і { POSS-ADJ($user) } волосся вже має іншу форму.
+wg-slime-reshape-height-start = Ви починаєте змінювати свій зріст.
+wg-slime-reshape-height-start-others = { CAPITALIZE(POSS-ADJ($user)) } тіло йде хвилями й починає змінюватись.
+wg-slime-reshape-taller = Ви витягуєтеся й стаєте трохи вищими.
+wg-slime-reshape-taller-others = { CAPITALIZE(THE($user)) } витягується вгору.
+wg-slime-reshape-shorter = Ви осідаєте й стаєте трохи нижчими.
+wg-slime-reshape-shorter-others = { CAPITALIZE(THE($user)) } трохи осідає.

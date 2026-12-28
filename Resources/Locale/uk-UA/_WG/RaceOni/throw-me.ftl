@@ -1,40 +1,40 @@
 # An Oni throws a friend who agreed to it.
-wg-oni-throw-verb-offer = Offer to Throw Them
-wg-oni-throw-verb-offer-desc = They have 15 seconds to accept. You lift them in 2 seconds, then hold the right mouse button to aim and let go to throw. It costs a breath, or 40 stamina.
-wg-oni-throw-verb-wish = Ask Them to Throw You
-wg-oni-throw-verb-wish-desc = They have 15 seconds to accept. You fly up to 10 tiles, over tables, railings and people. You can't shoot until a second after you land.
+wg-oni-throw-verb-offer = Запропонувати кидок
+wg-oni-throw-verb-offer-desc = Інший персонаж має 15 секунд, щоб погодитися. Ви піднімаєте його за 2 секунди. Утримуйте праву кнопку миші, щоб прицілитися, і відпустіть, щоб кинути. Потрібен один подих або 40 од. витривалості.
+wg-oni-throw-verb-wish = Попросити, щоб вас кинули
+wg-oni-throw-verb-wish-desc = Інший персонаж має 15 секунд, щоб погодитися. Ви пролетите до 10 клітинок над столами, поруччям і людьми. Стріляти можна через секунду після приземлення.
 
-wg-oni-throw-offered = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "offer", "offers") } { THE($target) } a throw.
-wg-oni-throw-wished = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "say", "says") } to { THE($target) }: throw me!
-wg-oni-throw-lifting = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "crouch", "crouches") } to lift { THE($target) }.
-wg-oni-throw-lifted = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hold", "holds") } { THE($target) } overhead!
-wg-oni-throw-thrown = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "throw", "throws") } { THE($target) }!
-wg-oni-throw-put-down = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "put", "puts") } { THE($target) } down.
-wg-oni-throw-dropped = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "lose", "loses") } { POSS-ADJ($user) } grip and { CONJUGATE-BASIC($user, "drop", "drops") } { THE($target) }!
-wg-oni-throw-spent = { CAPITALIZE(POSS-ADJ($user)) } arms give out, and { THE($target) } { CONJUGATE-BASIC($target, "come", "comes") } down.
+wg-oni-throw-offered = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "пропонують", "пропонує") } кинути персонажа «{ THE($target) }».
+wg-oni-throw-wished = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "гукають", "гукає") } персонажу «{ THE($target) }»: кинь мене!
+wg-oni-throw-lifting = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "присідають", "присідає") }, щоб підняти персонажа «{ THE($target) }».
+wg-oni-throw-lifted = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тримають", "тримає") } персонажа «{ THE($target) }» над головою!
+wg-oni-throw-thrown = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "кидають", "кидає") } персонажа «{ THE($target) }»!
+wg-oni-throw-put-down = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "опускають", "опускає") } персонажа «{ THE($target) }» на підлогу.
+wg-oni-throw-dropped = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "втрачають", "втрачає") } хват і { CONJUGATE-BASIC($user, "випускають", "випускає") } персонажа «{ THE($target) }» з { POSS-ADJ($user) } рук!
+wg-oni-throw-spent = { CAPITALIZE(POSS-ADJ($user)) } руки не витримують, і { THE($target) } { CONJUGATE-BASIC($target, "опускаються", "опускається") } на підлогу.
 
 # Open space at the far end.
-wg-oni-throw-space-asked = There is open space on the way. They have to agree to that too.
-wg-oni-throw-space-no = They don't want to go out there.
-wg-oni-throw-space-sealed = This throw leads over open space! Your suit is sealed and your air is on.
-wg-oni-throw-space-bare = This throw leads over open space! You have NO sealed suit with running air!
+wg-oni-throw-space-asked = На шляху відкритий космос. Потрібна ще одна згода.
+wg-oni-throw-space-no = Персонаж не хоче летіти в космос.
+wg-oni-throw-space-sealed = Кидок проляже через відкритий космос! Ваш скафандр герметичний, подачу повітря ввімкнено.
+wg-oni-throw-space-bare = Кидок проляже через відкритий космос! У вас НЕМАЄ герметичного скафандра з увімкненою подачею повітря!
 
 # Why it doesn't work.
-wg-oni-throw-no-room = There is no room to land there.
-wg-oni-throw-refuse-friend = { CAPITALIZE(THE($target)) } can't be lifted now. They have to stand right there, awake and free.
-wg-oni-throw-refuse-load = { CAPITALIZE(THE($target)) } can't be thrown with someone or a crate on { POSS-ADJ($target) } back or in { POSS-ADJ($target) } arms.
-wg-oni-throw-asked = Give { THE($target) } a moment to answer.
-wg-oni-throw-refuse-again = { CAPITALIZE(THE($target)) } flew less than a minute ago.
-wg-oni-throw-refuse-heavy = { CAPITALIZE(THE($target)) } { CONJUGATE-BE($target) } too heavy.
+wg-oni-throw-no-room = Там немає де приземлитися.
+wg-oni-throw-refuse-friend = Персонажа «{ CAPITALIZE(THE($target)) }» зараз не можна підняти. Він має стояти поруч, бути притомним і вільним.
+wg-oni-throw-refuse-load = Персонажа «{ CAPITALIZE(THE($target)) }» не можна кинути, поки на { POSS-ADJ($target) } спині або в { POSS-ADJ($target) } руках є пасажир чи ящик.
+wg-oni-throw-asked = Дайте персонажу «{ THE($target) }» мить на відповідь.
+wg-oni-throw-refuse-again = Персонаж «{ CAPITALIZE(THE($target)) }» літав менш ніж хвилину тому.
+wg-oni-throw-refuse-heavy = { CAPITALIZE(THE($target)) } { CONJUGATE-BE($target) } надто важкі для кидка.
 
-wg-oni-throw-alert-offer-name = A Throw
-wg-oni-throw-alert-offer-desc = An Oni offers to throw you up to 10 tiles, over tables, railings and people. Click to be lifted. You see where you will land, and you can get down until you fly. You can't shoot until a second after you land.
-wg-oni-throw-alert-wish-name = Someone Wants to Fly
-wg-oni-throw-alert-wish-desc = Someone beside you asks to be thrown. Click to lift them. Then hold the right mouse button to aim, and let go to throw.
-wg-oni-throw-alert-space-name = Into Open Space
-wg-oni-throw-alert-space-sealed = The way leads over open space. You keep going until you touch something. Your suit is sealed and your air is on. Click to fly anyway.
-wg-oni-throw-alert-space-bare = The way leads over open space. You keep going until you touch something. You have NO sealed suit with running air. Click to fly anyway.
-wg-oni-throw-alert-lifting-name = Holding a Friend
-wg-oni-throw-alert-lifting-desc = Hold the right mouse button to aim and let go to throw. A shove or a heavy blow makes you drop them. Click to put them down.
-wg-oni-throw-alert-lifted-name = Held Overhead
-wg-oni-throw-alert-lifted-desc = The dotted line shows where you will land. Click to get down.
+wg-oni-throw-alert-offer-name = Пропозиція кидка
+wg-oni-throw-alert-offer-desc = Оні пропонує кинути вас на відстань до 10 клітинок над столами, поруччям і людьми. Натисніть, щоб вас підняли. Ви побачите місце приземлення й можете спуститися до кидка. Стріляти можна через секунду після приземлення.
+wg-oni-throw-alert-wish-name = Хтось хоче полетіти
+wg-oni-throw-alert-wish-desc = Хтось поруч просить, щоб ви його кинули. Натисніть, щоб підняти. Утримуйте праву кнопку миші, щоб прицілитися, і відпустіть, щоб кинути.
+wg-oni-throw-alert-space-name = У відкритий космос
+wg-oni-throw-alert-space-sealed = Шлях пролягає через відкритий космос. Ви летітимете, доки чогось не торкнетеся. Ваш скафандр герметичний, подачу повітря ввімкнено. Натисніть, щоб усе одно полетіти.
+wg-oni-throw-alert-space-bare = Шлях пролягає через відкритий космос. Ви летітимете, доки чогось не торкнетеся. У вас НЕМАЄ герметичного скафандра з увімкненою подачею повітря. Натисніть, щоб усе одно полетіти.
+wg-oni-throw-alert-lifting-name = Тримаєте пасажира
+wg-oni-throw-alert-lifting-desc = Утримуйте праву кнопку миші, щоб прицілитися, і відпустіть, щоб кинути. Поштовх або сильний удар змусить вас випустити пасажира. Натисніть, щоб опустити його.
+wg-oni-throw-alert-lifted-name = Вас тримають над головою
+wg-oni-throw-alert-lifted-desc = Пунктир показує місце приземлення. Натисніть, щоб спуститися.

@@ -1,6 +1,6 @@
 # The school that only opens to the drunk.
-wg-melee-mode-drunk = Drunken Fist
-wg-melee-mode-drunk-desc = A heavy attack shows two wedges and lands in the one with rings in it. Dodges drift. Dodge while you stand still to fall flat, then click to trip whoever is closest.
-wg-oni-drunken-fall = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "fall", "falls") } flat on { POSS-ADJ($user) } back!
-wg-oni-drunken-trip = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "take", "takes") } the feet out from under { THE($target) }!
-wg-oni-drunken-miss = { CAPITALIZE(THE($target)) } { CONJUGATE-BASIC($target, "keep", "keeps") } { POSS-ADJ($target) } feet.
+wg-melee-mode-drunk = П’яний кулак
+wg-melee-mode-drunk-desc = Важка атака показує два сектори. Удар припадає на сектор із кільцями. Під час ухиляння вас заносить. Ухиліться з місця, щоб упасти плазом, а потім клацніть, щоб підсікти найближчого супротивника.
+wg-oni-drunken-fall = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "падають", "падає") } горілиць, аж { POSS-ADJ($user) } спина гупає об підлогу!
+wg-oni-drunken-trip = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "підсікають", "підсікає") } ноги персонажа «{ THE($target) }»!
+wg-oni-drunken-miss = { CAPITALIZE(THE($target)) } { CONJUGATE-BASIC($target, "стоять", "стоїть") } твердо, і { POSS-ADJ($target) } ноги не зрушити.

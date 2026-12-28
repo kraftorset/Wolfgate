@@ -1,24 +1,26 @@
-ent-WGRodentiaNest = nest
-    .desc = A heap of torn cloth and paper, trodden into a hollow. There is room for a few to curl up in it.
+ent-WGRodentiaNest = гніздо
+    .desc = Купа шматків тканини й паперу з витоптаною заглибиною. Тут кілька істот можуть згорнутися клубочками.
 
-wg-rodentia-nest-examine = Small things could easily be tucked away between the layers.
-wg-rodentia-nest-examine-own = This one is yours. You have { $count } of { $max } things tucked away in it.
-wg-rodentia-nest-moved = Your old nest falls apart. Whatever was in it is on the floor there.
+wg-rodentia-nest-examine = Між шарами легко сховати дрібні речі.
+wg-rodentia-nest-examine-own = Це ваше гніздо. Сховано речей: { $count } із { $max }.
+wg-rodentia-nest-moved = Старе гніздо розвалюється. Усе, що було всередині, лежить там на підлозі.
 
-wg-rodentia-nest-tucked = You tuck { THE($item) } away. ({ $count } of { $max })
-wg-rodentia-nest-not-yours = This isn't your nest. You wouldn't know where to tuck it.
-wg-rodentia-nest-full = There is no more room between the layers.
-wg-rodentia-nest-refuse = { CAPITALIZE(THE($item)) } can't be hidden in a nest.
-wg-rodentia-nest-stuck = You can't let go of { THE($item) }.
+wg-rodentia-nest-tucked = Ви ховаєте «{ THE($item) }». (Зайнято { $count } із { $max })
+wg-rodentia-nest-not-yours = Це чуже гніздо. Ви не знаєте, де тут сховати річ.
+wg-rodentia-nest-full = Між шарами вже немає місця.
+wg-rodentia-nest-refuse = «{ CAPITALIZE(THE($item)) }» не вдасться сховати в гнізді.
+wg-rodentia-nest-stuck = Ви не можете відпустити «{ THE($item) }».
 
-wg-rodentia-nest-take = Take out
-wg-rodentia-nest-verb-search = Search the nest
-wg-rodentia-nest-verb-tear = Pull the nest apart
-wg-rodentia-nest-verb-tear-message = Takes five seconds. The nest is gone, and what was in it is on the floor.
-wg-rodentia-nest-search-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "rummage", "rummages") } through the nest.
-wg-rodentia-nest-tear-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "start", "starts") } to pull the nest apart!
+wg-rodentia-nest-take = Дістати
+wg-rodentia-nest-verb-search = Обшукати гніздо
+wg-rodentia-nest-verb-tear = Розірвати гніздо
+wg-rodentia-nest-verb-tear-message = Триває п’ять секунд. Гніздо буде знищено, а все, що лежало всередині, випаде на підлогу.
+wg-rodentia-nest-search-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "нишпорять", "нишпорить") } у гнізді.
+wg-rodentia-nest-tear-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "починають", "починає") } розривати гніздо!
 wg-rodentia-nest-searched = { $count ->
-    [0] There is nothing in it.
-    [one] You turn up one thing.
-   *[other] You turn up { $count } things.
+    [0] У гнізді нічого немає.
+    [one] Ви знаходите { $count } річ.
+    [few] Ви знаходите { $count } речі.
+    [many] Ви знаходите { $count } речей.
+   *[other] Ви знаходите речі. Кількість: { $count }.
 }

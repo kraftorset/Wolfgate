@@ -1,20 +1,22 @@
 # Getting under a fire shutter or a dead airlock and holding it up.
-wg-oni-door-verb = Hold It Up
-wg-oni-door-verb-desc = Raise a fire shutter or an airlock without power, step under it and keep it open. It takes both hands and tires you fast. Step out of the gap to let go. A door you raised comes down again.
-wg-oni-door-verb-drop = Let It Down
-wg-oni-door-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "get", "gets") } { POSS-ADJ($user) } fingers under { THE($door) } and { CONJUGATE-BASIC($user, "heave", "heaves") }.
-wg-oni-door-held = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "hold", "holds") } { THE($door) } up!
-wg-oni-door-dropped = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "let", "lets") } go of the door.
-wg-oni-door-spent = { CAPITALIZE(POSS-ADJ($user)) } arms give out!
+wg-oni-door-verb = Підняти й утримувати
+wg-oni-door-verb-desc = Підніміть протипожежну заслінку або знеструмлений шлюз і станьте під ними, щоб тримати отвір відкритим. Потрібні обидві руки, і ви швидко втомитеся. Вийдіть із проходу, щоб відпустити. Підняті двері опустяться.
+wg-oni-door-verb-drop = Опустити
+wg-oni-door-start = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "підсовують", "підсовує") } { POSS-ADJ($user) } пальці під «{ THE($door) }» і { CONJUGATE-BASIC($user, "піднімають", "піднімає") }.
+wg-oni-door-held = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "тримають", "тримає") } «{ THE($door) }» піднятими!
+wg-oni-door-dropped = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "відпускають", "відпускає") } двері.
+wg-oni-door-spent = { CAPITALIZE(POSS-ADJ($user)) } руки не витримують!
 
 # Why a door can't be held.
-wg-oni-door-refuse-wait = Your arms need another { $seconds } { $seconds ->
-    [one] second
-   *[other] seconds
+wg-oni-door-refuse-wait = Дайте рукам відпочити ще { $seconds } { $seconds ->
+    [one] секунду
+    [few] секунди
+    [many] секунд
+   *[other] секунди
 }.
-wg-oni-door-refuse-welded = { CAPITALIZE(THE($door)) } is welded shut.
-wg-oni-door-refuse-bolted = { CAPITALIZE(THE($door)) } is bolted.
-wg-oni-door-refuse-powered = { CAPITALIZE(THE($door)) } has power. The motor is stronger than you.
-wg-oni-door-refuse-stuck = It won't move.
-wg-oni-door-refuse-blocked = Something else is shut in the same doorway.
-wg-oni-door-refuse-reach = You can't step under it from here. Stand right in front of it.
+wg-oni-door-refuse-welded = «{ CAPITALIZE(THE($door)) }» наглухо заварено.
+wg-oni-door-refuse-bolted = «{ CAPITALIZE(THE($door)) }» заблоковано засувами.
+wg-oni-door-refuse-powered = На «{ CAPITALIZE(THE($door)) }» подається живлення. Двигун сильніший за вас.
+wg-oni-door-refuse-stuck = Ані руш.
+wg-oni-door-refuse-blocked = У цьому ж проході зачинено ще одну перешкоду.
+wg-oni-door-refuse-reach = Звідси не вийде стати під двері. Станьте прямо перед ними.
