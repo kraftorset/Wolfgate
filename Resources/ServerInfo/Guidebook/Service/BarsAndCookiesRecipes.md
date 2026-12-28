@@ -1,9 +1,7 @@
+# Батончики й печиво
 
-# Bars & Cookies
+Багато з цих ласощів можна приготувати з продуктів комори й пригостити ними чимало членів екіпажу.
 
-A crowd-pleaser, many of these can be made from pantry ingredients to serve to many crewmates.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
-

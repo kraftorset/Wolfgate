@@ -1,10 +1,8 @@
+# Страви для молі
 
-# Moth Foods
+Молі — теж розумні істоти, і їм не більше до вподоби їсти випадкове сміття, ніж іншим видам, хоч вони й харчуються тканиною.
+Приготуйте для них ці чудові страви, щоб зберегти їхню гідність і не осоромити.
 
-Moths are sophonts too, and don't appreciate eating random garbage they found any more than other species do just because they eat fabrics.
-Fixing them these wonderful meals is a great way to not embarass their dignity.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Moth"/>
-

@@ -1,52 +1,50 @@
+# Рецепти для мікрохвильовки
 
-# Microwave Recipes
+Останнє опубліковане видання збірки рецептів центральної кухні «НаноТрейзен» для кухарів на кораблях корпорації.
 
-This is the latest published version of NanoTrasen Central Command Kitchen de Cuisine's recipe collection for chefs upon NanoTrasen vessels to prepare.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
-
-## Pizza Pies
+## Піци
 <GuideMicrowaveGroupEmbed Group="Pizza"/>
 
-## Savory Cooking
+## Солоні страви
 <GuideMicrowaveGroupEmbed Group="Savory"/>
 
-## Breads
+## Хліб
 <GuideMicrowaveGroupEmbed Group="Breads"/>
 
-## Breakfast Foods
+## Сніданки
 <GuideMicrowaveGroupEmbed Group="Breakfast"/>
 
-## Moth Foods
+## Страви для молі
 <GuideMicrowaveGroupEmbed Group="Moth"/>
 
-## Pastas & Noodles
+## Паста й локшина
 <GuideMicrowaveGroupEmbed Group="Pasta"/>
 
-## Pastries & Desserts
+## Випічка й десерти
 <GuideMicrowaveGroupEmbed Group="Dessert"/>
 
-## Soups & Stews
+## Супи й рагу
 <GuideMicrowaveGroupEmbed Group="Soup"/>
 
-## Pies & Tarts
+## Пироги й тарти
 <GuideMicrowaveGroupEmbed Group="Pie"/>
 
-## Bars & Cookies
+## Батончики й печиво
 <GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
 
-## Cakes
+## Торти
 <GuideMicrowaveGroupEmbed Group="Cake"/>
 
-## Salads
+## Салати
 <GuideMicrowaveGroupEmbed Group="Salad"/>
 
-## Medicinal
+## Лікувальні страви
 <GuideMicrowaveGroupEmbed Group="Medicinal"/>
 
-## Other
+## Інше
 <GuideMicrowaveGroupEmbed Group="Other"/>
 
-## Secret
+## Таємні рецепти
 <GuideMicrowaveGroupEmbed Group="Secret"/>
-

@@ -1,9 +1,7 @@
+# Супи й рагу
 
-# Soups & Stews
+Ситний суп — чудовий спосіб подати жорстке м'ясо або зберегти ніжний смак.
 
-A nice hearty bowl of soup is a great way to serve tough meats, or to preserve a delicate flavour.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Soup"/>
-

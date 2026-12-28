@@ -1,5 +1,5 @@
-# Brewing
-Tea, coffee and cocoa are brewed in a kettle on the hob, and a cup brewed with care does you good.
+# Заварювання
+Чай, каву й какао заварюють у чайнику на конфорці. Чашка, приготована з турботою, ще й піде на користь.
 
 <Box>
 <GuideEntityEmbed Entity="WGCookKettle"/>
@@ -9,40 +9,40 @@ Tea, coffee and cocoa are brewed in a kettle on the hob, and a cup brewed with c
 <GuideEntityEmbed Entity="WGRoastedCoffee"/>
 </Box>
 
-## Putting the Kettle On
-- Only a **kettle** brews. A cooking pot, a mug or a beaker of hot water won't make tea, however long you wait. Fill the kettle with water from any jug, glass or sink, set it on a lit hob, and wait for it to boil. A hearth stove, an electric range or a folding camp stove all do nicely.
-- Drop in leaves, beans, berries or herbs, and they steep in a little while. Or pour in some tea powder from a pouch, or measure it out with a teaspoon. Powder steeps as soon as the water is boiling. A little powder goes a long way: a whole pouch is far more than one kettle can take, and whatever the water can't use just sits at the bottom. Leave a little room for it, too; a kettle filled to the brim has no room left for powder.
-- While leaves, beans or berries are steeping, alt-click the hearth, choose **Tend the hearth** and press **Steep the kettle** to dunk them yourself. A ring closes on the kettle's gold rim again and again; click each time the two meet. Dunked in good time, the brew draws faster and there's more of it in the pot.
-- When it's ready, use any cup, mug or glass on the kettle to pour yourself some, whether the kettle is on the hob or in your hand. You can also take the kettle off the hob and pour from it. Leave it on the heat until the powder has finished steeping, though; it won't pour while there's still tea to come.
-- You don't need a **teapot**, but it's a lovely way to serve. It holds enough for a few cups, so you can carry the pot to the table and pour for everyone.
-- A brew never spoils on the heat, so there's no rush.
+## Поставте чайник
+- Заварювати може лише **чайник**. Каструля, кухоль або мензурка з гарячою водою не стануть чаєм, скільки б ви не чекали. Налийте в чайник воду з глечика, склянки чи раковини, поставте на запалену конфорку й дочекайтеся кипіння. Підійде плита з піччю, електроплита або складана похідна плитка.
+- Додайте листя, зерна, ягоди чи трави й трохи зачекайте, поки вони настояться. Або насипте чайний порошок із пакетика чи відміряйте його чайною ложкою. Порошок настоюється відразу, щойно вода закипить. Трохи порошку вистачає надовго: цілий пакетик — забагато для одного чайника, а невикористаний порошок осяде на дні. Залиште для нього місце: у повному чайнику порошок не поміститься.
+- Поки настоюються листя, зерна чи ягоди, alt-клацніть плиту й виберіть **Доглядати за плитою** й натисніть **Заварити чайник**, щоб занурити їх самотужки. Кільце знову й знову замикається на золотому обідку чайника — клацайте щоразу, коли вони сходяться. Вчасне занурення пришвидшує заварювання й збільшує кількість напою.
+- Коли напій готовий, скористайтеся чашкою, кухлем або склянкою на чайнику, щоб налити собі — неважливо, стоїть він на конфорці чи у вас у руках. Чайник можна зняти з плити й наливати з нього. Але порошку дайте настоятися на вогні: доки заварювання не завершиться, налити напій не вдасться.
+- **Заварник** не обов'язковий, але в ньому зручно подавати чай. Він вміщує кілька чашок, тож можна принести його до столу й налити всім.
+- Напій не зіпсується на вогні, тож поспішати не треба.
 
-## Getting Your Brew Ready
-- Coffee cherries need roasting first. Fry them in a pan until they're dark, and like anything in a pan, don't leave them too long.
-- Fresh tea leaves brew green tea. Dry them in the oven first for black tea.
-- Tea pouches and coffee grounds come from the Barista Vendor, and cargo sells a crate of them too.
+## Підготуйте заварку
+- Кавові ягоди спершу треба обсмажити. Смажте їх на пательні, доки потемніють, але не перетримайте.
+- Свіже чайне листя дає зелений чай. Щоб отримати чорний, спершу висушіть його в духовці.
+- Чайні пакетики й мелену каву продає автомат баристи; відділ постачання також продає цілий ящик.
 
-## What to Brew
-- **Fresh black tea**, from dried tea leaves or a black tea pouch: **steady at the helm**, a proper cuppa before a long haul.
-- **Fresh green tea**, from fresh tea leaves or a green tea pouch: **clear-headed**, as poison slowly eases.
-- **Fresh chamomile tea**, from a chamomile tea pouch: **soothed**, so you grow comfortable faster and stay that way longer.
-- **Fresh berry tea**, from any berries or a berry tea pouch: **energised**.
-- **Fresh fruit tea**, from apples, pears, plums, oranges, tangerines, lemons or limes, or a fruit tea pouch: **energised**.
-- **Fresh coffee**, from roasted coffee beans or a coffee pouch: **energised** and **wide awake**. Drowsiness lifts, and you get your wind back sooner after a knock.
-- **Homemade cocoa**, from cocoa beans: **warm through**, and the most comforting cup of all.
-- **Poppy tea**, from poppies: **numbed to aches**, so injuries slow you less. One cup is plenty; any more makes you drowsy.
-- **Aloe tea**, from aloe: **mending**, as bruises, cuts and burns slowly heal.
-- **Lingzhi tea**, from lingzhi mushrooms: **steeled**, so blows take less out of you.
-- **Shore sage tea**, from shore sage gathered on the worlds: **breathing easy**, as breathlessness eases and the lungs mend.
-- **Caravan tea**, a Tajaran brew: a little **steady at the helm**, half as strong as black tea. Dry nettles, ambrosia, a healing herb or shore sage in the oven, and drop one bundle in a boiling kettle with 85 units of water. Leave it on the hob until the herbs have steeped. Then take the kettle off and pour in 25 units of milk and 2 of salt, in either order. That makes four cups, and nothing in it hurts a Tajaran.
+## Що заварювати
+- **Свіжий чорний чай** із сушеного листя або пакетика чорного чаю: **впевнений пілот** — чудова чашка перед довгою дорогою.
+- **Свіжий зелений чай** зі свіжого листя або пакетика зеленого чаю: **ясна голова**, отруєння поступово минає.
+- **Свіжий ромашковий чай** із пакетика ромашкового чаю: **заспокоєння**, комфорт настає швидше й триває довше.
+- **Свіжий ягідний чай** із будь-яких ягід або пакетика ягідного чаю: **бадьорість**.
+- **Свіжий фруктовий чай** з яблук, груш, слив, апельсинів, мандаринів, лимонів чи лаймів або пакетика фруктового чаю: **бадьорість**.
+- **Свіжа кава** зі смажених кавових зерен або пакетика кави: **бадьорість** і **повна пильність**. Сонливість минає, а після удару сили повертаються швидше.
+- **Домашнє какао** з какао-бобів: **зігріває** й дарує найбільший затишок.
+- **Макова заварка** з маку: **притуплює біль**, тож травми менше сповільнюють. Однієї чашки досить — більше викличе сонливість.
+- **Чай з алое** з алое: **загоює**, поволі лікуючи синці, порізи й опіки.
+- **Чай із лінчжі** з грибів лінчжі: **загартовує**, тож удари менше виснажують.
+- **Чай із берегової шавлії**, зібраної на планетах: **полегшує дихання**, задишка минає, а легені загоюються.
+- **Караванний чай**, напій таджарів: трохи додає **впевненості пілоту**, удвічі слабше за чорний чай. Висушіть кропиву, амброзію, цілющу траву або берегову шавлію в духовці. Додайте один пучок у чайник із 85 одиницями води, що кипить. Залиште на конфорці, доки трави настояться. Зніміть чайник і додайте 25 одиниць молока та 2 одиниці солі — у будь-якому порядку. Вийде чотири чашки, і цей напій не зашкодить таджарам.
 
-Decaf, Yorkshire and other novelty pouches brew their own drinks, which taste lovely but do nothing more. Tea and coffee from a dispenser or a vending machine will do for a quick drink, but only a kettle brew does you good.
+Пакетики без кофеїну, йоркширського та іншого особливого чаю дають смачні напої без додаткових властивостей. Чай і кава з диспенсера або автомата годяться, щоб швидко попити, але користь дає лише чай, заварений у чайнику.
 
-A kettle brew mixes just as the plain kind does. Black or green tea over ice makes iced tea, coffee over ice makes iced coffee, and coffee with milk or soy milk makes a latte. Once it's mixed it is an ordinary drink, pleasant but nothing more.
+Заварений у чайнику напій можна змішувати, як звичайний. Чорний або зелений чай із льодом стає холодним чаєм, кава з льодом — холодною кавою, а кава з молоком чи соєвим молоком — лате. Після змішування це звичайний смачний напій без особливих властивостей.
 
-## A Warm Cup
-- A hot drink's benefits sit alongside your meal's, so you can enjoy both at once. You only feel your latest drink, though, and a different cup takes its place.
-- Every warm sip is a little comforting. Sharing a pot is like sharing a meal: drink near someone who has just eaten or had a cup, and you'll both feel the better for it.
-- Examine yourself to see what your drink is doing for you.
+## Тепла чашка
+- Гарячий напій доповнює користь від страви, тож можна отримати обидва ефекти. Відчувається лише останній випитий напій: інший замінить попередній.
+- Кожен теплий ковток трохи заспокоює. Спільний чайник — як спільна трапеза: випийте поруч із тим, хто щойно поїв або випив чашку, і вам обом стане краще.
+- Огляньте себе, щоб побачити, як напій на вас діє.
 
-See [Cooking](WGCooking) for the hearth, comfort and meals.
+Про плиту, затишок і страви читайте в розділі [Приготування](WGCooking).

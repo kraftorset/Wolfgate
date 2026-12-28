@@ -1,12 +1,12 @@
-# Sweets and Bakes
-## Cakes
+# Солодощі й випічка
+## Торти
 <WGRecipeEmbed Kind="Kitchen" Groups="Cake,LoafCakes"/>
 
-## Pies
+## Пироги
 <WGRecipeEmbed Kind="Kitchen" Groups="Pie"/>
 
-## Bars and Cookies
+## Батончики й печиво
 <WGRecipeEmbed Kind="Kitchen" Groups="BarsAndCookies"/>
 
-## Desserts
+## Десерти
 <WGRecipeEmbed Kind="Kitchen" Groups="Dessert"/>

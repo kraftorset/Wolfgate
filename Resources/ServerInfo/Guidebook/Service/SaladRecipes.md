@@ -1,9 +1,7 @@
+# Салати
 
-# Salads
+Підкресліть свіжість інгредієнтів, подавши їх із доречною заправкою та приправами.
 
-Show off the freshness of your ingredients by serving them with just the right dressings and seasonings to bring out their best.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Salad"/>
-

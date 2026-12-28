@@ -1,15 +1,15 @@
-# Soups, Salads and Pasta
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+# Супи, салати й паста
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва вийшла сирою, доведіть її до готовності в духовці чи на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
-## Soups
-These are the station's bowl soups, put together on the board. For soups simmered in a pot, see [Soups and stews](WGRecipesSoups).
+## Супи
+Це станційні супи в мисці, які збирають на дошці. Про супи, що варяться в каструлі, дивіться [Супи й рагу](WGRecipesSoups).
 <WGRecipeEmbed Kind="Kitchen" Groups="Soup"/>
 
-## Salads
+## Салати
 <WGRecipeEmbed Kind="Kitchen" Groups="Salad"/>
 
-## Pasta
+## Паста
 <WGRecipeEmbed Kind="Kitchen" Groups="Pasta"/>
 
-## Pizza
+## Піца
 <WGRecipeEmbed Kind="Kitchen" Groups="Pizza"/>

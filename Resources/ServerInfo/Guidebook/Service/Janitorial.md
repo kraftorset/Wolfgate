@@ -1,8 +1,8 @@
-# Janitorial
+# Прибирання
 
-You keep things clean, it's a rough job sometimes, but someone's gotta do it. This will walk you through the tools of the trade, and how they're used.
+Ваша робота — підтримувати чистоту. Часом це нелегко, але комусь же треба! Тут описано робочі інструменти та способи їх використання.
 
-## Basic Equipment
+## Основне спорядження
 <Box>
 <GuideEntityEmbed Entity="MopItem"/>
 <GuideEntityEmbed Entity="JanitorialTrolley"/>
@@ -17,40 +17,39 @@ You keep things clean, it's a rough job sometimes, but someone's gotta do it. Th
 <GuideEntityEmbed Entity="Mousetrap"/>
 </Box>
 
-## Additional Equipment
+## Додаткове спорядження
 <Box>
 <GuideEntityEmbed Entity="NFVehicleJanicart"/>
 <GuideEntityEmbed Entity="WetFloorSign"/>
-<GuideEntityEmbed Entity="Holoprojector" Caption="holosign projector"/>
+<GuideEntityEmbed Entity="Holoprojector" Caption="Проєктор голографічних знаків"/>
 <GuideEntityEmbed Entity="LightReplacer"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="AdvMopItem" Caption="Advanced mop, ask in R&D"/>
+<GuideEntityEmbed Entity="AdvMopItem" Caption="Покращена швабра — запитайте у відділі досліджень і розробок"/>
 </Box>
 
-## Fluid Acquisition and Disposal
+## Набір і зливання рідин
 <Box>
 <GuideEntityEmbed Entity="WaterTankFull"/>
 <GuideEntityEmbed Entity="Sink"/>
 <GuideEntityEmbed Entity="FloorDrain"/>
 </Box>
 
-## Tidying up.
-Now, onto the (figurative) meat and potatoes. We're here to clean, right? Lets keep it simple. The main tools you'll be putting to use are the trusty mop, a trash bag, space cleaner, and one of the three different buckets.
+## Наведення ладу
+Перейдімо до найважливішого. Ви тут, щоб прибирати, тож не ускладнюймо: основні інструменти — надійна швабра, сміттєвий мішок, космічний очищувач й одне з трьох відер.
 
-Mopping: Fill your cart up with water, then, find some puddles! Wet your mop, and wipe them up, the resulting water puddle will dry after a short time. Don't forget the wet floor signs!
-- To drain your cart, drag it (with your cursor) onto a floor drain. This will dump all the fluids inside! Floor drains can usually be found somewhere in medical, the kitchen freezer, and of course, the janitor closet.
+Миття підлоги: наберіть води у візок і знайдіть калюжі. Намочіть швабру й витріть їх. Залишкова калюжа висохне за короткий час. Не забудьте виставити знаки «Мокра підлога»!
+- Щоб злити воду з візка, перетягніть його курсором на підлоговий злив. Так ви зіллєте всю рідину. Зливи зазвичай є в медблоці, кухонній морозильні й, звісно, у комірчині прибиральника.
 
-Trash: Place it in the bag directly, or hold it in your hand. Click -near- trash to scoop -all- nearby junk up, or click on each piece individually. Using the bag on a disposal will empty it.
-- Cargo might want some of your trash, it might be worthwhile to check in from time to time!
+Сміття: покладіть його просто в мішок або тримайте мішок у руці. Клацніть поблизу сміття, щоб зібрати все непотрібне поруч, або клацайте по кожному предмету окремо. Використайте мішок на утилізаторі, щоб спорожнити його.
+- Відділу постачання може знадобитися ваше сміття — час від часу перевіряйте.
 
-Space Cleaner: This miracle spray can do two things, clean graffiti, and in a pinch, clean up puddles!
-- You might be able to get more of this from chemistry.
+Космічний очищувач: цей диво-спрей може відмивати графіті, а в крайньому разі — прибирати калюжі!
+- Можливо, у хімічній лабораторії можна отримати ще.
 
-## Extra Duties
-A good janitor is always on the lookout for a bit more to do, and there are plenty of tools at your disposal. Keep an eye out for broken lights, help the chef take care of mice in the kitchen, and if you're feeling -really- generous, try to restock the vending machines and emergency closets around the station!
+## Додаткові обов'язки
+Хороший прибиральник завжди знайде ще роботу. Стежте за перегорілими лампами, допоможіть кухареві впоратися з мишами на кухні, а якщо маєте особливий запал — поповніть автомати й аварійні шафи на станції!
 
-##Additional Information:
+## Додаткова інформація
 <GuideReagentEmbed Reagent="SpaceCleaner"/>
 <GuideReagentEmbed Reagent="Ammonia"/>
-

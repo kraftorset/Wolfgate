@@ -1,9 +1,7 @@
+# Піци
 
-# Pizza Pies
+Піца чудово підходить, щоб нагодувати великий екіпаж: кожна піца має вісім порцій.
 
-Pizzas are a great way to prepare food for a large crew, as each pizza is 8 servings.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Pizza"/>
-

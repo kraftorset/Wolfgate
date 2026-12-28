@@ -1,7 +1,7 @@
-# Breads and Breakfasts
-## Breads
-A fresh loaf makes everything better, and plenty of other dishes start with one.
+# Хліб і сніданки
+## Хліб
+Свіжий буханець робить усе кращим, а чимало інших страв починаються з нього.
 <WGRecipeEmbed Kind="Kitchen" Groups="Breads"/>
 
-## Breakfasts
+## Сніданки
 <WGRecipeEmbed Kind="Kitchen" Groups="Breakfast"/>

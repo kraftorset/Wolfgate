@@ -1,3 +1,3 @@
-# Brews
-Only a kettle brews. Fill it with water, set it on a lit hob and wait for the boil, then add one of the things below. When it's ready, use any cup, mug or glass on the kettle to pour. See [Brewing](WGBrewing) for what each cup does for you.
+# Напої
+Лише чайник може заварити напій. Наповніть його водою, поставте на запалену конфорку й дочекайтеся кипіння, тоді додайте один із наведених нижче інгредієнтів. Коли напій буде готовий, налийте його в чашку, кухоль або склянку. Дивіться [Заварювання](WGBrewing), щоб дізнатися про властивості напоїв.
 <WGRecipeEmbed Kind="Brew"/>

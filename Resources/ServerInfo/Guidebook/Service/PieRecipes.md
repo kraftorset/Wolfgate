@@ -1,9 +1,7 @@
+# Пироги й батончики
 
-# Pies & Bars
+Пироги й батончики — чудовий десерт для компанії та спосіб використати свіжі продукти.
 
-Pies and bars are a great way to fix desserts for a group of people, and to make use of fresh ingredients you have.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Pie"/>
-

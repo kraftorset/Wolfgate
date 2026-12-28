@@ -1,5 +1,5 @@
-# Cooking
-Cooking is done by hand: chop on the prep board, then finish over the hearth or in a pan. Nothing goes from raw to ready in a single step, but a meal made with care stays with you long after the plate is clean.
+# Кулінарія
+Готують вручну: наріжте продукти на дошці для підготовки, а тоді доведіть страву до готовності на плиті чи пательні. Страва не перетворюється з сирої на готову за один крок, зате приготована з турботою ще довго тішитиме після того, як тарілка спорожніє.
 
 <Box>
 <GuideEntityEmbed Entity="WGHearthStove"/>
@@ -10,96 +10,96 @@ Cooking is done by hand: chop on the prep board, then finish over the hearth or 
 <GuideEntityEmbed Entity="KitchenKnife"/>
 </Box>
 
-## Around the Kitchen
-- The **hearth stove** is the heart of any kitchen: a hob on top for a pan or pot, and an oven below. It burns wood, just like a fireplace: feed it planks or logs, then light it with a lighter, a match or a welder. When the fire burns low, put on more wood. You can build one from the construction menu with some steel.
-- The old **microwave** now works as an oven with no hob, and the **electric range** works as a hearth with both. These two still run on power rather than wood.
-- The **kettle** brews tea, coffee and cocoa on the hob. See [Brewing](WGBrewing).
-- The **prep board** is where ingredients are chopped and dishes come together. You can build one from a few wood planks.
-- A **rolling pin**, a **pepper mill** and a **serving platter** each have their own job, and you can make all three by hand from the construction menu.
-- If the cupboards are bare, order a **cookware crate** from cargo. It comes with pots, pans, bowls, a prep board and a few nice extras.
-- The **Homestead Supply** vendor sells the hearth stove and the prep board flatpacked. Set the flatpack down where it should stand and use a wrench on it to unpack it. A wrench also fastens the stove down, or frees it to be moved.
+## На кухні
+- **Плита з піччю** — серце будь-якої кухні: зверху конфорка для пательні чи каструлі, знизу духовка. Вона працює на дровах, як камін: підкладіть дошки або колоди й розпаліть запальничкою, сірником чи зварювальним апаратом. Коли вогонь слабшає — додайте дров. Плиту можна зібрати зі сталі через меню будівництва.
+- Стара **мікрохвильовка** тепер працює як духовка без конфорки, а **електроплита** — як плита з конфоркою та духовкою. Обидві працюють від електрики, а не на дровах.
+- У **чайнику** на конфорці заварюють чай, каву й какао. Дивіться [Заварювання](WGBrewing).
+- На **обробній дошці** подрібнюють інгредієнти й збирають страви. Її можна змайструвати з кількох дерев'яних дощок.
+- **Качалка**, **млинок для перцю** й **таця для подачі** мають кожен своє призначення. Усі три можна зробити вручну через меню будівництва.
+- Якщо шафи спорожніли, замовте у відділі постачання **ящик кухонного начиння**. У ньому будуть каструлі, пательні, миски, дошка й кілька корисних дрібниць.
+- Автомат **«Домашні товари»** продає плиту й обробну дошку в упаковці. Поставте упаковку на місце й розпакуйте гайковим ключем. Ним також можна закріпити плиту або від'єднати її, щоб пересунути.
 
-## 1. At the Prep Board
-Use ingredients on the board to lay them out, then click the board to open it. It shows what's on the board and every dish those ingredients could become, with what you have and what's still missing for each.
+## 1. На обробній дошці
+Розкладіть продукти на дошці й клацніть по ній, щоб відкрити вікно. Воно показує, що лежить на дошці, які страви можна приготувати, що вже є та чого бракує.
 
-- **Chopping**: with a knife in hand, press an ingredient's **Chop** button and draw the knife down along each dashed line. Take your time. Clean, straight cuts keep every piece, but a sloppy cut loses one.
-- **Putting together**: once a dish has everything it needs, press **Put together** or alt-click the board.
-- **Picking a dish**: when the board holds enough for more than one dish, each dish that's ready has its own **Make** button, so you get the one you meant.
-- **Batters**: pancakes, waffles and raisin cookies are nothing but what you pour, like flour, milk and eggs. Set the bag, the carton and the eggs on the board just as they are. The board takes what the dish needs and leaves the rest where it was.
-- **Kneading**: dough has a **Knead** button. Press into it and push it the way the arrow points, then let go; it turns, and you push again. Good, firm pushes straight along the arrow make it smooth and springy.
-- **Rolling out**: with a rolling pin in hand, dough has a **Roll out** button. Hold the mouse button and roll the pin up and down until the dough is the same thickness from end to end. The pin presses hardest under its middle. Roll a spot too long and it tears.
-- **Whisking**: cake batter, and any batter you've put together, has a **Whisk** button. Hold the mouse button and beat round the bowl at a steady pace. Too slow mixes nothing, and too fast sends it over the side.
-- **Filleting**: a fish isn't chopped, it's filleted. Its **Chop** button has you draw the knife along the back and then the belly, each in one stroke.
-- **Made with care**: kneading, rolling and whisking all put care into what you're making. The care goes on into whatever it becomes, through the board and through the oven, and a thing made with care comes out a grade finer. It only ever comes out the one grade finer, however much care went in, so there's no need to fuss over every step.
-- **Bowls, plates and tins**: plenty of dishes ask for a bowl, a plate or a baking tin. A wooden bowl does for the bowl, a serving platter does for any plate or tin, and a steel cup does for a glass. If a soup wants water, you can pour it straight into its bowl.
+- **Нарізання**: візьміть ніж, натисніть кнопку **Різати** біля інгредієнта й проведіть ножем уздовж кожної пунктирної лінії. Не поспішайте: рівний чистий надріз збереже всі шматки, невдалий — втратить один.
+- **Збирання**: коли для страви є все потрібне, натисніть **Поєднати** або натисніть на дошку з Alt.
+- **Вибір страви**: якщо продуктів вистачає на кілька страв, кожна готова страва матиме власну кнопку **Зробити** — виберіть потрібну.
+- **Рідке тісто**: для млинців, вафель і печива з родзинками потрібне лише те, що вливають, наприклад борошно, молоко та яйця. Покладіть на дошку пакет, коробку й яйця як є. Дошка використає потрібну кількість і залишить решту на місці.
+- **Замішування**: для тіста є кнопка **Вимісити**. Натисніть і потягніть у напрямку стрілки, тоді відпустіть; тісто повернеться, і рух можна повторити. Плавні сильні рухи вздовж стрілки зроблять його однорідним і пружним.
+- **Розкачування**: візьміть качалку й натисніть **Розкачати**. Утримуйте кнопку миші та водіть качалкою вперед-назад, доки тісто не стане однакової товщини. Найсильніше качалка тисне посередині. Затримайтеся на одному місці — тісто порветься.
+- **Збивання**: для тіста на торти й будь-якого вже зібраного рідкого тіста є кнопка **Збити**. Утримуйте кнопку миші та рівномірно збивайте круговими рухами над мискою. Надто повільно — суміш не зб'ється, надто швидко — розлетиться.
+- **Філе**: рибу не нарізають, а розбирають на філе. Кнопка **Різати** просить одним рухом провести ножем уздовж спини, а потім черева.
+- **Приготовано з турботою**: замішування, розкачування та збивання додають страві турботи. Вона зберігається на всіх етапах — на дошці й у духовці — і підвищує якість готової страви на один рівень. Більше одного рівня отримати не можна, тож не треба хвилюватися за кожен крок.
+- **Миски, тарілки й форми**: багатьом стравам потрібні миска, тарілка або форма для випікання. Дерев'яна миска підійде для миски, таця для подачі — для будь-якої тарілки чи форми, а сталева чашка замінить склянку. Якщо супові потрібна вода, налийте її прямо в миску.
 
-A few dishes come off the board ready to eat. Most come out **unbaked** or raw and still need some time over the fire.
+Деякі страви готові до вживання просто з дошки. Більшість виходить **неспеченою** або сирою і потребує часу на вогні.
 
-## 2. Over the Fire
-Set a pan on the hob, then use food on the hearth. Anything that fries goes into the pan, and everything else goes into the oven.
+## 2. На вогні
+Поставте пательню на конфорку й використовуйте продукти на плиті. Усе, що смажать, кладіть на пательню, решту ставте в духовку.
 
-Some things don't need the prep board at all. Raw meat, cutlets, bacon, sausages, patties and meatballs fry in the pan or roast in the oven. A plain lump of dough bakes straight into bread, and the same goes for dough slices, dough ropes, cornmeal dough, flattened tortillas and cake batter. Corn pops in the pan, donk pockets warm through, coffee beans roast a shade darker the longer they're left, and tea and tobacco leaves dry in the oven.
+Деякі продукти не потребують дошки. Сире м'ясо, відбивні, бекон, сосиски, котлети й фрикадельки можна смажити на пательні або запікати в духовці. Звичайна грудка тіста відразу спечеться в хліб; те саме стосується скибок і джгутів тіста, кукурудзяного тіста, розплющених тортиль і тіста на торт. Кукурудза лускає на пательні, кишені донк зігріваються, кавові зерна тим темнішають, чим довше лежать, а чайне й тютюнове листя сушиться в духовці.
 
-You'll be told when it's done. [color=#E05A4F]Don't wander off:[/color] left too long, it starts to smoke, and soon after, it burns to a crisp. To take things out, use an empty hand on the hearth. It gives you the food in the pan first, then what's in the oven, then the cookware itself. Examine the hearth to see how everything is getting on.
+Гра повідомить, коли страва буде готова. [color=#E05A4F]Не відходьте:[/color] якщо залишити надовго, вона задимиться, а невдовзі згорить на вуглинку. Щоб забрати продукти, скористайтеся плитою порожньою рукою. Спершу вона віддасть їжу з пательні, потім із духовки, а тоді саме кухонне начиння. Огляньте плиту, щоб перевірити стан страв.
 
-## Minding the Hearth
-Put something in the pan or slide it into the oven and the hearth's window opens, so you can watch it come along. You can open it again whenever you like: alt-click the hearth and choose **Tend the hearth**.
+## Стежте за плитою
+Покладіть щось на пательню або в духовку — і відкриється вікно плити, де видно процес. Відкрити його можна будь-коли: alt-клацніть плиту й виберіть **Доглядати за плитою**.
 
-- Everything on the heat has a marker creeping along its bar. It moves through the cooking, into the green once it's done, and on toward the smoke if it's left. **Take Out** hands it to you.
-- **Flip the pan**: while something is still frying, take up the pan yourself. Watch the underside turn golden, click to toss it, then slide the pan under it to catch it as it comes down. Toss too soon and it's pale; leave it and it catches.
-- **Tend the oven**: while something is still baking, mind the heat yourself. Hold the mouse button to feed the fire and let go to ease it off, and keep the needle inside the gold band as it wanders. Your bake colours on its rack as you hold it there, and darkens if you let it run too hot.
-- Flip well or tend well and everything still cooking comes along faster, and comes out a grade finer than what went into it, as fine as gold. How much faster goes by the job: a long bake or a slow roast gains a good deal, and something that fries in a moment gains only a little. Let the pan sit and the heat settle between rounds.
-- You never have to do either. Food left alone cooks just as it always did.
+- У кожної страви на вогні є позначка на шкалі. Вона рухається під час приготування, переходить у зелену зону, коли страва готова, а далі — до зони диму, якщо її не забрати. Кнопка **Забрати** віддає страву.
+- **Перевернути пательню**: поки страва смажиться, візьміть пательню. Дочекайтеся золотистого низу, клацніть, щоб підкинути страву, й підставте пательню, коли вона падатиме. Підкинете зарано — залишиться блідою; запізнитеся — підгорить.
+- **Доглядати за духовкою**: поки страва печеться, самі стежте за вогнем. Утримуйте кнопку миші, щоб підкидати дрова, і відпускайте, щоб зменшити жар. Стежте, щоб стрілка не виходила за золоту смугу. Випічка темніє на решітці, якщо жар надто сильний.
+- Добре переверніть або догляньте за духовкою — і всі страви готуватимуться швидше та вийдуть на рівень якіснішими, аж до золотого. Виграш у часі залежить від страви: довге випікання чи повільне запікання пришвидшиться відчутно, а миттєве смаження — лише трохи. Між раундами дайте пательні постояти, щоб жар усталився.
+- Ці дії необов'язкові. Якщо нічого не робити, їжа приготується як завжди.
 
-## 3. A Pot of Soup
+## 3. Каструля супу
 <Box>
 <GuideEntityEmbed Entity="WGCookPot"/>
 <GuideEntityEmbed Entity="WGCookBowl"/>
 <GuideEntityEmbed Entity="Spoon"/>
 </Box>
-- Set a pot on the hob, pour in some water, and wait for it to come to a rolling boil.
-- Drop ingredients into the boiling water. Each one turns some of the water into soup. Some ingredients stewed together make something richer: minced meat, potato wedges and sliced onion, for instance, become a hearty stew.
-- A few things make no soup on their own and only belong in a stew with others: a clove of garlic, a heart, a liver, shellfish meat. They go in and simmer while they wait for the rest. Don't keep them waiting too long, or they boil away to nothing.
-- **Stirring**: dropping something into the pot opens the hearth's window; you can also alt-click the hearth and choose **Tend the hearth**. It lists what is stewing. Press **Stir the pot**, then give it a few smooth turns one way round, keeping the spoon between the two rings. A good stir brings the stew along faster and makes the next portion bigger. Let it rest a little between stirs.
-- When it's ready, use a bowl on the hearth to ladle some out. Keep an eye on the water: a pot that boils dry stops cooking until you top it up.
+- Поставте каструлю на конфорку, налийте води й дочекайтеся сильного кипіння.
+- Додавайте інгредієнти в киплячу воду. Кожен перетворює частину води на суп. Деякі складники разом дають наваристішу страву: наприклад, фарш, картопляні часточки й нарізана цибуля стануть ситним рагу.
+- Деякі продукти самі по собі не утворюють суп і годяться лише для рагу з іншими: зубчик часнику, серце, печінка, м'ясо молюсків. Додайте їх і варіть, доки чекаєте решту. Не залишайте надовго — вони розваряться й зникнуть.
+- **Помішування**: коли щось додається в каструлю, відкривається вікно плити. Або alt-клацніть плиту й виберіть **Доглядати за плитою** — там показано, що вариться. Натисніть **Помішати каструлю** й зробіть кілька плавних обертів в один бік, тримаючи ложку між двома кільцями. Вдале помішування пришвидшує рагу й збільшує наступну порцію. Між помішуваннями дайте страві трохи постояти.
+- Коли буде готово, наберіть страву мискою просто з плити. Стежте за водою: якщо вона википить, приготування зупиниться, доки не доллєте.
 
-## Which Dishes Do You Good
-Anything you cook will fill you up, but only proper home cooking stays with you after the plate is clean. If a dish does you good, examining it tells you how. Home cooking means:
+## Корисні страви
+Будь-яка приготована страва наситить, але лише домашня їжа має корисні властивості після трапези. Огляньте страву, щоб дізнатися, чим вона допоможе. До домашньої кухні належать:
 
-- **Simple hearth cooking**: fried eggs, fried potatoes, fried onions, fried cabbage, baked potatoes, roast turnips and roasted seeds.
-- **Dishes from the prep board**: omelettes, quiche, scalloped potatoes, stuffed eggplant, strawberry pie, and raspberry, blackberry, lime, honey and fruit cakes.
-- **Soups and stews**: everything that comes out of the pot, from a plain bowl of porridge to a rich seafood bisque, along with the hunter's stews of liver and onion or heart and potato.
-- **Your own catch**: fish and shellfish you've caught and cooked yourself. See [Fishing](WGFishing).
-- **Game from the hunt**: game steaks, chewy steaks and prime steaks, and jerky and dried fish for the road. See [Hunting](WGHunting).
+- **Прості страви з плити**: смажені яйця, картопля, цибуля й капуста, печена картопля, запечена ріпа та смажене насіння.
+- **Страви з обробної дошки**: омлети, кіш, картопляна запіканка, фарширований баклажан, полуничний пиріг, а також торти з малиною, ожиною, лаймом, медом і фруктами.
+- **Супи й рагу**: усе з каструлі — від простої миски каші до вишуканого супу з морепродуктів, а також мисливські рагу з печінкою та цибулею або серцем і картоплею.
+- **Власний улов**: риба й молюски, яких ви спіймали та приготували самі. Дивіться [Риболовля](WGFishing).
+- **Дичина**: стейки з дичини, жувальні й добірні стейки, в'ялене м'ясо та сушена риба в дорогу. Дивіться [Полювання](WGHunting).
 
-The old station recipes, like burgers, pizzas and pasta, still cook by hand and still fill you up, but they won't do anything more for you.
+Старі станційні рецепти — бургери, піца й паста — досі готуються вручну й насичують, але не дають інших властивостей.
 
-## What a Good Meal Does
-A home-cooked dish stays with you for several minutes after you finish it. You only feel the benefits of your latest meal, so eating something different replaces them. A hot drink from the kettle gives its own benefits on top of your meal's; see [Brewing](WGBrewing). Soup does you good a little with every sip, and every soup and stew also gently mends your heart, lungs, liver, kidneys and stomach.
+## Користь смачної їжі
+Домашня страва дає ефект на кілька хвилин після їжі. Відчувається користь лише останньої страви, тож інша замінить попередній ефект. Гарячий напій із чайника додає власну користь до їжі; дивіться [Заварювання](WGBrewing). Суп приносить користь із кожним ковтком, а будь-який суп і рагу ще й лагідно відновлюють серце, легені, печінку, нирки та шлунок.
 
-- **Energised**: makes you a little quicker on your feet.
-- **Full for longer**: keeps hunger away for longer.
-- **Mending**: slowly heals bruises, cuts and burns.
-- **Warm through** and **Cooled**: keep the cold or the heat at bay.
-- **Fortified**: slows bleeding.
-- **Brawny**: puts a little more weight behind your blows.
-- **Steady at the helm**: gives a ship you pilot a little more thrust.
+- **Бадьорість**: трохи пришвидшує рух.
+- **Довше ситість**: голод повертається пізніше.
+- **Загоєння**: поволі лікує синці, порізи й опіки.
+- **Зігрівання** та **Охолодження**: допомагають проти холоду або спеки.
+- **Зміцнення**: сповільнює кровотечу.
+- **Дужість**: додає трохи сили ударам.
+- **Впевнений пілот**: трохи збільшує тягу корабля, яким ви керуєте.
 
-Food is best fresh. A dish stays hot for a good while after it comes off the fire, then slowly loses some of its goodness as it cools and goes stale. A fridge or freezer keeps it fresh for longer, and jerky and dried fish never go stale at all. Cook with silver, gold or iridium produce, and the dish will be all the better for it.
+Найкраща їжа — свіжа. Після вогню страва ще довго гаряча, а потім у міру охолодження й черствіння поступово втрачає користь. Холодильник або морозильник довше зберігають свіжість; в'ялене м'ясо й сушена риба не черствіють. Страва з продуктів срібної, золотої чи іридієвої якості буде ще кращою.
 
-## Making It Better
-- **Season it**: use a seasoning on a dish. Each one adds its own benefit if there's room, or makes the dish stronger if there isn't. A dish only has room for a couple of seasonings, so choose well. Salt simply makes everything better. Pepper warms you, chili makes you brawny, garlic fortifies you, soy sauce keeps you steady, vinegar cools you, barbecue sauce makes a meal more filling, and honey gives you energy.
-- **Grind it fresh**: a pepper mill doesn't just shake, it grinds. Use it on a dish, then twist it one way and back the other at an even pace. Freshly ground pepper does more for a dish than pepper from a shaker. Top the mill up from a shaker when it runs low.
-- **Plate it up**: use a dish on a serving platter, or the platter on the dish. The dish, a garnish and a drizzle of sauce each sway over the platter in turn; let each go as it passes over its mark. A nicely plated meal is more of a comfort to whoever eats it.
-- **Eat together**: a shared meal tastes better. Eating near someone who has just eaten makes you both more comfortable, and so does warming yourself by a lit hearth (a microwave won't do). The more content and cozy you feel, the more a good meal does for you.
-- **Look after the sick**: with a spoon in hand, feed someone who is lying down. Each spoonful soothes them and heals them a little, and the meal's benefits stay with them for longer.
+## Як покращити страву
+- **Приправте**: використайте приправу на страві. Кожна додає власну користь, якщо є місце, або посилює страву, якщо місця немає. У страви вистачає місця лише на кілька приправ, тож вибирайте з розумом. Сіль просто покращує все. Перець зігріває, чилі додає дужості, часник зміцнює, соєвий соус додає впевненості, оцет охолоджує, соус барбекю довше насичує, а мед бадьорить.
+- **Змеліть свіжий перець**: млинок не просто струшують — ним мелють. Скористайтеся ним на страві й рівномірно поверніть в один, а потім у другий бік. Свіжозмелений перець корисніший за перець із сільнички. Коли млинок спорожніє, досипте перець із неї.
+- **Прикрасьте подачу**: використайте страву на таці або тацю на страві. Страва, прикраса й соус по черзі рухатимуться над тацею — відпускайте кожен, коли він проходить повз мітку. Гарно подана їжа дарує їдцеві більше затишку.
+- **Їжте разом**: спільна трапеза смачніша. Їжа поруч із тим, хто щойно поїв, додає затишку вам обом. Так само діє тепло запаленої плити (мікрохвильовка не підійде). Що затишніше й спокійніше ви почуваєтеся, то більше користі дає добра страва.
+- **Подбайте про хворих**: візьміть ложку й нагодуйте того, хто лежить. Кожна ложка заспокоює й трохи лікує, а користь від страви триває довше.
 
-## Cooking on the Road
+## Готування в дорозі
 <Box>
 <GuideEntityEmbed Entity="WGMessKit"/>
 <GuideEntityEmbed Entity="WGCampStove"/>
 <GuideEntityEmbed Entity="WGCuttingBoard"/>
 </Box>
-Every job can bring a **mess kit** from its loadout. It holds a folding camp stove, a pan, a pot, a cutting board, a bowl, utensils, a knife, and a little salt and pepper. Set the stove down on the ground and put the pan or the pot on it. It needs no power, but it has no oven either, so stick to frying and soups. The folding cutting board works just like the prep board, with just as much room on it. Clear it before you pack it away.
+У кожну професію можна взяти **похідний набір**. У ньому є складана плитка, пательня, каструля, дошка, миска, приладдя, ніж, трохи солі й перцю. Поставте плитку на підлогу, а на неї — пательню або каструлю. Електрика не потрібна, але духовки в ній немає, тож готуйте смажене й супи. Складана дошка працює так само, як обробна, і вміщує стільки ж. Очистьте її, перш ніж складати набір.
 
-The kit is made for cooking and nothing else. Cookware, utensils, kitchen knives, ingredients and anything you can eat or drink pack into it; tools and trinkets don't.
+Набір призначений лише для готування. У нього можна складати кухонне начиння, приладдя, кухонні ножі, інгредієнти, їжу та напої, але не інструменти й дрібнички.

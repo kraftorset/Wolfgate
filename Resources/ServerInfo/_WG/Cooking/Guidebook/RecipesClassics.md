@@ -1,10 +1,10 @@
-# Station Classics
-The old favourites from every galley in the sector still cook here, just by hand. Put the ingredients together on a prep board, and you'll get an unbaked dish ready for a hearth's oven or a pan. A few, like salads and many desserts, are ready the moment they come off the board.
+# Класика станції
+Улюблені страви з усіх камбузів сектора готують і тут — просто вручну. Зберіть інгредієнти на обробній дошці, щоб отримати сирий напівфабрикат для духовки чи пательні. Деякі страви, наприклад салати й багато десертів, готові відразу після дошки.
 
-They'll fill you up as well as ever, but only home-cooked dishes do anything more for you. [Cooking](WGCooking) explains which.
+Вони, як і раніше, наситять вас, але лише домашні страви мають додаткові властивості. Про них розповідає розділ [Приготування](WGCooking).
 
-- [Savoury dishes](WGRecipesSavory)
-- [Breads and breakfasts](WGRecipesBreads)
-- [Soups, salads and pasta](WGRecipesSoupsPasta)
-- [Sweets and bakes](WGRecipesSweets)
-- [Odds and ends](WGRecipesOdds)
+- [Солоні страви](WGRecipesSavory)
+- [Хліб і сніданки](WGRecipesBreads)
+- [Супи, салати й паста](WGRecipesSoupsPasta)
+- [Солодощі й випічка](WGRecipesSweets)
+- [Різне](WGRecipesOdds)

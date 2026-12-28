@@ -1,3 +1,3 @@
-# Savoury Dishes
-Burgers, kebabs, roasts and all the hearty plates in between.
+# Солоні страви
+Бургери, кебаби, печеня та інші ситні страви.
 <WGRecipeEmbed Kind="Kitchen" Groups="Savory"/>

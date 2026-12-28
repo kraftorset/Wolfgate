@@ -1,9 +1,7 @@
+# Інші рецепти
 
-# Other Recipes
+Центральна кухня «НаноТрейзен» іще не вирішила, до якої категорії віднести ці рецепти.
 
-The NanoTrasen Central Command Kitchen de Cuisine is still deliberating on the categorization of these recipes.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Other"/>
-

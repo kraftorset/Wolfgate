@@ -1,22 +1,22 @@
-# Recipes
-Every dish here starts the same way: lay your ingredients out on a **prep board**, chop what needs chopping, and use **Put together**. Some dishes are ready to eat straight off the board. Most still need the heat: a turn in a hearth's oven, or a sizzle in a pan on the hob. The board's own window shows which dishes you're closest to and what's still missing, so keep it open while you work.
+# Рецепти
+Усі страви починаються однаково: розкладіть інгредієнти на **обробній дошці**, подрібніть потрібне й натисніть **Зібрати**. Деякі страви можна їсти просто з дошки. Більшість треба ще приготувати: спекти в духовці або підсмажити на пательні. У вікні дошки видно, які страви вже майже готові та чого бракує, тож залиште його відкритим.
 
-Liquids count too. Anything a recipe needs, like water or milk, can sit on the board in a jug, a glass or a beaker, or in the very bowl the dish is served in.
+Рідини теж рахуються. Потрібні за рецептом вода чи молоко можуть бути в глечику, склянці, хімічній мензурці або мисці для подачі.
 
-The cards below show what goes in and what comes out. Ingredients marked "or similar" take any of a few close cousins.
+У картках нижче показано складники й результат. Позначка «або подібне» означає, що підійде один із кількох схожих інгредієнтів.
 
-## From the Prep Board
-Home-cooked dishes put together on the board, then finished on the hearth.
+## На обробній дошці
+Домашні страви, зібрані на дошці й доведені до готовності на плиті.
 <WGRecipeEmbed Kind="Board"/>
 
-## In the Pan
+## На пательні
 <WGRecipeEmbed Kind="Pan"/>
 
-## In the Oven
+## У духовці
 <WGRecipeEmbed Kind="Oven"/>
 
-## On the Chopping Board
-Use a knife on the prep board to open its window, then pick what to chop.
+## На обробній дошці
+Візьміть ніж і скористайтеся ним на дошці, щоб відкрити вікно, а тоді виберіть, що подрібнити.
 <WGRecipeEmbed Kind="Chop"/>
 
-See [Soups and stews](WGRecipesSoups), [Brews](WGRecipesBrews) and [Station classics](WGRecipesClassics) for the rest, and [Cooking](WGCooking) for how the hearth works.
+Інші рецепти — у розділах [Супи й рагу](WGRecipesSoups), [Напої](WGRecipesBrews) та [Класика станції](WGRecipesClassics); про плиту читайте в розділі [Приготування](WGCooking).

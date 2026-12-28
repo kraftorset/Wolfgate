@@ -1,7 +1,5 @@
+# Таємні рецепти
 
-# Secret Recipes
-
-Normal Nanotrasen-approved microwaves can't cook these recipes.
+Звичайні мікрохвильовки, схвалені «НаноТрейзен», не можуть приготувати ці страви.
 
 <GuideMicrowaveGroupEmbed Group="Secret"/>
-

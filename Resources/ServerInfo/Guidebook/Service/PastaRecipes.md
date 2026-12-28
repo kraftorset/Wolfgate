@@ -1,9 +1,7 @@
+# Паста й локшина
 
-# Pastas & Noodles
+Ніщо не зрівняється з великою мискою локшини.
 
-There's nothing like a big bowl of noodles.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Pasta"/>
-

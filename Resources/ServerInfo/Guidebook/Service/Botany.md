@@ -1,89 +1,86 @@
-# Botany
-As a botanist, it is your job to grow enough food to stop the chef from seeking "alternative sources". Grow lots of wheat, and when you get tired of that, grow weed. Make weed smoothies and spike drinks with nettles. Just keep growing plants, and you'll do great!
-[Click here to learn how farming works: light, weather, quality and farm machines.](WGFarming)
-[Click here to learn about foraging for wild plants and seeds.](WGForaging)
+# Ботаніка
+Як ботанік, ви маєте вирощувати достатньо їжі, щоб кухар не шукав «альтернативних джерел». Вирощуйте пшеницю, а коли набридне — коноплі. Готуйте з них смузі й додавайте кропиву в напої. Просто вирощуйте рослини — і все буде гаразд!
+[Дізнайтеся, як працює фермерство: освітлення, погода, якість і сільськогосподарські машини.](WGFarming)
+[Дізнайтеся про збирання диких рослин і насіння.](WGForaging)
 
-## Starting your shift
-First identify the machines around you that you will be using. Coordinate with the Chef to see if they want anything specific to be grown, otherwise grow wheat and bananas and whatever else you feel like growing. You may also grow plants for Chemistry (Medbay), the Bartender, or to sell by Cargo.
+## Початок зміни
+Спершу визначте, які машини вам знадобляться. Узгодьте з кухарем, що вирощувати; якщо особливих побажань немає — садіть пшеницю, банани та все, що вам до вподоби. Також можна вирощувати рослини для хімічної лабораторії медблоку, бармена або на продаж відділу постачання.
 
+# Інструменти
+Для здорового росту врожаю потрібні різні інструменти. Найбільше часу ботанік проводить біля гідропонного лотка.
 
-# Tools
-There are many tools that can be used to keep your crops healthy and growing. The Hydroponics Tray is where you will spend most of your time as a botanist.
-
-## Hydroponics Tray
+## Гідропонний лоток
 <Box>
 <GuideEntityEmbed Entity="hydroponicsTray"/>
 </Box>
-It's a hydroponics tray, it grows plants with water. First fill the tray with water, then add seeds.
-Hydroponics tray lights indicate different things depending on color and position:
-- [color=red]Red Light, Left[/color]: Dead plant that needs re-planting. Use a spade to remove the plant.
-- [color=orange]Flashing Orange Light, Center[/color]: The environment is sub-optimal. Check what is affecting the plant by Shift Clicking on it. It is likely weeds but it could be undesirable pressure or lack of oxygen. If weeds, use a mini hoe or spray 1 time with weed spray. Be warned, however, that overuse of weed killers can lead to unhealthy plants, possibly killing them.
-- [color=#0336ff]Blue Light, Right[/color]: Needs water. Use bucket on the water tank and fill the tray.
-- [color=green]Green Light, Left[/color]: Ready for harvest. Left click to harvest.
-- [color=yellow]Yellow Light, Right[/color]: Needs nutrients. Use any fruit and put it into the soil or get EZ nutrients from chemistry.
+Це гідропонний лоток: у ньому рослини ростуть завдяки воді. Спершу налийте воду, потім додайте насіння.
+Індикатори лотка показують різний стан залежно від кольору та розташування:
+- [color=red]Червоне світло ліворуч[/color]: рослина загинула, її треба пересадити. Приберіть її лопатою.
+- [color=orange]Блимає помаранчеве світло посередині[/color]: умови несприятливі. Затисніть Shift і клацніть рослину, щоб з'ясувати причину. Найімовірніше, це бур'яни, але причиною можуть бути також невідповідний тиск або нестача кисню. Якщо це бур'яни, скористайтеся сапкою або один раз обробіть рослину гербіцидом. Не зловживайте ним: надмірна кількість засобу шкодить рослинам і може їх убити.
+- [color=#0336ff]Синє світло праворуч[/color]: потрібна вода. Наберіть воду з бака відром і наповніть лоток.
+- [color=green]Зелене світло ліворуч[/color]: час збирати врожай. Клацніть лівою кнопкою миші.
+- [color=yellow]Жовте світло праворуч[/color]: бракує поживних речовин. Додайте в ґрунт будь-який фрукт або добриво EZ із хімічної лабораторії.
 
-The lifecycle of a hydroponics tray is the following:
-- [color=lightgreen]Empty[/color]: no water, seed or nutrients
-- [color=lightgreen]Hydrated[/color]: you've added water to it (e.g. from a bottle or bucket).
-- [color=lightgreen]Ready for planting[/color]: you've added water and nutrients to it (i.e. fertilizer).
-- [color=lightgreen]Planted[/color]: you've added a seed to it
-- [color=lightgreen]Ready for Harvest[/color]: you've waited for the plant to grow
-- [color=lightgreen]Sampled[/color]: you've taken a sample (seed)
-- [color=lightgreen]Harvested[/color]: you've picked ready plants. Some plants will then grow again. Others will die and need replanting.
-- [color=lightgreen]Unhealthy[/color]: You've sampled too many seeds or sprayed it with deadly chemicals. The plant isn't coping too well. It'll continue to grow. Health can be restored by fertilizers or you can cut your losses and extract a seed (plant clippers) and replant.
-- [color=lightgreen]Old / Wilted[/color]: the plant has matured and will soon die. It will still be harvestable and you can extract seeds but only for a short duration. Extract the seed and then pluck it out / chop it down.
-- [color=lightgreen]Dead[/color]: the plant has been harvested and ceased growing. It should be plucked out / chopped down. No seeds can be extracted.
+Цикл росту в гідропонному лотку:
+- [color=lightgreen]Порожній[/color]: немає води, насіння чи поживних речовин.
+- [color=lightgreen]Зволожений[/color]: ви додали воду, наприклад із пляшки чи відра.
+- [color=lightgreen]Готовий до посадки[/color]: є вода й поживні речовини (тобто добриво).
+- [color=lightgreen]Засаджений[/color]: ви посадили насіння.
+- [color=lightgreen]Готовий до збору[/color]: рослина виросла.
+- [color=lightgreen]Відібрано зразок[/color]: ви взяли зразок — насінину.
+- [color=lightgreen]Урожай зібрано[/color]: ви зібрали стиглі рослини. Деякі відростуть знову, інші загинуть і потребуватимуть пересадки.
+- [color=lightgreen]Ослаблений[/color]: ви відібрали забагато насіння або обробили рослину смертельними хімікатами. Вона погано почувається, але продовжить рости. Відновити її можна добривом; або зріжте збитки — візьміть насіння секатором і посадіть його знову.
+- [color=lightgreen]Старий / зів'ялий[/color]: рослина дозріла й незабаром загине. Урожай іще можна зібрати, а насіння — добути, але часу залишилося мало. Спершу візьміть насіння, потім зірвіть рослину або зріжте її.
+- [color=lightgreen]Мертвий[/color]: рослину зібрали, і вона більше не росте. Її треба зірвати або зрізати. Насіння добути неможливо.
 
-## Seed Extractor
+## Екстрактор насіння
 <Box>
 <GuideEntityEmbed Entity="SeedExtractor"/>
 </Box>
-It extracts seeds. Insert crop, receive seeds.
+Добуває насіння: вставте врожай і заберіть насіння.
 
+# Генетика рослин
+Як і всі відомі форми життя в державах ТСФ, рослини передають нащадкам риси через гени. Маніпулюючи генетикою, ботаніки можуть виводити різновиди з бажаними мутаціями, що покращують здоров'я та врожайність.
 
-# Plant Genetics
-Like all other forms of life known to the TSF's states, plants pass traits to offspring in their genes. By manipulating plant genetics, botanists can produce plant varieties with desirable mutations that increase plant health and yield.
+## Ознаки
+Фенотип — сукупність помітних характеристик і ознак рослини — можна визначити уважним спостереженням і дослідженням. Ось кілька поширених ознак:
 
-## Traits
-The phenotype, or set of observable characteristics and traits of a plant, can be determined through careful observation and study. A few common traits include:
+- [color=lightgreen]Біолюмінесценція[/color]: рослина світиться в темряві.
+- [color=lightgreen]Висока врожайність[/color]: за один збір рослина дає більше плодів.
+- [color=lightgreen]Потребує менше води[/color]: для росту потрібно менше води, ніж зазвичай.
+- [color=lightgreen]Здерев'яніла[/color]: для збору врожаю потрібні гострі інструменти.
+- [color=lightgreen]Довговічна[/color]: рослина переживає більше циклів збору, перш ніж загинути.
+- [color=lightgreen]Потребує менше світла[/color]: для росту потрібно менше світла, ніж зазвичай.
+- [color=lightgreen]Стійкість до шкідників[/color]: рослина краще протистоїть шкідникам.
+- [color=lightgreen]Безнасінна[/color]: рослина не дає життєздатного насіння.
+- [color=lightgreen]Стійкість до бур'янів[/color]: рослина пригнічує ріст бур'янів.
 
-- [color=lightgreen]Bioluminescence[/color]: plants with this trait glow in the dark
-- [color=lightgreen]High yield[/color]: plants with this trait yield more fruit per harvest
-- [color=lightgreen]Less water[/color]: plants with this trait require less water than normal to grow
-- [color=lightgreen]Ligneous[/color]: plants with this trait require sharp tools to harvest
-- [color=lightgreen]Long life[/color]: plants with this trait live for more harvest cycles before dying
-- [color=lightgreen]Low light[/color]: plants with this trait need less light than normal to grow
-- [color=lightgreen]Pest resistance[/color]: plants with this trait are more resistant to pests
-- [color=lightgreen]Seedless[/color]: plants with this trait do not produce viable seeds
-- [color=lightgreen]Weed resistance[/color]: plants with this trait suppress weed growth
+Щоб визначити фенотип, просто вирощуйте рослини й спостерігайте за ними! Саме так у 1866 році їх вивчав Грегор Мендель, батько генетики.
 
-You can determine the phenotype of a plant simply by growing them and observing them! This is how Gregor Mendel, father of genetics, studied them in 1866.
+## Мутації
+Рослини, оброблені [color=cyan]нестабільним мутагеном[/color], зазнають випадкових генетичних мутацій. Вони можуть змінити гени й ознаки рослини. Збережіть бажані мутації, зібравши насіння.
 
-## Mutations
-Plants treated with [color=cyan]unstable mutagen[/color] will experience random genetic mutations, which can alter their genes and result in changes to their traits. You can save the plants with mutations you want by harvesting their seeds.
-
-The more unstable mutagen you use, the more mutations you will get. Since many genes are vital to a plant's survival, most mutations will cause a plant to die.
+Що більше нестабільного мутагену використати, то більше буде мутацій. Оскільки багато генів життєво важливі для рослини, більшість мутацій призводить до її загибелі.
 
 <Box>
 <GuideEntityEmbed Entity="UnstableMutagenChemistryBottle"/>
 </Box>
 
-## Cross-Pollination
-You can use a [color=cyan]sterile swab[/color] to transfer pollen from one plant to another. Plants that are cross-pollinated have a chance to transfer traits. Be careful re-using swabs; pollen is sticky!
+## Перехресне запилення
+[color=cyan]Стерильним тампоном[/color] можна перенести пилок з однієї рослини на іншу. Під час перехресного запилення ознаки можуть передаватися між рослинами. Обережно використовуйте тампони повторно: пилок липкий!
 
 <Box>
 <GuideEntityEmbed Entity="BoxMouthSwab"/>
 <GuideEntityEmbed Entity="DiseaseSwab"/>
 </Box>
 
-## Chemicals
-Some chemicals have special effects on plants.
+## Хімікати
+Деякі хімікати мають особливий вплив на рослини.
 
-[Click here to see all botanical chemicals.](Botanical)
+[Натисніть тут, щоб переглянути всі ботанічні хімікати.](Botanical)
 
 <GuideReagentEmbed Reagent="Dylovene"/>
 <GuideReagentEmbed Reagent="Cryoxadone"/>
 <GuideReagentEmbed Reagent="Necrosol"/>
 <GuideReagentEmbed Reagent="Phalanximine"/>
 <GuideReagentGroupEmbed Group="Botanical"/>
-

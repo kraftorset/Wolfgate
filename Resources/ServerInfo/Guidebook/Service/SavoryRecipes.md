@@ -1,9 +1,7 @@
+# Солоні страви
 
-# Savory Recipes
+М'ясні страви полюбляють такі види, як рептиліани та феліниди; зазвичай вони ще й поживні.
 
-Savory meals are a favourite of meat-eating species such as reptilians and felinids, and are also usually quite nutritious.
-
-Lay the ingredients out on a **prep board** and choose **Put together**. If the dish comes out raw, finish it in an oven or a pan. [Cooking](WGCooking) explains each step.
+Розкладіть інгредієнти на **обробній дошці** й виберіть **Зібрати**. Якщо страва виходить сирою, допечіть її в духовці або підсмажте на пательні. Кожен крок описано в розділі [Приготування](WGCooking).
 
 <GuideMicrowaveGroupEmbed Group="Savory"/>
-

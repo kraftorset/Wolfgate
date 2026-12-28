@@ -1,10 +1,10 @@
-# Bartender
-The bartender has a pretty simple job: serve drinks. People will come up to you and request drinks, and your job is just to hand it to them.
+# Бармен
+Робота бармена доволі проста: подавати напої. Відвідувачі замовлятимуть їх, а вам треба лише передати готове замовлення.
 
-[Click here to see a complete list of drinks.](Drinks)
+[Натисніть тут, щоб переглянути повний список напоїв.](Drinks)
 
 <Box>
-The materials for these drinks can be found in various places:
+Інгредієнти для напоїв можна знайти в різних місцях:
 </Box>
 <Box>
 <GuideEntityEmbed Entity="BoozeDispenser"/>
@@ -13,13 +13,13 @@ The materials for these drinks can be found in various places:
 </Box>
 
 <Box>
-Don't forget containers to serve them in!
+Не забудьте про посуд для подачі!
 </Box>
 <Box>
-<GuideEntityEmbed Entity="DrinkGlass" Caption="Glass"/>
+<GuideEntityEmbed Entity="DrinkGlass" Caption="Склянка"/>
 <GuideEntityEmbed Entity="DrinkGlassCoupeShaped"/>
 <GuideEntityEmbed Entity="DrinkShaker"/>
 <GuideEntityEmbed Entity="DrinkJigger"/>
 </Box>
 
-You can find a list of every drink that can be requested under the Reference Tables entry.
+У таблицях-довідниках є повний перелік напоїв, які можуть замовити.
