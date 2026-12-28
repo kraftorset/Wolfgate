@@ -1,8 +1,8 @@
-﻿  # Voltage Networks
-  In Space Station 14, power distribution is divided into three separate voltage networks.
-  These networks are the [color=green]Low Voltage[/color] Network, the [color=Yellow]Medium Voltage[/color] Network, and the [color=orange]High Voltage[/color] Network.
+# Мережі напруги
+  У Space Station 14 живлення розподіляється трьома окремими мережами напруги.
+  Це мережі [color=green]низької[/color], [color=Yellow]середньої[/color] та [color=orange]високої[/color] напруги.
 
-  These networks power different types of machinery on the station.
+  Кожна живить певні види станційного обладнання.
 
   <Box>
     <GuideEntityEmbed Entity="CableHVStack"/>
@@ -10,8 +10,8 @@
     <GuideEntityEmbed Entity="CableApcStack"/>
   </Box>
 
-  ## Low Voltage Network
-  The [color=green]Low Voltage[/color] Network is used for powering almost all small machines on the station. This includes things like lights, computers, and other small devices.
+  ## Мережа низької напруги
+  [color=green]Низьковольтна[/color] мережа живить майже всі невеликі пристрої на станції, зокрема освітлення й комп'ютери.
 
   <Box>
     <GuideEntityEmbed Entity="PoweredSmallLight" Caption=""/>
@@ -23,18 +23,18 @@
     <GuideEntityEmbed Entity="AlwaysPoweredWallLight" Caption=""/>
   </Box>
 
-  [color=green]Low Voltage[/color] power is provided by APCs, which are wall-mounted devices that convert power from the [color=Yellow]Medium Voltage[/color] Network to [color=green]Low Voltage[/color].
+  [color=green]Низьку напругу[/color] подають настінні контролери живлення. Вони перетворюють [color=Yellow]середню напругу[/color] на [color=green]низьку[/color].
 
   <Box>
     <GuideEntityEmbed Entity="APCBasic"/>
   </Box>
 
-  [color=green]Low Voltage[/color] wire doesn't have to be directly run to every machine, as it can power multiple machines as long as the wire is close enough to the machine.
-  It can power machines within 2 tiles radially, and 3 tiles in each cardinal direction.
+  [color=green]Низьковольтний[/color] кабель необов'язково підводити прямо під кожен пристрій. Якщо обладнання стоїть поблизу кабелю, воно може живитися від нього.
+  Живлення дістає на 2 клітинки за радіусом і на 3 клітинки вздовж кожної з основних осей.
 
-  ## Medium Voltage Network
-  The [color=Yellow]Medium Voltage[/color] Network is used for powering APCs and other power-hungry machinery that can only accept [color=Yellow]Medium Voltage[/color] power.
-  The Particle Accelerator is an example, as it operates on [color=Yellow]Medium Voltage[/color] power.
+  ## Мережа середньої напруги
+  [color=Yellow]Середньовольтна[/color] мережа живить контролери та інше енергоємне обладнання, якому потрібна [color=Yellow]середня напруга[/color].
+  Наприклад, прискорювач частинок працює від [color=Yellow]середньої напруги[/color].
 
   <Box>
     <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
@@ -57,12 +57,12 @@
   </Box>
 
   <Box>
-    [color=#999999][italic]The Particle Accelerator[italic][/color]
+    [color=#999999][italic]Прискорювач частинок[italic][/color]
   </Box>
 
-  [color=Yellow]Medium Voltage[/color] power is provided by Substations, which are large machines that convert power from the [color=Orange]High Voltage[/color] Network to [color=Yellow]Medium Voltage[/color].
+  [color=Yellow]Середню напругу[/color] подають підстанції. Ці великі пристрої перетворюють [color=Orange]високу напругу[/color] на [color=Yellow]середню[/color].
 
-  There are also wallmount variants of these substations for compact spaces, like shuttles.
+  Для компактних приміщень, зокрема шатлів, є настінні підстанції.
   <Box HorizontalAlignment="Stretch">
     <Box>
       <GuideEntityEmbed Entity="SubstationBasic"/>
@@ -72,10 +72,10 @@
     </Box>
   </Box>
 
-  ## High Voltage Network
-  The [color=Orange]High Voltage[/color] Network is used for moving large amount of power across the station. It is used to power most power handling equipment, such as SMES units and Substations.
+  ## Мережа високої напруги
+  [color=Orange]Високовольтна[/color] мережа передає велику потужність по всій станції та живить більшість обладнання електромережі, зокрема SMES і підстанції.
 
-  Most high-output generators output power to the [color=Orange]High Voltage[/color] Network.
+  Більшість потужних генераторів виробляють енергію для [color=Orange]високовольтної[/color] мережі.
 
   <Box>
     <GuideEntityEmbed Entity="SMESBasic"/>
@@ -84,10 +84,10 @@
     <GuideEntityEmbed Entity="SubstationBasic"/>
   </Box>
 
-  ## Shock Damage
-  If you are shocked by a cable carrying power, you will take damage. The amount of damage you take is based on the voltage of the cable that shocked you.
+  ## Ураження струмом
+  Кабель під напругою може вдарити струмом. Тяжкість ушкоджень залежить від напруги.
 
-  [color=green]Low Voltage[/color] cables will deal less damage than [color=Yellow]Medium Voltage[/color] cables, which will deal less damage than [color=Orange]High Voltage[/color] cables.
+  [color=green]Низьковольтний[/color] кабель завдає менше шкоди за [color=Yellow]середньовольтний[/color], а найнебезпечніші — [color=Orange]високовольтні[/color] кабелі.
 
-  Energized [color=Orange]High Voltage[/color] and [color=Yellow]Medium Voltage[/color] cabling hurts, so be sure to wear insulated gloves when working with it.
+  Під час роботи з [color=Orange]високовольтними[/color] й [color=Yellow]середньовольтними[/color] кабелями під напругою надягайте ізольовані рукавиці.
 

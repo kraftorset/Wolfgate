@@ -1,33 +1,33 @@
-﻿  # Singularity Engine
-  The Singularity Engine is a powerful generator that uses a contained singularity to produce energy for the station.
+# Генератор сингулярності
+  Генератор сингулярності живить станцію за допомогою сингулярності, утримуваної в полі стримування.
 
   <Box>
     <GuideEntityEmbed Entity="SingularityGenerator"/>
     <GuideEntityEmbed Entity="Singularity"/>
   </Box>
 
-  It generates power by collecting the radiation emitted by the singularity using Radiation Collectors and gaseous plasma.
+  Колектори випромінювання й газоподібна плазма дають змогу перетворити випромінювання сингулярності на електроенергію.
 
-  ## Starting the Singularity Engine
-  To start the Singularity Engine, engineers must follow these steps:
-  - Place the Singularity Generator in the middle of the containment field. Some stations start with the generator already in place, while others require engineers to bring it from cold storage.
-  - Turn on the four Containment Field Generators.
-  - Turn on and lock the Emitters.
-  - Confirm that the Containment Field Generators have created a Containment Field around the Singularity.
-  - Turn on the Radiation Collectors. These require plasma to produce power. They might not come fueled, so be sure to refill them.
-  - Construct the Particle Accelerator.
-  - Turn on the Particle Accelerator Control Computer and set the power level to the desired power level.
+  ## Запуск генератора сингулярності
+  Щоб запустити генератор:
+  - Поставте генератор сингулярності в центрі поля стримування. На одних станціях його вже встановлено, на інших його треба принести зі сховища.
+  - Увімкніть чотири генератори поля стримування.
+  - Увімкніть і заблокуйте випромінювачі.
+  - Переконайтеся, що генератори поля утворили замкнене поле навколо сингулярності.
+  - Увімкніть колектори випромінювання. Для вироблення енергії їм потрібна плазма. Дозаправте їх, якщо вони порожні.
+  - Зберіть прискорювач частинок.
+  - Увімкніть консоль керування прискорювачем і встановіть потрібний рівень потужності.
 
-  Once these steps are complete, the Singularity Engine will start producing power for the station.
-  Be sure to monitor the singularity's power level and containment field to prevent it from escaping and destroying the station.
-  Check in to refill the collectors often, as they will run out of plasma over time.
+  Після цього генератор сингулярності почне живити станцію.
+  Стежте за потужністю сингулярності й полем стримування, щоб вона не вирвалася та не знищила станцію.
+  Регулярно поповнюйте запас плазми в колекторах.
 
-  ## Containment Field
-  To prevent the singularity from escaping and destroying the station, engineers must contain it within a Containment Field.
+  ## Поле стримування
+  Поле стримування має не дати сингулярності вирватися й знищити станцію.
 
-  It is suggested to use a max size containment field for the singularity. Any smaller and the singularity may outgrow its field and escape.
+  Для сингулярності варто зробити поле найбільшого розміру. Якщо поле замале, сингулярність може перерости його й вирватися.
 
-  Containment field generators should be arranged in a square, with 7 tiles of spacing between each field generator.
+  Розташуйте генератори поля квадратом, лишивши по 7 клітинок між сусідніми генераторами.
 
   <Box>
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
@@ -35,42 +35,42 @@
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
   </Box>
 
-  ## Power Levels and Decay
-  Because singularities emit radiation, they decay, losing power over time.
+  ## Рівні потужності та згасання
+  Випромінюючи енергію, сингулярність поступово слабшає.
 
-  To counter this decay, the Particle Accelerator emits particles that collide with the singularity, feeding and sustaining it.
+  Прискорювач випускає частинки, які стикаються із сингулярністю, підживлюють її й запобігають згасанню.
 
-  Singularities have defined power levels, which determine their radiation output.
-  Engineers can increase or decrease the singularity's power level by adjusting the power level on the Particle Accelerator Control Computer.
+  Рівень потужності сингулярності визначає інтенсивність її випромінювання.
+  Інженери можуть змінити потужність сингулярності через консоль керування прискорювачем частинок.
 
-  Particle Accelerators normally operate between power levels 1 and 3, which translate to a power level of 1 to 3 on the singularity.
+  Зазвичай у прискорювача є рівні від 1 до 3, які відповідають рівням потужності сингулярності від 1 до 3.
 
-  Power levels also determine how big the singularity is, with higher power levels sustaining larger singularities capable of producing more power.
+  На вищій потужності сингулярність стає більшою і дає більше енергії.
 
-  ## Producing Power
-  The Singularity Engine produces power by capturing the radiation emitted by it using Radiation Collectors.
+  ## Вироблення електроенергії
+  Колектори перехоплюють випромінювання сингулярності й перетворюють його на електроенергію.
   <Box>
     <GuideEntityEmbed Entity="RadiationCollector"/>
     <GuideEntityEmbed Entity="PlasmaTank"/>
   </Box>
-  They require gaseous plasma to function. The plasma containers attached to the collectors must be filled with plasma to produce power.
+  Для роботи колекторів потрібна газоподібна плазма. Наповніть нею під'єднані балони.
 
-  You can turn on the collectors by interacting with them using [color=yellow]**[keybind="Use"]**[/color].
+  Щоб увімкнути колектор, взаємодійте з ним за допомогою [color=yellow]**[keybind="Use"]**[/color].
 
-  You can also eject the tank by interacting with the collector using [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color].
-  From here, you can refill the tank with plasma using a plasma canister and reinsert it into the collector.
+  Щоб вийняти балон, взаємодійте з колектором за допомогою [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color].
+  Наповніть балон плазмою з каністри й вставте його в колектор.
 
-  The maximum power the radiation collector can produce is determined by:
-  - The amount of radiation it is capturing (which is effectively the Singularity's power level)
-  - The amount of plasma it has in its connected tank
+  Максимальна потужність колектора залежить від двох показників:
+  - інтенсивності вловленого випромінювання, яку визначає рівень потужності сингулярності;
+  - кількості плазми в під'єднаному балоні.
 
-  Over time the collector will drain the tank of plasma, which reduces it's effective power output.
-  Eventually the tank will be empty, and the collector will stop producing power. Be sure to refill the tank often!
+  Запас плазми поступово вичерпується й вихідна потужність колектора падає.
+  Коли балон спорожніє, колектор припинить виробляти електроенергію. Заправляйте його регулярно!
 
-  ## Radiation Protection
-  The singularity emits a massive amount of radiation, which can kill crew members who are not wearing proper protection.
-  Be sure to wear a radiation suit or an engineering voidsuit when working near the singularity.
-  This won't completely negate the radiation, but it will reduce the damage you take.
+  ## Захист від радіації
+  Випромінювання сингулярності може вбити незахищених членів екіпажу.
+  Біля сингулярності працюйте в протирадіаційному костюмі або інженерному скафандрі.
+  Такий одяг лише зменшує ушкодження від радіації.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitEngineering"/>
@@ -82,23 +82,23 @@
     <GuideEntityEmbed Entity="GeigerCounter"/>
   </Box>
 
-  The Chief Engineer has a special voidsuit that negates all radiation damage, which allows them to work near the singularity without fear of accumulating radiation damage over time.
+  Спеціальний скафандр головного інженера повністю захищає від радіаційних ушкоджень і дає змогу довго працювати поблизу сингулярності.
 
-  ## Singularity Properties
-  The Singularity has several properties, which both make it dangerous and useful for power generation:
-  - It has a strong gravitational pull that can suck in objects and crew members.
-  - It has an event horizon, which can permanently destroy any object that touches it, whether it be a crew member or station equipment. Any object swallowed by the singularity is lost forever, and feeds the singularity.
-  - It constantly emits radiation that can harm crew members who aren't wearing proper protection.
-  - The singularity can decay over time, losing power and radiation output.
+  ## Властивості сингулярності
+  Сингулярність придатна для вироблення енергії, але має небезпечні властивості:
+  - сильне тяжіння притягує предмети й членів екіпажу;
+  - горизонт подій безповоротно знищує все, що його торкається, зокрема екіпаж і станційне обладнання. Поглинуті предмети підживлюють сингулярність;
+  - постійне випромінювання шкодить екіпажу без належного захисту;
+  - із часом сингулярність може згаснути, втрачаючи потужність і випромінюючи менше радіації.
 
-  ## Loosed Singularity (Singuloose)
-  If the singularity escapes its containment field, it will begin to consume the station, destroying everything in its path.
-  The more it consumes, the larger it grows, making it harder to potentially contain it again.
+  ## Вихід сингулярності з поля
+  Якщо сингулярність вирветься з поля стримування, вона почне поглинати станцію й нищити все на своєму шляху.
+  Що більше вона поглинає, то більшою стає й то складніше її знову втримати.
 
-  The singularity can be destroyed by firing antiparticles at it using a Portable Particle Decelerator, but this is a risky and dangerous operation that requires careful planning and execution.
-  Often multiple decelerators firing at once are needed to destroy a singularity.
+  Сингулярність можна знищити, вистріливши в неї античастинками з портативного сповільнювача частинок. Це небезпечна операція, яку слід ретельно спланувати.
+  Часто потрібні кілька сповільнювачів, що стріляють одночасно.
 
-  Portable Particle Decelerators can be either researched and made by the Research Department, or they can be bought from Cargo.
+  Відділ науки може дослідити й виготовити портативні сповільнювачі частинок. Їх також можна придбати через відділ постачання.
 
   <Box>
     <GuideEntityEmbed Entity="WeaponParticleDecelerator"/>

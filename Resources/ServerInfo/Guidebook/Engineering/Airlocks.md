@@ -1,19 +1,19 @@
-﻿  # Airlocks
-  Airlocks are used to control access to different areas of the station.
+# Шлюзи
+  Шлюзи обмежують доступ до різних ділянок станції.
 
   <Box>
     <GuideEntityEmbed Entity="Airlock" Caption=""/>
     <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
   </Box>
 
-  Airlocks can be opened using either [color=yellow]**[keybind="Use"]**[/color] with an empty hand, [color=yellow]**[keybind="ActivateItemInWorld"]**[/color] if hands are full, or by colliding with the airlock.
+  Щоб відчинити шлюз, натисніть [color=yellow]**[keybind="Use"]**[/color] з порожньою рукою або [color=yellow]**[keybind="ActivateItemInWorld"]**[/color], якщо руки зайняті. Шлюз також реагує, коли ви підходите впритул.
 
-  Airlocks will only open if you have an ID card with the correct access level.
-  The ID card must be in your hand or in your ID slot.
-  In the case of having multiple IDs, the airlock will check them all when you try to open it.
-  This behavior is also the same for IDs in a PDA.
+  Шлюз відчиниться, якщо у вас є ідентифікаційна картка з потрібним доступом.
+  Картка має бути в руці або у відповідному гнізді спорядження.
+  Якщо карток кілька, шлюз перевірить їх усі під час спроби відчинення.
+  Картки в КПК також враховуються.
 
-  The access level required to open the door can be modified using an Access Configurator, or by using a Multitool on the door electronics for the airlock (which requires deconstruction).
+  Змінити потрібні дозволи можна конфігуратором доступу або мультитулом на платі шлюзу. Для роботи з платою доведеться частково розібрати шлюз.
 
   <Box>
     <GuideEntityEmbed Entity="AccessConfigurator" Caption=""/>
@@ -21,21 +21,21 @@
     <GuideEntityEmbed Entity="DoorElectronics" Caption=""/>
   </Box>
 
-  Airlocks block gas flow, so they can be used to seal off areas in case of a [hull breach](Spacing) or a [fire.](Fires)
-  They also store gas on their tile, even when closed, so be careful when opening them during or after a gas leak.
+  Шлюзи перекривають потік газу. Ними можна ізолювати ділянку в разі [пробоїни](Spacing) або [пожежі](Fires).
+  У клітинці шлюзу газ залишається навіть за зачинених дверей. Відчиняйте їх обережно під час витоку та після нього.
 
-  ## Bolting and Emergency Access
-  Airlocks can be bolted to prevent them from being opened or pried open by hand. When this occurs, the airlock will display red lights on the top of the door.
+  ## Засуви й аварійний доступ
+  Шлюз можна замкнути на засуви. Тоді його не вдасться відчинити або підважити вручну, а вгорі горітимуть червоні індикатори.
 
-  Airlocks can also be set to emergency access. In this mode, anyone can open the airlock, regardless of access level. When this occurs, the airlock will display flashing yellow lights on the top of the door.
+  В аварійному режимі шлюз може відчинити будь-хто. Угорі блимають жовті індикатори.
 
-  ## Remote Control
-  Airlocks can be controlled remotely, either by the station AI or by using a Door Remote.
+  ## Дистанційне керування
+  Шлюзами можна керувати віддалено через станційний ШІ або дверний пульт.
   <Box>
     <GuideEntityEmbed Entity="PlayerStationAiEmpty" Caption=""/>
   </Box>
   <Box>
-    [color=#999999][italic]The Station AI, which has remote control over all airlocks[italic][/color]
+    [color=#999999][italic]Станційний ШІ може дистанційно керувати шлюзами[italic][/color]
   </Box>
 
   <Box>
@@ -47,20 +47,20 @@
     <GuideEntityEmbed Entity="DoorRemoteResearch" Caption=""/>
   </Box>
   <Box>
-    [color=#999999][italic]Precious door remotes. With unlimited power...[italic][/color]
+    [color=#999999][italic]Дорогоцінні дверні пульти. Необмежена влада…[italic][/color]
   </Box>
 
 
-  Department heads usually get door remotes for their respective department.
+  Керівники відділів зазвичай мають пульти до шлюзів своїх відділів.
 
-  They can open, close, bolt, and set to emergency access using these remotes.
+  Пульт дає змогу відчиняти, зачиняти й замикати шлюзи або вмикати аварійний доступ.
 
-  ## Linking
-  Airlocks can be linked using the [Link](Networking) system to other devices.
-  This allows for proper station airlocks to space, or to link multiple airlocks together.
+  ## З'єднання
+  Шлюзи можна під'єднувати до інших пристроїв через [режим з'єднань](Networking).
+  Так кілька дверей можуть працювати разом, наприклад як шлюз із виходом у космос.
 
-  ## Styling
-  Airlocks can come in different styles to match station departments. The department style commonly reflects the required access level.
+  ## Оформлення
+  Шлюзи оформлюють під різні відділи станції. Оформлення часто підказує, який доступ потрібен.
 
   <Box>
     <GuideEntityEmbed Entity="Airlock" Caption=""/>
@@ -81,55 +81,55 @@
     <GuideEntityEmbed Entity="AirlockSecurityGlass" Caption=""/>
   </Box>
 
-  Airlocks can be repainted using a spray painter.
+  Шлюз можна перефарбувати фарбопультом.
   <Box>
     <GuideEntityEmbed Entity="SprayPainter" Caption=""/>
   </Box>
 
-  ## Wiring
-  Airlocks have internal wiring under their maintenance panel, which can be opened using a screwdriver.
-  Each wire controls some aspect of the airlock's functionality.
-  When you either pulse, cut, or mend the wire, it will affect the airlock in different ways.
+  ## Проводка
+  Усередині шлюзу є проводка. Щоб дістатися до неї, відкрийте службову панель викруткою.
+  Кожен провід відповідає за певну функцію шлюзу.
+  Імпульс, перерізання чи з'єднання проводу змінюють роботу шлюзу по-різному.
 
-  The lights next to the wires will indicate the status of the wire:
-  - A steady light indicates that the system is functioning as normal.
-  - A flashing light indicates that the system is malfunctioning. It is either not working or is behaving not as intended.
-  - No light indicates that the system is not powered.
+  Індикатори біля проводів показують стан системи:
+  - постійне світло означає нормальну роботу;
+  - блимання означає, що система не працює або діє неправильно;
+  - згаслий індикатор означає, що система знеструмлена.
 
-  Below is a list of the wires and their functions:
+  Проводи та їхні функції:
 
-  [color=#a4885c]Bolt Wire (BOLT)[/color]
-  - [color=yellow]Pulse the wire[/color]: Bolts or unbolts the door.
-  - [color=red]Cut the wire[/color]: Bolts the door.
-  - [color=green]Mend the wire[/color]: Does nothing.
+  [color=#a4885c]Провід засувів (BOLT)[/color]
+  - [color=yellow]Подати імпульс[/color]: перемикає засуви.
+  - [color=red]Перерізати[/color]: замикає шлюз на засуви.
+  - [color=green]З'єднати[/color]: нічого не змінює.
 
-  [color=#a4885c]Power Wire (POWR)[/color]
-  - [color=yellow]Pulse the wire[/color]: Cuts power to the door for a short time.
-  - [color=red]Cut the wire[/color]: Either cuts power to the door if both power wires are cut, or causes a short circuit if only one is cut, shocking people without insulated gloves.
-  - [color=green]Mend the wire[/color]: Either restores power to the door if both power wires are cut, or stops the short circuit if only one is cut.
+  [color=#a4885c]Провід живлення (POWR)[/color]
+  - [color=yellow]Подати імпульс[/color]: ненадовго знеструмлює шлюз.
+  - [color=red]Перерізати[/color]: якщо перерізано обидва проводи живлення, шлюз знеструмлюється. Якщо перерізано один, виникає коротке замикання, яке б'є струмом усіх без ізольованих рукавиць.
+  - [color=green]З'єднати[/color]: відновлює живлення після перерізання обох проводів або усуває коротке замикання після перерізання одного.
 
-  [color=#a4885c]Log Wire (LOG)[/color]
-  - [color=yellow]Pulse the wire[/color]: Temporary disables door logging.
-  - [color=red]Cut the wire[/color]: Disables door logging.
-  - [color=green]Mend the wire[/color]: Re-enables door logging.
+  [color=#a4885c]Провід журналу (LOG)[/color]
+  - [color=yellow]Подати імпульс[/color]: тимчасово вимикає журнал шлюзу.
+  - [color=red]Перерізати[/color]: вимикає журнал шлюзу.
+  - [color=green]З'єднати[/color]: знову вмикає журнал.
 
-  [color=#a4885c]Bolt Light (BLIT)[/color]
-  - [color=yellow]Pulse the wire[/color]: Turns the system off temporarily, or turns it back on.
-  - [color=red]Cut the wire[/color]: Prevents the bolt light from turning on, which communicates if the door is bolted or not.
-  - [color=green]Mend the wire[/color]: Turns the system back on.
+  [color=#a4885c]Індикатор засувів (BLIT)[/color]
+  - [color=yellow]Подати імпульс[/color]: тимчасово вимикає індикатор або знову його вмикає.
+  - [color=red]Перерізати[/color]: індикатор більше не показує стан засувів.
+  - [color=green]З'єднати[/color]: знову вмикає індикатор.
 
-  [color=#a4885c]Timer Light (TIMR)[/color]
-  - [color=yellow]Pulse the wire[/color]: Reduces the door timer temporarily.
-  - [color=red]Cut the wire[/color]: Disables the timer. The door will close as soon as it is safe to do so.
-  - [color=green]Mend the wire[/color]: Re-enables the timer.
+  [color=#a4885c]Таймер (TIMR)[/color]
+  - [color=yellow]Подати імпульс[/color]: тимчасово скорочує затримку зачинення.
+  - [color=red]Перерізати[/color]: вимикає таймер. Двері зачиняться, щойно це стане безпечно.
+  - [color=green]З'єднати[/color]: знову вмикає таймер.
 
-  [color=#a4885c]Safety Light (SAFE)[/color]
-  - [color=yellow]Pulse the wire[/color]: Disables the safety system temporarily.
-  - [color=red]Cut the wire[/color]: Disables the safety system. The door will close even if there is an obstruction.
-  - [color=green]Mend the wire[/color]: Re-enables the safety system.
+  [color=#a4885c]Система безпеки (SAFE)[/color]
+  - [color=yellow]Подати імпульс[/color]: тимчасово вимикає систему безпеки.
+  - [color=red]Перерізати[/color]: вимикає систему безпеки. Шлюз зачиниться, навіть якщо в проході є перешкода.
+  - [color=green]З'єднати[/color]: знову вмикає систему безпеки.
 
-  [color=#a4885c]AI Access Light (AIA)[/color]
-  - [color=yellow]Pulse the wire[/color]: Does nothing.
-  - [color=red]Cut the wire[/color]: Disables AI access. The AI can no longer control the door.
-  - [color=green]Mend the wire[/color]: Re-enables AI access.
+  [color=#a4885c]Доступ ШІ (AIA)[/color]
+  - [color=yellow]Подати імпульс[/color]: нічого не змінює.
+  - [color=red]Перерізати[/color]: вимикає доступ ШІ до керування шлюзом.
+  - [color=green]З'єднати[/color]: повертає ШІ доступ до керування.
 

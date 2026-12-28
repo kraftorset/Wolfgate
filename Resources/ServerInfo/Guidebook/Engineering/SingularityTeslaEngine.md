@@ -1,16 +1,16 @@
-  # Singularity / Tesla Engine
+  # Генератори сингулярності й Тесли
 
-  The Singularity Engine / Tesla Engine can yield [color=#a4885c]infinite power[/color] for the entire shift, making it a valuable asset to the station.
+  Генератор сингулярності або Тесли здатний давати [color=#a4885c]необмежену потужність[/color] протягом усієї зміни.
 
-  It can also [color=red]destroy the whole station[/color] with equal ease, and requires careful preparation and monitoring to prevent a **loose**.
+  Він так само легко може [color=red]знищити всю станцію[/color]. Ретельно підготуйте обладнання й стежте за ним, щоб сингулярність або Тесла **не вирвалася**.
 
-  # Setting it up
-  Both engines follow the same basic setup steps, but have different subsystems and requirements.
+  # Підготовка до запуску
+  Основні кроки підготовки однакові для обох генераторів. Додаткове обладнання та вимоги відрізняються.
 
-  ## Containment Field
-  The Containment Field is a multi-tile beam field that repels the singularity or tesla, keeping it from escaping.
+  ## Поле стримування
+  Поле стримування — це променевий бар'єр завдовжки кілька клітинок, який відштовхує сингулярність або Теслу й не дає їй вирватися.
 
-  The emitter lasers and the containment fields can also cause damage and/or cause you to be sent flying into deep space; [color=#a4885c]avoid touching them[/color] when active.
+  І промені випромінювачів, і поле стримування можуть поранити вас або відкинути в космос. [color=#a4885c]Не торкайтеся їх[/color], поки вони активні.
 
   <Box>
     <GuideEntityEmbed Entity="Emitter"/>
@@ -18,23 +18,23 @@
     <GuideEntityEmbed Entity="ContainmentField"/>
   </Box>
 
-  Containment Fields are generated between active Containment Field Generators, which are powered by emitters.
+  Поле виникає між активними генераторами поля стримування, які живляться від випромінювачів.
 
-  A containment field generator can generate a containment field if:
-  - The generator has been turned on,
-  - another field generator is within 8 tiles,
-  - and the field generators are on the same cardinal axis.
+  Генератор створює поле стримування за таких умов:
+  - генератор увімкнено,
+  - інший генератор поля розташований у межах 8 клітинок,
+  - обидва генератори стоять на одній горизонталі або вертикалі.
 
-  This means that the maximum length of a containment field is 7 tiles.
+  Отже, найбільша довжина поля — 7 клітинок.
 
-  You can turn on a containment field generator by interacting with it using [color=yellow]**[keybind="Use"]**[/color].
-  Containment field generators won't work if they aren't turned on, even when struck by an emitter. Remember to turn on the field generator!
+  Щоб увімкнути генератор поля, взаємодійте з ним за допомогою [color=yellow]**[keybind="Use"]**[/color].
+  Вимкнений генератор не створить поля, навіть якщо на нього спрямовано випромінювач. Не забудьте ввімкнути генератор!
 
-  The containment field generator has an internal energy level, which is filled by striking it with an emitter. When the containment field generator has enough stored energy, it will generate a containment field.
+  Генератор накопичує енергію, коли на нього потрапляє промінь випромінювача. За достатнього заряду він створює поле стримування.
 
-  This energy level will naturally decay over time, and the field will disappear when the energy level reaches zero after a delay.
+  Заряд із часом спадає. Коли рівень досягне нуля, поле зникне після короткої затримки.
 
-  When the containment field is active, you cannot turn off the field generator or unanchor it. You must wait for the field to decay before you can turn off the generator.
+  Поки поле активне, генератор не можна вимкнути чи відкріпити. Дочекайтеся, поки поле зникне.
 
   <Box>
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
@@ -44,19 +44,19 @@
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
   </Box>
 
-  ## Emitters
-  Emitters are the devices that power the containment field generators.
+  ## Випромінювачі
+  Випромінювачі живлять генератори поля стримування.
 
   <Box>
     <GuideEntityEmbed Entity="Emitter"/>
   </Box>
 
-  The emitters connect to MV cables, and fire lasers as long as they have power and are turned on.
+  Випромінювач під'єднують до кабелю середньої напруги. Він стріляє лазером, поки ввімкнений і має живлення.
 
-  It is recommended to [color=#a4885c]lock the emitters[/color] with [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color], to prevent any break-in no-gooders from loosing the singularity or tesla by simply switching off the field.
+  [color=#a4885c]Заблокуйте випромінювачі[/color] за допомогою [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color], щоб зловмисники не випустили сингулярність чи Теслу, просто вимкнувши поле.
 
-  ## Particle Accelerator
-  The Particle Accelerator (PA) is a multi-tile structure that launches accelerated particles from its emitters.
+  ## Прискорювач частинок
+  Прискорювач частинок займає кілька клітинок і вистрілює розігнаними частинками з випромінювачів.
 
   <Box>
     <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
@@ -78,16 +78,16 @@
     <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
   </Box>
 
-  Some stations already have an unfinished PA.
-  To complete it, first ensure there is a MV cable beneath the PA power box, anchor all the parts, and then add an LV cable to each part.
+  На деяких станціях уже стоїть недобудований прискорювач.
+  Перевірте, чи під блоком живлення проходить кабель середньої напруги. Закріпіть усі секції та додайте до кожної низьковольтний кабель.
 
   <Box>
     <GuideEntityEmbed Entity="CableApcStack"/>
   </Box>
 
-  Then use a screwdriver to screw back the panels.
-  [color=#a4885c]Scan parts[/color] using the PA control computer to check if it's operational (the PA will not function if you do not scan it!).
-  If it shows up as incomplete, examine what's missing.
+  Закрутіть панелі викруткою.
+  На консолі керування [color=#a4885c]проскануйте деталі[/color], щоб перевірити готовність прискорювача. Без сканування він не запуститься!
+  Якщо консоль повідомляє, що прискорювач не зібрано, перевірте, чого бракує.
 
   <Box>
     <GuideEntityEmbed Entity="ParticleAcceleratorControlBox"/>

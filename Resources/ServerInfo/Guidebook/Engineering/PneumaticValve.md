@@ -1,41 +1,41 @@
-﻿  # Pneumatic Valve
-  The pneumatic valve is a bidirectional valve controlled via a pressure input.
+# Пневматичний клапан
+  Пневматичний клапан пропускає газ в обох напрямках залежно від керувального тиску.
   <Box>
     <GuideEntityEmbed Entity="PressureControlledValve"/>
   </Box>
 
-  The pneumatic valve has 3 connections: input, output, and control.
-  The "input" side will be the input/output connection with the highest pressure, and can switch sides, making the valve bidirectional.
+  Клапан має 3 патрубки: вхід, вихід і керувальний патрубок.
+  Входом стає той із двох робочих патрубків, на якому тиск вищий. Коли тиски міняються місцями, напрямок потоку теж змінюється.
 
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Input/Output"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вхід або вихід"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Control" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Керування" Rotation="90"/>
     <GuideEntityEmbed Entity="PressureControlledValve" Caption=""/>
     <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Input/Output"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вхід або вихід"/>
   </Box>
 
-  The valve will [color=green]open[/color] when the pressure on the output side is lower than the pressure on the control side by [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] kPa[/color].
+  Клапан [color=green]відкривається[/color], коли вихідний тиск нижчий від керувального щонайменше на [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color].
 
-  The valve will [color=red]close[/color] when the pressure of the output side reaches the pressure of the control side within [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] kPa[/color].
+  Клапан [color=red]закривається[/color], коли різниця між вихідним і керувальним тиском падає до [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color].
 
-  For example, a pneumatic valve with a control pressure of 500 kPa will open when the output pressure is 500 kPa - [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] kPa[/color] or lower, and it will close when the output pressure is 500 kPa - [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] kPa[/color] or higher.
+  Наприклад, за керувального тиску 500 кПа клапан відкриється, якщо вихідний тиск не вищий за 500 кПа − [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color], і закриється, якщо вихідний тиск досягне 500 кПа − [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color] або перевищить цей рівень.
 
-  The valve's control pressure is determined by a pipenet connection, and as such can be adjusted on the fly by a [pump](Pumps) or another source of pressure control.
+  Керувальний тиск надходить із під'єднаної трубопровідної мережі. Його можна змінювати під час роботи [насосом](Pumps) або іншим пристроєм керування тиском.
 
-  ## Differences to Pumps
+  ## Відмінності від насосів
 
-  The pneumatic valve is different from a [pump](Pumps) which moves gas via work.
-  The pneumatic valve is a passive device that moves gas based on the higher pressure of the input gas, and as such it can sometimes fill volumes faster than a [pump](Pumps) can.
+  [Насос](Pumps) активно переміщує газ.
+  Пневматичний клапан використовує вже наявний перепад тиску. За високого тиску на вході він інколи заповнює ємність швидше за [насос](Pumps).
 
-  For example, a pneumatic valve with a control pressure of 500 kPa will fill a volume faster than a pressure [pump](Pumps) set to 500 kPa.
-  However, the [pump](Pumps) will be able to maintain the pressure in the volume more accurately.
+  Наприклад, клапан із керувальним тиском 500 кПа може заповнити ємність швидше, ніж [нагнітальний насос](Pumps), налаштований на 500 кПа.
+  Водночас [насос](Pumps) точніше підтримує тиск у ємності.
 
-  The pneumatic valve can be used in a variety of applications, for example:
-  - To automatically vent gasses in a burn chamber based on control input
-  - The filling of a volume quickly, based on a customizable control pressure
+  Пневматичний клапан можна застосувати, щоб:
+  - автоматично відводити газ із камери згоряння залежно від керувального тиску;
+  - швидко заповнювати ємність із регульованим керувальним тиском.
 

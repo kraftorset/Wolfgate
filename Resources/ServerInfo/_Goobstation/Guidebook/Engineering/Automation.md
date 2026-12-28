@@ -1,144 +1,144 @@
-<GuideEntityEmbed Entity="RoboticArm" Caption="The factory must grow."/>
+<GuideEntityEmbed Entity="RoboticArm" Caption="Фабрика має зростати."/>
 
-Using the Goobstation's Factorio system many machines and processes can be automated.
+Система автоматизації Goobstation, натхненна Factorio, дає змогу автоматизувати роботу обладнання й цілі виробничі лінії.
 
-The first step is Epistemics department unlocking the **Industrial Engineering** technology, which unlocks everything you need.
+Спершу відділ епістеміки має відкрити технологію **«Промислова інженерія»**, яка дає доступ до потрібного обладнання.
 
-If you have played with Factorio or the Create mod you will be familiar with how it works.
+Якщо ви грали у Factorio чи з модом Create, ця система буде вам знайома.
 
-## Robotic Arm
+## Роботизований маніпулятор
 
 <GuideEntityEmbed Entity="RoboticArm"/>
 
-This is the main workhorse for automation, it moves items from an input tile (or storage) to an output tile (or storage).
+Основний пристрій автоматизації. Переносить предмети з вхідної клітинки або сховища до вихідної клітинки або сховища.
 
-Without any configuration, it will work with items on the floor infront of it and behind it, moving them from one tile to the other.
+Без налаштувань він переносить предмети з підлоги між клітинками перед собою та позаду себе.
 
-**Use a multitool** to link its input and output machine to **automated machines**.
-Any signal port that starts with "Item:" is compatible and indicates a linkage of item transfering.
+**Мультитулом** з'єднайте вхід і вихід маніпулятора з **автоматизованими пристроями**.
+Для передавання предметів підходять порти, назва яких починається з «Item:».
 
-It also has a *Moved Item* signal port which is activated after an item is moved to the output. This can be quite useful for activating interactors.
+Коли маніпулятор передає предмет на вихід, він подає сигнал через порт *Moved Item* («Предмет переміщено»). Ним зручно запускати інтерактори.
 
-## Automated Machines
+## Автоматизовані пристрої
 
-A variety of machines can be automated by installing an **Automation Upgrade** on them.
+Різні пристрої можна автоматизувати, встановивши **модуль автоматизації**.
 
-This can unlock:
-- signal ports to control the machine by linking it to buttons, logic gates, etc.
-- signal ports that get invoked when the machine does something.
-- item automation storage ports for the **robotic arm** to use.
-- item filter slots
-- and others
+Модуль може додати:
+- вхідні сигнальні порти для керування кнопками, логічними елементами тощо
+- вихідні сигнальні порти, які спрацьовують, коли пристрій виконує дію
+- порти доступу до сховища для **роботизованого маніпулятора**
+- гнізда для фільтрів предметів
+- інші можливості
 
-Here is every machine that accepts automation upgrades:
+Пристрої, сумісні з модулем автоматизації:
 
 <GuideAutomationSlotsEmbed/>
 
-Note that currently, only some machines can be activated with a signal - for example the Flatpacker can be activated to automatically flatpack materials. However the techfabs and lathes still require manual input.
+Сигналом наразі запускаються лише деякі пристрої. Наприклад, пакувальник може автоматично пакувати матеріали в компактні пакунки, а техфаби й верстати все ще потрібно запускати вручну.
 
-## Storage Bin
+## Накопичувальний контейнер
 
 <GuideEntityEmbed Entity="StorageBin"/>
 
-The Storage Bin is a large storage space that can be accessed by robotic arms by default, without the need for an automation upgrade (unlike a disposals bin, for example).
+Це містке сховище, доступне маніпуляторам одразу. На відміну від сміттєприймача, воно не потребує модуля автоматизації.
 
-It has a filter slot to control what items can be inserted, similar to a robotic arm.
+Як і маніпулятор, контейнер має гніздо для фільтра, який обмежує приймання предметів.
 
-A good use of a storage bin is stacking up items within it and then extracting them in chunks using a stack filter robotic arm.
+У контейнері зручно накопичувати предмети, а потім забирати їх партіями за допомогою маніпулятора з фільтром стосів.
 
-## Interactor
+## Інтерактор
 
 <GuideEntityEmbed Entity="Interactor"/>
 
-This device simulates left click interactions with its held item on an entity infront of it.
-If no item is held it's like pressing E, such as opening a door/crate, picking up an item, etc.
+Цей пристрій імітує клацання лівою кнопкою на об'єкті перед собою, застосовуючи предмет, який тримає.
+З порожньою рукою він імітує натискання E, щоб відчинити двері чи ящик, підняти предмет тощо.
 
-It stores its tool in an actual hand so you can swap it out with the strip menu by pressing E on it.
+Інтерактор тримає інструмент у руці. Натисніть E на пристрої, щоб замінити інструмент через меню спорядження.
 
-Its filter slot is used to change what entities it will interact with. Using a proper filter is essential as it will only try to interact with 1 item at a time.
-It will search for **any entity** without a filter, even things like conveyors or puddles! Use filters.
+Фільтр визначає, з якими об'єктами він взаємодіятиме. Виберіть його уважно. За одну спробу інтерактор працює лише з 1 предметом.
+Без фільтра він вибирає **будь-який об'єкт**, навіть конвеєр чи калюжу. Використовуйте фільтри.
 
-It has 5 signal ports:
-Input:
-- Start, used to try interacting with something
-- Auto Start, which when enabled will automatically try to interact after a successful interaction. If no interaction happens, it will automatically deactivate.
-Output:
-- Started, invoked if the interaction starts an interaction
-- Completed, invoked on interaction succeeds OR when the interaction ends
-- Failed, invoked if it could not interact with anything
+Інтерактор має 5 сигнальних портів.
+Входи:
+- Start («Пуск») запускає спробу взаємодії.
+- Auto Start («Автопуск») повторює спробу після успішної взаємодії. Якщо взаємодія не відбулася, автопуск вимикається.
+Виходи:
+- Started («Розпочато») спрацьовує на початку взаємодії.
+- Completed («Завершено») спрацьовує після успіху або завершення взаємодії.
+- Failed («Невдача») спрацьовує, якщо взаємодія не вдалася.
 
-## Constructor
+## Конструктор
 
 <GuideEntityEmbed Entity="Constructor"/>
 
-This machine will construct or craft new objects like you would in the construction menu. Click it to open an UI to select which thing to craft.
-The machine will only complete the first step, **use interactors to finish multi-step constructions**.
-Construction ghosts and created items both get placed infront of it. The machine can be rotated, which will change where crafted items and built structures are placed.
+Конструктор виготовляє та зводить об'єкти з меню будівництва. Клацніть на пристрої, щоб відкрити вікно й вибрати потрібний об'єкт.
+Конструктор виконує лише перший крок. **Щоб завершити багатоетапне будівництво, використовуйте інтерактори**.
+Схеми будівництва та готові предмети з'являються перед конструктором. Поверніть пристрій, щоб змінити місце їх появи.
 
-Input items are taken from the floor nearby as well as its internal storage, which doubles as a storage bin.
+Матеріали беруться з підлоги поруч або з внутрішнього сховища, яке також працює як накопичувальний контейнер.
 
-It has the same ports as an Interactor.
+Конструктор має ті самі порти, що й інтерактор.
 
-## Filters
+## Фільтри
 
-Filters can be inserted into robotic arms and storage bins to restrict what items they can move and store respectively.
+Фільтри в маніпуляторах і контейнерах обмежують, які предмети можна переносити або зберігати.
 
-You can craft them by hand using the **construction menu**. Left click them into machines to insert them.
+Виготовити фільтр можна вручну через **меню будівництва**. Щоб установити його, клацніть ним лівою кнопкою на пристрої.
 
 <Box>
 <GuideEntityEmbed Entity="AutomationFilterName"/>
-The name filter searches an item's name in some way.
-For example, if you set it to check that an item *contains* "sheet", it will match steel sheets, glass sheets, etc.
+Фільтр за назвою шукає збіг у назві предмета.
+Наприклад, умова «назва *містить* “лист”» пропускатиме сталеві та скляні листи.
 </Box>
 
 <Box>
 <GuideEntityEmbed Entity="AutomationFilterLabel"/>
-The label filter requires items to have an exact matching label.
-Use a hand labeler on items to have them picked up.
+Фільтр за етикеткою вимагає точного збігу напису.
+Щоб предмет проходив фільтр, позначте його ручним етикетувальником.
 </Box>
 
 <Box>
 <GuideEntityEmbed Entity="AutomationFilterStack"/>
-The stack filter controls how it interacts with stacks.
-The minimum stack size is a simple minimum, if an item doesn't have that much in a stack it won't be used.
-Out chunk size limits how many of a stack can be taken. Only a whole multiple of this size will be taken out.
-*For example, a chunk size of 5 on stacks of 6, 10, 14 and 15 will take 5, 10, 10 and 15 respectively.*
+Фільтр стосів визначає, як пристрій працює зі стосами предметів.
+Мінімальний розмір стосу визначає, скільки одиниць має бути в ньому, щоб пристрій його взяв.
+Розмір вихідної партії обмежує кількість одиниць, які можна забрати. Пристрій бере лише цілу кількість таких партій.
+*Наприклад, за розміру партії 5 зі стосів по 6, 10, 14 і 15 одиниць пристрій забере відповідно 5, 10, 10 і 15.*
 </Box>
 
 <Box>
 <GuideEntityEmbed Entity="AutomationFilterCombined"/>
-The combined filter stores 2 filters inside it and uses a logic gate to control how they function.
-By default it will allow any item that passes either filter (an OR gate).
-It supports all the same operations that logic gate items do.
-These can be nested for arbitrarily complex filters!
+Комбінований фільтр містить 2 фільтри й поєднує їх через логічний елемент.
+За замовчуванням достатньо, щоб предмет пройшов будь-який із фільтрів. Це операція АБО.
+Підтримуються ті самі операції, що й у звичайних логічних елементів.
+Комбіновані фільтри можна вкладати один в один, щоб будувати складніші умови.
 </Box>
 
-## Transport
+## Транспортування
 
-Conveyor belts are an obvious way to transport items around as they allow machines to pick up from them.
+Для перевезення предметів зручно використовувати конвеєри. Пристрої можуть забирати предмети прямо зі стрічки.
 
-In the future, you wil also be able to use automated disposal units to flush items around.
+Згодом перевозити предмети також можна буде автоматизованими сміттєприймачами.
 
-You can also use a chain or robotic arms for transportation, but this is power inefficient.
+Предмети можна передавати ланцюжком маніпуляторів, але це витрачає більше енергії.
 
-## Radiation Collector and gas canister ports
+## Порти колектора випромінювання та газових каністр
 
-Both the radiator collector and gas canisters can be also upgraded with an automation upgrade kit. This will allow to automate insertion and extraction of gas tanks and add a series of signal ports.
+Модуль автоматизації для колектора випромінювання або газової каністри дає змогу автоматично вставляти й виймати газові балони та додає сигнальні порти.
 
-Upon applying the automation upgrade gas canisters will gain a series of signal ports:
+Газова каністра після встановлення модуля отримує такі порти.
 
-Input:
-- Open - opens the gas release valve
-- Close - closes the release valve
-- Toggle - toggles the state of the release valve
+Входи:
+- Open — відкриває випускний клапан.
+- Close — закриває випускний клапан.
+- Toggle — перемикає стан випускного клапана.
 
 
-With an upgrade, the radiation collector will gain the following signal ports:
+Колектор випромінювання після встановлення модуля отримує такі порти.
 
-Output:
-- RadEmpty - sets signal to HIGH if the gas tank is either missing or below 33% pressure. Otherwise, outputs a LOW signal.
-- RadLow - sets signal to HIGH if the gas tank is below 66% pressure. Otherwise, outputs a LOW signal.
-- RadHigh- sets signal to HIGH if the gas tank is above 66% pressure. Otherwise, outputs a LOW signal.
+Виходи:
+- RadEmpty — подає високий сигнал, якщо балона немає або тиск нижчий за 33%. Інакше подає низький сигнал.
+- RadLow — подає високий сигнал, якщо тиск у балоні нижчий за 66%. Інакше подає низький сигнал.
+- RadHigh — подає високий сигнал, якщо тиск у балоні вищий за 66%. Інакше подає низький сигнал.
 
-You can use an Edge Detector (crafted in the construction menu) to differentiate between a HIGH and LOW signals.
+Щоб розрізнити переходи між високим і низьким сигналом, використайте детектор фронту з меню будівництва.
 

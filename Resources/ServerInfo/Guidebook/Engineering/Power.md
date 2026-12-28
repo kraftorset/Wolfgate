@@ -1,7 +1,7 @@
-  # Power
-  Power is the lifeblood of the station.
-  Without it, the station will quickly fall into chaos.
-  Engineers are responsible for maintaining the station's power grid, ensuring that power is supplied, distributed, and all departments are satisfied.
+  # Електроживлення
+  Від електроенергії залежить робота станції.
+  Без живлення станційне обладнання швидко перестане працювати.
+  Інженери підтримують електромережу, виробляють енергію й розподіляють її між відділами.
 
   <Box>
     <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
@@ -12,22 +12,22 @@
     <GuideEntityEmbed Entity="APCBasic" Caption=""/>
   </Box>
 
-  There are many different aspects to Space Station 14's power system simulation, as well as Engineering's intended gameplay.
+  Симуляція електромережі в Space Station 14 має кілька особливостей, важливих для роботи інженерів.
 
-  Some important information to keep in mind includes:
-  - Station [generators](Generators) are tiered and follow a hierarchy. The lower the tier, the less they are sustainable, but the easier they are to setup. The higher the tier, the more sustainable they are, but the more complex they are to setup.
-  - Space Station 14 features [voltage networks](VoltageNetworks), which distribute power across the station and are stepped down in voltage by machines, so they can be used by other machines.
-  - Power [generators](Generators) have [ramping](Ramping), which means they take time to match the grid's demand to their supply.
+  Найважливіші з них:
+  - Станційні [генератори](Generators) мають різні рівні. Простіші легше запустити, але вони менше підходять для тривалого живлення. Потужніші працюють довше, проте їх складніше запустити.
+  - Окремі [мережі напруги](VoltageNetworks) розподіляють електроенергію по станції. Трансформатори знижують напругу до рівня, потрібного обладнанню.
+  - [Генератори](Generators) [нарощують потужність поступово](Ramping), тому їм потрібен час, щоб вийти на рівень поточного навантаження.
 
-  ## Starting Out
-  At the start of the shift, the station is running off of purely [battery](PowerStorage) power.
-  This will at most last 5-10 minutes, depending on the station's power draw.
+  ## Початок зміни
+  На початку зміни станція живиться лише від [акумуляторів](PowerStorage).
+  Цього вистачить щонайбільше на 5–10 хвилин залежно від споживання.
 
-  To extend this, you can start up the station's [Isotopes Reaction Engine](AME), or [IRE.](AME)
-  This will extend the runtime of the station's batteries by a significant amount, giving you more time to setup the station's higher-tier [generators.](Generators)
-  You can extend this even further by setting up [solar panels](SolarPanels), which generate power for free.
+  Щоб виграти час, запустіть станційний [ізотопний реакційний двигун](AME), або [IRE](AME).
+  Тоді акумуляторів вистачить довше й ви встигнете запустити потужніші [генератори](Generators).
+  Додаткову безплатну енергію дадуть [сонячні панелі](SolarPanels).
 
-  After setting up the [IRE](AME) and [Solars](SolarPanels), you should be generating a decent amount of power.
+  Запущені [IRE](AME) і [сонячні панелі](SolarPanels) забезпечать помітну частку потрібної потужності.
 
-  Now that you've bought yourself time, you can focus on setting up higher-tier [generators](Generators) like the [Singularity Engine](SingularityEngine), which can provide power for the rest of the shift.
+  Далі можна зосередитися на потужніших [генераторах](Generators), наприклад [генераторі сингулярності](SingularityEngine), який здатний живити станцію до кінця зміни.
 

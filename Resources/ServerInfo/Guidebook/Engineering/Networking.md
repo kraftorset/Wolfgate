@@ -1,11 +1,11 @@
-  # Networking
-  On the station, devices need to communicate to each other to preform their functions.
-  [Air alarms](AirAlarms) need to talk to their respective devices, [doors](Airlocks) need to be linked to form proper airlocks, and much more.
+  # З'єднання пристроїв
+  Щоб працювати разом, пристрої на станції обмінюються сигналами.
+  Наприклад, [повітряні тривоги](AirAlarms) керують під'єднаним обладнанням, а [двері](Airlocks) з'єднують, щоб вони працювали як шлюз.
 
-  This is done through two systems, the Link system and the List system.
+  Для цього є два режими: прямі з'єднання та списки пристроїв.
 
-  You can use either the Multitool or Network Configurator to interact with these systems.
-  You can switch between the different systems using [color=yellow]**[keybind="AltActivateItemInHand"]**[/color] or by hovering your cursor over the device and using [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color].
+  З ними працюють за допомогою мультитула або мережевого конфігуратора.
+  Щоб змінити режим, натисніть [color=yellow]**[keybind="AltActivateItemInHand"]**[/color] або наведіть курсор на інструмент і натисніть [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color].
 
   <Box HorizontalAlignment="Stretch">
     <Box>
@@ -16,12 +16,12 @@
     </Box>
   </Box>
 
-  Some devices will require access to link devices to them.
-  For example, you need Atmospherics access to link devices to an [air alarm](AirAlarms).
-  For doors, you'll need the access level of the door you're linking to.
+  Для з'єднання з деякими пристроями потрібен відповідний доступ.
+  Наприклад, щоб під'єднати пристрої до [повітряної тривоги](AirAlarms), потрібен доступ до атмосферного відсіку.
+  Для дверей потрібен рівень доступу тих дверей, до яких ви під'єднуєте пристрій.
 
-  ## Link System
-  The link system is used for explicitly linking two devices, such as linking a door to another door.
+  ## Прямі з'єднання
+  Цей режим безпосередньо з'єднує два пристрої, наприклад одні двері з іншими.
 
   <Box>
     <GuideEntityEmbed Entity="AirlockExternal"/>
@@ -30,13 +30,13 @@
     <GuideEntityEmbed Entity="SignalButton"/>
   </Box>
 
-  Under the link system, devices have **ports** that are capable of either sending or receiving signals.
+  Пристрої мають **порти** для надсилання й отримання сигналів.
 
-  Hovering over a port using your cursor will show a tooltip that tells you what the port does.
-  For example, output ports will state the conditions under which they will invoke a signal, and input ports will state what the device will do if it receives a signal.
+  Наведіть курсор на порт, щоб прочитати підказку про його призначення.
+  Для вихідного порту вказано, за яких умов він надсилає сигнал. Для вхідного — що пристрій зробить, коли отримає сигнал.
 
-  ## List System
-  The list system is used for linking multiple devices to a single primary device, such as linking multiple atmospherics devices to an air alarm.
+  ## Списки пристроїв
+  Цей режим під'єднує кілька пристроїв до одного головного, наприклад атмосферне обладнання до повітряної тривоги.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
@@ -46,17 +46,17 @@
     <GuideEntityEmbed Entity="Firelock" Caption=""/>
   </Box>
 
-  Each device has its own unique address, which is used to identify it in the list system. When you link a device to a primary device, you are adding the device's address to a list of devices that the primary device will communicate with.
+  Кожен пристрій має власну адресу. Щоб під'єднати його до головного пристрою, додайте адресу до списку пристроїв, з якими той обмінюється сигналами.
 
-  You can save a device's address to your tool by interacting with the device using [color=yellow]**[keybind="Use"]**[/color].
+  Щоб записати адресу в інструмент, застосуйте його до пристрою за допомогою [color=yellow]**[keybind="Use"]**[/color].
 
-  Once you have a list of devices saved to your tool, you can link them to a primary device by interacting with the primary device using [color=yellow]**[keybind="Use"]**[/color], which will bring up a UI.
+  Коли адреси записано, застосуйте інструмент до головного пристрою за допомогою [color=yellow]**[keybind="Use"]**[/color], щоб відкрити вікно з'єднань.
 
-  The UI has multiple options:
-  - Set: Overwrites the current list of linked devices with the devices saved on the tool.
-  - Add: Adds the devices saved on the tool to the current list of linked devices.
-  - Clear: Removes all linked devices from the air alarm.
-  - Copy: Copies the list of currently linked devices to the tool.
-  - Show: Draws a line between the primary device and all linked devices. This is useful for visualizing the area the air alarm covers.
+  У вікні доступні такі дії:
+  - Установити — замінює поточний список пристроями, записаними в інструменті.
+  - Додати — додає записані пристрої до поточного списку.
+  - Очистити — від'єднує від повітряної тривоги всі пристрої.
+  - Копіювати — записує поточний список під'єднаних пристроїв в інструмент.
+  - Показати — малює лінії від головного пристрою до всіх під'єднаних. Так зручно перевірити, яку ділянку охоплює повітряна тривога.
 
-  If you need to clear your tool, you can press [color=yellow]**[keybind="Use"]**[/color] on the tool or use [color=yellow]**[keybind="ActivateItemInHand"]**[/color] to bring up a list of saved devices, and then press the "Clear" button.
+  Щоб очистити інструмент, натисніть [color=yellow]**[keybind="Use"]**[/color] на ньому або відкрийте список записаних пристроїв через [color=yellow]**[keybind="ActivateItemInHand"]**[/color] і натисніть «Очистити».

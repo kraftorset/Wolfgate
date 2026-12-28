@@ -1,19 +1,19 @@
-﻿  # Power Storage
-  Because of [Power Ramping](Ramping), it is important to have power storage devices to help flatten out spikes and dips in power usage, as well as to provide power in the event of a power deficit.
+# Накопичення енергії
+  Через [поступову зміну потужності](Ramping) мережі потрібні накопичувачі. Вони згладжують перепади споживання й забезпечують живлення, коли генерації бракує.
 
-  Each transformer for its respective power level ([color=orange]HV[/color], [color=yellow]MV[/color], and [color=green]LV[/color]) has an attached small battery to handle minor spikes and dips; however, this is not viable in the case of a large grid deficit.
+  Кожен трансформатор ([color=orange]високої[/color], [color=yellow]середньої[/color] чи [color=green]низької[/color] напруги) має невелику батарею для згладжування перепадів. Під час значного дефіциту її ємності замало.
 
   ## SMES
 
-  The Superconducting Magnetic Energy Storage (SMES) unit is a device that can store a large amount of power and release it quickly.
+  Надпровідний магнітний накопичувач енергії (SMES) може зберігати багато енергії та швидко віддавати її в мережу.
 
   <Box>
     <GuideEntityEmbed Entity="SMESBasic"/>
   </Box>
 
-  In order to charge the SMES unit, [color=orange]HV[/color] power must be provided to a cable terminal pointing at the SMES unit. The SMES will draw power from the terminal and send power out from underneath.
+  Щоб зарядити SMES, подайте [color=orange]високу напругу[/color] на кабельну клему, повернуту до накопичувача. SMES отримує енергію через клему, а віддає через кабель під собою.
 
-  The terminal will ensure that the [color=orange]HV input[/color] and [color=orange]HV output[/color] do not connect.
+  Клема розділяє [color=orange]високовольтний вхід[/color] і [color=orange]високовольтний вихід[/color].
 
   <Box HorizontalAlignment="Stretch">
     <Box>
@@ -21,28 +21,28 @@
     </Box>
 
     <Box>
-      <GuideEntityEmbed Entity="CableHV" Caption="Output"/>
+      <GuideEntityEmbed Entity="CableHV" Caption="Вихід"/>
       <GuideEntityEmbed Entity="SMESBasic" Caption="" Margin="0"/>
       <GuideEntityEmbed Entity="CableTerminal" Caption="" Margin="0" Rotation="270"/>
-      <GuideEntityEmbed Entity="CableHV" Caption="Input"/>
+      <GuideEntityEmbed Entity="CableHV" Caption="Вхід"/>
     </Box>
   </Box>
 
-  SMESes can store [color=orange][protodata="SMESBasic" comp="Battery" member="MaxCharge" format="N0"/] J[/color] of energy and can output a maximum [color=orange][protodata="SMESBasic" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] W[/color] of power.
+  SMES зберігає до [color=orange][protodata="SMESBasic" comp="Battery" member="MaxCharge" format="N0"/] Дж[/color] енергії та віддає до [color=orange][protodata="SMESBasic" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] Вт[/color].
 
-  If the battery is full, the SMES will pass through the power it receives from the input cable to the output cable. In the event of a power deficit, the SMES will ramp up to supplement the power draw.
+  Коли накопичувач повністю заряджений, він передає живлення з вхідного кабелю на вихідний. За дефіциту SMES поступово збільшує віддачу, щоб покрити навантаження.
 
-  ## Advanced SMES
-  The Advanced SMES unit is a more advanced version of the SMES unit that can store even more power.
+  ## Удосконалений SMES
+  Удосконалений SMES вміщує більше енергії за звичайний.
 
   <Box>
     <GuideEntityEmbed Entity="SMESAdvanced"/>
   </Box>
 
-  They're primarily used in station SMES arrays to store large amounts of power for the station's power grid.
-  They help to buy engineers time to setup power at roundstart or to provide power in the event of a power deficit for extended periods of time.
+  Такі накопичувачі переважно встановлюють у групах, щоб зберігати великий запас енергії для станційної мережі.
+  Вони дають інженерам час запустити живлення на початку раунду або довше підтримують мережу під час дефіциту.
 
-  Advanced SMESes can store [color=orange][protodata="SMESAdvanced" comp="Battery" member="MaxCharge" format="N0"/] J[/color] of energy and can output a maximum [color=orange][protodata="SMESAdvanced" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] W[/color] of power.
+  Удосконалений SMES зберігає до [color=orange][protodata="SMESAdvanced" comp="Battery" member="MaxCharge" format="N0"/] Дж[/color] енергії та віддає до [color=orange][protodata="SMESAdvanced" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] Вт[/color].
 
-  Keep in mind that these aren't a magic solution to power deficits and they can't store infinite energy.
-  A station load will drain these battries quickly if there is no power source partially supporting them.
+  Ємність накопичувачів обмежена.
+  Якщо генератори хоча б частково не покривають навантаження станції, батареї швидко розрядяться.

@@ -1,74 +1,73 @@
-  # Isotopes Reaction Engine (IRE)
-  The Isotopes Reaction Engine is an advanced but expensive generator for the station, providing a sizable chunk of power for a limited time.
+# Ізотопний реакційний двигун (IRE)
+Ізотопний реакційний двигун — потужний, але дорогий генератор станції, який протягом обмеженого часу виробляє значну кількість електроенергії.
 
-  It's mainly used to assist engineers in starting up bigger engines like the [Singularity Engine](SingularityEngine) or [Tesla Engine](TeslaEngine), by supplementing the station's [batteries](PowerStorage) with partial power to extend their runtime.
+Його зазвичай використовують, щоб допомогти інженерам запустити потужніші двигуни, як-от [Двигун сингулярності](SingularityEngine) або [Двигун Тесла](TeslaEngine). Він частково живить станцію та допомагає довше використовувати її [акумулятори](PowerStorage).
 
-  ## Construction
-  <Box>Required parts:</Box>
-  <Box>
-  <GuideEntityEmbed Entity="AmeController"/>
-  <GuideEntityEmbed Entity="AmePartFlatpack"/>
-  <GuideEntityEmbed Entity="AmeJar"/>
-  </Box>
+## Побудова
+<Box>Потрібні деталі:</Box>
+<Box>
+<GuideEntityEmbed Entity="AmeController"/>
+<GuideEntityEmbed Entity="AmePartFlatpack"/>
+<GuideEntityEmbed Entity="AmeJar"/>
+</Box>
 
-  The IRE Controller is the part of the IRE that outputs power to the station's grid through an [HV connection](VoltageNetworks).
-  Because of this, you'll want to start your IRE construction with the controller on top of an [color=orange]HV wire[/color].
+Контролер IRE подає електроенергію від двигуна до мережі станції через [високовольтне підключення](VoltageNetworks).
+Тому під час побудови IRE розмістіть контролер над [color=orange]високовольтним кабелем[/color].
 
-  Most stations have exposed [color=orange]HV wiring[/color] or designated spots to wrench an IRE controller, so that it connects to the grid.
+На більшості станцій високовольтні кабелі [color=orange]прокладені відкрито[/color] або є спеціальні місця для контролера IRE, щоб під’єднати його до мережі.
 
-  IRE shielding is the physical structure that makes the antimatter engine. It's made by converting IRE flatpacks into shielding using a multitool.
+Захисний корпус IRE утворює фізичну конструкцію двигуна на антиматерії. Його збирають, перетворюючи плоскі комплекти IRE на захисні блоки за допомогою мультитула.
 
-  To construct an IRE, start putting down a 3x3 or larger square of IRE flatpacks in preparation for construction, making sure to maximize the number of "center" pieces that are surrounded on all eight sides.
-  The greater amount of center pieces, the more cores your IRE will have, and the more power it will be able to output safely.
+Щоб побудувати IRE, спершу розкладіть плоскі комплекти IRE квадратом розміром щонайменше 3×3. Намагайтеся збільшити кількість «центральних» комплектів, з усіх боків оточених іншими комплектами.
+Що більше центральних комплектів, то більше ядер матиме IRE і то більше електроенергії він зможе безпечно виробляти.
 
-  <Box>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-  </Box>
-  <Box>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-  </Box>
-  <Box>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
-  </Box>
+<Box>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+</Box>
 
-  Once this is done, you can use a multitool to convert each IRE flatpack into shielding, which should form a finished IRE configuration.
+Після цього мультитулом перетворіть кожен плоский комплект IRE на захисний блок. У результаті має утворитися готова конфігурація IRE.
 
-  <GuideEntityEmbed Entity="AmeController" Caption=""/>
-  <Box>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-  </Box>
-  <Box>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-  </Box>
-  <Box>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
-  </Box>
-  <Box>
-    [color=#999999][italic]An example of a one core setup[italic][/color]
-  </Box>
+<GuideEntityEmbed Entity="AmeController" Caption=""/>
+<Box>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+</Box>
+<Box>
+  [color=#999999][italic]Приклад одноядерної конфігурації[italic][/color]
+</Box>
 
-  ## Operation
-  To start the IRE, insert a fuel canister into the IRE controller, and set the safe injection rate.
+## Робота
+Щоб запустити IRE, вставте паливну каністру в контролер IRE та задайте безпечну швидкість упорскування.
 
-  The safe injection rate is the point where the IRE can safely run without overheating, while maximizing power output.
+Безпечна швидкість упорскування — це значення, за якого IRE може працювати без перегрівання та виробляти якомога більше електроенергії.
 
-  This rate is always twice the core count.
+Це значення завжди вдвічі більше за кількість ядер.
 
-  For example, an IRE with one core will have a safe injection rate of 2. With two cores, the safe injection rate would be 4, and so on.
+Наприклад, безпечна швидкість упорскування одноядерного IRE дорівнює 2. Для двигуна з двома ядрами вона становить 4 і так далі.
 
-  Any more than this ratio will eventually result in the engine [color=#ff0000]overheating[/color] and, shortly afterwards, [color=#ff0000]exploding[/color].
+Якщо перевищити це співвідношення, двигун зрештою [color=#ff0000]перегріється[/color], а невдовзі після цього [color=#ff0000]вибухне[/color].
 
-  The IRE controller will [report](InspectingPower) on both the amount of power it is providing to the grid, and the theoretical maximum power it could provide if demanded.
-
+Контролер IRE [повідомляє](InspectingPower), скільки електроенергії двигун подає в мережу та скільки він теоретично міг би виробити за наявності відповідного попиту.

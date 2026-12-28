@@ -1,23 +1,23 @@
-﻿  # Pipes
-  Pipes are used to distribute gasses from one place to another.
-  There are a wide variety of pipes available to construct:
+# Труби
+  Труби переміщують газ між різними ділянками.
+  Можна виготовити труби різної форми:
 
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="straight"/>
-    <GuideEntityEmbed Entity="GasPipeHalf" Caption="half"/>
-    <GuideEntityEmbed Entity="GasPipeBend" Caption="bend"/>
-    <GuideEntityEmbed Entity="GasPipeTJunction" Caption="T junction"/>
-    <GuideEntityEmbed Entity="GasPipeFourway" Caption="fourway"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Пряма"/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption="Половинна"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption="Кутова"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption="Т-подібна"/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption="Хрестоподібна"/>
   </Box>
 
-  Pipes will [color=#a4885c]automatically connect[/color] to other pipes when anchored (or wrenched) to the hull to form a [network of pipes.](PipeNetworks)
-  A network of pipes is commonly called a [pipenet](PipeNetworks).
+  Коли ви прикріплюєте труби до обшивки гайковим ключем, вони [color=#a4885c]автоматично з'єднуються[/color] з сусідніми трубами й утворюють [мережу труб](PipeNetworks).
+  Таку мережу називають [трубопровідною мережею](PipeNetworks).
 
-  Pipes will [color=red]not connect[/color] to pipes that are already connected to a different pipe.
-  For example, building a bent pipe on top of a straight pipe to form a makeshift T-junction will not work.
+  Труби [color=red]не з'єднуються[/color] через виходи, уже зайняті іншими трубами.
+  Наприклад, із кутової труби, покладеної поверх прямої, не вийде Т-подібного з'єднання.
 
-  However, two pipes can share a tile as long as one isn't obstructing the other's connection to another pipe.
-  For example, two bend pipes can be placed on the same tile, with one moving gas from north to east, and the other moving gas from west to south.
+  Дві труби можуть лежати в одній клітинці, якщо їхні з'єднання не перекриваються.
+  Наприклад, покладіть в одній клітинці дві кутові труби: одна з'єднуватиме північ і схід, друга — захід та південь.
 
-  You can color pipes (and most equipment that handles gasses) using a spray painter.
-  This is commonly done to distinguish the air and waste components of the station's Distro pipenet.
+  Труби й більшість газового обладнання можна фарбувати фарбопультом.
+  Так зручно розрізняти розподільні та відвідні ділянки трубопроводу.

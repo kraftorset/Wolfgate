@@ -1,24 +1,24 @@
-﻿  # Expanding and Repairing Stations
-  In Space Station 14, it is common for players to want to expand the station, or repair holes left by meteors or other damage.
+# Розширення та ремонт станції
+  У Space Station 14 можна розширювати станцію або закривати пробоїни, залишені метеоритами чи іншими пошкодженнями.
 
-  ## Lattice
-  Lattice is bare rodwork placed in empty space. It's used as a foundation for building and anchoring objects onto the station.
+  ## Решітка
+  Решітка — це каркас зі стрижнів у відкритому космосі. На ній можна будувати й кріпити обладнання станції.
 
   <Box>
     <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
     <GuideEntityEmbed Entity="PartRodMetal" Caption=""/>
   </Box>
 
-  You can create lattice by placing rods on empty space using [color=yellow]**[keybind="Use"]**[/color]. Remember you can craft steel sheets into rods using the construction menu.
+  Щоб зробити решітку, покладіть стрижні на порожню клітинку за допомогою [color=yellow]**[keybind="Use"]**[/color]. Стрижні можна виготовити зі сталевих листів у меню будівництва.
 
-  Lattice cannot hold pressure, and all gasses will leak out into space through it.
+  Решітка не герметична, і гази виходять крізь неї в космос.
 
-  You can use wirecutters to remove lattice by using [color=yellow]**[keybind="Use"]**[/color] on them.
+  Щоб зняти решітку, скористайтеся кусачками за допомогою [color=yellow]**[keybind="Use"]**[/color].
 
-  If the game is preventing you from placing lattice, it's because there is another separated grid too close to the grid you're trying to expand. You can use a wirecutter to remove the offending grid.
+  Якщо решітку не вдається розмістити, поблизу є інша, відокремлена конструкція. Її решітку можна зняти кусачками.
 
-  ## Hull Tiles
-  Hull tiles are solid foundation for the station, where all the other parts of the station rest upon.
+  ## Плити обшивки
+  Плити обшивки утворюють суцільну основу для решти конструкцій станції.
 
   <Box>
     <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
@@ -27,11 +27,11 @@
     <GuideEntityEmbed Entity="FloorTileItemWhite" Caption=""/>
   </Box>
 
-  Lattice can be made into hull tiles by using either steel or almost any type of floor tile on them by pressing [color=yellow]**[keybind="Use"]**[/color].
-  This will convert the lattice into a hull tile, which can hold pressure and gasses.
+  Щоб обшити решітку, покладіть на неї сталь або майже будь-яку підлогову плитку за допомогою [color=yellow]**[keybind="Use"]**[/color].
+  Решітка перетвориться на герметичну плиту обшивки, яка утримує газ під тиском.
 
-  It is advised to use floor tiles to replace lattice instead of steel sheets, as you can craft 4 floor tiles from a single steel sheet.
+  Вигідніше викладати підлогову плитку. З одного сталевого листа можна виготовити 4 плитки.
 
-  You can use an RCD or a maintenance jack to deconstruct hull tiles into lattice.
+  Щоб зняти обшивку й залишити решітку, скористайтеся пристроєм швидкого будівництва (RCD) або монтажним домкратом.
 
 

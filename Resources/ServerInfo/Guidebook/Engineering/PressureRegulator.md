@@ -1,21 +1,21 @@
-﻿  # Inlet Pressure Regulator
-  The Inlet Pressure Regulator is a passive device that allows gas to escape from a [pipenet](PipeNetworks) when the pressure exceeds a certain threshold.
+# Регулятор вхідного тиску
+  Регулятор вхідного тиску — пасивний пристрій, який відводить газ із [трубопровідної мережі](PipeNetworks), коли тиск перевищує заданий поріг.
 
   <Box>
     <GuideEntityEmbed Entity="GasPressureRegulator"/>
   </Box>
 
-  ## Operation
-  The valve will automatically [color=green]open[/color] when the pressure in the pipe exceeds the set threshold, allowing gas to escape to the connected output pipe.
+  ## Принцип роботи
+  Коли тиск у трубі перевищить поріг, клапан автоматично [color=green]відкриється[/color] і пропустить газ у вихідну трубу.
 
-  The valve will [color=red]close[/color] again when the pressure drops below the set threshold.
+  Коли тиск упаде нижче порога, клапан [color=red]закриється[/color].
 
-  The flow rate of the valve is limited to [color=orange][protodata="GasPressureRegulator" comp="GasPressureRegulator" member="MaxTransferRate"/] L/s[/color].
+  Максимальна витрата газу через клапан — [color=orange][protodata="GasPressureRegulator" comp="GasPressureRegulator" member="MaxTransferRate"/] л/с[/color].
 
-  ## Example Uses
-  The valve is commonly used to prevent overpressure situations in gas systems, such as [TEG](TEG) cooling loops and [pipes](Pipes), which would cause a failure in the system (clogged [pumps](Pumps)).
+  ## Приклади застосування
+  Клапан захищає газові системи від надлишкового тиску, наприклад контури охолодження [ТЕГ](TEG) та інші [трубопроводи](Pipes), у яких через високий тиск можуть заблокуватися [насоси](Pumps).
 
-  The valve can also be used to vent off ready-to-use, hot gas from a burn chamber.
-  For example, it may be undesirable to allow a burn chamber to drop below a specific pressure for a long time, as this may cause the gas to cool down too much and thin out, which would cause a flameout.
+  Ним також можна відводити підготований гарячий газ із камери згоряння.
+  Якщо тиск у камері надовго впаде нижче потрібного рівня, газ може надто охолонути й розрідитися, а полум'я згасне.
 
-  An inlet pressure regulator can be used to vent off excess gas, while keeping the pressure in the burn chamber above a certain threshold, which may help in sustaining a fire in the chamber.
+  Регулятор відводить надлишок газу й підтримує тиск у камері вище заданого порога, щоб горіння не припинялося.

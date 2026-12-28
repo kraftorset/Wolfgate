@@ -1,23 +1,23 @@
-  # Radioisotope Thermoelectric Generator (RTG)
+  # Радіоізотопний термоелектричний генератор (РТГ)
 
   <Box>
-    <GuideEntityEmbed Entity="GeneratorRTG" Caption="RTG" />
+    <GuideEntityEmbed Entity="GeneratorRTG" Caption="РТГ" />
   </Box>
 
-  A Radioisotope Thermoelectric Generator (RTG) is a passive power source that generates power from the decay of radioactive isotopes.
+  РТГ — пасивне джерело живлення, яке виробляє енергію завдяки розпаду радіоактивних ізотопів.
 
-  They require no maintenance and are a reliable source of power, making them ideal for powering essential systems that need to be online at all times, like Telecoms, the AI, or the Crew Monitoring Server.
+  РТГ надійний і не потребує обслуговування. Він підходить для обладнання, яке має працювати постійно, наприклад телекомунікацій, станційного ШІ або сервера моніторингу екіпажу.
 
-  RTGs always generate [color=orange][protodata="GeneratorRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/] W[/color] of power and must be connected to an [color=orange]HV power[/color] [network](VoltageNetworks) to function.
+  РТГ постійно видає [color=orange][protodata="GeneratorRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/] Вт[/color]. Для роботи його треба під'єднати до [color=orange]високовольтної[/color] [мережі](VoltageNetworks).
 
-  However, they're only accessible through salvage finding one on an expedition. Should they bring some in, make sure to thank them!
+  Знайти РТГ можна лише в експедиції. Якщо утилізатори привезли його на станцію, подякуйте їм!
 
-  ## RTG Damage
+  ## Пошкоджений РТГ
   <Box>
-    <GuideEntityEmbed Entity="GeneratorRTGDamaged" Caption="Damaged RTG" />
+    <GuideEntityEmbed Entity="GeneratorRTGDamaged" Caption="Пошкоджений РТГ" />
   </Box>
-  If RTGs take enough damage, they can become damaged RTGs.
-  Damaged RTGs behave just like regular ones, but they're [color=yellow]radioactive[/color].
+  Якщо РТГ зазнає достатніх ушкоджень, він переходить у пошкоджений стан.
+  Такий РТГ і далі виробляє енергію, але стає [color=yellow]радіоактивним[/color].
 
-  That means they're more dangerous, but on the bright side, you can put radiation collectors next to them to turn that radiation into more power.
-  This is usually more worthwhile, considering the power is still free, so long as you can find a safe spot to put the RTG(s) in.
+  Він небезпечніший, зате колектори випромінювання поруч можуть виробляти додаткову електроенергію.
+  Зазвичай це вигідно, бо живлення й далі безплатне. Головне — знайти безпечне місце для генератора.

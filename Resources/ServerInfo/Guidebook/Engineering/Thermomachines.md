@@ -1,50 +1,50 @@
-﻿  # Thermomachines
-  Thermomachines are devices that manipulate the temperature of gasses within a [pipe network](PipeNetworks) or exposed atmosphere.
+# Термомашини
+  Термомашини регулюють температуру газів у [трубопровідній мережі](PipeNetworks) або у відкритій атмосфері.
   <Box>
     <GuideEntityEmbed Entity="SpaceHeater" Caption=""/>
     <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
     <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
   </Box>
-  They are essential for maintaining the temperature of gasses for various applications.
+  Вони підтримують потрібну температуру газу для різних процесів.
 
-  All thermomachines work by using [electrical power](Power) to heat or cool the atmosphere.
-  How much they heat/cool the atmosphere is directly related to the amount of power they consume.
+  Усі термомашини використовують [електроенергію](Power), щоб нагрівати або охолоджувати газ.
+  Сила нагрівання чи охолодження залежить від спожитої потужності.
 
-  Thermomachines also have an efficiency coefficient, which determines how much they can heat or cool the atmosphere per unit of power consumed.
+  Коефіцієнт ефективності визначає, наскільки пристрій змінює температуру на одиницю спожитої енергії.
 
-  To prevent overshooting their target value, thermomachines will scale back their heating/cooling power as they approach the target temperature.
-  However, they will still consume the same amount of electrical power, even when idle.
+  У міру наближення до заданої температури термомашина зменшує інтенсивність нагрівання чи охолодження, щоб не вийти за межі налаштування.
+  Водночас вона споживає однакову потужність навіть у режимі очікування.
 
-  All thermomachines have a target temperature tolerance of [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color], meaning they will stop heating or cooling when the temperature is within [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color] of the target temperature.
+  Допуск будь-якої термомашини становить [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] К[/color]. Вона припиняє нагрівання чи охолодження, коли температура відрізняється від заданої не більш ніж на [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] К[/color].
 
-  ## Space Heater
-  The space heater is a portable temperature control unit that heats or cools gas in the atmosphere it's exposed to.
-  It's a simple and effective way to maintain the temperature of a room, without having to build a pipenet or other system.
+  ## Обігрівач приміщень
+  Це переносний регулятор температури, який нагріває або охолоджує повітря навколо себе.
+  Він підтримує температуру в кімнаті без трубопроводу чи іншої зовнішньої системи.
 
   <Box>
     <GuideEntityEmbed Entity="SpaceHeater"/>
   </Box>
 
-  They can be commonly found in Atmospherics, although the relevant machine board can be printed at a circuit imprinter, commonly found in Science.
+  Обігрівачі зазвичай є в атмосферному відсіку. Плату для них можна надрукувати на принтері плат, який зазвичай стоїть у відділі науки.
 
-  The space heater can cool to as low as [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MinTemperature"/] K[/color] and heat to as high as [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MaxTemperature"/] K[/color].
+  Обігрівач може охолодити повітря до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MinTemperature"/] К[/color] або нагріти до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MaxTemperature"/] К[/color].
 
-  It also has three power settings which determine how fast it heats or cools the atmosphere.
+  Три рівні потужності визначають швидкість нагрівання чи охолодження.
 
-  Botany or science will often request these to maintain the temperature of their plants or department.
+  Ботаніки й науковці часто замовляють такі обігрівачі для своїх рослин і відсіків.
 
-  ## Pipenet Thermomachines (Freezer and Heater)
-  Pipenet thermomachines are more powerful stationary temperature control units that can be used to heat or cool gas in a [pipenet.](PipeNetworks)
+  ## Трубопровідні термомашини
+  Морозильники й нагрівачі для [трубопровідних мереж](PipeNetworks) — потужніші стаціонарні пристрої регулювання температури.
 
   <Box>
     <GuideEntityEmbed Entity="GasThermoMachineHeater"/>
     <GuideEntityEmbed Entity="GasThermoMachineFreezer"/>
   </Box>
 
-  They draw [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] W[/color] of power and can heat or cool gas in a pipenet to as high as [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MaxTemperature"/] K[/color] or as low as [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MinTemperature"/] K[/color].
+  Вони споживають [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] і можуть нагріти газ у трубопроводі до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MaxTemperature"/] К[/color] або охолодити до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MinTemperature"/] К[/color].
 
-  You can swap the mode of the thermomachine by deconstructing it and using a screwdriver on its circuit board.
-  The board can be printed at a circuit imprinter, commonly found in Science.
+  Щоб змінити режим термомашини, розберіть її й застосуйте викрутку до плати.
+  Плату можна надрукувати на принтері плат, який зазвичай є у відділі науки.
 
   <Box>
     <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
@@ -57,17 +57,17 @@
 
   </Box>
 
-  ## Thermomachines from Hell
-  Science can research more powerful thermomachines, aptly called hellfire heaters and freezers.
-  These machines are much more powerful than their standard counterparts, but they also consume more power.
+  ## Пекельні термомашини
+  Науковці можуть дослідити потужніші термомашини: пекельні нагрівачі й морозильники.
+  Вони значно потужніші за стандартні моделі й споживають більше електроенергії.
 
   <Box>
     <GuideEntityEmbed Entity="GasThermoMachineHellfireHeater"/>
     <GuideEntityEmbed Entity="GasThermoMachineHellfireFreezer"/>
   </Box>
 
-  These machines draw [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] W[/color] of power and can heat or cool gas in a pipenet to as high as [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MaxTemperature"/] K[/color] or as low as [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MinTemperature"/] K[/color].
+  Такі пристрої споживають [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] і можуть нагріти газ у трубопроводі до [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MaxTemperature"/] К[/color] або охолодити до [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MinTemperature"/] К[/color].
 
-  However, they also leak [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="EnergyLeakPercentage" format="P0"/][/color] of their energy to the surrounding environment, heating or cooling the exposed atmosphere respectively.
-  This can be dangerous if not properly managed.
+  Під час роботи [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="EnergyLeakPercentage" format="P0"/][/color] енергії припадає на довкілля, тому пристрій нагріває або охолоджує також повітря навколо себе.
+  Якщо за цим не стежити, наслідки можуть бути небезпечними.
 

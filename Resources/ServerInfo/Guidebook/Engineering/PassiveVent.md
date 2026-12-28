@@ -1,13 +1,13 @@
-﻿  # Passive Vent
-  The passive vent is an extremely basic vent.
-  It serves as a direct connection between the pipenet it's connected to and the atmosphere it's exposed to.
+# Пасивний вентиляційний отвір
+  Пасивний вентиляційний отвір має просту будову.
+  Він напряму сполучає трубопровід з атмосферою довкола отвору.
   <Box>
     <GuideEntityEmbed Entity="GasPassiveVent"/>
   </Box>
-  Gasses are free to move between the passive vent and the atmosphere it's connected to.
-  The passive vent requires no [power](Power) to function.
+  Гази вільно рухаються між трубопроводом і довкіллям в обох напрямках.
+  [Живлення](Power) для роботи отвору не потрібне.
 
-  This vent is commonly found in the station's [gas storage tanks](GasMiningAndStorage) and connected to the station's wastenet.
-  It is a simple and reliable way to pull gasses from a gas miner, or to space unwanted gasses safely.
+  Такі отвори часто встановлено в [газових резервуарах](GasMiningAndStorage) станції. Вони під'єднані до відвідної мережі.
+  Через них можна забирати газ із видобувного обладнання або безпечно відводити небажані гази в космос.
 
-  The passive vent can be welded with any welding tool to stop it from functioning.
+  Щоб перекрити отвір, заваріть його будь-яким зварювальним інструментом.

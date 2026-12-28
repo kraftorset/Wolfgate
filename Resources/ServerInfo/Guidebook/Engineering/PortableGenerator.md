@@ -1,7 +1,7 @@
-  # Portable Generators
+  # Переносні генератори
 
-  The "P.A.C.M.A.N." line of portable generators are used to provide emergency or supplemental power to key rooms, areas, or even departments.
-  They are easy to set up and maintain, and can be used to power critical systems and areas in the event of a power outage.
+  Переносні генератори серії P.A.C.M.A.N. забезпечують аварійне або додаткове живлення важливих кімнат і цілих відділів.
+  Їх легко запустити й обслуговувати. Під час відключення вони можуть живити критичне обладнання.
 
   <Box>
     <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
@@ -9,21 +9,21 @@
     <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N." />
   </Box>
 
-  # The Junior
+  # Молодша модель
 
   <Box>
     <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
     <GuideEntityEmbed Entity="WeldingFuelTank" />
   </Box>
 
-  The J.R.P.A.C.M.A.N. can be found across the station in maintenance shafts, and is ideal for crew to set up themselves whenever there are power issues.
-  Its output of up to [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] W[/color] is enough to power a room or two, which can prove invaluable in a place like Medbay or Chemistry in the Medical Department.
+  J.R.P.A.C.M.A.N. можна знайти в технічних тунелях по всій станції. Екіпаж може запустити його самостійно, коли виникають проблеми з живленням.
+  Потужності до [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color] вистачає на одну-дві кімнати, наприклад медпункт або хімлабораторію.
 
-  Setup is incredibly easy: wrench it down above an [color=green]LV[/color] power cable, give it some welding fuel, and start it up.
+  Закріпіть генератор гайковим ключем над [color=green]низьковольтним[/color] кабелем, залийте трохи зварювального палива й запустіть.
 
-  Welding fuel is the only fuel source the J.R.P.A.C.M.A.N. can use and it can be found in welding fuel tanks across the station, commonly in maintenance areas.
+  J.R.P.A.C.M.A.N. працює лише на зварювальному паливі. Шукайте його в паливних баках, які зазвичай стоять у технічних зонах станції.
 
-  # The Big Ones
+  # Потужніші моделі
 
   <Box>
     <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
@@ -35,11 +35,11 @@
     <GuideEntityEmbed Entity="SheetUranium" />
   </Box>
 
-  The P.A.C.M.A.N. and S.U.P.E.R.P.A.C.M.A.N. is intended for usage by engineering for larger power outages and supplementing power in the event of a deficit.
-  Bootstrapping larger [engines](SingularityTeslaEngine), powering departments, and so on.
+  P.A.C.M.A.N. і S.U.P.E.R.P.A.C.M.A.N. призначені для інженерів. Вони допомагають під час масштабних відключень або дефіциту живлення.
+  Ними можна запускати [потужніші генератори](SingularityTeslaEngine), живити відділи тощо.
 
-  The S.U.P.E.R.P.A.C.M.A.N. boasts a larger power output (up to [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] W[/color]) and longer runtime at maximum output, but scales down to lower outputs less efficiently.
+  S.U.P.E.R.P.A.C.M.A.N. виробляє до [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color] і довше працює на повній потужності, але на малих навантаженнях його ефективність нижча.
 
-  They connect directly to [color=yellow]MV[/color] or [color=orange]HV[/color] [power cables](VoltageNetworks) and are able to switch between them for flexibility.
+  Вони під'єднуються безпосередньо до [color=yellow]середньовольтних[/color] або [color=orange]високовольтних[/color] [кабелів](VoltageNetworks) і можуть перемикатися між цими режимами.
 
-  The S.U.P.E.R.P.A.C.M.A.N and P.A.C.M.A.N require uranium sheets and plasma sheets as fuel, respectively.
+  S.U.P.E.R.P.A.C.M.A.N. працює на уранових листах, а P.A.C.M.A.N. — на листах плазми.

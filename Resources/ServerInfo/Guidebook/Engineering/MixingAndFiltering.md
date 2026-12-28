@@ -1,53 +1,53 @@
-  # Mixing and Filtering
-  Gas mixers and filters are essential tools for manipulating the composition of gasses within a [pipe network](PipeNetworks).
+  # Змішування та фільтрація
+  Газові змішувачі та фільтри дають змогу змінювати склад газу в [трубопровідній мережі](PipeNetworks).
   <Box>
     <GuideEntityEmbed Entity="GasMixer"/>
     <GuideEntityEmbed Entity="GasFilter"/>
   </Box>
 
-  ## Gas Mixer
-  Gas mixers are used to combine gasses in specific ratios within a [pipe network.](PipeNetworks)
-  They are essential for creating controlled gas mixtures for various applications.
+  ## Газовий змішувач
+  Газовий змішувач змішує гази в заданій пропорції в межах [трубопровідної мережі](PipeNetworks).
+  Так можна готувати газові суміші потрібного складу.
 
-  Gas mixers have 3 connections: 2 inputs and 1 output, as shown below:
+  Змішувач має 3 патрубки: 2 входи й 1 вихід, як показано нижче.
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Primary" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Основний вхід" Rotation="90"/>
     <GuideEntityEmbed Entity="GasMixer" Caption="" Rotation="90"/>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Output" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вихід" Rotation="90"/>
   </Box>
 <Box>
-  <GuideEntityEmbed Entity="GasPipeStraight" Caption="Side"/>
+  <GuideEntityEmbed Entity="GasPipeStraight" Caption="Бічний вхід"/>
 </Box>
 
-  Gas mixers will still respect the requested gas mixture even if one of the input gasses is not available. For example:
-  - If the requested mixture is 22% oxygen and 78% nitrogen, but there is no available oxygen, the mixer will not work until oxygen is available.
-  - If oxygen is available, but at a pressure lower than required to create the proper mixture at the requested pressure, the mixer will still create the mixture, but the output will be at a lower pressure than requested.
+  Змішувач дотримується заданої пропорції, навіть якщо одного з газів бракує. Наприклад:
+  - Якщо потрібна суміш із 22% кисню й 78% азоту, а кисню немає, змішувач чекатиме його надходження.
+  - Якщо кисень є, але його тиску замало для заданої суміші за потрібного тиску, склад суміші збережеться, а вихідний тиск буде нижчим.
 
-  Gas mixers also mix gasses based on pressure, not on mols. This can cause problems if the gasses are at different temperatures. For example:
-  - Presume a gas mixer was asked to mix Oxygen and Nitrogen at a ratio of 1:2 at a certain pressure.
-  - The Nitrogen in this case is double the temperature of the Oxygen.
-  - Hotter gas has more pressure, and thus fewer mols per volume than Oxygen.
-  - Because of this, Nitrogen will have half the mols compared to Oxygen when the gas mixer attempts to create the mix.
-  - The output will be 1:1 instead of 1:2. You'll have 1 mol of Nitrogen per 1 mol of Oxygen, instead of 2 mols of Nitrogen per 1 mol of Oxygen.
+  Змішувач дозує гази за тиском. Через різницю температур молярна пропорція може відрізнятися від заданої. Наприклад:
+  - Змішувач має змішати кисень та азот у пропорції 1:2 за заданого тиску.
+  - Температура азоту вдвічі вища за температуру кисню.
+  - Гарячіший газ створює більший тиск, тому за однакового тиску в тому самому об'ємі азоту менше молів.
+  - Під час змішування на таку саму частку тиску потрібно вдвічі менше молів азоту, ніж кисню.
+  - Отримаємо 1:1 замість 1:2, тобто 1 моль азоту на 1 моль кисню замість 2 молів азоту на 1 моль кисню.
 
-  Gas mixers can be used in a variety of applications, for example:
-  - Mixing oxygen and nitrogen to create a breathable atmosphere
-  - Mixing oxygen and plasma for plasma burning to create Tritium
+  Змішувачі застосовують, наприклад, щоб:
+  - змішати кисень та азот для придатної до дихання атмосфери
+  - змішати кисень і плазму для спалювання плазми й отримання тритію
 
-  ## Gas Filter
-  Gas filters are used to separate gasses from a mixture within a [pipe network.](PipeNetworks)
+  ## Газовий фільтр
+  Газовий фільтр відділяє вибрані гази від суміші в [трубопровідній мережі](PipeNetworks).
 
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Input" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вхід" Rotation="90"/>
     <GuideEntityEmbed Entity="GasFilter" Caption="" Rotation="90"/>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Output" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вихід" Rotation="90"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Filtered Output"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вихід відфільтрованого газу"/>
   </Box>
 
-  Gas filters will become blocked and will not filter gas if either output is blocked.
+  Якщо будь-який вихід заблокований, фільтр припиняє роботу.
 
-  Gas filters can be used in a variety of applications, for example:
-  - Filtering out unwanted gasses from a [pipe network](PipeNetworks)
-  - Separating specific gasses for storage in a station's recyclernet
+  Газові фільтри застосовують, наприклад, щоб:
+  - вилучити небажані гази з [трубопровідної мережі](PipeNetworks)
+  - відділити потрібні гази для зберігання в мережі переробки станції

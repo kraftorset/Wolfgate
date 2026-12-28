@@ -1,46 +1,46 @@
-﻿# Pumps
-  Pumps are the primary way of actively moving gasses through a [pipenet.](PipeNetworks)
-  They take gas from one side and push it to the other.
-  There are two different types of pumps:
+# Насоси
+  Насоси переміщують газ [трубопроводами](PipeNetworks).
+  Насос забирає газ з одного боку й нагнітає його з іншого.
+  Є два типи насосів:
 
   <Box>
-    <GuideEntityEmbed Entity="GasPressurePump" Caption="pressure pump"/>
-    <GuideEntityEmbed Entity="GasVolumePump" Caption="volumetric pump"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption="Нагнітальний насос"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption="Об’ємний насос"/>
   </Box>
 
-  Some important things to note about pumps:
-  - Pumps [color=#a4885c]require power[/color] through a nearby LV cable to function.
-  - Pumps output on the side with the red stripe.
-  - Gas cannot move backwards through pumps (although if you are using a pump to do solely this, you should use the [passive gate](PassiveGate) instead).
-  - Pumps cannot move gasses into pipes with pressures or volumes exceeding their [color=#a4885c]limit[/color]. This causes them to be [color=red]blocked[/color].
+  Загальні властивості насосів:
+  - Для роботи насосам [color=#a4885c]потрібне живлення[/color] від найближчого низьковольтного кабелю.
+  - Вихід насоса позначено червоною смугою.
+  - Зворотного потоку через насос немає. Якщо вам треба лише його перекрити, скористайтеся [пасивним затвором](PassiveGate).
+  - Якщо тиск або об'єм перевищує [color=#a4885c]межу[/color] насоса, він [color=red]блокується[/color].
 
-  Pumps will show a colorful animation when they are doing work.
-  If they have no gas to pump or they are blocked, they will show a blinking [color=red]red[/color] animation.
-  Pumps that are off, have no power, or are unanchored will show no animation.
+  Під час роботи насос показує кольорову анімацію.
+  Якщо газу немає або насос заблоковано, він блимає [color=red]червоним[/color].
+  Вимкнений, знеструмлений або незакріплений насос не показує анімації.
 
-  ## Pressure Pumps
-  Pressure pumps are the most common type of pump.
-  They move gas based on [color=#a4885c]pressure[/color], making them useful for controlling the exact pressure of a pipe, or for drawing a vacuum.
+  ## Нагнітальні насоси
+  Це найпоширеніший тип насосів.
+  Вони переміщують газ за заданим [color=#a4885c]тиском[/color], тож ними зручно точно регулювати тиск у трубі або створювати вакуум.
 
   <Box>
-    <GuideEntityEmbed Entity="GasPressurePump" Caption="pressure pump"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption="Нагнітальний насос"/>
   </Box>
 
-  A pressure pump [color=red]cannot[/color] move gas to a pipe that has a pressure higher or equal to the pressure set on the pump.
+  Нагнітальний насос [color=red]не подає[/color] газ у трубу, де тиск дорівнює заданому значенню або перевищує його.
 
-  For example, a pressure pump cannot pump gas to a pipe that is currently at 500 kPa, if the pressure pump is set at 500 kPa.
+  Наприклад, якщо насос налаштовано на 500 кПа, він не подаватиме газ у трубу, де вже є 500 кПа.
 
-  Pressure pumps can pump up to a maximum pressure of [color=orange][protodata="GasPressurePump" comp="GasPressurePump" member="MaxTargetPressure"/] kPa[/color].
-  They will become [color=red]blocked[/color] if they try to push gas into a pipe higher than this pressure.
+  Нагнітальні насоси можуть створювати тиск до [color=orange][protodata="GasPressurePump" comp="GasPressurePump" member="MaxTargetPressure"/] кПа[/color].
+  Насос [color=red]заблокується[/color], якщо тиск у трубі перевищить цю межу.
 
-  ## Volumetric Pumps
-  Volumetric pumps are an alternative pump, moving gas based on [color=#a4885c]volume[/color].
+  ## Об'ємні насоси
+  Ці насоси переміщують газ за заданим [color=#a4885c]об'ємом[/color].
 
   <Box>
-    <GuideEntityEmbed Entity="GasVolumePump" Caption="volumetric pump"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption="Об’ємний насос"/>
   </Box>
 
-  They are extremely useful for moving large amounts of gas quickly.
-  They can typically achieve higher pressures than a pressure pump.
+  Вони добре підходять для швидкого перекачування великих об'ємів газу.
+  Зазвичай вони витримують більший вихідний тиск за нагнітальні.
 
-  While volumetric pumps work off of the principle of volume, they will become [color=red]blocked[/color] if they try to push gas into a pipe higher than [color=orange][protodata="GasVolumePump" comp="GasVolumePump" member="HigherThreshold"/] kPa[/color].
+  Хоча об'ємні насоси дозують газ за об'ємом, вони [color=red]блокуються[/color], якщо тиск у вихідній трубі перевищує [color=orange][protodata="GasVolumePump" comp="GasVolumePump" member="HigherThreshold"/] кПа[/color].

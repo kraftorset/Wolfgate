@@ -1,5 +1,5 @@
-﻿  # Pipe Networks
-  Pipe networks — commonly called Pipenets — are a series of interconnected [pipes](Pipes), usually with a common task.
+# Трубопровідні мережі
+  Трубопровідна мережа складається зі з'єднаних [труб](Pipes), які зазвичай виконують спільне завдання.
 
   <Box>
     <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
@@ -11,29 +11,29 @@
     <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
   </Box>
 
-  Pipenets are used all throughout the station to deliver, remove, or otherwise move gas throughout it.
-  Great examples are the station's Distro or Wastenet, which deliver breathable air and remove waste gas, respectively.
+  На станції трубопроводи подають, відводять і переміщують газ між відсіками.
+  Наприклад, розподільна мережа подає придатне для дихання повітря, а відвідна забирає відпрацьований газ.
 
-  ## How Pipenets Work
-  In Space Station 14, pipenets behave as a whole, defined volume, with input/output points at the ends of the network.
-  Forcing or vacuuming gas in or out using a [pump](Pumps) will affect the entire network, not just the pipe it's connected to.
+  ## Як працює трубопровід
+  У Space Station 14 трубопровід має спільний об'єм для всієї мережі, а на її кінцях розташовані точки подачі та відведення газу.
+  Якщо накачувати або відкачувати газ [насосом](Pumps), зміниться стан усієї мережі, до якої його під'єднано.
 
-  Pipenets are only separated by devices capable of interrupting flow, or by certain devices.
-  For example, a [Pressure Pump](Pumps) will not allow gas to flow through it unless it's powered and has gas to pump.
+  Мережі розділяє обладнання, здатне перекрити потік, а також деякі інші пристрої.
+  Наприклад, [нагнітальний насос](Pumps) пропускає газ, лише коли має живлення й газ на вході.
 
-  Some examples of devices that separate pipe networks are:
-  - [Pressure and Volumetric Pumps](Pumps)
-  - [Gas Mixers and Filters](MixingAndFiltering)
-  - [All Valves](Valves)
-  - [Radiators](Radiators)
+  Приклади обладнання, яке розділяє мережі:
+  - [Нагнітальні та об'ємні насоси](Pumps)
+  - [Газові змішувачі та фільтри](MixingAndFiltering)
+  - [Усі клапани](Valves)
+  - [Радіатори](Radiators)
 
-  An example of a pipenet being seperated into two, distinct pipenets by a [pump](Pumps) is shown below:
+  Нижче показано, як [насос](Pumps) розділяє трубопровід на дві окремі мережі.
 
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Pipenet 1" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Мережа 1" Rotation="90"/>
     <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
-    <GuideEntityEmbed Entity="GasPressurePump" Caption="Network Seperator" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption="Розділювач мереж" Rotation="90"/>
     <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Pipenet 2" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Мережа 2" Rotation="90"/>
   </Box>
 

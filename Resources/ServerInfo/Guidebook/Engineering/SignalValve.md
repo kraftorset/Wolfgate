@@ -1,15 +1,15 @@
-﻿  # Signal Valve
-  The signal valve is a valve that can be controlled via [signals.](Networking)
+# Сигнальний клапан
+  Сигнальний клапан керується [сигналами](Networking).
   <Box>
     <GuideEntityEmbed Entity="SignalControlledValve"/>
   </Box>
 
-  The signal valve is similar to the manual valve. Gas can flow unrestricted in both directions and it can be operated manually.
+  Як і ручний, відкритий сигнальний клапан пропускає газ в обох напрямках. Ним також можна керувати вручну.
 
-  The signal valve has 3 [signal](Networking) inputs, which can open, close, or toggle the valve.
+  Клапан має 3 [сигнальні](Networking) входи: відкрити, закрити й перемкнути стан.
 
-  Signal valves can be used in a variety of applications, for example:
-  - Remote control of valves in hazardous areas or areas inaccessible to crew
-  - Convenient control over a valve in a hard-to-reach area
-  - Automation with other [signal-enabled](Networking) machines and equipment such as [air alarms](AirAlarms) and remote signalers
+  Сигнальні клапани дають змогу:
+  - керувати потоком дистанційно в небезпечних або недоступних для екіпажу зонах;
+  - керувати клапаном у важкодоступному місці;
+  - автоматизувати керування за допомогою [сумісного обладнання](Networking), зокрема [повітряних тривог](AirAlarms) і дистанційних передавачів сигналу.
 

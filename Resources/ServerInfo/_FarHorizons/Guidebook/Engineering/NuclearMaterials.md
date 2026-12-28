@@ -1,56 +1,56 @@
-    # Material Effects
-    This table lists the effects of each material within the reactor.
+    # Вплив матеріалів
+    У таблиці наведено властивості різних матеріалів в ігровому реакторі.
 
-    Values for Neutron Stimulated Emmission Chance, Stimulated Emmission Chance, Neutron Decay Chance, and Decay Chance assume the material is fresh and has not undergone any interactions. These values will change as the material is used.
+    Імовірності нейтронного й стимульованого випромінювання, нейтронного та звичайного розпаду наведено для свіжих матеріалів, які ще не брали участі в реакціях. Під час роботи ці значення змінюються.
 
-    Neutron Stimulated Emmission Chance, Stimulated Emmission Chance, and Reflection Chance require that it passes the Neutron Interact Chance first.
+    Перевірки нейтронного стимульованого випромінювання, стимульованого випромінювання й відбиття відбуваються, лише якщо спрацювала перевірка ймовірності взаємодії з нейтроном.
 
-    (\*) means the statistic is multiplied by Neutron Cross Section, which changes based on rod type. Those statistics are written assuming Neutron Cross Section = 1.
+    (\*) означає, що показник множиться на нейтронний переріз, який залежить від типу стрижня. Значення в таблиці наведено для нейтронного перерізу 1.
     <Table Columns="8">
         <ColorBox>
             <Box>
-                Material
+                Матеріал
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Thermal Transfer Value
+                Теплопередача
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Neutron Interact Chance\*
+                Імовірність взаємодії з нейтроном\*
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Neutron Stimulated Emmission Chance 
+                Імовірність нейтронного стимульованого випромінювання
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Stimulated Emmission Chance
+                Імовірність стимульованого випромінювання
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Neutron Decay Chance\*
+                Імовірність нейтронного розпаду\*
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Decay Chance\*
+                Імовірність розпаду\*
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Reflection Chance
+                Імовірність відбиття
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#bfc031">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Bananium
+                Бананіум
             </Box>
         </ColorBox>
         <ColorBox>
@@ -65,7 +65,7 @@
         </ColorBox>
         <ColorBox>
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                11.25% 
+                11.25%
             </Box>
         </ColorBox>
         <ColorBox>
@@ -88,10 +88,10 @@
                 20%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#566558">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Bohrum
+                Боріум
             </Box>
         </ColorBox>
         <ColorBox>
@@ -106,7 +106,7 @@
         </ColorBox>
         <ColorBox>
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
- 
+
             </Box>
         </ColorBox>
         <ColorBox>
@@ -129,10 +129,10 @@
                 25%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#b18b25">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Brass
+                Латунь
             </Box>
         </ColorBox>
         <ColorBox>
@@ -170,10 +170,10 @@
                 10%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#828aa4">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Cerenkite
+                Церенкіт
             </Box>
         </ColorBox>
         <ColorBox>
@@ -188,7 +188,7 @@
         </ColorBox>
         <ColorBox>
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
- 
+
             </Box>
         </ColorBox>
         <ColorBox>
@@ -211,10 +211,10 @@
                 10%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#80ffff">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Diamond
+                Алмаз
             </Box>
         </ColorBox>
         <ColorBox>
@@ -252,10 +252,10 @@
                 35%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#a8ccd7">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Glass
+                Скло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -293,10 +293,10 @@
                 15%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#ffd700">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Gold
+                Золото
             </Box>
         </ColorBox>
         <ColorBox>
@@ -334,10 +334,10 @@
                 10%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#7e009e">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plasma
+                Плазма
             </Box>
         </ColorBox>
         <ColorBox>
@@ -375,10 +375,10 @@
                 10%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#b35989">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plasma Glass
+                Плазмове скло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -416,10 +416,10 @@
                 35%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#696969">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plasteel
+                Пласталь
             </Box>
         </ColorBox>
         <ColorBox>
@@ -457,10 +457,10 @@
                 15%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#404888">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plutonium
+                Плутоній
             </Box>
         </ColorBox>
         <ColorBox>
@@ -475,7 +475,7 @@
         </ColorBox>
         <ColorBox>
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                37.5% 
+                37.5%
             </Box>
         </ColorBox>
         <ColorBox>
@@ -498,10 +498,10 @@
                 35%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#c0c0c0">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Silver
+                Срібло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -539,10 +539,10 @@
                 10%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#808080">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Steel
+                Сталь
             </Box>
         </ColorBox>
         <ColorBox>
@@ -580,10 +580,10 @@
                 15%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#32a852">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Uranium
+                Уран
             </Box>
         </ColorBox>
         <ColorBox>
@@ -621,10 +621,10 @@
                 25%
             </Box>
         </ColorBox>
-        
+
         <ColorBox Color="#3cab38">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Uranium Glass
+                Уранове скло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -639,7 +639,7 @@
         </ColorBox>
         <ColorBox>
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                11.25% 
+                11.25%
             </Box>
         </ColorBox>
         <ColorBox>
@@ -663,9 +663,9 @@
             </Box>
         </ColorBox>
     </Table>
-
-    ## Neutron Cross Sections
-    - Fuel Rod: 1
-    - Control Rod: 0-2 (depending on insertion level)
-    - Gas Channel: 0.5
+## Нейтронні перерізи
+    - Паливний стрижень: 1
+    - Керувальний стрижень: 0–2 (залежно від глибини введення)
+    - Газовий канал: 0,5
+    - Теплообмінник: 0,1
     - Heat Exhanger: 0.1

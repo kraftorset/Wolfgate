@@ -1,19 +1,19 @@
-﻿  # Portable Scrubber
-  The portable scrubber is a portable machine that can be used to scrub the atmosphere in a room.
+# Переносний скрубер
+  Переносний скрубер очищує атмосферу приміщення.
   <Box>
     <GuideEntityEmbed Entity="PortableScrubber"/>
   </Box>
 
-  It is invaluable for quickly removing unwanted gasses from a room when regular [scrubbers](AirScrubber) are working too slow, or when a [scrubber](AirScrubber) is not present.
+  Він швидко видаляє небажаний газ, якщо звичайні [скрубери](AirScrubber) не встигають або в кімнаті взагалі немає [скрубера](AirScrubber).
 
-  The portable scrubber requires [power](Power) through a nearby [LV cable](VoltageNetworks) to function.
+  Для роботи потрібне [живлення](Power) від найближчого [низьковольтного кабелю](VoltageNetworks).
 
-  The portable scrubber automatically starts removing all non-breathable gasses from the room when it is bolted (wrenched) to the floor.
+  Після закріплення на підлозі гайковим ключем скрубер автоматично забирає непридатні для дихання гази.
 
-  It will stop scrubbing when unbolted (unwrenched) from the floor or when its internal volume is full. The scrubber has an internal capacity of [color=orange][protodata="PortableScrubber" comp="PortableScrubber" member="Volume"/] liters[/color].
+  Очищення припиниться, якщо відкріпити пристрій або якщо заповниться внутрішня ємність на [color=orange][protodata="PortableScrubber" comp="PortableScrubber" member="Volume"/] л[/color].
 
-  ## Dumping Waste and Storage
-  The scrubber's internal volume can be emptied by anchoring (wrenching) onto a [connector](GasCanisters).
+  ## Спорожнення та зберігання
+  Щоб спорожнити ємність, закріпіть скрубер гайковим ключем на [з'єднувальному порту](GasCanisters).
 
-  Stations commonly have a dedicated emptying point to quickly transfer the waste from the scrubber to the station's wastenet.
+  На станціях зазвичай є спеціальний порт, через який відпрацьований газ зі скрубера можна швидко передати до відвідної мережі.
 

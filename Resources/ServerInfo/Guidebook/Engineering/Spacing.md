@@ -1,21 +1,21 @@
-﻿  # Spacing
-  Spacing is the most common form of atmospheric upset that can occur on the station.
+# Розгерметизація
+  Розгерметизація — найпоширеніша атмосферна аварія на станції.
 
-  While the damage that caused the spacing is often time-consuming to [fix](ExpandingRepairingStation), the actual spacing problem can be quickly resolved by simply repressurizing the area.
+  [Ремонт пошкоджень](ExpandingRepairingStation), через які витікає повітря, може тривати довго. Після цього тиск у приміщенні можна швидко відновити.
 
-  Fixing spacing generally follows two simple steps:
+  Зазвичай порядок дій такий:
 
-  1. Identify the area that has been spaced and [seal the hole.](ExpandingRepairingStation)
+  1. Знайдіть розгерметизовану ділянку й [закрийте пробоїну](ExpandingRepairingStation).
 
-  - If you're having trouble finding the hole, you can carefully listen for the flow of air rushing by you, if air is currently leaking to space.
-  - Look for any holes underneath girders that may be hard to see.
+  - Якщо не видно, звідки витікає повітря, прислухайтеся до шуму потоку.
+  - Огляньте місця під балками, де пробоїну легко пропустити.
 
-  2. Repressurize the area.
+  2. Відновіть тиск у приміщенні.
 
-  - [Air vents](AirVent) enter pressure lockout in order not to lose more air to spacing, so you'll need to override the vents to repressurize the area. You can do this by setting the connected [air alarm](AirAlarms) to fill, or by right-clicking on the vent and selecting 'Release pressure lock out' to manually override it temporarily.
+  - [Вентиляційні отвори](AirVent) блокуються, щоб не втрачати більше повітря. Встановіть на під'єднаній [повітряній тривозі](AirAlarms) режим заповнення або клацніть правою кнопкою миші на вентиляційному отворі та тимчасово зніміть блокування тиску.
 
-  ## Things to Avoid
-  - Keep in mind that while you have an infinite supply of [mined gas](GasMiningAndStorage), it is not quick enough to fill up multiple rooms at once. Setting [air alarms](AirAlarms) to fill first *before* fixing the root problem will often lead to wasted time and gas.
+  ## Чого слід уникати
+  - [Видобутого газу](GasMiningAndStorage) вистачить, але він надходить надто повільно, щоб заповнювати кілька приміщень одночасно. Якщо перевести [повітряні тривоги](AirAlarms) в режим заповнення *до* ремонту пробоїни, ви лише змарнуєте час і газ.
 
-  - Leaving [air alarms](AirAlarms) on the Fill mode unsupervised may lead to overpressuring a room, which can potentially harm crew if it gets out of hand.
+  - Якщо лишити [повітряні тривоги](AirAlarms) в режимі заповнення без нагляду, тиск може зрости до небезпечного для екіпажу рівня.
 
