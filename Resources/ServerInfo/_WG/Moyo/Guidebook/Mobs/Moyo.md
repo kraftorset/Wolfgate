@@ -1,185 +1,155 @@
-  # Moyo
+  # Мойо
 
-  [color=#ff5555]**Advanced species. Fair warning, these are SQUISHY, SOFT and UNROBUST slug-girls.**[/color]
+  [color=#ff5555]**Просунутий вид. Зваж: це М'ЯКІ, НІЖНІ й НЕЗАГАРТОВАНІ дівчата-слимаки.**[/color]
 
-  [color=#ff5555]A Moyo does not work like anything else on the station, and playing them like normal will very likely kill
-  you early and easily. Before you enjoy the abyssal experience, here are the key facts:[/color]
+  [color=#ff5555]Мойо влаштовані зовсім не так, як решта станції. Якщо грати за них як за звичайний вид, ти, найімовірніше, швидко й легко загинеш. Перш ніж пірнути в абісальний досвід, запам'ятай головне:[/color]
 
-  - **A hardsuit cooks you alive.** You are a fusion reactor on gel-legs.
-  - **Water is your life.** The vacuum of space, venting heat, and using most of your abilities costs water.
-  - **You are fragile.** Piercing, slashing, heat, shocks and flashes all hit you harder. Only brute is slightly reduced.
-  - **Only a Deep-Blue pack refills your Deep-Blue.** Universal globin packs and drips do nothing and you cannot regenerate whilst bleeding.
-  - **Anything over 42 C burns you,** and heat stroke causes your deep-core to decay fast. This is the equivalent of your brain.
-  - **Cold water is your element.** You swim up to 30% faster and tire half as fast in near-freezing water. Around 22 C you swim like anyone else, and warmer water slows you down. A sealed suit keeps the water off, so it does nothing then.
-  - [bold]You do not require a space-suit to enter vacuum, your membrane protects you as long as you stay hydrated.
+  - **Скафандр зварить тебе живцем.** Ти — термоядерний реактор на желеподібних ногах.
+  - **Вода — це життя.** Вакуум, відведення тепла й більшість здібностей витрачають воду.
+  - **Ти вразливий.** Проколи, порізи, тепло, розряди й спалахи завдають тобі більше шкоди. Лише шкода від ударів трохи знижена.
+  - **Запас глибинної сині поповнює лише пакет глибинної сині.** Пакети універсального глобіну й крапельниці не діють; до того ж ти не відновлюєшся, поки кровоточиш.
+  - **Температура понад 42 °C обпікає тебе,** а тепловий удар швидко руйнує глибинне ядро — твій аналог мозку.
+  - **Твоя стихія — холодна вода.** У майже крижаній воді ти плаваєш до 30% швидше й утомлюєшся вдвічі повільніше. За температури близько 22 °C плаваєш як усі, а тепліша вода сповільнює тебе. Герметичний костюм не пропускає воду, тому цей ефект не діє.
+  - [bold]Для входу у вакуум скафандр не потрібен: мембрана захищає тебе, поки ти не зневоднений.
 
-  ## The Deep Lore
+  ## Глибинні знання
 
-  Pharric Moyo come from the abyssal plains of Pharrus, a large ocean world. Here, there is no light beneath the surface,
-  no warmth in the water, and an atmospheric pressure that would crush almost anything at it's deepest points.
-  They are gelatinous, composed primarily of a substance known as 'Deep-Blue', with a membrane they have extensive control over.
-  It can become as firm and impermeable as latex, allowing them to function in atmosphere and on land, or relax into a near translucent state.
-  A pair of bioluminescent rhinophores guide them, since their eyes have degraded after millennia in the deep.
+  Фаррійські Мойо походять з абісальних рівнин Фарруса — великого океанічного світу. Під поверхнею там немає світла, вода не тепла, а на найбільших глибинах атмосферний тиск розчавив би майже будь-що.
+  Їхні желеподібні тіла складаються переважно з речовини, відомої як «глибинна синь», і вкриті мембраною, якою вони можуть керувати. Вона стає міцною й непроникною, мов латекс, дозволяючи жити в атмосфері та на суші, або розслабляється майже до прозорості.
+  У глибинах їх ведуть пара біолюмінесцентних ринофорів, адже за тисячоліття очі втратили гостроту.
 
-  **Moyo Biology**
+  **Біологія Мойо**
 
-  [italic] Moyology [/italic]
+  [italic]Мойологія[/italic]
 
-  - They do not contain air nor oxygen, thus do not need to breathe.
-  - Their membrane is capable of tightening and holding itself against low pressure environments.
-  - Lubricating mucus coating their outer layer is the default. Wet floors and lube are a spectator sport.
-  - Deep-Blue makes up 90% of their gel body, pale towards the outside and richer blue the closer to the core.
-  - Deep-Blue is a pure ATP carrier that does not discriminate between friend or foe. It will suck the energy right out
-  of normal cells, making it toxic to every other species.
-  - Cold barely touches them, their fusion reactor keep them warm in all but the most extreme negatives.
-  However, they run hot on land and in vacuum where heat transfer is less efficient or nonexistent.
-  - A gel body accepts blunt force trauma like a water cushion, reducing overall impact.
-  - A gel body is also a fancy water balloon with only a membrane to cover it, causing piercing and slashing to be a major threat.
-  - Similarly, current travels through their body naturally and is easier to disrupt. Stun batons and disabler bolts will be much harder to recover from.
-  - Their eyes have regress evolved in the abyss to conserve energy and enhance other sensory organs, most notably their rhinophores.
-  This leaves them vulnerable to bright flashes and will remain blinded for longer.
-  - Rhinophores are their primary sensing organ, the antennae atop their head are evolved to sense pressure, temperature, and radiation.
-  In the abyss, they would use the magnetic fields to navigate and radiation to quickly identify themselves at a distance.
-  - They are natural lithovores, taking boron from rock to stabilize the fusion reaction. Similarly, plasma is a snack.
-  - They have only five organs: the deep-core and eyes are in the head, while the macrochondria, Deep-Blue
-  sac, and vent are all in the torso.
-  - Temperature regulation occurs primarily through the vent on their dorsal which connects directly to their core.
-  Secondarily it occurs at a slow rate through evaporation and drying out their mucus layer, which is how they stay cool in space.
-  However, they are a cold enzyme adapted race used to -10c (14f) and find 22c (72) warm. They are uniquely vulnerable to lasers.
+  - Вони не мають повітря чи кисню в тілі, тому їм не потрібно дихати.
+  - Їхня мембрана здатна стискатися й утримувати форму в середовищі з низьким тиском.
+  - Зовнішній шар зазвичай вкритий слизом. Мокра підлога й мастило — розвага для глядачів.
+  - Глибинна синь становить 90% їхнього желеподібного тіла: зовні вона бліда, а ближче до ядра набуває насиченого синього кольору.
+  - Глибинна синь — чистий носій АТФ, що не розрізняє своїх і чужих. Вона висмоктує енергію зі звичайних клітин, тому отруйна для всіх інших видів.
+  - Холод майже не діє на них: термоядерний реактор зігріває їх, крім найекстремальніших морозів. Натомість на суші й у вакуумі вони перегріваються, бо тепло відводиться гірше або зовсім не відводиться.
+  - Желеподібне тіло поглинає тупі удари, наче водяна подушка, зменшуючи загальну силу удару.
+  - Водночас це химерна водяна кулька, прикрита лише мембраною, тому проколи й порізи становлять велику небезпеку.
+  - Струм природно проходить крізь їхнє тіло, тож його легше порушити. Від кийків-шокерів і розрядів дизейблерів вони оговтуються значно довше.
+  - У глибинах їхні очі еволюціонували назад, щоб заощадити енергію та посилити інші чуття, передусім ринофори. Тому яскраві спалахи особливо небезпечні й надовго засліплюють їх.
+  - Ринофори — головний орган чуття; антени на голові пристосовані відчувати тиск, температуру й радіацію. У безодні вони орієнтуються за магнітними полями й швидко розпізнають одне одного на відстані за радіацією.
+  - Вони природжені літофаги: беруть із каміння бор, щоб стабілізувати термоядерну реакцію. Плазма для них теж смакота.
+  - У них лише п'ять органів: глибинне ядро й очі в голові, а макрохондрії, мішок глибинної сині та вентиляційний орган — у тулубі.
+  - Температуру переважно регулює вентиляційний орган на спині, безпосередньо з'єднаний із ядром. Повільніше тіло охолоджується випаровуванням і висиханням шару слизу — так Мойо не перегріваються в космосі.
+  Однак це холодоадаптований вид із ферментами, звичними до −10 °C (14 °F); температуру 22 °C (72 °F) вони вважають теплою. Вони особливо вразливі до лазерів.
 
-  ## The Moyo Membrane and You
+  ## Мембрана Мойо й ти
 
-  *What's that? You want MORE Moyo lore?*
+  *Що таке? Хочеш ЩЕ більше знань про Мойо?*
 
-  Under about 20 kPa the membrane seals, and the body becomes its own pressure suit. Space does not
-  immediately flash-freeze or boil them due to their unique ability to control the pressure density of their biology.
-  Mucus coats every layer, and in space this forms a natural barrier against vacuum.
-  The first, outermost layer flash-freezes into dry foam, becoming white and flaky. This provides and insulating layer and slows
-  down escaping vapour from the second layer. This is the frozen layer, subjected to the heat loss of the outer layer
-  it slowly vaporizes to replace the foam on top, carrying heat away from the body through sublimation.
-  The final layer is the wet mucus layer which remains liquid due to it's proximity to the deep-core and thus, heat.
-  This layer keeps the membrane hydrated and supple, allowing motion. Much like a space comet, this process slows down moisture loss.
-  However, it is not without cost. Every motion causes cracks that flash-freeze and the outer layer is constantly peeling away,
-  resulting in a loss of hydration that must be replaced, meaning every second in vacuum costs a moyo their water reserves.
-  Once parched, the seal starts to fail as it can no longer be replaced and the cold creeps deeper, until the skin freezes within half a minute
-  and the core follows over the next ten.
+  За тиску близько 20 кПа мембрана герметизується, і тіло стає власним скафандром. Завдяки здатності керувати щільністю тиску у своєму тілі космос не заморожує й не кип'ятить їх миттєво.
+  Кожен шар вкритий слизом, який у космосі утворює природний бар'єр від вакууму.
+  Найперший, зовнішній шар миттєво замерзає й перетворюється на суху, білу та пластівчасту піну. Він теплоізолює тіло й сповільнює вихід пари з другого шару. Цей замерзлий шар поступово випаровується через втрату тепла зовнішнім шаром, замінюючи піну згори й відводячи тепло від тіла сублімацією.
+  Останній шар — вологий слиз, що лишається рідким завдяки близькості до глибинного ядра й теплу від нього.
+  Він зволожує й пом'якшує мембрану, даючи змогу рухатися. Як у космічної комети, цей процес уповільнює втрату вологи.
+  Та за це доводиться платити. Кожен рух спричиняє тріщини, які миттєво замерзають, а зовнішній шар постійно відлущується. Втрачену вологу треба відновлювати, тож кожна секунда у вакуумі витрачає запаси води Мойо.
+  Коли вода закінчується, мембрана починає втрачати герметичність. Холод проникає глибше: за пів хвилини замерзає шкіра, а ще за десять секунд — ядро.
 
-  A pressured environment allows the membrane to relax, lowering its density and becoming paler and more transparent.
-  In space, a suit prevents water loss and keeps insulation as it does for other species. However, a normal space suit is not designed
-  with Moyo in mind and insulates her vents too, preventing them from opening and trapping the heat within.
-  This will very quickly result in cooked Moyo.
+  У середовищі під тиском мембрана розслабляється, стає менш щільною, блідішою й прозорішою.
+  У космосі скафандр запобігає втраті води й утеплює, як і для інших видів. Але звичайний космічний скафандр не пристосований до Мойо: він ізолює ще й вентиляційний орган, не дає йому відкриватися й затримує тепло всередині.
+  Мойо дуже швидко звариться.
 
-  The abyssal hardsuit is different. It lets your body heat out, and it keeps the cold of space out.
-  To use its water supply, connect a water vapor tank to your internals. The suit then gives you water, and it keeps you cool in
-  hot air. Other gases have no effect on you.
+  Абісальний скафандр інший: він випускає тепло тіла й захищає від холоду космосу.
+  Щоб скористатися запасом води, під'єднай до внутрішньої системи балон із водяною парою. Скафандр подаватиме воду й охолоджуватиме тебе в гарячому повітрі. Інші гази на тебе не діють.
 
-  ## The Banked Fire
+  ## Приховане полум'я
 
-  *Moyore lore!*
+  *Ще більше знань про Мойо!*
 
-  The deep-core is a z-pinch stable hydrogen-boron reactor. It has no known upper limit on heat or energy so a Moyo's body regulates it diligently.
-  This is their Banked Fire. Limited by how cold their environment is and how quickly they can transfer heat away.
-  Down in the abyss where -10c brine water flows through her gills and washes directly over the deep-core, they can operate at full power.
-  Up in atmosphere where the air is a poor conductor and sits at room temperature, they drop in efficiency massively,
-  to where even running will heat them up and require steam to be vented. Drink plenty of water!
-  Fun fact, a Moyo that runs everywhere drinks four times as much as one that walks.
+  Глибинне ядро — стабільний реактор водню й бору на основі z-пінчу. Його межа температури чи енергії невідома, тому тіло Мойо старанно його регулює.
+  Це їхнє приховане полум'я. Його потужність залежить від холоду довкола й швидкості відведення тепла.
+  У безодні розсіл температурою −10 °C проходить крізь зябра й омиває глибинне ядро, тому воно працює на повну.
+  В атмосфері повітря погано проводить тепло й має кімнатну температуру, тож ефективність різко падає. Навіть біг нагріває Мойо й змушує виводити пару. Пий багато води!
+  Цікавий факт: Мойо, яке постійно бігає, випиває вчетверо більше за те, що ходить.
 
-  ## Regenerative Anatomy
+  ## Відновлювана анатомія
 
-  *You're still reading? Nerd~*
+  *Досі читаєш? Оце зануда~*
 
-  A Moyo has evolved around a reactor constantly emitting radiation, their cells are simplified and streamlined to be as efficient as possible,
-  such that they can be repaired easily and with less risk of genetic drift or mutations.
-  With only five major organs, fibrous muscle tissue and cartilage in place of bones, even a lost limb is not permanent for a Moyo.
-  At a cost of Deep-Blue and significant water, limbs will slowly regenerate themselves over time.
-  Their body mends itself slowly, piece by piece. A hurt Moyo heals its bruises, cuts and burns a little every second, for
-  water, and as long as it is not bleeding and or dehydrated. Deep cuts rip open the membrane far worse than skin, and must be sutured shut
-  before natural regeneration kicks in.
-  This occurs at a significantly slower rate than the trait version and cannot be stacked together.
+  Мойо еволюціонували навколо реактора, що постійно випромінює радіацію. Їхні клітини спрощені й оптимізовані, щоб ефективно відновлюватися з меншим ризиком генетичних змін чи мутацій.
+  У них лише п'ять основних органів, волокниста м'язова тканина й хрящі замість кісток, тож навіть втрата кінцівки не остаточна.
+  Кінцівки поступово відростають, витрачаючи глибинну синь і чимало води.
+  Тіло повільно відновлюється частина за частиною. Поранене Мойо щосекунди трохи загоює забої, порізи й опіки ціною води, якщо не кровоточить і не зневоднене. Глибокі порізи роздирають мембрану сильніше, ніж шкіру, тому їх треба зашити до початку природного відновлення.
+  Цей процес значно повільніший, ніж версія від риси, і вони не сумуються.
 
-  ## The Macrochondria Is the Powerhouse of the Moyo
+  ## Макрохондрії — рушій Мойо
 
-  *The joke writes itself really.*
+  *Жарт напрошується сам собою.*
 
-  This powerhouse of the Moyo is effectively it's heart by human standards.
-  A tight fist of fusing plasma, pumping Deep-Blue out into the body on a regular basis.
-  It carries the whole Moyo metabolism mechanism by taking charged particles from the deep-core and recharging Deep-Blue with it.
-  Similarly it is responsible for the membrane and regulation of hydration. Do not damage it, you will lose the ability to space walk.
+  Для Мойо цей орган фактично виконує роль людського серця.
+  Це стиснутий згусток термоядерної плазми, що регулярно прокачує глибинну синь по тілу.
+  Він підтримує весь метаболізм Мойо: бере заряджені частинки з глибинного ядра й заряджає ними глибинну синь.
+  Також він відповідає за мембрану й регулювання водного балансу. Не пошкодь його — інакше втратиш змогу виходити у відкритий космос.
 
-  ## The Vent Purge
+  ## Очищення через вентиляційний орган
 
-  *In Moyo culture, venting your friends is considered a dick move.*
+  *У культурі Мойо випускати гази на друзів вважається паскудством.*
 
-  Two rows of gill-like slits sit on their dorsal and slowly vent radiation out of the body at all times.
-  Like any waste pipe in organic creatures, it is where anything toxic or harmful to the Moyo is ejected from.
-  This goes for heat as well, being directly connected to the deep-core and primarily responsible for regulating body heat.
-  Specialized membrane flaps adjust flow rate underwater, ensuring smooth, laminar throughput. In atmosphere it
-  frequently opens fully to vent heat when a Moyo is actively burning energy. In some cases, this is enough to heat a room.
-  In more extreme situations such as toxic overload or high radiation damage, the body 'vomits',
-  using it's Deep-Blue to bond with the toxins before shunting it directly into the core to be vaporized and vented.
-  This results in a toxic cloud of thick, dark blue ink that can irradiate and toxify those too close.
-  As a defense mechanism, it allows a few brief seconds of cover for the Moyo to escape, much like a squid inking itself.
-  Even when unconscious, if the body is intoxicated or iradiated enough, this reflex fires on it's own.
-  Medics, beware of overdosing your Moyo.
+  На спині є два ряди зябрових щілин, які постійно повільно виводять радіацію з тіла.
+  Як і будь-яка труба для відходів у живих істот, цей орган виводить усе токсичне й шкідливе для Мойо.
+  Він також відводить тепло: орган прямо з'єднаний із глибинним ядром і головно відповідає за терморегуляцію.
+  Особливі мембранні клапани регулюють потік під водою, підтримуючи його рівномірним і ламінарним. В атмосфері, коли Мойо активно витрачає енергію, орган часто повністю відкривається й відводить тепло. Іноді цього досить, щоб нагріти кімнату.
+  У важчих випадках, як-от токсичне перевантаження чи сильне радіаційне ураження, тіло «блює»: глибинна синь зв'язує токсини, після чого орган спрямовує їх до ядра, де вони випаровуються й виводяться.
+  Утворюється хмара густого темно-синього чорнила, токсичного й радіоактивного для тих, хто підійде надто близько.
+  Це захисний механізм: він дає Мойо кілька секунд прикриття для втечі, наче кальмар, що випускає чорнило.
+  Навіть непритомне тіло запускає цей рефлекс, якщо досить сильно отруєне чи опромінене.
+  Медики, не передозуйте Мойо.
 
-  ## The Light
+  ## Світло
 
-  *You made it to the bottom!*
+  *Дочитав до кінця!*
 
-  Their rhinophores are bioluminescent like much of the Moyo, causing them to emit a low light.
-  Due to superb internal control, this light can be increased or diminished at will.
-  Moyo have long since developed a means of communication suitable to the dark, silent expanse of the abyss.
-  Lux. A second language made purely of light and code, flashed or pulsed from their rhinophores and photophores to communicate with anyone in visual range.
-  Due to the nature of light, it is near instantaneous, does not transmit over radio, and cannot be muffled.
-  It can be selected from the language menu or start a message with ^lux.
+  Ринофори, як і багато частин Мойо, біолюмінесцентні й випромінюють слабке світло.
+  Завдяки чудовому внутрішньому контролю його яскравість можна змінювати за бажанням.
+  Мойо давно розробили спосіб спілкуватися в темряві й тиші безодні.
+  Люкс — друга мова, що складається лише зі світла й коду. Сигнали передають спалахами та пульсаціями ринофорів і фотофорів усім, хто перебуває в полі зору.
+  Світло майже миттєве, не передається рацією й не може бути заглушене.
+  Вибери цю мову в меню мов або почни повідомлення з ^lux.
 
-  ## Feel Your Own Core
+  ## Відчуй власне ядро
 
-  Use **Sense** to read the air around you and your own body. It tells you about how long your water will last here, how
-  hot you are and when you will start to burn, and how much Deep-Blue you have. The times are for what you wear and do
-  right now. Running makes them shorter.
+  Скористайся дією **Відчути**, щоб оцінити повітря навколо й власний стан. Вона повідомить, на скільки вистачить води в цьому місці, наскільки ти гарячий і коли почнеш обпікатися, а також скільки маєш глибинної сині. Час розраховано для твого поточного одягу й дій. Біг його скорочує.
 
-  Put on a suit that holds your heat in and your body tells you at once, with the time you have left. It says so once each
-  time you put one on. **Still antennae** turns the warning off. The abyssal hardsuit never sets it off.
+  Одягни костюм, що затримує тепло, і тіло відразу попередить, скільки тобі лишилося. Повідомлення з'являється щоразу після одягання. Дія **Нерухомі антени** вимикає попередження. Абісальний скафандр його не викликає.
 
-  ## Just Add Water
+  ## Додай води
 
-  Anyone can help you with a bucket, a spray bottle or a shower. Water on your bare membrane cools you and soaks in. It is
-  worth half of what drinking it would be, it fills you to Okay and no further, and it cools you to just above normal.
-  Your membrane takes in 40 units at once and then 2 a second. Nothing gets through a sealed suit, and in vacuum the
-  water boils away. Rain, swimming, smoke and foam don't count: you still have to drink.
+  Тобі допоможуть відро, пульверизатор або душ. Вода на голій мембрані охолоджує тебе й усотується. Її ефективність удвічі менша за питну; вона відновлює стан лише до «Нормально» й охолоджує майже до нормальної температури, але лишає її трохи вищою.
+  Мембрана вбирає 40 одиниць одразу, а потім по 2 за секунду. Вода не проходить крізь герметичний костюм, а у вакуумі закипає. Дощ, плавання, дим і піна не зараховуються — воду все одно треба пити.
 
-  ## Glow You Can Read
+  ## Зрозуміле сяйво
 
-  Right-click yourself and open **Glow Mood** to choose how your lights pulse:
+  Клацни правою кнопкою по собі й відкрий **Настрій сяйва**, щоб вибрати пульсацію світла:
 
-  - **Calm** swells and fades slowly.
-  - **Playful** runs in quick little pulses.
-  - **Scared** flickers unevenly.
-  - **Sad** sinks to a dim glow.
-  - **Danger** is two short blinks and a pause.
+  - **Спокій** — повільно розгорається й згасає.
+  - **Грайливість** — швидко пульсує короткими спалахами.
+  - **Страх** — мерехтить нерівномірно.
+  - **Сум** — тьмяніє до слабкого сяйва.
+  - **Небезпека** — два короткі спалахи й пауза.
 
-  Everyone sees the pulse, and a close look says it in words, Lux or no Lux. It stays until you choose another, and
-  **Steady** ends it. The light takes a moment to go over from one mood to the next. Your lights have to be on, so in the dark it gives you away. Nothing shows under a cloak. You can't
-  change it while you are down or cuffed.
+  Пульсацію бачать усі, а при уважному огляді її описано словами — навіть без Люксу. Вона триває, доки не вибереш іншу; **Рівне світло** припиняє її. Перемикання між настроями займає мить. Світло має бути ввімкнене, тож у темряві воно тебе видає. Під плащем його не видно. Змінити настрій, коли ти лежиш або в кайданках, не можна.
 
-  ## Shelf-Born: Start in the Shallows
+  ## Народжене на мілині: почни з мілководдя
 
-  New to Moyo? Take the free **Shelf-Born** trait, under Physical. You come from the warm shallows:
+  Новачок серед Мойо? Візьми безкоштовну рису **Народжене на мілині** в категорії «Фізичні». Ти походиш із теплих мілководь:
 
-  - An ordinary hardsuit is safe to wear.
-  - Running costs no extra water.
+  - Звичайний скафандр безпечний.
+  - Біг не витрачає додаткову воду.
 
-  You give up the deep for it:
+  За це ти відмовляєшся від глибин:
 
-  - Cold hurts and slows you as much as a Human, and so does vacuum. Wear a suit in space.
-  - You can't charge batteries by hand.
-  - Lost arms, legs, hands and feet don't grow back. Ask a medic for a new one.
-  - The abyssal hardsuit and the cold suit give you no water.
+  - Холод і вакуум шкодять і сповільнюють тебе так само, як людину. У космосі вдягай скафандр.
+  - Ти не можеш заряджати батареї власноруч.
+  - Втрачені руки, ноги, кисті й стопи не відростають. Попроси медика встановити нові.
+  - Абісальний скафандр і костюм для холоду не дають тобі води.
 
-  The rest is the same. You don't breathe, you are soft, blood packs do nothing for you, and you burn at 42 C. Once you
-  know the race, drop the trait and play the whole of it.
+  Решта не змінюється. Ти не дихаєш, ти м'який, пакети крові на тебе не діють, а температура 42 °C обпікає. Коли опануєш цей вид, прибери рису й пограй за нього повністю.
 
   <Box>
-    <GuideEntityEmbed Entity="WGMobMoyo" Caption="Moyo"/>
+    <GuideEntityEmbed Entity="WGMobMoyo" Caption="Мойо"/>
   </Box>

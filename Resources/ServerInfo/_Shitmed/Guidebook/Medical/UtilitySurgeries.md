@@ -1,22 +1,17 @@
-# Utility Surgeries
+# Допоміжні операції
 
-## Tend Wounds
+## Обробка ран
 
-Tend Wounds is a surgery that allows you to heal brute or burn damage from a patient without the need for topicals.
-To begin you need to open an incision on the patient's body, and then apply a Hemostat to it until the part is fully healed.
-At which point then you can close the incision with a Cautery.
+Обробка ран — це операція, що дає змогу загоїти забої чи опіки пацієнта без місцевих засобів. Спершу зроби на тілі пацієнта розріз, а потім прикладай до нього затискач, доки частина тіла повністю не загоїться. Після цього закрий розріз припалювачем.
 
 <Box>
-<GuideEntityEmbed Entity="Scalpel" Caption="scalpel"/>
-<GuideEntityEmbed Entity="Hemostat" Caption="hemostat"/>
-<GuideEntityEmbed Entity="Cautery" Caption="cautery"/>
+<GuideEntityEmbed Entity="Scalpel" Caption="скальпель"/>
+<GuideEntityEmbed Entity="Hemostat" Caption="затискач"/>
+<GuideEntityEmbed Entity="Cautery" Caption="припалювач"/>
 </Box>
 
-This surgery performs best the more damaged your patient is, especially if they are still alive. And allows you to bring otherwise unrecoverable
-patients, such as the dumb Technical Assistant that just walked into the burn chamber.
+Ця операція найкраще діє на сильні пошкодження, особливо якщо пацієнт ще живий. Вона дає змогу врятувати тих, кого інакше вже не повернути, наприклад того дурного техасистента, який щойно зайшов у камеру з опіками.
 
-## Cavity Implant
+## Імплант у порожнину тіла
 
-This surgery allows you to implant any Tiny or Small item into a patient's torso. To begin you need to open an incision, and then open their ribcage.
-Your patient cannot access the implanted item normally, though there may be uses for this, such as hiding the Nuclear Authentication Disk.
-
+Ця операція дає змогу вживити в тулуб пацієнта будь-який крихітний або малий предмет. Для цього зроби розріз, а тоді розкрий грудну клітку. Пацієнт не зможе звичайним чином дістати імплантований предмет, але так можна, наприклад, сховати ядерний диск автентифікації.

@@ -1,17 +1,18 @@
-# Cryogenics
-Cryogenics takes some learning, but hopefully, a quick run through of this diagram, you'll learn how to work it! Here is what each part does:
+# Кріогенна терапія
 
-- Air in: Air comes in here through the distro or an air tank, giving those inside something to breathe, and the freezer something to chill.
-- Gas pump: Limits the network pressure, so those in the tube aren't crushed.
-- Freezer: Chills the air, and by extension, patients in the tube, so Cryoxadone can activate.
-- Gas filters: Removes waste gas (Carbon Dioxide and Nitrous Oxide) from the loop.
-- Air out: Waste gasses go here, either into a storage tank, or into the waste network.
+Щоб навчитися працювати з кріогенною камерою, достатньо розібрати цю схему. Ось призначення кожної частини:
+
+- Подача повітря: повітря надходить сюди з розподільної мережі або балона, щоб пацієнтам у камері було чим дихати, а морозильник мав що охолоджувати.
+- Газовий насос: обмежує тиск у мережі, щоб тих, хто в трубі, не розчавило.
+- Морозильник: охолоджує повітря, а отже й пацієнтів у камері, щоб активувався кріоксадон.
+- Газові фільтри: вилучають із контуру відпрацьовані гази (вуглекислий газ і оксид азоту).
+- Відведення повітря: сюди спрямовуються відпрацьовані гази — у резервний балон або мережу відходів.
 <Box>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="0"/>
-<GuideEntityEmbed Entity="CryoPod" Caption="cryo pod" Rotation="0"/>
+<GuideEntityEmbed Entity="CryoPod" Caption="кріогенна камера" Rotation="0"/>
 <GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Rotation="0"/>
 </Box>
 <Box>
@@ -23,27 +24,27 @@ Cryogenics takes some learning, but hopefully, a quick run through of this diagr
 <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="270"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="GasPort" Caption="air out" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPort" Caption="відведення повітря" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
-<GuideEntityEmbed Entity="GasPort" Caption="air in" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPort" Caption="подача повітря" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPressurePump" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
 </Box>
 
-Not every network will look like this, but hopefully, it's enough to give you the basic gist of how it's functioning.
+Не кожна мережа матиме такий вигляд, але цього має вистачити, щоб зрозуміти її основний принцип.
 
-An important thing to note, winter clothing (and hardsuits) will make cryogenic treatment less, or completely ineffective. Be sure to remove cold preventative clothing before placing people in the pod.
+Зважай, що зимовий одяг і скафандри роблять кріогенну терапію менш ефективною або зовсім марною. Перед тим як помістити пацієнта в камеру, зніми з нього одяг, що захищає від холоду.
 
-## Using the Pod
+## Використання камери
 
-Once things have been set up, you're going to require cryogenic medications (all listed below). They each provide healing when a patient is chilled, and should be loaded into the pod directly with a beaker. Do note, patients won't begin to heal until they've chilled to the appropriate temperature, it may be worthwhile to wait a bit before placing a beaker inside.
+Після налаштування тобі знадобляться кріогенні ліки (перелік нижче). Кожен препарат лікує охолодженого пацієнта; завантажуй їх безпосередньо в камеру за допомогою мензурки. Пацієнт почне одужувати лише після охолодження до потрібної температури, тож перед завантаженням мензурки варто трохи зачекати.
 
-## Additional Information:
+## Додаткові відомості
 
-The standard pressure for a gas pump is 100.325 kpa. Cryogenics medicines work at under 213K (150K for Opporozidone), but it is standard practice to set the freezer to 100K for faster freezing.
+Стандартний тиск газового насоса — 100,325 кПа. Кріогенні ліки діють за температури нижче 213 K (150 K для опорозидону), але зазвичай морозильник налаштовують на 100 K, щоб швидше охолодити пацієнта.
 
-Cryo pods filter out each cryogenic medicine from the beaker in the pod, injecting a small, steady amount of each into the patient. This allows for medicine to be administered twice as efficiently than with injection or oral administration.
+Кріокамера відфільтровує кожен кріогенний препарат із мензурки та вводить пацієнтові невеликі дози з постійною швидкістю. Завдяки цьому ліки діють удвічі ефективніше, ніж при ін'єкції чи пероральному прийманні.
 
 <GuideReagentEmbed Reagent="Aloxadone"/>
 <GuideReagentEmbed Reagent="Cryoxadone"/>
@@ -52,4 +53,3 @@ Cryo pods filter out each cryogenic medicine from the beaker in the pod, injecti
 <GuideReagentEmbed Reagent="Opporozidone"/>
 <GuideReagentEmbed Reagent="Stelloxadone"/>
 <GuideReagentEmbed Reagent="Traumoxadone"/>
-

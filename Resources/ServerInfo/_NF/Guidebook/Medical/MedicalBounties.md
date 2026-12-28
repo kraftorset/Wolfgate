@@ -1,36 +1,35 @@
-# Medical Bounties
+# Медичні винагороди
 
-With space being as dangerous as it is on the Frontier, NT has created an initiative to reward retrieving, healing, and transporting valuable corpses back to medical facilities on inner worlds.
+Оскільки космос на Фронтирі небезпечний, NT започаткувала програму винагород за повернення, лікування й транспортування цінних тіл до медичних закладів на внутрішніх світах.
 
-Remember, 70% of your value is in your biogenetic IP!
+Пам'ятай: 70% твоєї цінності — у біогенетичному IP!
 
-## Finding Bounties
+## Пошук винагород
 
 <Box>
 <GuideEntityEmbed Entity="MedicalPod"/>
 </Box>
 
-These life-saving emergency pods can be found on [color=#88b0d1]ship wreckage[/color]. Each emergency pod comes equipped with [color=#ffff00]blinking indicators[/color]. You can see these at a glance in the dark, and they have a distinct [color=#80b9c4]health analyzer[/color] display on the side.
+Ці рятівні аварійні капсули можна знайти серед [color=#88b0d1]уламків кораблів[/color]. Кожна капсула оснащена [color=#ffff00]миготливими індикаторами[/color], які добре видно в темряві, та виразним дисплеєм [color=#80b9c4]аналізатора здоров'я[/color] збоку.
 
-These pods tend to be anchored to their ship, but they are **heavy**. If needed, the occupant can be ejected and brought into safety quickly. Remember, they're still vulnerable to barotrauma.
+Зазвичай капсули закріплені на кораблі, але вони **важкі**. За потреби пасажира можна викинути й швидко доправити в безпечне місце. Пам'ятай, що він усе ще вразливий до баротравми.
 
-<!-- WOLFGATE(MedicalPods): the recall button -->Not a medic? Right-click a closed pod with a patient in it and choose **Recall Pod**. After 30 seconds it lifts off and lands in the medbay on Caelestinus Central, beside the body retrieval units. When a medic opens it there, 15% of the patient's bounty is paid into your account. The medic's bounty isn't reduced. Only a medic can open a pod that has landed there, and each patient pays a finder once.
+<!-- WOLFGATE(MedicalPods): the recall button -->Не медик? Клацни правою кнопкою на закритій капсулі з пацієнтом і вибери **Відкликати капсулу**. Через 30 секунд вона злітає й приземляється в медвідсіку на Центральній станції Келестінуса, біля установок вилучення тіл. Коли медик відкриє її там, 15% винагороди пацієнта надійде на твій рахунок. Винагороду медика не зменшено. Відкрити капсулу після посадки може лише медик, а за кожного пацієнта винагороду шукачу виплачують лише раз.
 
-## Recovering Bounties
+## Отримання винагород
 
-To safely transport the bodies, **before the bounty can be redeemed, they must first be resuscitated back to health**.  Ensure that the body is alive, stable and breathing. [color=#00ffff]Cryogenic[/color] medications used in cryo pods are recommended for cases with extreme damage for efficient use of resources.
+Щоб безпечно перевезти тіла, **перед отриманням винагороди їх спершу треба реанімувати й повернути до здорового стану**. Переконайся, що тіло живе, стабільне й дихає. Для важких ушкоджень рекомендуються [color=#00ffff]кріогенні[/color] препарати з кріокамер — це допоможе заощадити ресурси.
 
-## Claiming Bounties
+## Отримання виплат
 
-Once the bountied asset is stable, they'll likely remain in a catatonic state. Don't worry, this is normal, and you will not be held liable for malpractice.
+Після стабілізації об'єкт винагороди, ймовірно, залишатиметься в кататонічному стані. Не хвилюйся, це нормально, і тебе не звинуватять у недбалості.
 
-When you are ready to redeem the bounty, return the asset to the nearest [color=#469bbd]body retrieval unit[/color]. Simply insert the revived asset into the unit. [color=#d40606]Both lights[/color] should be on. Open the panel on the unit and hit the "Redeem" button, and enjoy the hard-earned thalers.
+Коли будеш готовий отримати винагороду, віднеси об'єкт до найближчої [color=#469bbd]установки вилучення тіл[/color]. Просто помісти туди реанімованого пацієнта. [color=#d40606]Обидва індикатори[/color] мають світитися. Відкрий панель установки й натисни «Отримати винагороду» — і забирай чесно зароблені талери.
 
 <Box>
 <GuideEntityEmbed Entity="MachineMedicalBountyRedemption"/>
 </Box>
 
-## History
+## Історія
 
-Starting in 2472, safety initiatives within Nanotrasen and other TSF states promoted the creation of LifeSavior emergency medical pods, for use in catastrophic incidents aboard stations and shuttles. This initiative ended two years ago due to mounting pressure over unfounded, unprovable claims that emergency pod-based fatalities outnumbered saved lives by 5:1.
-
+У 2472 році ініціативи з безпеки в Nanotrasen та інших державах ТСФ сприяли створенню аварійних медичних капсул LifeSavior для катастроф на станціях і шатлах. Два роки тому програму припинили через зростання тиску й безпідставні, недоказові твердження, що капсули спричиняли у п'ять разів більше смертей, ніж рятували життів.

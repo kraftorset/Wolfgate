@@ -1,302 +1,302 @@
 
-# Wounds
+# Рани
 
-Blunt, slash, piercing, thermal, and electrical damage affects individual body parts. Suffocation, radiation, and other general conditions affect the whole body.
+Тупі, різані, колоті, термічні й електричні ушкодження впливають на окремі частини тіла. Задуха, радіація й інші загальні стани впливають на все тіло.
 
-A sufficiently strong individual hit creates a wound. Weak hits usually deal damage only. Later hits worsen an existing wound.
+Достатньо сильний окремий удар спричиняє рану. Слабкі удари зазвичай лише завдають пошкоджень. Наступні удари погіршують наявну рану.
 
-An **open** wound has its full effects. A **stabilized** wound is treated but not healed. A **closed** wound is physically sealed. Another strong hit can reopen it.
+**Відкрита** рана має всі свої наслідки. **Стабілізовану** рану оброблено, але не вилікувано. **Закриту** рану фізично запечатано. Наступний сильний удар може відкрити її знову.
 
-## Examination
+## Огляд
 
-The health analyzer lists damage, wounds, pain, bleeding, fractures, and organ condition for each part. Select an area on the targeting doll before treatment. Without a selection, treatment finds the most damaged compatible part.
+Медичний аналізатор показує пошкодження, рани, біль, кровотечу, переломи й стан органів окремо для кожної частини тіла. Перед лікуванням вибери ділянку на манекені прицілювання. Якщо нічого не вибрати, засіб буде застосовано до найбільш пошкодженої сумісної ділянки.
 
-Looking somebody over is the other half of it. The health examine verb describes only what is actually visible: cuts, burns, bruising, a limb bent the wrong way, blood, and whatever is tied or stitched over the injury. It never gives a number, and it never sees under the skin, so internal bleeding, a hairline fracture, a bruised organ, a cut tendon and a mild concussion are analyzer findings and nothing else. Clothing hides everything on the skin under it from everyone except the patient, who can look under their own sleeve; gross deformity, a missing limb, a splint, a tourniquet, sparks, a leak and blood soaking through still show. From across the room only the worst of it carries. It reads as one row per hurt part, marked in the colour of the worst thing on it, with a pictogram and a couple of words for each finding; hold the cursor over one for the whole of what you can see.
+Інший спосіб огляду — дія «Оглянути здоров'я»: вона описує лише те, що справді видно: порізи, опіки, синці, неприродно зігнуту кінцівку, кров і те, чим прикрито чи зашито рану. Вона не показує чисел і не бачить під шкірою, тож внутрішню кровотечу, тонку тріщину, забитий орган, розірване сухожилля чи легкий струс можна побачити лише в аналізаторі. Одяг приховує від усіх, крім самого пацієнта, усе, що під ним; він може зазирнути під власний рукав. Значна деформація, відсутня кінцівка, шина, турнікет, іскри, витік і кров, що просочилася крізь тканину, усе одно видимі. З іншого кінця кімнати помітне лише найгірше. Для кожної травмованої частини з'являється рядок кольору її найгіршого стану, піктограма й кілька слів про кожну ознаку; наведи на нього курсор, щоб прочитати все, що видно.
 
-Body-part damage counts toward overall health. A wound is a separate result of a strong hit: a cut, burn, electrical injury, fracture, or structural defect. Damage can be removed while a wound and its effects remain.
+Пошкодження частин тіла впливають на загальний стан здоров'я. Рана — окремий наслідок сильного удару: поріз, опік, електротравма, перелом або структурний дефект. Пошкодження можна вилікувати, навіть якщо сама рана та її наслідки залишаться.
 
-A badly wounded limb also shows it. Past a first threshold the skin opens onto muscle, and past a second onto bone; a chassis shows bare structure and then loose wiring. A necrotic limb darkens instead. Clothing hides all of it, so strip a patient before reading them by eye, and use an analyzer when you cannot.
+Важку рану на кінцівці теж видно. Після першого порога крізь шкіру видніються м'язи, після другого — кістка; у кіборга спершу оголюється конструкція, а потім — проводка. Некротична кінцівка натомість темніє. Одяг приховує всі ці ознаки, тож перед візуальним оглядом роздягни пацієнта, а якщо це неможливо — користуйся аналізатором.
 
-A treated limb shows that too: a dressed bleed wears a bandage, and a reduced fracture wears its splint until a fresh hard blow knocks it loose. Both disappear when the wound underneath is dealt with.
+Оброблену кінцівку також видно: перев'язану кровотечу прикриває бинт, а вправлений перелом — шина, доки сильний новий удар її не зіб'є. Обидві ознаки зникають, коли вилікувати рану під ними.
 
-Blood goes where it is thrown. A hard hit sprays it away from whatever caused it, onto the nearest wall or the deck, and an artery or an open stump keeps throwing it every few seconds until the bleeding is stopped. It is all space cleaner's problem afterwards - the janitor's spray and a mop of cleaner take blood off walls and floors alike.
+Кров летить туди, куди її відкидає удар. Сильний удар розбризкує її від джерела на найближчу стіну чи підлогу, а артерія або відкрита кукса бризкає кожні кілька секунд, доки не зупинити кровотечу. Потім цим займаються прибиральники: прибиральний спрей і швабра з засобом змивають кров зі стін і підлоги.
 
-## Consciousness
+## Свідомість
 
-See [Health Bars and Crew Monitoring](WGWolfmedHealthBars) for the symbols above a patient and on the crew monitor.
+Про піктограми над пацієнтом і на моніторі екіпажу дивись [Індикатори здоров'я й моніторинг екіпажу](WGWolfmedHealthBars).
 
-**Downed** means you are awake but cannot stand. You drop what you were holding. You can still talk, radio for help and use supplies from your hands, pockets or belt on yourself. If your limbs work, you can crawl. Treating yourself on the floor takes longer.
+**Збитий з ніг** — ти при тямі, але не можеш стояти. Предмет, який тримав, випаде. Ти все ще можеш говорити, викликати допомогу рацією і використовувати на собі припаси з рук, кишень чи пояса. Якщо кінцівки працюють, можеш повзти. Лікувати себе лежачи довше.
 
-**Knocked out** means you have fainted. A pain faint usually lasts 20 seconds. A fresh injury can add five seconds once, or cause another faint soon after you wake. A blow to the head has its own timer. Nearby crew may see you stir or hear a rustle just before you wake.
+**Непритомний** — ти знепритомнів. Зазвичай непритомність від болю триває 20 секунд. Свіжа травма може один раз додати п'ять секунд або спричинити нову непритомність невдовзі після пробудження. Удар по голові має власний таймер. Екіпаж поруч може побачити, як ти ворухнувся, або почути шелест перед тим, як прокинешся.
 
-**Incapacitated** means there is no reliable wake time. Severe physical wounds can keep you unconscious even after the pain subsides. Stabilizing a wound reduces its contribution by half. Closing it clears that contribution. Several injuries can add up, especially on the head and torso. Blood loss and damage to the brain or heart make things worse.
+**Недієздатний** — передбачити, коли ти прокинешся, неможливо. Важкі фізичні рани можуть не давати тобі отямитися, навіть коли біль минув. Стабілізація рани вдвічі зменшує її вплив, а закриття прибирає його повністю. Кілька травм можуть накопичуватися, особливо на голові й тулубі. Втрата крові та пошкодження мозку чи серця погіршують стан.
 
-You can also go down from pain, loss of leg function or lack of air. At half your blood volume you go down, and at 35% you lose consciousness. A medic can use a health analyzer to see which problems are still keeping you down.
+Тебе також може збити з ніг біль, втрата функції ніг або брак повітря. Коли лишається половина об'єму крові, ти падаєш; за 35% — втрачаєш свідомість. Медик може визначити в аналізаторі, які проблеми досі не дають тобі підвестися.
 
-**Waking up** and standing up are separate. You can wake up on the floor and still need help. For four seconds after you regain consciousness, movement and actions such as bandaging are slower. Give yourself time to recover and check for bleeding.
+**Прокинутися** й підвестися — різні речі. Ти можеш прокинутися на підлозі й усе ще потребувати допомоги. Протягом чотирьох секунд після відновлення свідомості рухи й дії на кшталт перев'язування сповільнені. Дай собі час оговтатися й перевір кровотечу.
 
-Anybody helpless, which includes anybody Downed, can be executed with a blade, a blunt weapon or a gun in hand, and the same verb on yourself is a suicide. You are asked to confirm first, and a weapon that cannot kill is turned away. It always kills, and the weapon decides what is left of the head. A knife or a light gun opens an artery. A heavier gun puts a hole through the head and throws the brain out of it. A shotgun, or any single round that hits as hard, destroys the head. A big blade takes it off whole. A blunt weapon cracks the skull, a heavier one caves it in, and a great hammer in both hands crushes the head. A laser burns instead of bleeding, and a heavy one burns the head to ash. The brain is never destroyed outright: put back by surgery, or given a new head to sit in, it is still a way back. The suicide command uses the weapon in your hand the same way.
+Будь-кого безпорадного, зокрема того, хто **збитий з ніг**, можна добити ножем, тупою зброєю чи вогнепальною зброєю в руці. Та сама дія на собі означає самогубство. Спершу з'явиться запит на підтвердження; зброя, що не може вбити, не спрацює. Дія завжди вбиває, а зброя визначає, що лишиться від голови. Ніж чи легка вогнепальна зброя розкриває артерію. Важча зброя пробиває голову й викидає мозок назовні. Дробовик або будь-який одиночний постріл такої ж сили знищує голову. Великий клинок відтинає її цілком. Тупа зброя тріскає череп, важча — проламує його, а великий дворучний молот розчавлює голову. Лазер замість кровотечі спричиняє опік, а важкий спалює голову на попіл. Мозок не знищується остаточно: його можна повернути операцією або встановити в нову голову — і шлях до повернення лишається. Команда самогубства так само використовує зброю в руці.
 
-Poison, radiation, cold and heat are causes of their own. Poison in the blood puts you down past 60 and into a **toxic coma** past 120, which starves the brain; your liver clears it slowly and antitoxin (dylovene) fast. Chems that damage tissue from inside, arithrazine and most overdoses, add to that poison rather than wounding you. Radiation past 80 puts you down; past 40 your marrow stops making blood and past 100 you lose it as well, so it kills the way blood loss does - anti-radiation drugs and blood. A core that cools well below normal puts you down, then out, then stops the heart, and the cold protects the brain while it is stopped: rewarm before the paddles. A core that runs hot gives **heat exhaustion**, then **heat stroke**, which damages the brain. Being on fire does not count until a while after the fire is out.
+Отрута, радіація, холод і спека мають власні наслідки. За рівня отрути в крові понад 60 ти падаєш, а понад 120 впадаєш у **токсичну кому**, що позбавляє мозок кисню; печінка повільно очищує отруту, а протиотрута (диловен) — швидко. Хімікати, які руйнують тканини зсередини, зокрема аритразин і більшість передозувань, додають отрути замість того, щоб спричиняти рани. Радіація понад 80 збиває з ніг; вище 40 кістковий мозок перестає виробляти кров, а понад 100 ти ще й втрачаєш її — це вбиває так само, як кровотеча; допоможуть протирадіаційні препарати й кров. Якщо ядро тіла охолоне значно нижче норми, ти спершу впадеш, потім знепритомнієш, а тоді зупиниться серце. Холод захищає мозок, поки серце зупинене: спочатку зігрій тіло, а вже потім використовуй дефібрилятор. Перегрів спричиняє **теплове виснаження**, а потім **тепловий удар**, що пошкоджує мозок. Поки вогонь не згасне й не мине трохи часу, стан не зараховується.
 
-**No air** is a minute and a quarter to the floor and under two minutes to a stopped heart, in a suit with an empty tank as much as in a room with nothing to breathe. **Hard vacuum with no pressure suit** is worse: the air leaves your lungs at once, you are down in half a minute, out a few seconds later and in arrest inside a minute and a half. A breath mask on its own keeps air in your lungs, not pressure on your body, and buys about ten seconds. Back in air the drain stops at once. A body left out there is cold by the time its heart stops, which is the one kindness: get it in, warm it, then the paddles.
+**Брак повітря** збиває з ніг за хвилину з чвертю, а менш ніж за дві хвилини зупиняє серце — як у костюмі з порожнім балоном, так і в кімнаті без повітря для дихання. **Жорсткий вакуум без герметичного скафандра** діє гірше: повітря миттєво виходить із легень, за пів хвилини ти падаєш, за кілька секунд знепритомнієш, а менш ніж за півтори хвилини зупиниться серце. Одна лише дихальна маска втримує повітря в легенях, але не тиск на тілі, і дає приблизно десять секунд. Повернення в повітря негайно зупиняє втрату. До зупинки серця тіло встигає охолонути — це єдина втіха: занеси його всередину, зігрій, а тоді використовуй дефібрилятор.
 
-**No lungs** is the same clock with nothing to breathe with, and the paddles alone do not hold: the heart stops again within a minute. Something has to breathe for the patient first. A **ventilator** does it from a gas tank (fit a tank, then drag the stand onto the patient or use its verbs), a sealed autodoc does it for whoever lies in it, and CPR does it for as long as somebody keeps going. Then put new lungs in. Damaged lungs get the same help until they are healed.
+**Відсутність легень** запускає такий самий відлік, але немає чим дихати, а одного дефібрилятора недостатньо: за хвилину серце зупиниться знову. Спершу пацієнта треба вентилювати. **Вентилятор** подає газ із балона (встав балон, потім підкотіть стійку до пацієнта або скористайся її діями), герметичний автодок робить це для кожного, хто в ньому лежить, а серцево-легенева реанімація підтримує дихання, доки хтось її проводить. Після цього встанови нові легені. Пошкоджені легені потребують такої самої підтримки до загоєння.
 
-## Effects
+## Наслідки
 
-Wounds progress through minor, moderate, severe, and critical stages. Pain, bleeding, and loss of limb function increase with severity.
+Рани проходять стадії від легкої до помірної, важкої й критичної. Що серйозніша стадія, то сильніші біль і кровотеча та більша втрата функцій кінцівки.
 
-Internal bleeding leaves no puddles and is revealed by an analyzer. A fracture is separate from blunt damage and needs separate treatment. Damaged organs also require their own treatment.
+Внутрішня кровотеча не залишає калюж, її видно в аналізаторі. Перелом — окреме від тупого пошкодження ушкодження, що потребує окремого лікування. Пошкоджені органи також лікують окремо.
 
-## Common Trauma
+## Поширені травми
 
-## Blunt Wound
+## Забійна рана
 
-The result of a strong blunt hit. It causes pain and may bleed slightly; severe stages impair the part, while critical stages disable it.
+Наслідок сильного тупого удару. Спричиняє біль і може трохи кровоточити; на важких стадіях порушує функції частини тіла, на критичних — вимикає її.
 
-## Slash Wound
+## Різана рана
 
-An open wound caused by slash damage. It bleeds more reliably than a blunt wound, causes pain, and compromises part function at severe stages.
+Відкрита рана від ріжучого пошкодження. Кровоточить надійніше за забійну, болить, а на важких стадіях порушує роботу частини тіла.
 
-## Piercing Wound
+## Колота рана
 
-A deep puncture. It is usually more painful and bleeds more heavily than a slash wound; severe punctures impair or disable the part.
+Глибокий прокол. Зазвичай болючіший і кровоточить сильніше за різану рану; важкий прокол порушує або вимикає функції частини тіла.
 
-## Graze
+## Дотичне поранення
 
-A round that only caught the limb. It stings, bleeds briefly, and stops on its own.
+Куля лише зачепила кінцівку. Вона щипає, трохи кровоточить і сама зупиняється.
 
-## Gunshot Wound
+## Кульове поранення
 
-A round that went through. It bleeds well and is treated like any other open wound.
+Куля пройшла наскрізь. Рана добре кровоточить і лікується, як будь-яка інша відкрита рана.
 
-## Lodged Round
+## Застрягла куля
 
-A round that stayed in. It is a matter of luck: about one rifle-weight hit in three lodges, and one lighter hit in five. Once the round is out it is an ordinary gunshot wound. It keeps bleeding, never clots on its own, and refuses every treatment - sutures, gauze, and surgery alike - until the round is out.
+Куля лишилася всередині. Тут як пощастить: приблизно одна з трьох куль рушничної ваги застрягає, а з легших — одна з п'яти. Після вилучення кулі лишається звичайне кульове поранення. Воно кровоточить, ніколи не згортається саме й відмовляється від будь-якого лікування — швів, марлі й операції — доки кулю не витягнуть.
 
-## Shrapnel Wound
+## Осколкове поранення
 
-Fragments from a blast or from buckshot, several at a time. It behaves like a lodged round: each fragment has to come out before the wound can be closed.
+Від вибуху чи картечі лишається кілька уламків. Воно поводиться як застрягла куля: кожен уламок треба витягти, перш ніж закрити рану.
   <Box>
     <GuideEntityEmbed Entity="Hemostat"/>
     <GuideEntityEmbed Entity="WGWolfmedSpentRound"/>
     <GuideEntityEmbed Entity="WGWolfmedShrapnelFragment"/>
   </Box>
 
-## Arterial Bleed
+## Артеріальна кровотеча
 
-A very deep cut, or a very deep puncture, that opened an artery. It bleeds several times faster than any ordinary wound and never clots on its own. Gauze slows it and nothing more; a tourniquet on the limb stops it entirely while it is on, and a torso or head artery cannot be tied off at all. Nothing closes it while it is still pumping - stop the bleeding first, then suture it or repair it surgically.
+Дуже глибокий поріз або прокол, що відкрив артерію. Кровотеча в кілька разів сильніша за звичайну й ніколи не зупиняється сама. Марля лише сповільнює її; турнікет повністю зупиняє кров на кінцівці, доки його накладено, а артерію на тулубі чи голові перев'язати неможливо. Рана не закриється, доки кров не перестане пульсувати: спершу зупини кровотечу, потім накладай шви чи оперуй.
 
-## Severed Tendon
+## Розірване сухожилля
 
-A deep cut to a limb can sever a tendon. In an arm or a hand it makes everything that hand does slower; in a leg or a foot it leaves a limp. It does not bleed, and no amount of gauze, sutures or medicine mends it - only the tendon repair surgery does.
+Глибокий поріз кінцівки може розірвати сухожилля. На руці чи кисті це сповільнює всі дії цією рукою; на нозі чи стопі спричиняє кульгавість. Воно не кровоточить, і марля, шви чи ліки його не зростять — допоможе лише операція з відновлення сухожилля.
 
-## Avulsion
+## Відрив тканин
 
-A bite that tore tissue away rather than cutting it. It bleeds, scars almost every time, and is far more likely than an ordinary wound to go bad if left open.
+Укус вирвав тканину, а не розрізав її. Така рана кровоточить, майже завжди лишає шрам і значно частіше за звичайну загниває, якщо її залишити відкритою.
 
-## Crush Injury
+## Розчавлення
 
-What a heavy blunt hit leaves instead of a bruise. It takes the place of the ordinary blunt wound, slows the limb it is on, and at its worst starts to seep. A blow hard enough to crush can also start bleeding inside the body, which no dressing will reach.
+Наслідок сильного тупого удару, який лишає не синець, а розчавлені тканини. Воно замінює звичайну забійну рану, сповільнює кінцівку й на найважчій стадії починає сочитися. Досить сильний удар також може спричинити внутрішню кровотечу, до якої пов'язка не дістане.
 
-## Concussion
+## Струс мозку
 
-A hard knock to the head. It puts the patient on the floor for a moment, blurs their sight and, past a point, slurs their speech; another knock makes all three worse. No item cures it - painkillers only hide what it hurts. It fades on its own, and several times faster while the patient sleeps or lies buckled in a medical bed.
+Сильний удар по голові. На мить збиває пацієнта з ніг, затуманює зір і, після певного порога, робить мову невиразною; ще один удар посилює всі три наслідки. Предмета, що вилікує струс, немає — знеболювальні лише приховають біль. Він минає сам, а коли пацієнт спить чи пристебнутий до медичного ліжка — у кілька разів швидше.
 
-## Dislocated Joint
+## Вивих суглоба
 
-An arm, hand, leg or foot wrenched out of its socket by a heavy swing, a throw or a bad landing. It costs the limb its use exactly as a fracture does. Nothing heals it, and bone gel is no use: someone has to set it by hand. Alt-click the patient and choose **Relocate joint**, with the limb selected on the targeting doll. Doing it to yourself works, but takes far longer and hurts twice as much.
+Руку, кисть, ногу чи стопу вибило із суглоба сильним замахом, кидком або невдалим приземленням. Кінцівка втрачає функцію так само, як при переломі. Ніщо не загоїть вивих, а кістковий гель не допоможе: його треба вправити вручну. Клацни по пацієнту з Alt і вибери **Вправити суглоб**, попередньо вибравши кінцівку на манекені прицілювання. На собі це теж працює, але займає набагато більше часу й удвічі болючіше.
 
-## Bruised Organ
+## Забитий орган
 
-A blow to the chest that reached something inside it. It never destroys the organ - it only takes some of its condition, which an analyzer will show. Treat the bruising like any other blunt wound; the organ itself recovers separately.
+Удар у груди дістав до внутрішніх органів. Він не знищує орган, а лише погіршує його стан, що видно в аналізаторі. Лікуй забій як звичайну тупу рану; орган відновлюється окремо.
 
-## Burn Wound
+## Опікова рана
 
-The result of heat exposure, including a laser or plasma weapon. Its main danger is increasing pain, and it may scar suitable tissue. Heat also seals bleeding: a hit hot enough to burn closes whatever is bleeding on that part, at the cost of a deeper burn. See "Cauterisation" below.
+Наслідок високої температури, зокрема лазерної чи плазмової зброї. Головна небезпека — наростання болю; на певних тканинах може лишитися шрам. Тепло також запечатує кровотечу: досить гарячий удар закриває всі кровоточиві рани в місці влучання, але кожна залишає глибший опік. Докладніше — нижче, у розділі «Припікання».
 
-## Charred Tissue
+## Обвуглена тканина
 
-What is left when a burn reaches its critical stage: the tissue there is dead. It carries no damage type at all, so no ointment, no mesh and no amount of damage healing reaches it, and it will not close on its own. Severe charring costs the limb its use and risks the tissue rotting. The only treatment is surgery - open the part, graft the dead tissue away with a skin graft, and seal it.
+Залишок опіку критичної стадії: тканина мертва. Вона не має типу пошкодження, тому до неї не діють ні мазь, ні сітка, ні будь-яке лікування пошкоджень; сама вона також не закриється. Сильне обвуглення вимикає кінцівку й загрожує гниттям тканини. Єдиний спосіб лікування — операція: розкрий частину тіла, видали мертву тканину шкірним трансплантатом і закрий рану.
 
-## Frostbite
+## Обмороження
 
-The cold equivalent of a burn, and the reason a frozen limb stops complaining. Each stage takes more feeling out of the part: the patient reports less pain there than the injury deserves, so read the analyzer rather than the patient. At the deepest stage the tissue is frozen through and at risk. Treat it like any other burn damage; the numbness lifts once the wound does.
+Холодовий аналог опіку, через який замерзла кінцівка перестає боліти. Кожна стадія дедалі сильніше притуплює чутливість: пацієнт відчуває менше болю, ніж передбачає травма, тож довіряй аналізатору, а не пацієнтові. На найглибшій стадії тканина промерзає наскрізь і опиняється під загрозою. Лікуй її як звичайне термічне пошкодження; чутливість повернеться, коли рана загоїться.
 
-## Chemical Burn
+## Хімічний опік
 
-Acid that is still on the skin. It keeps eating the part every few seconds no matter how much of the damage is healed, and healing it does nothing about the residue. Wash the patient: a splash of water, a spray bottle, a fire extinguisher or a water puddle all rinse it off. Then treat the burn normally.
+Кислота лишилася на шкірі. Вона продовжує роз'їдати частину тіла кожні кілька секунд, незалежно від того, скільки пошкоджень вилікувано; саме лікування не прибирає залишки кислоти. Промий пацієнта: підійде вода з будь-якого джерела — бризки, пульверизатор, вогнегасник або калюжа. Потім лікуй опік звичайним способом.
 
-## Internal Burns
+## Внутрішні опіки
 
-Current takes the shortest path through the body and cooks what is in it. A strong shock leaves these in addition to the surface electrical wound, may damage the heart, and locks the patient's muscles for a moment - long enough to drop whatever they were holding.
+Струм проходить тілом найкоротшим шляхом і обпікає все на ньому. Після сильного розряду ці опіки виникають разом із зовнішньою електричною раною, можуть пошкодити серце й на мить знерухомлюють м'язи — достатньо, щоб випустити предмет із рук.
 
-## Electrical Wound
+## Електрична рана
 
-A lasting consequence of a strong electrical discharge. It causes one-time pain; severe stages impair the part and critical stages disable it. It is treated separately from an ordinary burn.
+Тривалий наслідок сильного електричного розряду. Одразу спричиняє біль; на важких стадіях порушує функції частини тіла, а на критичних — вимикає її. Лікується окремо від звичайного опіку.
 
-## Cauterisation
+## Припікання
 
-Heat closes bleeding. Any hit hot enough - a laser, a fire, a lit welder swung as a weapon - seals the bleeding wounds on the part it lands on and adds a burn for each one. A nicked artery closes this way; a badly severed one does not.
+Тепло закриває кровотечу. Будь-який досить гарячий удар — лазером, вогнем чи запаленим зварювачем, яким ударили як зброєю, — запечатує кровоточиві рани в місці влучання й додає опік за кожну з них. Невелику рану артерії так закрити можна, сильно розірвану — ні.
 
-To do it on purpose, hold something hot, select the part on the targeting doll and use the **Cauterise wound** verb on the patient. A deliberate cautery seals what a stray hit cannot, including a severed artery, and costs a much deeper burn and a great deal of pain. It is a field measure: surgery is cleaner.
+Щоб зробити це навмисно, візьми щось гаряче, вибери частину тіла на манекені прицілювання й застосуй на пацієнті дію **Припекти рану**. Навмисне припікання закриває те, чого не запечатає випадковий удар, зокрема перерізану артерію, але спричиняє набагато глибший опік і сильний біль. Це польовий метод — операція чистіша.
   <Box>
     <GuideEntityEmbed Entity="Gauze"/>
     <GuideEntityEmbed Entity="Bonesetter"/>
     <GuideEntityEmbed Entity="Tourniquet"/>
   </Box>
 
-## Time and Contamination
+## Час і забруднення
 
-Two things happen to a wound that nobody treats, and neither of them needs another hit.
+З раною без лікування стаються дві речі, і для жодної не потрібен новий удар.
 
-## Infection
+## Інфекція
 
-An open wound goes bad only with a reason: it is open to the air outside a sealed suit (a hardsuit or EVA suit, or its helmet for the head), something dirty went into it, or it is dirty by nature: a bite, an open abdomen, a round or shrapnel left inside, dead tissue. A clean cut under a sealed suit holds, and a minor wound never goes bad from the air alone: a scratch or a small burn is safe, a minor bite is not. Some go bad far faster: a bite, a bullet hole, an open surgical site, or anything a knife has been dug around in. An infected wound hurts and keeps reopening faster than a dressing closes it. Left alone it spreads into the part itself; nothing the patient feels beyond the pain starts until it reaches the chest or the head. From there it travels towards the chest, no wound needed: a hand infects the arm, the arm the chest; a foot the leg, then the chest; the head the chest. Once it reaches the chest or the head it gets into the blood (sepsis), and septic shock puts the patient out.
+Відкрита рана загниває, лише якщо є причина: вона контактує із зовнішнім повітрям поза герметичним скафандром або костюмом для виходу у відкритий космос (для голови — поза його шоломом), у неї потрапило щось брудне або сама рана брудна від природи: укус, розкрита черевна порожнина, куля чи уламки всередині, мертва тканина. Чистий поріз під герметичним костюмом не загниває, і незначна рана не загниває лише через повітря: подряпина чи малий опік безпечні, малий укус — ні. Деякі рани загнивають значно швидше: укус, кульовий отвір, відкрита операційна рана чи будь-яка, де порпалися ножем. Інфікована рана болить і відкривається швидше, ніж її закриває пов'язка. Без лікування вона поширюється на саму частину тіла; крім болю, симптомів не буде, поки інфекція не дістанеться грудей чи голови. Звідти вона рухається до грудей, навіть без нової рани: з кисті — на руку, з руки — до грудей; зі стопи — на ногу, а потім до грудей; із голови — до грудей. Коли інфекція дістається грудей чи голови, вона потрапляє в кров (сепсис), а септичний шок вимикає пацієнта.
 
-Dressing a wound early cuts the rate to a seventh of itself; suturing or cauterising it stops the clock outright. Antiseptic on the skin - ethanol, bleach or spaceacillin - drains an infection that is still local. Once it has spread, spaceacillin in the bloodstream is the only answer; it clears the wounds and the infected parts together. Taking off an infected limb takes its infection with it.
+Якщо рано перев'язати рану, швидкість зараження знизиться до сьомої частини; шви чи припікання повністю зупинять процес. Антисептик на шкірі — етанол, відбілювач або спацилін — знищує ще місцеву інфекцію. Коли вона вже поширилася, допоможе лише спацилін у крові: він очищає рани й інфіковані частини тіла водночас. Ампутація зараженої кінцівки забирає інфекцію разом із нею.
 
-## Sepsis
+## Сепсис
 
-The systemic stage. It shows on the patient's own alert bar rather than on any one part, grows while the chest or the head is infected, and kills if it is left alone. Its late stage is **septic shock**: the alert gains a flashing red border, the patient goes grey and clammy and drops unconscious, and the organs start to fail. Nothing else about it kills: a patient found in shock is down, not dying, until the lungs go and the brain starves. Spaceacillin pulls it back; the source has to go too, or it simply climbs again.
+Системна стадія. Він відображається на особистій панелі сповіщень пацієнта, а не в індикаторі окремої частини тіла; поширюється, поки заражені груди чи голова, і вбиває без лікування. Пізня стадія — **септичний шок**: навколо сповіщення з'являється миготлива червона рамка, пацієнт сіріє, його кидає в холодний піт, він втрачає свідомість, а органи починають відмовляти. Більше ніщо саме по собі не вбиває: пацієнт у стані шоку знепритомнів, але не помирає, доки не відмовлять легені й мозок не почне задихатися. Спацилін повертає стан назад; треба також усунути джерело інфекції, інакше сепсис знову посилиться.
 
-## Necrosis
+## Некроз
 
-Tissue dies when the blood stops reaching it. A tourniquet left on for ten minutes does it, a limb frozen through or burned to charring does it, and a severed limb put back more than five minutes late is already dead when it goes on.
+Тканина відмирає, коли до неї перестає надходити кров. Це спричиняє турнікет, лишений на десять хвилин, кінцівка, проморожена наскрізь чи обвуглена опіком, а також відрубана кінцівка, яку приєднали більш ніж через п'ять хвилин: на момент приєднання вона вже мертва.
 
-Dead tissue does not heal. No reagent or topical reaches it, the limb works badly, and while it is there it keeps infecting the body towards the chest, and so keeps the patient septic. A dead limb is amputated and replaced; on the chest or head the dead flesh is cut out and grafted over in surgery. A chassis cannot rot, and a tourniquet on a cybernetic limb starts no clock.
+Мертва тканина не загоюється. До неї не діють реагенти й місцеві засоби, кінцівка погано працює, а поки вона лишається, інфікує тіло в напрямку грудей і підтримує сепсис. Мертву кінцівку ампутують і замінюють; мертву тканину грудей чи голови вирізають і закривають трансплантатом під час операції. Корпус не гниє, а турнікет на кібернетичній кінцівці не запускає таймер.
 
-## Mechanical Trauma
+## Механічні травми
 
-An IPC's chassis and a cybernetic limb take their own five wounds. None of them can appear on flesh, and none of the wounds above can appear on a chassis: a machine does not bruise, concuss, dislocate a joint, get infected or go necrotic. Ordinary chassis damage is still recorded alongside these, and is what an analyzer reports as the total.
+Корпус кіборга й кібернетична кінцівка мають п'ять власних типів ран. Жодна з них не з'являється на живій плоті, а жодна з ран вище — на корпусі: механізм не отримує забою, струсу, вивиху суглоба, інфекції чи некрозу. Звичайні пошкодження корпусу все одно рахуються окремо й додаються до підсумку аналізатора.
 
-## Dent
+## Вм'ятина
 
-Blunt force on something that does not bruise. Cosmetic at first; a deep one slows the limb. A welder or a wrench takes it out.
+Тупий удар по тому, що не може отримати забій. Спершу лише косметичне пошкодження; глибока вм'ятина сповільнює кінцівку. Її усувають зварювачем або гайковим ключем.
 
-## Chassis Breach
+## Пролом корпусу
 
-A hole in the casing, leaking coolant and hydraulic fluid. It is the mechanical bleed, and it never clots - it runs until it is welded shut. A breach opened by a round or by shrapnel holds the object, and refuses every repair until that has been pulled out.
+Дірка в корпусі, з якої витікають охолоджувач і гідравлічна рідина. Це механічна кровотеча, що ніколи не згортається й триває, поки її не заварити. Якщо пролом спричинила куля чи уламок, предмет застрягає всередині й не дає ремонтувати корпус, доки його не витягнуть.
 
-## Short Circuit
+## Коротке замикання
 
-Current where it should not be. Each time it lands or worsens the frame locks up for a moment and the part throws sparks. A cable coil repairs it.
+Струм проходить не туди, куди треба. Кожного разу, коли воно виникає чи посилюється, рама на мить блокується, а з частини тіла сиплються іскри. Його усуває кабельна котушка.
 
-An EMP does this to every machine part it reaches: a cybernetic limb on an otherwise organic body takes the full surge, and a whole chassis shares one between its parts. Flesh is untouched.
+Електромагнітний імпульс спричиняє це на кожній ураженій механічній частині: кібернетична кінцівка на переважно органічному тілі отримує весь розряд, а весь корпус ділить один розряд між своїми частинами. Жива плоть неушкоджена.
 
-It also switches cybernetic limbs off until it wears off, which can take up to a minute. Hands drop what they hold and can't pick anything up, and two cybernetic legs no longer carry you.
+Також імпульс вимикає кібернетичні кінцівки, поки дія не мине; це може тривати до хвилини. Кисті випускають усе, що тримають, і не можуть нічого підняти, а дві кібернетичні ноги більше не тримають тіло.
 
-## Servo Damage
+## Пошкодження сервопривода
 
-A cut actuator behind the panel: the mechanical equivalent of a severed tendon. In an arm or a hand it makes hand work slow, in a leg it leaves a limp. Welding the panel does nothing; the wiring has to be replaced with a cable coil.
+Обрізаний привод за панеллю — механічний аналог розірваного сухожилля. На руці чи кисті він сповільнює роботу рукою, а на нозі спричиняє кульгавість. Заварювання панелі не допоможе: кабельною котушкою треба замінити проводку.
 
-## Overheating
+## Перегрівання
 
-A part running too hot to work properly. Nothing in a toolbox or a medkit reaches it. It cools on its own, faster in a cold room or under anything cold, and in one step if the machine is doused in water.
+Частина механізму нагрілася настільки, що не може нормально працювати. Інструменти й аптечка не допоможуть. Вона охолоне сама, швидше — у холодній кімнаті чи під дією чогось холодного, а за один крок — якщо облити механізм водою.
   <Box>
     <GuideEntityEmbed Entity="Wrench"/>
     <GuideEntityEmbed Entity="CableApcStack"/>
   </Box>
 
-## Special Wounds
+## Особливі рани
 
-## Fracture
+## Перелом
 
-Separate bone damage ranging from a hairline crack to a comminuted fracture. It slows movement and hand work, more so the worse the break. Reduction weakens the penalty to a quarter; mending removes it entirely. A splint reduces a broken arm or leg on the spot, a bonesetter does it on the table, and only bone gel or a bone-knitting reagent mends. A fresh hard blow to the same limb undoes a reduction, whichever did it.
+Окреме пошкодження кістки — від тонкої тріщини до багатоуламкового перелому. Воно сповільнює рух і роботу руками; що тяжчий перелом, то сильніше. Вправлення зменшує штраф до чверті, а зрощення прибирає повністю. Шина одразу частково вправляє перелом руки чи ноги, кістковправлювач робить це на операційному столі, а для зрощення потрібен лише кістковий гель або реагент для зрощення кісток. Сильний свіжий удар по тій самій кінцівці знівелює вправлення, хоч би чим його зробили.
 
-## Surgical Incision
+## Хірургічний розріз
 
-An intentional open wound used to access deep procedures. It bleeds, especially while the patient is awake, and may scar even when closed cleanly. It must be clamped and closed after work is complete.
+Навмисна відкрита рана, потрібна для глибокої операції. Кровоточить, особливо коли пацієнт при тямі, і навіть після акуратного закриття може лишити шрам. Після завершення роботи її треба затиснути й закрити.
 
-## Dismemberment Wound
+## Рана від відрубаної кінцівки
 
-A bleeding injury created when a part is lost. It represents the fresh severed surface and requires bleeding control, most quickly with a tourniquet.
+Кровоточива травма, що виникає після втрати частини тіла. Це свіжий зріз, кровотечу з якого треба зупинити; найшвидше — турнікетом.
 
-## Amputation Consequence
+## Наслідок ампутації
 
-The state of an untreated stump. Ordinary damage healing does not remove it, and a stump left untreated hides the surgeries that would attach a new part to it - a torso stump hides the surgeries for the head, both arms, both legs, and hands; an arm or leg stump hides only that limb's hand or foot. A separate surgical procedure clears the stump before attachment becomes possible again.
+Стан необробленої кукси. Звичайне лікування пошкоджень його не усуває, а необроблена кукса приховує операції для встановлення нової частини тіла. Кукса тулуба приховує операції для голови, обох рук, обох ніг і кистей; кукса руки чи ноги — лише для кисті чи стопи на цій кінцівці. Перш ніж знову приєднати частину тіла, куксу треба очистити окремою операцією.
 
-## Internal Bleeding
+## Внутрішня кровотеча
 
-Blood loss into the body after destruction of a suitable organ. It produces no external puddle, appears on an analyzer, and is removed by a separate operation.
+Крововтрата всередину тіла через руйнування відповідного органа. Зовнішньої калюжі немає, але її видно в аналізаторі; усувають її окремою операцією.
 
-## Medical Scar
+## Медичний шрам
 
-A record of completed treatment. It deals no damage and causes no functional penalty by itself; it marks prior trauma on tissue capable of scarring, including a surgical incision closed without complication.
+Позначка про завершене лікування. Сам шрам не завдає пошкоджень і не обмежує функцій, а лишається слідом попередньої травми на тканині, де можливе рубцювання, зокрема після хірургічного розрізу, закритого без ускладнень.
 
-## Dismemberment
+## Відрубання кінцівки
 
-Dismemberment has two phases. Accumulated structural damage first leaves a limb ready to sever. A follow-up hit - blunt, slash, piercing, or a sufficiently strong laser - completes the amputation; a firearm or beam weapon can finish a limb just as a blade can. Repairing below the dangerous level removes this state.
+Відрубання має дві фази. Спершу накопичені структурні пошкодження доводять кінцівку до стану, коли вона готова від'єднатися. Наступний удар — тупий, різаний, колотий або досить сильний лазерний — завершує ампутацію; вогнепальна чи променева зброя може відрубати кінцівку так само, як клинок. Якщо зменшити пошкодження нижче небезпечного рівня, цей стан зникне.
 
-A missing part loses all of its functions. Its stump needs separate treatment; reducing overall damage does not replace that procedure.
+Відсутня частина тіла втрачає всі функції. Її кукса потребує окремого лікування; загальне зниження пошкоджень не замінює процедури.
 
-## Quick Reference
+## Коротка довідка
 
-Wound - cause - danger - treatment.
+Рана — причина — небезпека — лікування.
 
-**Blunt wound** - a solid blunt hit - pain, light bleeding - bruise pack.
+**Забійна рана** — сильний тупий удар — біль, незначна кровотеча — пакет від забоїв.
 
-**Slash wound** - a cut - steady bleeding - gauze, then sutures.
+**Різана рана** — поріз — постійна кровотеча — марля, потім шви.
 
-**Piercing wound** - a puncture - heavier bleeding - gauze, then sutures.
+**Колота рана** — прокол — сильніша кровотеча — марля, потім шви.
 
-**Burn wound** - heat, cold or acid - mounting pain, scars - ointment or regenerative mesh.
+**Опікова рана** — тепло, холод або кислота — наростання болю, шрами — мазь або регенеративна сітка.
 
-**Electrical wound** - a strong shock - pain, then loss of limb use - ointment, or a cable coil on a chassis.
+**Електрична рана** — сильний розряд — біль, потім втрата функції кінцівки — мазь або кабельна котушка на корпусі.
 
-**Fracture** - repeated or heavy blunt force - slower movement and hand work - a splint in the field, or bonesetter then bone gel in surgery.
+**Перелом** — повторна чи сильна тупа сила — сповільнює рух і роботу руками — шина в польових умовах або кістковправлювач, а потім кістковий гель під час операції.
 
-**Graze** - a round that only caught the limb - a brief bleed - gauze, or nothing at all.
+**Дотичне поранення** — куля лише зачепила кінцівку — коротка кровотеча — марля або нічого.
 
-**Gunshot wound** - a round that went through - good bleeding, high infection risk - gauze, then sutures.
+**Кульове поранення** — куля пройшла наскрізь — сильна кровотеча, високий ризик інфекції — марля, потім шви.
 
-**Lodged round** - a heavy round that stayed in - never clots, refuses all treatment - pull it out with a hemostat, then treat the wound.
+**Застрягла куля** — важка куля лишилася всередині — кров не згортається, лікування не діє — витягни затискачем, потім лікуй рану.
 
-**Shrapnel wound** - a blast or buckshot - several fragments, each blocking treatment - pull each one out, then treat the wound.
+**Осколкове поранення** — вибух або картеч — кілька уламків блокують лікування — витягни кожен уламок, потім лікуй рану.
 
-**Arterial bleed** - a very deep cut or puncture - bleeds several times faster than anything else - tourniquet or clamp first, then sutures or the artery repair surgery.
+**Артеріальна кровотеча** — дуже глибокий поріз або прокол — кровоточить у кілька разів сильніше за інші рани — спершу турнікет або затискач, потім шви чи операція на артерії.
 
-**Severed tendon** - a deep cut to a limb - slow hand work, or a limp - the tendon repair surgery.
+**Розірване сухожилля** — глибокий поріз кінцівки — повільна робота руками або кульгавість — операція з відновлення сухожилля.
 
-**Avulsion** - a bite that tore tissue away - bleeding, scarring, high infection risk - gauze, then sutures.
+**Відрив тканин** — укус вирвав тканину — кровотеча, рубці, високий ризик інфекції — марля, потім шви.
 
-**Crush injury** - a heavy blunt hit - slows the limb, may start internal bleeding - bruise pack; surgery for the internal bleed.
+**Розчавлення** — сильний тупий удар — сповільнює кінцівку, може спричинити внутрішню кровотечу — пакет від забоїв; операція для внутрішньої кровотечі.
 
-**Concussion** - a hard knock to the head - knockdown, blurred sight, slurred speech - time, four times faster asleep or in a medical bed.
+**Струс мозку** — сильний удар по голові — падіння, затуманений зір, невиразна мова — час; уві сні чи на медичному ліжку минає вчетверо швидше.
 
-**Dislocated joint** - a heavy swing, a throw or a bad landing - costs the limb its use - the Relocate joint verb.
+**Вивих суглоба** — сильний замах, кидок або невдале приземлення — кінцівка втрачає функцію — дія «Вправити суглоб».
 
-**Bruised organ** - a blow to the chest - takes organ condition without destroying it - bruise pack; the organ heals separately.
+**Забитий орган** — удар у груди — погіршення стану органа без його знищення — пакет від забоїв; орган загоюється окремо.
 
-**Charred tissue** - a burn at its critical stage - dead tissue, no limb use, rot risk - the skin graft surgery.
+**Обвуглена тканина** — опік критичної стадії — мертва тканина, кінцівка не працює, ризик гниття — операція зі шкірним трансплантатом.
 
-**Frostbite** - cold - numbs the part so the patient under-reports it - ointment or regenerative mesh.
+**Обмороження** — холод — німіє частина тіла, пацієнт недооцінює її стан — мазь або регенеративна сітка.
 
-**Chemical burn** - acid - keeps eating the part - wash the patient, then treat the burn.
+**Хімічний опік** — кислота — продовжує роз'їдати частину тіла — промий пацієнта, потім лікуй опік.
 
-**Internal burns** - a strong shock - heart damage, locked muscles - ointment or regenerative mesh.
+**Внутрішні опіки** — сильний розряд — пошкодження серця, заблоковані м'язи — мазь або регенеративна сітка.
 
-**Infection** - an open wound left untreated and exposed, or dirty - pain, fever, then sepsis - antiseptic while local, spaceacillin once it spreads.
+**Інфекція** — відкрита необроблена й незахищена або брудна рана — біль, гарячка, потім сепсис — антисептик, поки місцева; спацилін, коли поширилася.
 
-**Necrosis** - a tourniquet left on, a frozen or charred limb, a late reattachment - dead tissue that keeps the patient septic - amputation and a replacement part; on the chest or head, the Remove Necrotic Flesh surgery.
+**Некроз** — турнікет, який не зняли, промерзла чи обвуглена кінцівка, запізніле приєднання — мертва тканина підтримує сепсис — ампутація й заміна; для грудей чи голови — операція «Видалити некротичну тканину».
 
-**Dent** - blunt force on a chassis - cosmetic, then slows the limb - welder or wrench.
+**Вм'ятина** — тупий удар по корпусу — спершу косметичне пошкодження, потім сповільнення кінцівки — зварювач або гайковий ключ.
 
-**Chassis breach** - a cut or puncture in a chassis - the mechanical bleed; it never clots - welder, once anything embedded is out.
+**Пролом корпусу** — поріз чи прокол корпусу — механічна кровотеча, що не згортається — зварювач після вилучення стороннього предмета.
 
-**Short circuit** - a shock to a chassis - the frame locks up and throws sparks - cable coil.
+**Коротке замикання** — удар струмом по корпусу — рама блокується й сипле іскрами — кабельна котушка.
 
-**Servo damage** - a deep cut to a chassis limb - slow hand work, or a limp - the servo replacement surgery, with a cable coil and no cutting.
+**Пошкодження сервопривода** — глибокий поріз механічної кінцівки — повільна робота руками чи кульгавість — операція із заміни сервопривода, кабельна котушка; розріз не потрібен.
 
-**Overheating** - heat on a chassis - the part runs too hot to work - time, cold, or a dousing in water.
+**Перегрівання** — тепло на корпусі — частина механізму не може нормально працювати — час, холод або обливання водою.
 
-**Internal bleeding** - a destroyed organ, or a crushing blow - invisible blood loss - surgery.
+**Внутрішня кровотеча** — знищений орган або сильне розчавлення — невидима втрата крові — операція.
 
-**Surgical incision** - an opened incision - bleeding and an infection risk - clamp and close it.
+**Хірургічний розріз** — відкритий розріз — кровотеча й ризик інфекції — затисни й закрий.
 
-**Dismemberment wound** - a lost limb - fast bleeding from the stump - tourniquet, then surgery.
+**Рана від відрубаної кінцівки** — втрачена кінцівка — сильна кровотеча з кукси — турнікет, потім операція.
 
-**Amputation consequence** - an untreated stump - hides the surgeries that attach a new part - the stump treatment surgery.
+**Наслідок ампутації** — необроблена кукса — приховує операції з приєднання нової частини тіла — операція з обробки кукси.
 
-**Medical scar** - treatment that finished - none; it is a record - nothing.
+**Медичний шрам** — завершене лікування — нічого; це лише запис — лікування не потрібне.

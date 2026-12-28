@@ -1,49 +1,43 @@
-# Part Manipulation
-This is how you will turn felinids into humans, or vice versa if you're feeling particularly cruel.
+# Пересадка частин тіла
+Так можна перетворити котолюда на людину — або навпаки, якщо ти особливо жорстокий.
 
-## Anatomy
-Normally a body has 10 main parts. Those being:
-
-<Box>
-<GuideEntityEmbed Entity="HeadHuman" Caption="head"/>
-</Box>
-<Box>
-<GuideEntityEmbed Entity="RightHandHuman" Caption="right hand"/>
-<GuideEntityEmbed Entity="RightArmHuman" Caption="right arm"/>
-<GuideEntityEmbed Entity="TorsoHuman" Caption="torso"/>
-<GuideEntityEmbed Entity="LeftArmHuman" Caption="left arm"/>
-<GuideEntityEmbed Entity="LeftHandHuman" Caption="left hand"/>
-</Box>
-<Box>
-<GuideEntityEmbed Entity="RightFootHuman" Caption="right foot"/>
-<GuideEntityEmbed Entity="RightLegHuman" Caption="right leg"/>
-<GuideEntityEmbed Entity="LeftLegHuman" Caption="left leg"/>
-<GuideEntityEmbed Entity="LeftFootHuman" Caption="left foot"/>
-</Box>
-
-Certain species might have more or less parts, such as tails, wings, or extra limbs, but this is the rough outline of what you'll see.
-To detach a limb, you'll need to apply the Remove Part surgery on it, which will then remove it without harming the patient.
-
-However if you want to reattach the limb, you'll need to apply the Attach Part surgery where you want it attached.
-Hands are attached to the arms, feet are attached to the legs. And everything else is attached to the torso.
-
-
-## Where do I get more parts?
-
-Normally when your patients come in needing new limbs, they'll need to get a new one, as their old ones will be either missing, or damaged beyond repair.
-For this you can use the Medical Biofabricator with some Biomass. Which can manufacture Biosynthetic limbs for all species.
+## Анатомія
+Зазвичай тіло має 10 основних частин:
 
 <Box>
-<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="medical biofabricator"/>
-<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="biofabricator board"/>
-<GuideEntityEmbed Entity="MaterialBiomass" Caption="biomass"/>
+<GuideEntityEmbed Entity="HeadHuman" Caption="голова"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RightHandHuman" Caption="права кисть"/>
+<GuideEntityEmbed Entity="RightArmHuman" Caption="права рука"/>
+<GuideEntityEmbed Entity="TorsoHuman" Caption="тулуб"/>
+<GuideEntityEmbed Entity="LeftArmHuman" Caption="ліва рука"/>
+<GuideEntityEmbed Entity="LeftHandHuman" Caption="ліва кисть"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RightFootHuman" Caption="права стопа"/>
+<GuideEntityEmbed Entity="RightLegHuman" Caption="права нога"/>
+<GuideEntityEmbed Entity="LeftLegHuman" Caption="ліва нога"/>
+<GuideEntityEmbed Entity="LeftFootHuman" Caption="ліва стопа"/>
 </Box>
 
-By default, every Chief Medical Officer has access to a Medical Biofabricator board in their locker. A circuit imprinter prints more once Industrial Medicine is researched.
+У деяких видів частин може бути більше чи менше: наприклад, хвіст, крила або додаткові кінцівки. Але це загальна схема. Щоб від'єднати кінцівку, застосуй до неї операцію «Видалення частини» — вона видалить її, не травмувавши пацієнта.
 
-## I reattached my patient's limb, but
-## it's not working?
+Щоб приєднати кінцівку назад, застосуй операцію «Приєднання частини» там, де вона має бути. Кисті приєднуються до рук, стопи — до ніг, а решта частин — до тулуба.
 
-Your patient has taken enough damage to the point that their limb's nerves were badly damaged, and they need to be healed properly before it can work again.
-For this you can try the Tend Wounds surgeries, or letting them use topicals on their wounds.
+## Де взяти нові частини?
 
+Якщо пацієнтові потрібна нова кінцівка, стару зазвичай втрачено або пошкоджено без можливості відновлення. Для виготовлення біосинтетичних кінцівок усіх видів скористайся медичним біофабрикатором і біомасою.
+
+<Box>
+<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="медичний біофабрикатор"/>
+<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="плата біофабрикатора"/>
+<GuideEntityEmbed Entity="MaterialBiomass" Caption="біомаса"/>
+</Box>
+
+За замовчуванням кожен головний лікар має плату медичного біофабрикатора у своєму шафчику. Після дослідження промислової медицини можна друкувати додаткові плати на схемному принтері.
+
+## Я приєднав кінцівку пацієнтові, але
+## вона не працює. Чому?
+
+Пацієнт зазнав достатньо сильних пошкоджень, щоб серйозно травмувати нерви кінцівки. Спершу її треба як слід вилікувати. Для цього спробуй операцію з обробки ран або дозволь пацієнтові застосувати місцеві засоби.

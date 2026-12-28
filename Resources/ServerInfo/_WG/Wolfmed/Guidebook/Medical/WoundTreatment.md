@@ -1,38 +1,38 @@
 
-# Wound Treatment
+# Лікування ран
 
-For the difference between a faint, severe trauma and cardiac arrest, see [Health Bars and Crew Monitoring](WGWolfmedHealthBars).
+Про різницю між непритомністю, важкою травмою та зупинкою серця дивись [Індикатори здоров'я й моніторинг екіпажу](WGWolfmedHealthBars).
 
-1. Restore breathing and stabilize critical condition.
+1. Віднови дихання й стабілізуй критичний стан.
 
-2. Stop major external bleeding - a tourniquet buys time on a limb that will not stop bleeding on its own.
+2. Зупини сильну зовнішню кровотечу: турнікет на кінцівці, що не припиняє кровоточити самостійно, дасть час.
 
-3. Scan the patient. Clicking a part on the analyzer's doll, or a part's name in the wounds list, aims you at that part exactly as the targeting doll and the targeting hotkeys do, so the next dressing goes where you meant it to.
+3. Проскануй пацієнта. Клацнувши частину тіла на манекені аналізатора або її назву в переліку ран, можна прицілитися саме туди, як і за допомогою манекена прицілювання чи гарячих клавіш. Наступну пов'язку буде накладено куди треба.
 
-4. Remove damage with treatment matching its type.
+4. Усунь пошкодження засобом, що відповідає їхньому типу.
 
-5. Scan again: remaining wounds, fractures, and organ damage need separate treatment.
+5. Проскануй знову: рани, переломи й пошкодження органів, що лишилися, потребують окремого лікування.
 
-Every wound, every condition chip and every category chip on the analyzer says what it is and what to do about it when you hover it, and opens a step-by-step procedure when you click it. This page is the long version of that.
+При наведенні на кожну рану, позначку стану чи категорії в аналізаторі з'являється опис і спосіб лікування; клацнувши, можна відкрити покрокову процедуру. Тут наведено докладний посібник.
   <Box>
     <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
   </Box>
 
-## Painkillers
+## Знеболювальні
 
-Painkillers can help a patient move while the wound still needs treatment. Each additional painkiller adds less relief. Even with a suit that dampens pain, a badly injured patient may stay down.
+Знеболювальні допомагають пацієнтові рухатися, поки рана ще потребує лікування. Кожна наступна доза знеболює слабше. Навіть костюм, що притуплює біль, не завжди підніме важко травмованого пацієнта.
 
-**Weak** - Analgesic, ibuprofen and ketorolac ease moderate pain. They cannot end a faint.
+**Слабкі** — аналгетик, ібупрофен і кеторолак полегшують помірний біль. Вони не виводять із непритомності.
 
-**Strong** - Opiate, tramadol and oxycodone may wake a patient who fainted from pain. They may still be unable to stand. These drugs mask limping, so walking on a fracture can make it worse. Sedation slows movement. Repeated doses can suppress breathing. **Naloxone** reverses sedation but can wear off first.
+**Сильні** — опіат, трамадол і оксикодон можуть розбудити пацієнта, який знепритомнів від болю. Він усе ще може не встати. Ці препарати маскують кульгавість, тож ходьба зі зламаною кісткою може погіршити стан. Седація сповільнює рухи. Повторні дози можуть пригнічувати дихання. **Налоксон** усуває седацію, але його дія може скінчитися раніше.
 
-**Stimulants** - Ephedrine, desoxyephedrine and epinephrine can keep a patient on their feet through pain. Combining them with opiates removes this advantage.
+**Стимулятори** — ефедрин, дезоксиедрин та адреналін допомагають пацієнтові стояти попри біль. У поєднанні з опіатами ця перевага зникає.
 
-**Emergency** - A stim pen suppresses pain for 15 seconds. The following crash keeps the patient down for 15 seconds. More doses will not extend the window.
+**Невідкладні** — стимуляторна ручка пригнічує біль на 15 секунд. Післядія залишає пацієнта лежати ще на 15 секунд. Додаткові дози не подовжать цей проміжок.
 
-**Severe trauma** keeps a patient unconscious until enough injuries have been treated. Stabilize the worst wounds first. Check blood volume and breathing. A patient who starts to stir may still need help to stand.
+**Важка травма** тримає пацієнта непритомним, поки не буде вилікувано достатньо ушкоджень. Спершу стабілізуй найгірші рани. Перевір об'єм крові й дихання. Пацієнтові, що починає приходити до тями, усе ще може бути потрібна допомога, щоб підвестися.
 
-The analyzer names the tier and the time left at the top of the wounds tab, with the sedation beside it. The patient feels a dose take hold and feels it wear off. Swallowed, a painkiller takes a few seconds to reach the blood; a pen works at once, and you can use one on yourself while you are down. The **analgesic pen** is the weak rung, the **opiate pen** the strong one, dosed to stay under the breathing line if you take one at a time.
+Угорі вкладки ран аналізатор указує рівень знеболення та час до його завершення, а також показує седацію. Пацієнт відчуває, коли доза починає й перестає діяти. Пероральне знеболювальне доходить до крові за кілька секунд; ручка діє відразу, і нею можна скористатися на собі, навіть лежачи. **Ручка з аналгетиком** — слабкий рівень, **ручка з опіатом** — сильний; доза розрахована так, щоб при одноразовому використанні не пригнічувати дихання.
   <Box>
     <GuideEntityEmbed Entity="WGWolfmedAnalgesicPill"/>
     <GuideEntityEmbed Entity="WGWolfmedOpiateChemistryBottle"/>
@@ -42,31 +42,31 @@ The analyzer names the tier and the time left at the top of the wounds tab, with
     <GuideEntityEmbed Entity="WGWolfmedNaloxonePen"/>
   </Box>
 
-## Biological Tissue
+## Біологічні тканини
 
-Every topical treats one kind of injury. Used on a part it cannot help, it refuses and says so - check the analyzer first.
+Кожен місцевий засіб лікує один тип ушкоджень. Якщо застосувати його до невідповідної частини тіла, він відмовиться й пояснить причину — спершу перевір аналізатор.
 
-**Bruise packs:** blunt trauma only. They do not close cuts or punctures and do not stop bleeding.
+**Пакет від забоїв:** лише тупі травми. Не закриває порізів чи проколів і не зупиняє кровотечу.
 
-**Ointment and regenerative mesh:** burns only - heat, cold, shock and caustic.
+**Мазь і регенеративна сітка:** лише опіки — від тепла, холоду, струму чи їдких речовин.
 
-**Gauze:** cuts and punctures, and reduces external bleeding.
+**Марля:** порізи й проколи; зменшує зовнішню кровотечу.
 
-**Medicated sutures:** cuts and punctures, and stop their bleeding. The quickest way to close a cut.
+**Медичні шви:** для порізів і проколів, зупиняють їхню кровотечу. Найшвидший спосіб закрити поріз.
 
-**Sutures:** the plain kind, in every medical vendor, the standard first aid kit, the brute kit and the medical and EMT belts, and printed at the medical techfab without research. They close cuts and punctures like the medicated kind, half as much a use and more slowly.
+**Шви:** звичайні шви є в кожному медичному автоматі, стандартній аптечці першої допомоги, аптечці від забоїв, медичних і парамедичних поясах. Їх можна друкувати на медичному техпринтері без досліджень. Вони закривають порізи й проколи, як медичні, але за одне використання дають удвічі менше й діють повільніше.
 
-**Makeshift sutures:** a metal rod and a cloth, crafted anywhere, make five. Slower and weaker again, and dirty: the wound they close is contaminated and keeps going bad under the stitches. Clean it with antiseptic afterwards, or close it again properly.
+**Саморобні шви:** з металевого стрижня й тканини будь-де можна виготовити п'ять штук. Вони ще повільніші й слабші, до того ж брудні: рана під ними інфікується. Після цього очисти її антисептиком або закрий належним чином.
 
-**Tourniquet:** stops bleeding on one limb entirely while applied, at the cost of that limb's use.
+**Турнікет:** повністю зупиняє кровотечу на одній кінцівці, поки накладений, але кінцівка не працює.
 
-**Makeshift tourniquet:** any jumpsuit torn into a strap from the crafting menu, a few seconds by hand; hold the one you mean to tear, or it takes the one you are wearing. It stops a limb the same way, takes longer to tie, and one hard hit on that limb knocks it loose and the bleeding starts again. Replace it with a real one when you can.
+**Саморобний турнікет:** розірви будь-який комбінезон на ремінь у меню крафту — це займає кілька секунд. Тримай саме той одяг, який хочеш розірвати, інакше буде пошкоджено вдягнений на тобі. Він так само зупиняє кровотечу на кінцівці, але довше накладається; сильний удар по ній зіб'є турнікет, і кровотеча відновиться. За першої нагоди заміни його звичайним.
 
-Removing damage barely closes the wound underneath it, and a bleeding wound never closes that way at all. Expect to finish the job with gauze, sutures or surgery.
+Усунення пошкоджень майже не закриває рану, а рана, що кровоточить, не закривається зовсім. Щоб завершити лікування, знадобляться марля, шви або операція.
 
-**Moderate wound:** external surgical treatment.
+**Помірна рана:** зовнішнє хірургічне лікування.
 
-**Severe wound:** treatment through an open incision.
+**Важка рана:** лікування через відкритий розріз.
   <Box>
     <GuideEntityEmbed Entity="Brutepack"/>
     <GuideEntityEmbed Entity="Ointment"/>
@@ -79,90 +79,90 @@ Removing damage barely closes the wound underneath it, and a bleeding wound neve
     <GuideEntityEmbed Entity="WGWolfmedMakeshiftTourniquet"/>
   </Box>
 
-## Embedded Objects
+## Сторонні предмети
 
-A lodged round or a fragment blocks everything else: while one is in the part, the wound will not close and the bleeding will not stop. Select the part on the targeting doll and use a hemostat on the patient to pull one object out; repeat until the analyzer stops listing them.
+Застрягла куля чи уламок заважає решті лікування: поки предмет лишається в частині тіла, рана не закриється й кровотеча не припиниться. Вибери частину на манекені прицілювання й скористайся затискачем на пацієнті, щоб витягти предмет; повторюй, доки аналізатор перестане їх показувати.
 
-Any sharp item - a knife, a scalpel, a glass shard - works as well, but takes longer, hurts, and leaves a fresh cut. Digging one out of your own limb is slower again.
+Підійде й будь-який гострий предмет — ніж, скальпель або скалка скла. Але це довше, болючіше й залишає новий поріз. Самостійно виколупати предмет із власної кінцівки ще повільніше.
   <Box>
     <GuideEntityEmbed Entity="Hemostat"/>
     <GuideEntityEmbed Entity="KitchenKnife"/>
   </Box>
 
-## Arterial Bleeding
+## Артеріальна кровотеча
 
-An arterial bleed is the one bleed a dressing will not fix. Gauze slows it, buying minutes rather than solving anything, and it will not take the wound's severity no matter how much you use. Clotting drugs are no better: tranexamic acid halves it at most.
+Артеріальну кровотечу не зупинить жодна пов'язка. Марля сповільнить її, вигравши кілька хвилин, але не усуне проблему й не зменшить важкість рани, скільки б її не накладали. Препарати для згортання не кращі: транексамова кислота сповільнює її щонайбільше вдвічі.
 
-On an arm, hand, leg or foot, put a tourniquet on first: that stops the flow outright while it is applied, and only then will sutures close the wound underneath. In the torso or the head there is nothing to tie around, so the patient goes straight to the table: the artery repair surgery clamps the vessel and then sutures it.
+Якщо пошкоджено руку, кисть, ногу чи стопу, спершу наклади турнікет: він цілком зупинить потік, поки надітий, і тоді можна зашити рану. На тулубі чи голові нічим перев'язати артерію, тож пацієнта одразу неси на операційний стіл: під час операції з відновлення артерії судину затискають, а потім зашивають.
 
-Cryoxadone in a chilled patient closes an arterial bleed too, in about a minute. The patient goes on losing blood until it is done.
+Кріоксадон в охолодженого пацієнта теж зупиняє артеріальну кровотечу приблизно за хвилину. До цього кров продовжує витікати.
 
-## Severed Tendons
+## Розірвані сухожилля
 
-A severed tendon is mechanical damage, not an open wound, and no topical reaches it. Open the limb and run the tendon repair surgery.
+Розірване сухожилля — механічне пошкодження, а не відкрита рана; місцевий засіб до нього не діє. Розкрий кінцівку й виконай операцію з відновлення сухожилля.
   <Box>
     <GuideEntityEmbed Entity="Tourniquet"/>
     <GuideEntityEmbed Entity="Hemostat"/>
   </Box>
 
-## Blunt Trauma
+## Тупа травма
 
-A bruise pack is the whole answer for an ordinary bruise and for a crush injury. The three complications a heavy hit leaves behind are not items at all.
+Звичайний забій і розчавлення лікуються пакетом від забоїв. Три ускладнення від сильного удару не лікуються предметами.
 
-A **dislocated joint** is set by hand. Select the limb on the targeting doll, alt-click the patient and choose **Relocate joint**. On yourself it takes far longer and hurts twice as much.
+**Вивих суглоба** вправляють вручну. Вибери кінцівку на манекені прицілювання, клацни пацієнта правою кнопкою з Alt і вибери **Вправити суглоб**. На собі це займає значно більше часу й удвічі болючіше.
 
-A **concussion** has no treatment. It fades on its own and four times faster while the patient sleeps or lies buckled in a medical bed; painkillers only hide what it hurts.
+**Струс мозку** лікуванню не піддається. Він минає сам, учетверо швидше, якщо пацієнт спить або пристебнутий до медичного ліжка; знеболювальні лише маскують біль.
 
-A **bruised organ** is separate from the bruising over it. Treat the wound with a bruise pack and read the organ's own condition off the analyzer - the organ surgeries are what restore it.
+**Забитий орган** — окрема проблема, не пов'язана із забоєм над ним. Лікуй рану пакетом від забоїв і перевір стан самого органа в аналізаторі: відновити його можна відповідною операцією.
 
-A crushing blow can also start **internal bleeding**, which no dressing reaches. It shows on the analyzer and comes out on the table.
+Сильний удар також може спричинити **внутрішню кровотечу**, до якої пов'язка не дістане. Аналізатор її покаже, а зупиняють її на операційному столі.
   <Box>
     <GuideEntityEmbed Entity="Brutepack"/>
     <GuideEntityEmbed Entity="Bonesetter"/>
   </Box>
 
-## Burns
+## Опіки
 
-Ointment and regenerative mesh handle ordinary burns, frostbite and the damage a chemical burn has already done. Three things they do not handle:
+Мазь і регенеративна сітка лікують звичайні опіки, обмороження та вже завдану хімічним опіком шкоду. Але вони не допоможуть у трьох випадках.
 
-A **chemical burn** keeps working while the acid is still on the skin. Rinse the patient - water from any source will do, including a spray bottle or an extinguisher - before you bother treating the damage, or it will come straight back.
+**Хімічний опік** продовжує діяти, поки кислота лишається на шкірі. Перш ніж лікувати пошкодження, промий пацієнта водою з будь-якого джерела, зокрема з пульверизатора чи вогнегасника, інакше опік одразу повернеться.
 
-**Charred tissue**, left when a burn reaches its critical stage, carries no damage type, so nothing in a medkit reaches it. Open the part, graft it with a skin graft, seal it.
+**Обвуглена тканина**, що лишається після опіку критичної важкості, не має типу пошкоджень, тому засоби з аптечки на неї не діють. Розкрий частину тіла, приший шкірний трансплантат і закрий рану.
 
-**Frostbite** numbs what it freezes. The patient will under-report a frozen limb; trust the analyzer.
+**Обмороження** німіє в замороженій ділянці. Пацієнт недооцінюватиме серйозність обмороження кінцівки — довіряй аналізатору.
 
-Skin grafts are in the burn kit and the surgical crate, come out of the medical vendor, and print on a medical lathe.
+Шкірні трансплантати є в аптечці від опіків і хірургічному ящику, продаються в медичному автоматі й друкуються на медичному верстаті.
   <Box>
     <GuideEntityEmbed Entity="RegenerativeMesh"/>
     <GuideEntityEmbed Entity="WGWolfmedSkinGraft"/>
   </Box>
 
-## Cauterisation
+## Припікання
 
-Heat seals bleeding. In a fight that means a laser closes wounds a knife would have left open; deliberately, it means holding something hot against a wound with the **Cauterise wound** verb. That works on a severed artery when nothing else is to hand, and costs a deep burn and a great deal of pain. Use it when the patient is losing blood faster than they can reach a table.
+Тепло запечатує кровотечу. У бою це означає, що лазер закриває рани, які ніж лишив би відкритими. Навмисно це робиться так: приклади до рани щось гаряче й скористайся дією **Припекти рану**. Так можна впоратися з перерізаною артерією, коли під рукою немає нічого іншого, але це спричиняє глибокий опік і сильний біль. Користуйся методом, якщо пацієнт втрачає кров швидше, ніж його можна доправити до операційного столу.
   <Box>
     <GuideEntityEmbed Entity="Welder"/>
   </Box>
 
-## Medicine
+## Ліки
 
-Healing reagents distribute their effect among damaged biological parts. Damage and wounds remain separate: medicine that removes damage does not necessarily close a wound. Clotting drugs - tranexamic acid, and bicaridine and inaprovaline a little - slow every open bleed and stop the lesser ones without closing the wound, and never take a dressing off.
+Лікувальні реагенти розподіляють дію між пошкодженими частинами тіла. Пошкодження й рани — різні речі: ліки, що усувають пошкодження, не обов'язково закривають рану. Препарати для згортання — транексамова кислота, а також трохи бікадрина й інапроваліну — сповільнюють усі відкриті кровотечі та зупиняють легші, але не закривають рану й ніколи не знімають пов'язку.
 
-A ladder of painkillers suppresses pain by increasing amounts: ibuprofen, ketorolac, tramadol, and oxycodone, from mildest to strongest. Cognac, bicaridine, and desoxyephedrine also carry a lesser pain-suppressing effect alongside their other uses.
+Знеболювальні пригнічують біль зростаючою мірою: від найслабшого до найсильнішого — ібупрофен, кеторолак, трамадол і оксикодон. Коньяк, бікадрин і дезоксиедрин також трохи знеболюють, паралельно виконуючи інші функції.
   <Box>
     <GuideEntityEmbed Entity="ChemDispenser"/>
     <GuideEntityEmbed Entity="Syringe"/>
   </Box>
 
-## Fractures
+## Переломи
 
-Bones break from blunt force. A single solid hit can crack one, and repeated blows to the same limb break it far sooner than the first hit alone would have.
+Кістки ламаються від тупої сили. Для тріщини може вистачити одного сильного удару, а повторні удари по тій самій кінцівці ламають її набагато швидше.
 
-A fracture is mended in two steps: a bonesetter reduces it, then bone gel mends it, both through an open incision. A **bone knitter**, printed after Advanced Treatment research, does both steps and skin grafts, half as fast again. Osteogen knits a simple break without surgery, and stasizium knits any of them.
+Перелом лікують у два етапи: кістковправлювач вправляє кістку, а потім кістковий гель зрощує її — обидва етапи виконуються через відкритий розріз. **Кісткозрощувач**, доступний для друку після дослідження просунутого лікування, виконує обидва етапи й накладає шкірні трансплантати, але працює ще вдвічі повільніше. Остеоген зрощує простий перелом без операції, а стазізіум — будь-який.
 
-Away from a table, a **splint** does the first step on its own. Select the broken limb on the targeting doll and use the splint on the patient; on yourself it takes two and a half times as long. The break goes to **set**, which is a quarter of the movement and manipulation penalty, and the analyzer says so. It is not a cure: the bone is still broken, it still needs gel or a bone-knitting reagent, and a fresh hard blow to the same limb undoes the splint. Splints only go around arms, hands, legs and feet; a broken rib or skull is surgical.
+Не на операційному столі **шина** самостійно виконує перший етап. Вибери зламану кінцівку на манекені прицілювання й застосуй шину до пацієнта; на собі це займає у 2,5 раза довше. Перелом переходить у стан **вправленого** — штраф до руху й роботи руками зменшується до чверті, про що повідомить аналізатор. Це не лікування: кістка все ще зламана, їй потрібен гель або реагент для зрощення, а новий сильний удар по ній знівелює дію шини. Шини накладаються лише на руки, кисті, ноги й стопи; зламане ребро чи череп потребує операції.
 
-Splints are in the brute kit and the medical vendor. An **improvised splint** - two metal rods and two cloth, crafted anywhere - does the same job more slowly.
+Шини є в аптечці від забоїв і медичному автоматі. **Саморобна шина** — дві металеві жердини й дві тканини, які можна скрафтити будь-де, — робить те саме повільніше.
   <Box>
     <GuideEntityEmbed Entity="WGWolfmedSplint"/>
     <GuideEntityEmbed Entity="WGWolfmedSplintImprovised"/>
@@ -170,60 +170,60 @@ Splints are in the brute kit and the medical vendor. An **improvised splint** - 
     <GuideEntityEmbed Entity="BoneGel"/>
   </Box>
 
-## Infection
+## Інфекція
 
-An open wound that nobody treats becomes infected once it has a reason to: it is open to the air outside a sealed suit, something dirty went into it, or it is dirty by nature (a bite, an open abdomen, a round or shrapnel left inside, dead tissue). Under a sealed hardsuit or EVA suit a clean cut holds, and a minor wound never goes bad from the air alone; a minor bite, a round left in or a dirty tool still can. How fast depends on the wound: a clean cut is the baseline, a bullet hole, a bite or an open stump are far worse, and anything a knife has been dug around in is worse again. The analyzer reports the stage per part.
+Відкрита рана без лікування інфікується, якщо для цього є причина: вона відкрита для повітря поза герметичним костюмом, у неї потрапило щось брудне або вона забруднена від природи — укус, відкрита черевна порожнина, куля чи уламок усередині, мертва тканина. Чистий поріз під герметичним скафандром чи костюмом для виходу у відкритий космос не інфікується; дрібна рана не інфікується лише від повітря, але дрібний укус, сторонній предмет чи брудний інструмент можуть це спричинити. Швидкість залежить від рани: чистий поріз — за базовою швидкістю, кульовий отвір, укус чи відкрита кукса інфікуються значно швидше, а рана, в якій порпалися ножем, — ще швидше. Аналізатор показує стадію окремо для кожної частини тіла.
 
-**Local** is the wound itself going bad: it hurts, and it keeps reopening faster than a dressing closes it. **Spreading** has left the wound: the part itself is infected and the infection travels part by part towards the chest; the fever and everything else systemic wait until it gets there (the analyzer's **tissue** line on each card). **Sepsis** starts once it reaches the chest or the head; it is systemic, shows on the patient's own alerts, and kills if it is left alone. Its late stage, **septic shock**, puts the patient out; the organ failure that follows is what does the killing.
+**Місцева інфекція** розвивається в самій рані: вона болить і відкривається швидше, ніж закривається пов'язкою. **Поширення** виходить за межі рани: інфікується сама частина тіла, а інфекція поширюється від частини до частини в напрямку грудей. Гарячка й інші системні симптоми починаються лише після її досягнення (це рядок **тканини** на кожній картці аналізатора). **Сепсис** починається, коли інфекція доходить до грудей чи голови; він системний, з'являється в особистих сповіщеннях пацієнта й убиває без лікування. Пізня стадія — **септичний шок** — вимикає пацієнта; смерть спричиняє подальша відмова органів.
 
-Prevention is most of the work, and it is cheap. Dressing a wound early cuts its infection rate to a seventh; suturing or cauterising it stops the clock outright, except with a makeshift suture, which is what dirtied it. Antiseptic - ethanol, bleach or spaceacillin applied to the skin, which in practice means sprayed or splashed on the patient; the medical vendor sells an antiseptic spray for it - cleans an open wound and lets a local infection drain away over the next minute. None of that reaches an infection that has already spread.
+Найважливіше — недороге запобігання. Якщо рано накласти пов'язку, швидкість інфікування знизиться до сьомої частини; шви чи припікання зупинять цей процес, крім випадку із саморобним швом, який і забруднив рану. Антисептик — етанол, відбілювач або спацилін, нанесений на шкіру, тобто розпилений чи вилитий на пацієнта (у медичному автоматі для цього є антисептичний спрей), — очищує відкриту рану, і місцева інфекція поступово зникає протягом наступної хвилини. Такі засоби не діють на інфекцію, що вже поширилася.
 
-Once it has, the answer is **spaceacillin** in the bloodstream. It clears contamination in every wound and every infected part at once and pulls sepsis back; a large dose is poisonous, so treat and stop.
+Якщо інфекція вже поширилась, потрібен **спацилін** у крові. Він водночас очищує від забруднення всі рани й інфіковані частини тіла та зупиняє сепсис. Велика доза отруйна, тож введи препарат і зупинись.
 
-Bottles come out of the medical vendor and the medical supplies crate. Chemistry can also make it from cryptobiolin and inaprovaline in equal parts.
+Пляшки можна взяти в медичному автоматі й ящику медичних припасів. У хімічній лабораторії його також виготовляють із рівних частин криптобіоліну й інапроваліну.
   <Box>
     <GuideEntityEmbed Entity="Gauze"/>
     <GuideEntityEmbed Entity="WGSpaceacillinChemistryBottle"/>
     <GuideEntityEmbed Entity="Syringe"/>
   </Box>
 
-## Necrosis
+## Некроз
 
-Tissue dies when the blood stops reaching it. Three ways that happens:
+Тканина відмирає, коли до неї перестає надходити кров. Це трапляється трьома способами.
 
-A **tourniquet** is a ten-minute solution. Get the patient to a table and suture what is under it, or use the **Loosen tourniquet** verb and accept the bleeding, because the limb will not survive being forgotten. The analyzer flags the part as soon as the clock starts, and the patient feels the limb go cold before the end.
+**Турнікет** — тимчасовий засіб на десять хвилин. Доправ пацієнта до операційного столу й заший рану під ним або скористайся дією **Послабити турнікет** і змирися з кровотечею, бо кінцівка не переживе, якщо про неї забути. Аналізатор позначить частину тіла одразу після запуску таймера, а перед кінцем пацієнт відчує, що кінцівка холоне.
 
-A limb frozen through or burned to charring is already dying, and the clock runs whether or not anyone notices.
+Кінцівка, проморожена наскрізь або обвуглена опіком, уже відмирає; таймер іде, навіть якщо ніхто не помічає.
 
-A **severed limb** keeps for five minutes. Put it back after that and it goes back on dead.
+**Відрубана кінцівка** зберігається п'ять хвилин. Якщо приєднати її пізніше, вона приросте мертвою.
 
-Dead tissue does not heal. No reagent or topical reaches it, the limb works badly, and it keeps the patient septic for as long as it is there. A dead limb is amputated and replaced. A dead chest or head cannot come off: open it and do the **Remove Necrotic Flesh** surgery: a scalpel, a skin graft and then a cautery. Give spaceacillin after either.
+Мертва тканина не загоюється. До неї не діють реагенти й місцеві засоби, кінцівка погано працює, а пацієнт лишається в стані сепсису, доки її не видалити. Мертву кінцівку ампутують і замінюють. Мертві груди чи голову не від'єднати: розкрий їх і виконай операцію **Видалити некротичну тканину** — скальпель, шкірний трансплантат, а потім припалювання. Після будь-якого з цих втручань введи спацилін.
   <Box>
     <GuideEntityEmbed Entity="Tourniquet"/>
     <GuideEntityEmbed Entity="Saw"/>
   </Box>
 
-## Evisceration
+## Евісцерація
 
-A torso does not come off. Damage past its structural limit has nowhere else to go, so a heavy cut - or a blast - on a torso that is already ruined tears it open instead. The abdomen is laid open, the organs it held are on the deck around the patient, and the wound will not clot, will not close and refuses every topical in the kit.
+Тулуб не можна від'єднати. Коли пошкодження перевищують його структурну межу, їм нікуди більше подітися, і сильний поріз чи вибух розриває вже зруйнований тулуб. Живіт розкрито, органи опинилися на підлозі навколо пацієнта, а рана не згортається, не закривається й не піддається жодному місцевому засобу з аптечки.
 
-It is visible through clothing and from across the room, so you will not need the analyzer to find it.
+Це видно крізь одяг і з іншого кінця кімнати, тож аналізатор не знадобиться, щоб помітити рану.
 
-1. **Pack it.** Gauze slows the bleeding. It will not stop it and it will not close anything.
+1. **Затамуй кров.** Марля сповільнить кровотечу, але не зупинить її й нічого не закриє.
 
-2. **Keep the blood going in.** Nothing in the book empties a patient faster.
+2. **Підтримуй об'єм крові.** Жодна інша проблема не спустошує пацієнта швидше.
 
-3. **Gather the organs** off the floor, or fetch replacements from a freezer.
+3. **Збери органи** з підлоги або принеси заміну з морозильника.
 
-4. **Put each one back** with its own insertion surgery. The belly is already open, so there is no incision to cut and no skin to retract - the organ surgeries are simply there.
+4. **Поверни кожен орган** окремою операцією встановлення. Живіт уже відкритий, тому не треба робити розріз і відтягувати шкіру — можна одразу встановлювати органи.
 
-5. **Run Close Evisceration.** A hemostat clamps the torn vessels, then a cautery closes the abdomen. Nothing closes while the vessels are still running, which is why the clamp is first.
+5. **Виконай операцію «Закрити евісцерацію».** Затискач перетискає розірвані судини, після чого припалювач закриває живіт. Поки судини кровоточать, рана не закриється, тому затискач накладають першим.
 
-6. **Aftercare.** What is left is an ordinary cut, sutured shut. Clean it with antiseptic and follow up with antibiotics: an open abdomen is the dirtiest wound in the game.
+6. **Подальше лікування.** Залишається звичайний поріз, який треба зашити. Очисти його антисептиком і дай антибіотики: відкрита черевна порожнина — найбрудніша рана в грі.
 
-You can close the patient with organs still missing, and sometimes you should - a closed patient who needs a transplant is in far better shape than an open one who does not. Holding something hot against the wound stops the bleeding without closing it, which is the field answer when there is no table.
+Можна закрити пацієнта, навіть якщо бракує органів; іноді це варто зробити — закритий пацієнт, якому потрібна трансплантація, у набагато кращому стані, ніж відкритий, якому вона не потрібна. Якщо прикласти до рани щось гаряче, кровотеча припиниться, але рана не закриється; так роблять у полі, коли операційного столу немає.
 
-A chassis tears the same way and is called a **torn chassis**: the torso plating peels back, the components inside it end up on the deck, and what runs out is hydraulic fluid. Put the components back with their own insertion surgery, then run **Weld Chassis Breach** - a wrench seats the torn plating and a welder runs the seam. That leaves the ordinary hole in the casing, which a welder closes normally.
+Корпус кіборга розривається так само; це називається **розривом корпусу**: броня тулуба відгинається, внутрішні компоненти падають на підлогу, а витікає гідравлічна рідина. Поверни компоненти відповідними операціями встановлення, а потім виконай **Зварити пролом корпусу**: гайковий ключ установлює розірвану броню на місце, а зварювач запаює шов. Після цього лишиться звичайний отвір у корпусі, який можна закрити зварювачем.
   <Box>
     <GuideEntityEmbed Entity="Gauze"/>
     <GuideEntityEmbed Entity="Hemostat"/>
@@ -232,25 +232,25 @@ A chassis tears the same way and is called a **torn chassis**: the torso plating
     <GuideEntityEmbed Entity="Welder"/>
   </Box>
 
-## Mechanical Repair
+## Ремонт механізмів
 
-An IPC and a cybernetic limb are not treated, they are repaired. No medicine, topical or reagent reaches them at all; what does is a tool, and which tool depends on the finding.
+Кіборгів та кібернетичні кінцівки не лікують — їх ремонтують. Жодні ліки, місцеві засоби чи реагенти на них не діють; потрібен інструмент, вибір якого залежить від пошкодження.
 
-A **dent** is blunt force on something that does not bruise. A welder takes it out, and so does a plain **wrench**, which needs no fuel and does nothing else.
+**Вм'ятину** спричиняє тупий удар по тому, що не може отримати забій. Її усуне зварювач або звичайний **гайковий ключ**, якому не потрібне пальне й який нічого більше не робить.
 
-A **chassis breach** is the mechanical bleed: coolant and hydraulic fluid running out of a hole. It never clots, so it runs until a welder seals it. A breach opened by a round or by shrapnel keeps the object, and nothing - welder included - closes it until that has been pulled out with a hemostat or tweezers. What leaks is hydraulic fluid, which does not burn, so a lit welder in the puddle is safe. A **hydraulic fluid pack** puts it back, used on the chassis or loaded into an autodoc; oil is not what a chassis runs on, and neither will use it.
+**Пролом корпусу** — механічна кровотеча: з отвору витікають охолоджувач і гідравлічна рідина. Вона не згортається, тож витік триватиме, доки зварювач не закриє пролом. Якщо в корпусі застрягли куля чи уламок, його треба спершу витягнути затискачем або пінцетом — до цього не допоможе навіть зварювач. Витікає гідравлічна рідина, яка не горить, тож запалений зварювач безпечний біля калюжі. **Пакет гідравлічної рідини** можна використати на корпусі чи завантажити в автодок; корпуси працюють не на оливі, тож вона їм не підходить.
 
-A **short circuit** locks the frame up for a moment and throws sparks each time it lands. A **cable coil** repairs it.
+**Коротке замикання** щоразу на мить блокує раму й сипле іскрами. Його ремонтує **кабельна котушка**.
 
-**Servo damage** is the mechanical severed tendon: a cut actuator that leaves the limb slow or lame. Welding the panel shut does nothing for it - it takes a cable coil, because the wiring behind the panel is what has to be replaced. Lie down and run **Replace Damaged Servo** with the coil in hand; nothing has to be cut open, so a synth can do it alone.
+**Пошкодження сервопривода** — механічний аналог розірваного сухожилля: обрізаний привод сповільнює кінцівку або спричиняє кульгавість. Закрити панель зварюванням недостатньо — потрібна кабельна котушка, бо слід замінити проводку за панеллю. Ляж і виконай операцію **Замінити пошкоджений сервопривід**, тримаючи котушку в руці. Розрізати нічого не треба, тож синт може зробити це сам.
 
-**Cold and acid damage** on a chassis is welded out like a dent.
+**Пошкодження холодом і кислотою** на корпусі зварюються так само, як вм'ятина.
 
-**Damaged optics** come from welding without eye protection and from bright flashes: the view blurs, and the eyes show as damaged on an analyzer. A **sheet of glass** used on the chassis replaces the lenses; the Heal Eyes surgery does it too.
+**Пошкодження оптики** виникає, якщо зварювати без захисту очей або дивитися на яскраві спалахи: зір затуманюється, а аналізатор показує пошкодження очей. **Лист скла** на корпусі замінить лінзи; те саме можна зробити операцією «Залікувати очі».
 
-**Overheating** is the one injury whose treatment is time. No tool reaches it. The part sheds heat on its own, faster in a cold room or under anything cold, and fastest of all if the patient is hosed down with water or an extinguisher.
+**Перегрівання** — єдине пошкодження, для лікування якого потрібен час. Жоден інструмент не допоможе. Частина тіла охолоджується сама, швидше в холодній кімнаті чи під дією чогось холодного, а найшвидше — якщо облити пацієнта водою чи вогнегасником.
 
-A chassis cannot become infected, cannot go septic and cannot become necrotic. A tourniquet on a cybernetic limb is a bleeding control measure and nothing more.
+Корпус не може інфікуватися, отримати сепсис чи некроз. Турнікет на кібернетичній кінцівці лише зупиняє кровотечу.
   <Box>
     <GuideEntityEmbed Entity="Welder"/>
     <GuideEntityEmbed Entity="Wrench"/>
@@ -259,34 +259,33 @@ A chassis cannot become infected, cannot go septic and cannot become necrotic. A
     <GuideEntityEmbed Entity="FireExtinguisher"/>
   </Box>
 
-## Death and Revival
+## Смерть і реанімація
 
-Damage totals no longer kill anybody with a body. Two things do: the heart stopping, and the brain running out of oxygen behind it.
+Загальна сума пошкоджень більше не вбиває істоту з тілом. Є лише дві причини смерті: зупинка серця та брак кисню в мозку.
 
-**Cardiac arrest** is the heart stopping. The analyzer says CARDIAC ARREST and **pulse: none**, the bleeding drops to a trickle because there is no pressure behind it, and the heartbeat you can hear in your own ears goes flat. It comes from a destroyed or missing heart, from blood under 30%, from a brain that is already out of oxygen, from a pain shock on somebody who has already bled out, and from a big enough electric shock.
+**Зупинка серця** — це припинення його роботи. Аналізатор показує «ЗУПИНКА СЕРЦЯ» й **пульс: відсутній**, кровотеча слабшає до цівки через брак тиску, а серцебиття, яке чути у власних вухах, зникає. Причиною може бути знищене або відсутнє серце, рівень крові нижче 30%, уже позбавлений кисню мозок, больовий шок після втрати всієї крові чи досить сильний електричний розряд.
 
-An organ shot or burned to nothing is **failed**. It stays where it is and does nothing until it is healed: open the ribcage and heal it in place, no spare needed. A failed heart is an arrest that will not end until it is healed.
+Орган, знищений пострілом або спалений до кінця, **відмовляє**. Він лишається на місці й не працює, доки його не вилікувати: розкрий грудну клітку й віднови його на місці — запасний не потрібен. Відмовлене серце не дозволить завершити зупинку серця, поки його не вилікувати.
 
-The medical HUD shows **Dying** with a purple flatline as soon as the heart stops. The patient may stay conscious for up to 20 seconds. Some causes bring them down immediately. Once they collapse, they can look dead to the naked eye. Check the analyzer and start care immediately. The grey skull means **Dead**.
+Щойно серце зупиняється, медичний інтерфейс показує **При смерті** з фіолетовою лінією без пульсу. Пацієнт може залишатися при тямі до 20 секунд, хоча деякі причини одразу його звалюють. Після падіння він може здаватися мертвим; перевір аналізатор і негайно починай допомогу. Сірий череп означає **Мертвий**.
 
-**Brain oxygenation** is the clock. It drains fastest with the heart stopped - about three minutes from full to empty - more slowly when the patient simply is not breathing, more slowly still on low blood. Below 40% the brain organ itself starts dying, and organ damage does not heal. The analyzer reads out **brain activity** and, while the clock is running, an estimate of how long is left.
+**Насичення мозку киснем** визначає час. Найшвидше воно падає, коли серце зупинилося: від повного до нуля приблизно за три хвилини. Повільніше — коли пацієнт просто не дихає, ще повільніше — за низького рівня крові. Нижче 40% сам мозок починає відмирати, а пошкодження органів не зцілюються. Аналізатор показує **активність мозку** та, поки таймер іде, приблизний час, що лишився.
 
-What buys time: **CPR** holds an arrested brain at the damage line for as long as somebody keeps it up, brings it back up to that line if it had already dropped under, and stands in for breathing; it never restarts a heart and it never revives anybody. **Cold** halves the drain below 30 C and all but stops it at cryogenic temperatures - a body on the way to a cryopod has far longer than one on a warm floor. **Epinephrine** and the other stimulants slow it too.
+Що дає час: **серцево-легенева реанімація** утримує мозок без серцебиття на порозі пошкодження, поки її не припинити; якщо рівень уже нижчий, повертає його до цього порога й замінює дихання. Вона ніколи не запускає серце й не повертає до життя. **Холод** удвічі сповільнює втрату кисню за температури нижче 30 °C і майже зупиняє її за кріогенних температур — тіло, яке везуть до кріокапсули, має набагато більше часу, ніж те, що лежить на теплому столі. **Адреналін** та інші стимулятори також сповільнюють цей процес.
 
-**Defibrillation** is the way back. It needs a brain in the head and blood above 40%. The chance falls with the oxygenation, so a shock in the first minute almost always takes and a shock after five minutes usually does not - but a failed shock costs nothing except the time, so keep going.
+**Дефібриляція** повертає пацієнта до життя. Для цього потрібні мозок у голові та рівень крові понад 40%. Шанс успіху падає разом із насиченням мозку киснем, тому розряд у першу хвилину майже завжди спрацьовує, а після п'яти хвилин — зазвичай ні. Але невдалий розряд нічого не коштує, крім часу, тож продовжуй спроби.
 
-**Brain death** is when the brain organ reaches zero: the patient is dead, with a body and a ghost like any other death. The way back is the same defibrillator, once the blood is up, and it never refuses a destroyed brain. The patient comes back with **major brain damage**: blurred sight, slurred and stuttering speech and a grip that lets go, for as long as the brain stays damaged. Open the head and **repair the brain** to clear it; a repaired brain then carries the trauma for about ten minutes, and the analyzer says so.
+**Смерть мозку** настає, коли орган мозку досягає нуля: пацієнт мертвий, має тіло й привида, як за будь-якої смерті. Відновити його можна тим самим дефібрилятором після поповнення крові; знищений мозок теж не завадить. Пацієнт повернеться з **важким пошкодженням мозку**: затуманений зір, невиразна й затинальна мова, хватка, що не втримує предмети, — аж поки мозок не загоїться. Розкрий голову й виконай операцію **Відновити мозок**, щоб усунути ці наслідки. Приблизно десять хвилин відновлений мозок ще зберігає травму — аналізатор це покаже.
 
-A brain that is hurt but still working can also be brought back without a knife: **mannitol** restores it a little with every dose. A **slime** keeps its brain in its chest, where it is the core: aim at the torso, open the ribcage, and the same two surgeries are there as **Heal Slime Core** and **Repair Slime Core**. The pod's neuro disk does both.
+Мозок можна відновити й без скальпеля, якщо він травмований, але все ще працює: **манітол** трохи відновлює його кожною дозою. У **слизуна** мозок у грудях і є ядром: спрямуйся на тулуб, розкрий грудну клітку, і з'являться відповідні операції — **Залікувати ядро слизуна** та **Відновити ядро слизуна**. Нейродиск автодока виконує обидві.
 
-Nothing Wolfmed does makes a body permanently unrevivable. **Rot** is still the one hard stop, so get a corpse cold.
+Жоден засіб Wolfmed не робить тіло безповоротно непридатним до реанімації. Єдина остаточна перешкода — **розкладання**, тож охолоди труп.
   <Box>
     <GuideEntityEmbed Entity="Defibrillator"/>
     <GuideReagentEmbed Reagent="Saline"/>
     <GuideEntityEmbed Entity="Hemostat"/>
   </Box>
 
-**IPCs and Synths** need a working pump and hydraulic fluid. If circulation fails, the core starts to burn out. Repair the pump, stop leaks and refill the chassis. A sensor overload can clear on its own. Structural failure needs repairs. See [Synths and You](WGSynthsAndYou) for the tools and the difference between a reboot and a restart after core repair.
+**Кіборгам і синтам** потрібні справний насос і гідравлічна рідина. Якщо циркуляція припиниться, ядро почне перегорати. Полагодь насос, усунь витоки й поповни рідину в корпусі. Перевантаження сенсорів може минути саме. Структурне пошкодження потребує ремонту. Про інструменти й різницю між перезавантаженням і перезапуском після ремонту ядра дивись [Синти й ти](WGSynthsAndYou).
 
-**IPC core repair**. A destroyed positronic core means the IPC is dead. Unbolt the housing in the torso with a wrench, re-flash the core with a multitool and weld the housing shut. Then use the **restart button**. The button checks what the chassis needs to run: a head, a core, a pump and a charged cell, and it says which is missing. A repaired core carries no trauma; the chassis reads CORE RESTORED for a while.
-
+**Ремонт ядра кіборга.** Знищене позитронне ядро означає смерть кіборга. Відкрути корпус у тулубі гайковим ключем, перепроший ядро мультитулом і заварюй корпус. Потім скористайся **кнопкою перезапуску**. Вона перевірить, що потрібно для запуску: голова, ядро, насос і заряджена батарея — та вкаже, чого бракує. Відремонтоване ядро не має травм; деякий час корпус показуватиме «ЯДРО ВІДНОВЛЕНО».

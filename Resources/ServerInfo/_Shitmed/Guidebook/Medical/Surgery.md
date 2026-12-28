@@ -1,38 +1,39 @@
-# Surgery
-Your usual weekly activity. By performing surgical operations on your patients, you can heal wounds, remove or add body parts, organs, and more.
+# Хірургія
 
-## The Basics
-To start surgery your patient needs to be laying down, and ideally sedated.
+Звична щотижнева справа. Хірургічними операціями можна загоювати рани пацієнтів, видаляти чи додавати частини тіла, органи тощо.
 
-If they are not sedated, they will be in a lot of pain, which decreases their mood, and will make surgical wounds worse.
+## Основи
 
-<Box>
-<GuideEntityEmbed Entity="NitrousOxideTank" Caption="nitrous oxide"/>
-<GuideEntityEmbed Entity="ClothingMaskBreathMedical" Caption="any breathing tool"/>
-</Box>
+Щоб почати операцію, пацієнт має лежати; бажано, щоб він був під седацією.
 
-You also need to wear protective gear such as a mask and gloves to prevent harming the patient due to contamination.
+Без седації пацієнтові буде дуже боляче: погіршиться настрій, а хірургічні рани стануть важчими.
 
 <Box>
-<GuideEntityEmbed Entity="ClothingMaskSterile" Caption="any mask"/>
-<GuideEntityEmbed Entity="ClothingHandsGlovesNitrile" Caption="any gloves"/>
+<GuideEntityEmbed Entity="NitrousOxideTank" Caption="закис азоту"/>
+<GuideEntityEmbed Entity="ClothingMaskBreathMedical" Caption="будь-який дихальний пристрій"/>
 </Box>
 
-## Getting Started
-
-To engage in surgery, you'll need a set of surgical tools.
+Також вдягни захисне спорядження, наприклад маску й рукавички, щоб не забруднити пацієнта.
 
 <Box>
-<GuideEntityEmbed Entity="Scalpel" Caption="scalpel"/>
-<GuideEntityEmbed Entity="Retractor" Caption="retractor"/>
-<GuideEntityEmbed Entity="Hemostat" Caption="hemostat"/>
-<GuideEntityEmbed Entity="Drill" Caption="drill"/>
+<GuideEntityEmbed Entity="ClothingMaskSterile" Caption="будь-яка маска"/>
+<GuideEntityEmbed Entity="ClothingHandsGlovesNitrile" Caption="будь-які рукавички"/>
+</Box>
+
+## Початок роботи
+
+Для операції потрібен набір хірургічних інструментів.
+
+<Box>
+<GuideEntityEmbed Entity="Scalpel" Caption="скальпель"/>
+<GuideEntityEmbed Entity="Retractor" Caption="розширювач"/>
+<GuideEntityEmbed Entity="Hemostat" Caption="затискач"/>
+<GuideEntityEmbed Entity="Drill" Caption="дриль"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="Saw" Caption="saw"/>
-<GuideEntityEmbed Entity="Cautery" Caption="cautery"/>
-<GuideEntityEmbed Entity="BoneGel" Caption="bone gel"/>
+<GuideEntityEmbed Entity="Saw" Caption="пилка"/>
+<GuideEntityEmbed Entity="Cautery" Caption="припалювач"/>
+<GuideEntityEmbed Entity="BoneGel" Caption="кістковий гель"/>
 </Box>
 
-Once you've got tools in hand, interact with your patient to begin surgery. You'll be able to choose which part you want to operate on.
-
+Коли матимеш інструменти, взаємодій із пацієнтом, щоб почати операцію. Ти зможеш вибрати частину тіла для втручання.

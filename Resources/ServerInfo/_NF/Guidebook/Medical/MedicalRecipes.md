@@ -1,6 +1,5 @@
-## Medical Recipe List
+## Перелік медичних рецептів
 
-This list is auto-generated and contains all known recipes for the medical assembler.
+Цей автоматично згенерований список містить усі відомі рецепти медичного асемблера.
 
 <GuideMedicalGroupEmbed/>
-

@@ -1,49 +1,46 @@
-# Organ Manipulation
-These surgeries allow you to remove or replace organs from a patient for healthy ones. Which can help treat conditions on their bodies.
+# Пересадка органів
+Ці операції дають змогу видаляти органи пацієнта й замінювати їх здоровими, щоб лікувати різні стани.
 
-## Anatomy
-Normally a body has the following organs:
-
-<Box>
-<GuideEntityEmbed Entity="OrganHumanBrain" Caption="brain"/>
-<GuideEntityEmbed Entity="OrganHumanEyes" Caption="eyes"/>
-<GuideEntityEmbed Entity="OrganHumanHeart" Caption="heart"/>
-</Box>
-<Box>
-<GuideEntityEmbed Entity="OrganHumanKidneys" Caption="kidneys"/>
-<GuideEntityEmbed Entity="OrganHumanLiver" Caption="liver"/>
-<GuideEntityEmbed Entity="OrganHumanLungs" Caption="lungs"/>
-<GuideEntityEmbed Entity="OrganHumanStomach" Caption="stomach"/>
-</Box>
-
-Certain species might have more or less organs, such as Diona having a combined organ that serves multiple functions, but this is the rough outline of what you'll see.
-To remove an organ, you'll need to apply the respective Organ Removal surgery on it, which will then remove it without harming the patient.
-
-However if you want to transplant an organ, you'll need to apply the respective Organ Transplant surgery where it originally was.
-
-## What does each organ transplant do?
-
-- Transplanting a [color=#a4885c]brain[/color] will allow the patient to take over another body. An excellent alternative to cloning if you can afford to spare another body.
-- Transplanting a [color=#a4885c]liver[/color] will cure severe poisoning from a patient's body.
-- Transplanting [color=#a4885c]lungs[/color] will help cure patients from severe asphyxiation.
-- Transplanting a [color=#a4885c]heart[/color] will cure a patient's body of rot and decay.
-- Transplanting [color=#a4885c]eyes[/color] will allow the patient to see again, and heal any eye damage.
-
-## Where do I get more organs?
-
-Normally when your patients come in needing new organs, they'll need to get a new one, as their old ones will be either missing, or damaged beyond repair.
-For this you can use the Medical Biofabricator with some Biomass. Which can manufacture Biosynthetic organs for all species.
+## Анатомія
+Зазвичай тіло має такі органи:
 
 <Box>
-<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="medical biofabricator"/>
-<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="biofabricator board"/>
-<GuideEntityEmbed Entity="MaterialBiomass" Caption="biomass"/>
+<GuideEntityEmbed Entity="OrganHumanBrain" Caption="мозок"/>
+<GuideEntityEmbed Entity="OrganHumanEyes" Caption="очі"/>
+<GuideEntityEmbed Entity="OrganHumanHeart" Caption="серце"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="OrganHumanKidneys" Caption="нирки"/>
+<GuideEntityEmbed Entity="OrganHumanLiver" Caption="печінка"/>
+<GuideEntityEmbed Entity="OrganHumanLungs" Caption="легені"/>
+<GuideEntityEmbed Entity="OrganHumanStomach" Caption="шлунок"/>
 </Box>
 
-By default, every Chief Medical Officer has access to a Medical Biofabricator board in their locker. A circuit imprinter prints more once Industrial Medicine is researched.
+У деяких видів органів може бути більше чи менше: наприклад, Діона має об'єднаний орган, що виконує кілька функцій. Але це загальна схема. Щоб видалити орган, застосуй до нього відповідну операцію видалення органа — вона не зашкодить пацієнтові.
 
-## Why didn't the organ transplant
-## do anything?
+Щоб пересадити орган, застосуй відповідну операцію трансплантації там, де він був розташований.
 
-Your patient's body rejected the organ as it is in a bad shape, try using a fresh organ from a donor, or getting a new one from the Medical Biofabricator.
+## Що дає пересадка кожного органа?
 
+- Пересаджений [color=#a4885c]мозок[/color] дасть пацієнтові змогу перейти в інше тіло. Це чудова альтернатива клонуванню, якщо є зайве тіло.
+- Пересаджена [color=#a4885c]печінка[/color] вилікує сильне отруєння в тілі пацієнта.
+- Пересаджені [color=#a4885c]легені[/color] допоможуть вилікувати важку асфіксію.
+- Пересаджене [color=#a4885c]серце[/color] вилікує гниття й розклад тіла пацієнта.
+- Пересаджені [color=#a4885c]очі[/color] повернуть пацієнтові зір і загоять пошкодження очей.
+
+## Де взяти нові органи?
+
+Якщо пацієнтові потрібні нові органи, старі зазвичай відсутні або пошкоджені без можливості відновлення. Виготовляй біосинтетичні органи для всіх видів за допомогою медичного біофабрикатора й біомаси.
+
+<Box>
+<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="медичний біофабрикатор"/>
+<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="плата біофабрикатора"/>
+<GuideEntityEmbed Entity="MaterialBiomass" Caption="біомаса"/>
+</Box>
+
+За замовчуванням кожен головний лікар має плату медичного біофабрикатора у своєму шафчику. Після дослідження промислової медицини можна друкувати додаткові плати на схемному принтері.
+
+## Чому пересадка органа
+## нічого не дала?
+
+Тіло пацієнта відторгло орган, бо той був у поганому стані. Спробуй використати свіжий орган донора або виготовити новий у медичному біофабрикаторі.

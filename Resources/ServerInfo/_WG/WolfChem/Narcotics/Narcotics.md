@@ -1,7 +1,7 @@
 
-# Narcotics and Neuroware
+# Наркотики й нейропрограми
 
-Street drugs are cooked, grown and sold all over the sector, and every one of them is Class 3 contraband except cannabis and hash, which are legal. Synthetics can't use them and run neuroware instead, which is at the bottom of this page.
+Вуличні наркотики варять, вирощують і продають по всьому сектору. Кожен із них — контрабанда класу 3, крім канабісу й гашишу, які легальні. Синтетики не можуть їх уживати, натомість вони запускають нейропрограми — про це в кінці сторінки.
   <Box>
     <GuideEntityEmbed Entity="WGBaggieCocaine"/>
     <GuideEntityEmbed Entity="WGCrackRock"/>
@@ -10,145 +10,145 @@ Street drugs are cooked, grown and sold all over the sector, and every one of th
     <GuideEntityEmbed Entity="WGNeurowareStickWhiteline"/>
   </Box>
 
-## The Drugs
+## Наркотики
 
-- **Cocaine** (stimulant): a little faster, stamina comes back quicker, and it takes the edge off pain. The crash is short and tired.
-- **Crack** (stimulant): cocaine, stronger and half as long. It hooks you three times as fast and the crash is worse.
-- **Crystal** (stimulant): desoxyephedrine in a shard you can smoke. A heavy dose shakes off stuns faster. It has the longest crash of the lot.
-- **Opium** (opioid): mild pain relief, and it barely slows you.
-- **Heroin** (opioid): a strong painkiller that slows you down, sedates you and makes you nod off. Too much stops your breathing.
-- **Fentanyl** (opioid): half again as strong as heroin and out of your blood in seconds. While it is in there you can barely walk, you slur, shake and pass out, and more than 6u poisons and chokes you. What is left afterwards is a few minutes of heroin high. Naloxone clears it like any opioid. Never mix it with dylovene.
-- **Redline** (combat): speed, and wounds don't slow you. A heavy dose gives more speed and halves stuns and knockdowns. It strains your heart the whole time, and you collapse when it ends.
-- **Anvil** (combat): you take less Brute and Burn damage and can't see your own damage readout, but you move slower. A heavy dose also keeps you out of stamina crit. The damage it held off comes back as Poison when it wears off.
-- **Chorus** (psychedelic): the hallucinations of the Lattice without flying out to it. They get worse the deeper you go. Out in the Coda it also lets you feel exotic matter: a violet light on your screen points to the nearest rock that holds some, from further away the deeper the high. Your ship gains Drift half again as fast while you do.
-- **Halo** (empathogen): warmth, laughter and a little pain relief. It raises your body temperature, an overdose is a fever that can kill, and the come-down is sad.
-- **Cannabis and hash**: THC, as it always was.
-- **Nicotine**: a small stamina lift and a habit.
+- **Кокаїн** (стимулятор): трохи прискорює рух, швидше відновлює витривалість і притуплює біль. Післядія коротка й виснажлива.
+- **Крек** (стимулятор): кокаїн сильнішої дії, що триває вдвічі менше. Залежність виникає втричі швидше, а післядія гірша.
+- **Кристал** (стимулятор): дезоксиедрин у вигляді шматочка, який можна курити. Велика доза допомагає швидше оговтатися від оглушення. Післядія найдовша з усіх.
+- **Опіум** (опіоїд): трохи знеболює й майже не сповільнює.
+- **Героїн** (опіоїд): сильне знеболювальне, що сповільнює, присипляє й викликає дрімоту. Передозування зупиняє дихання.
+- **Фентаніл** (опіоїд): у півтора раза сильніший за героїн і зникає з крові за лічені секунди. Поки діє, ти ледве ходиш, шепелявиш, тремтиш і втрачаєш свідомість; понад 6u спричиняють отруєння й задуху. Після нього лишається кілька хвилин героїнового сп'яніння. Налоксон виводить його, як і будь-який опіоїд. Ніколи не змішуй із диловеном.
+- **Редлайн** (бойовий): прискорює рух, а рани не сповільнюють. Велика доза додає швидкості та вдвічі скорочує оглушення й збивання з ніг. Увесь час навантажує серце, а коли дія скінчиться, ти впадеш.
+- **Ковадло** (бойовий): зменшує шкоду від ударів і опіків, а власні пошкодження не видно в індикаторі, зате ти рухаєшся повільніше. Велика доза також захищає від критичного виснаження. Коли дія мине, відкладена шкода повернеться як отруєння.
+- **Хор** (психоделік): галюцинації Латтиці без польоту туди. Що глибше сп'яніння, то сильніші вони. У Коді він також дає відчувати екзотичну речовину: фіолетове світло на екрані вказує на найближчу породу з нею, причому з більшої відстані — за глибшого сп'яніння. Ти також прискорюєш дрейф корабля в півтора раза.
+- **Гало** (емпатоген): тепло, сміх і легке знеболення. Підвищує температуру тіла; передозування спричиняє гарячку, що може вбити, а післядія навіює сум.
+- **Канабіс і гашиш:** ТГК, як і раніше.
+- **Нікотин:** трохи додає витривалості й викликає звичку.
 
-## Taking Them
+## Вживання
 
-**Lines.** Use a baggie of powder on a table to lay out a line, then use the line to take it. A mask or helmet over your face blocks it. An empty baggie is crafted from a sheet of plastic. It holds 10u, four lines, of cocaine, heroin, crystal or ephedrine powder, or a few solid drugs: rocks, shards, resin, hash, cannabis, dried shrooms or fentanyl crystals. Click the baggie with a solid, or click a loose solid with the baggie, to put it in. Use the baggie in your hand to take one back out, or use it on a table to set one down when it holds no powder. Examining a baggie up close shows what is tucked inside.
+**Доріжки.** Використай пакетик із порошком на столі, щоб зробити доріжку, а потім скористайся нею. Маска чи шолом, що закриває обличчя, завадять. Порожній пакетик можна скрафтити з листа пластику. Він вміщує 10u — чотири доріжки — кокаїну, героїну, кристалу чи порошкового ефедрину, або кілька твердих наркотиків: каміння, уламків, смоли, гашишу, канабісу, сушених грибів чи кристалів фентанілу. Клацни пакетиком по твердій речовині або нею по вільному пакетику, щоб покласти всередину. Скористайся пакетиком у руці, щоб дістати одну дозу; якщо в ньому немає порошку, можна покласти тверду речовину на стіл. При уважному огляді пакетика видно його вміст.
 
-**Bong.** Craft one from two glass and one plastic. Fill it with at least 5u of water, put a rock, shard, resin, brick or dried leaf in the bowl, light it with anything hot, and use it in hand for a hit. A bowl lasts a few hits. You can see the water in the glass, the load in the bowl, and the ember and smoke while it burns.
+**Бонг.** Скрафти його з двох скла й одного пластику. Налий щонайменше 5u води, поклади в чашу камінь, уламок, смолу, брикет чи сушене листя, підпали чимось гарячим і скористайся бонгом у руці. Однієї чаші вистачає на кілька затяжок. Крізь скло видно воду, вміст чаші, жар і дим під час куріння.
 
-**Second-hand smoke.** Part of anything smoked, from a bong, joint, cigarette or pipe, stays in the air. Whoever breathes the haze nearby gets a little of it, more in a small closed room and next to the smoker, almost none in a big or well-scrubbed one. Internals keep it out.
+**Пасивне куріння.** Частина будь-якої речовини з бонга, самокрутки, цигарки чи люльки лишається в повітрі. Той, хто вдихає дим поруч, отримує трохи речовини: більше в маленькій зачиненій кімнаті й біля курця, майже нічого — у великій або добре очищеній. Дихальна система захищає від цього.
 
-Everything else goes the usual way: pills, syringes, pipes and joints.
+Решта вживається звичайним способом: пігулки, шприци, люльки й самокрутки.
 
-## Highs and Crashes
+## Сп'яніння та післядія
 
-A high has three phases: **light**, **heavy** and **overdose**. A popup tells you each time you go deeper or come back up. Your screen, your hearing, your voice and the way chat reads to you all change with the drug and get stronger with each phase. Others hear the difference in how you talk.
+У сп'яніння три стадії: **легка**, **сильна** й **передозування**. Сповіщення з'являється щоразу, коли сп'яніння посилюється або слабшає. З наркотиком змінюються екран, слух, голос і вигляд повідомлень у чаті; кожна наступна стадія посилює ефект. Інші помітять зміни в твоїй мові.
 
-A high lasts as long as the drug stays in your blood. A 2.5u line lasts about four minutes, and two last twice as long. Crack, cannabis and the combat drugs clear twice as fast. A crystal shard lasts about as long as two lines.
+Сп'яніння триває, доки речовина є в крові. Доріжки на 2,5u вистачає приблизно на чотири хвилини, а двох — удвічі довше. Крек, канабіс і бойові наркотики виводяться вдвічі швидше. Кристалічного уламка вистачає приблизно на дві доріжки.
 
-A fresh dose of cocaine, crack, opium, heroin, Chorus or Halo comes with a **rush**. For the first minute it hits well above its weight, then settles, so even one line takes you heavy for a moment. The rush never causes an overdose. Only what is in your blood does.
+Свіжа доза кокаїну, креку, опіуму, героїну, Хору чи Гало дає **прихід**. У першу хвилину наркотик діє набагато сильніше, а тоді сила вирівнюється, тож навіть одна доріжка на мить доводить до сильної стадії. Від приходу передозування не буває — важлива лише кількість у крові.
 
-An overdose does real harm, and the body clears the excess quickly, but not quickly enough to be safe.
+Передозування справді шкодить, і організм швидко виводить надлишок, але недостатньо швидко, щоб це було безпечно.
 
-Heavy on opioids you **nod off**: every so often your eyes shut for a few seconds. You stay on your feet and can still act, but you can't see and barely move, and people nearby may notice. In an overdose it happens more often and you can pass out.
+Під сильною дією опіоїдів тебе **зносить у сон**: час від часу очі заплющуються на кілька секунд. Ти стоїш і можеш діяти, але нічого не бачиш і ледве рухаєшся; люди поруч можуть це помітити. За передозування напади частішають, і ти можеш знепритомніти.
 
-When the drug drops below a light dose, the **crash** begins. Most crashes grow with the time you spent high. A crash wears your stamina down but never far enough to drop you, and a stimulant crash makes you nod off now and then. Taking more pauses a crash but doesn't cancel it. Being on Redline and Anvil at once damages the heart.
+Коли доза падає нижче легкої стадії, починається **післядія**. У більшості наркотиків її тривалість залежить від того, як довго ти був сп'янілим. Післядія знижує витривалість, але не настільки, щоб збити тебе з ніг; після стимуляторів час від часу ще й хилить на сон. Нова доза відкладає післядію, але не скасовує її. Одночасна дія Редлайну й Ковадла шкодить серцю.
 
-A health analyzer's **Conditions** tab lists every high, crash and habit, the reagents behind each, how long they take to clear and what clears them faster.
+Вкладка **Стани** медичного аналізатора показує всі сп'яніння, післядії та звички, пов'язані з ними реагенти, час їх виведення й засоби, що прискорюють очищення.
 
-## What Others See
+## Що бачать інші
 
-Anyone who examines you can tell. Up close, with your eyes uncovered, even a light high shows in your face: pinpoint pupils on opioids, blown ones on stimulants, red eyes on cannabis, a flush on Halo or drink. Glasses, a mask or a helmet over the eyes hide that. A heavy high shows in the way you move, from any distance and through a sealed suit, and so does an overdose, a crash up close, and withdrawal once the shakes start. None of it names the drug.
+Це помітить кожен, хто огляне тебе. Зблизька, коли очі не закриті, легке сп'яніння видно на обличчі: звужені зіниці від опіоїдів, розширені — від стимуляторів, червоні очі від канабісу, почервоніння від Гало чи алкоголю. Окуляри, маска або шолом, що закриває очі, приховують це. Сильне сп'яніння видно в ході здалеку й крізь герметичний костюм; передозування теж, а зблизька видно післядію й ломку, щойно починається тремтіння. Жодна з цих ознак не вказує, який саме наркотик ти вжив.
 
-## Flying High
+## Політ у сп'янінні
 
-What you are on changes how a ship answers you, more with each phase.
+Наркотик впливає на керування кораблем, і кожна стадія посилює ефект.
 
-- **Stimulants**: the ship turns and accelerates a little better. In an overdose your hand jerks the stick. In the crash it handles worse than it ever handled well.
-- **Opioids**: the ship answers late and keeps going after you let go. If you nod off, the stick stays where it was until you wake.
-- **Cannabis**: soft brakes and a slow turn.
-- **Alcohol**: your heading wanders while you fly.
+- **Стимулятори:** корабель трохи краще повертає й розганяється. За передозування рука смикає штурвал. Під час післядії корабель керується гірше, ніж будь-коли раніше.
+- **Опіоїди:** корабель із запізненням реагує на керування й продовжує рух після відпускання. Якщо тебе хилить у сон, штурвал лишається в тому самому положенні, поки не прокинешся.
+- **Канабіс:** м'яке гальмування й повільний поворот.
+- **Алкоголь:** під час польоту курс блукає.
 
-## Ending a High
+## Припинення сп'яніння
 
-These clear the drug from the blood. The crash still comes, and so does the Poison Anvil owes.
+Ці засоби виводять наркотик із крові. Післядія все одно настане, як і отруєння, яке спричинить Ковадло.
 
-- **Naloxone**: opioids.
-- **Haloperidol**: stimulants and psychedelics.
-- **Dylovene**: Redline and Anvil.
-- **Psicodine**: Halo and cannabis. Halo's fever also needs cooling.
-- **Charcoal**: any drug, along with every other medicine in the blood.
+- **Налоксон:** опіоїди.
+- **Галоперидол:** стимулятори й психоделіки.
+- **Диловен:** Редлайн і Ковадло.
+- **Псикодин:** Гало й канабіс. Гарячку від Гало також треба збивати охолодженням.
+- **Активоване вугілля:** будь-який наркотик і всі інші препарати в крові.
 
-## Habits
+## Звички
 
-Regular use builds **dependence**, one meter for each family. A light habit fades within the shift. Past halfway it fades four times slower, so a real habit takes an hour or more clean to shake.
+Регулярне вживання викликає **залежність** — окремий індикатор для кожної групи. Легка звичка минає протягом зміни. Після половини шкали вона зникає вчетверо повільніше, тож для подолання сильної звички знадобиться щонайменше година без наркотиків.
 
-Above the halfway mark, going without for five minutes starts **withdrawal**: cravings first, then shakes, a stamina cap and a constant ache that painkillers dull, and at the worst a deeper ache and, for opioids and stimulants, nausea and drowsiness. Nicotine never gets past cravings. A taste won't end it: you have to get properly high on the same family, and tolerance means that takes more each time. While you are, a habit pays you back with a little stamina. Withdrawal never kills.
+Коли шкала перевищує половину, п'ять хвилин без речовини запускають **ломку**: спершу потяг, потім тремтіння, обмеження витривалості й постійний біль, який притуплюють знеболювальні, а на найважчій стадії — сильніший біль, нудота й сонливість від опіоїдів і стимуляторів. Нікотинова залежність не переходить за стадію потягу. Самого присмаку недостатньо, щоб припинити ломку: треба досягти повного сп'яніння наркотиком із тієї самої групи, а через толерантність щоразу потрібно більше. Поки ти під дією, звичка трохи поповнює витривалість. Ломка не вбиває.
 
-Use also builds **tolerance**, up to double. The same dose hits softer, so it takes more to get as high, or to overdose. Tolerance fades slowly while clean. Take your old dose after a long break and it can kill you.
+Вживання також створює **толерантність**, аж до подвійної. Та сама доза слабше діє, тож для потрібного сп'яніння чи передозування знадобиться більше. Без наркотиків толерантність повільно знижується. Стара доза після довгої перерви може вбити.
 
-The **Stimulant habit**, **Opioid habit** and **Smoker** traits start you with a habit that eases to cravings if you stay clean but never fades, and a cut baggie or a pack of cigarettes.
+Риси **Залежність від стимуляторів**, **Залежність від опіоїдів** і **Курець** дають початкову звичку: без наркотиків вона слабшає до потягу, але не зникає, а також надають розрізаний пакетик або пачку цигарок.
 
-## Grades
+## Чистота
 
-Any reagent can carry a **grade**, from 0 to 100%. Anything from a dispenser is standard grade and shows nothing. Reactions run off their ideal temperature, cheap plants and street cuts come out lower.
+Будь-який реагент може мати **чистоту** від 0 до 100%. Усі реагенти з роздавальника стандартної чистоти, і вона не відображається. Реакції, що відбуваються не за потрібної температури, дешеві рослини й вуличні домішки дають нижчий показник.
 
-A dose at 60% works like 60% of the amount, and the other 40% is impurity that the body takes as Poison. Overdose limits count the working part only, so a weak batch won't overdose you sooner. It will just poison you.
+Доза чистотою 60% діє як 60% від звичайної кількості, а решта 40% — домішки, що стають отрутою в організмі. Поріг передозування враховує лише активну речовину, тож слабка партія не призведе до передозування швидше — лише отруїть.
 
-Grade sets the price as well: a rock at half grade sells for half. Cutting stretches a batch into more doses but doesn't raise what it sells for.
+Чистота також визначає ціну: камінь половинної чистоти продається вдвічі дешевше. Розбавлення дає більше доз, але не підвищує ціну продажу.
 
-A ChemMaster shows the percentage beside any graded reagent, and so do health analyzers and chemical goggles. A **purity tester** does the same for any container or item it touches. It prints at a protolathe or medical techfab, and the dealers carry it too.
+ChemMaster показує відсоток біля кожного реагенту з визначеною чистотою; так само медичні аналізатори й хімічні окуляри. **Тестер чистоти** визначає її в будь-якому контейнері чи предметі, якого торкається. Його можна надрукувати на протолаті чи медичному техпринтері, а також купити в торговців.
   <Box>
     <GuideEntityEmbed Entity="WGPurityTester"/>
   </Box>
 
-**Cutting.** Mix flour into cocaine or heroin in a beaker and it turns into more powder, a unit for a unit, at a lower grade: 10u at 80% and 10u of flour make 20u at 40%. Only a reading shows the difference.
+**Розбавлення.** Якщо змішати борошно з кокаїном чи героїном у мензурці, утвориться більше порошку у співвідношенні один до одного, але чистота знизиться: 10u речовини чистотою 80% і 10u борошна дадуть 20u чистотою 40%. Різницю покаже лише вимірювання.
 
-## Cooking
+## Виготовлення
 
-Grind coca leaves for coca alkaloid and opium poppy pods for opium. Press three dried cannabis leaves into a hash brick from the crafting menu. The liquid recipes are also listed in the Chemicals guide, under Narcotics.
+Подрібни листя коки, щоб отримати алкалоїд коки, а коробочки опійного маку — щоб отримати опіум. Спресуй три сухих листки канабісу в брикет гашишу через меню крафту. Рідкі рецепти також є в довіднику хімії, у розділі «Наркотики».
 
-Each reaction has a temperature that gives full grade, and it moves by a few kelvin every shift, so test a small batch before you commit the lot. The further off it runs, the lower the grade, down to 40% at the edge of its range, and the product can't come out better than what went in. A reaction happens the moment its last condition is met, so bring the mix to temperature before the last ingredient goes in.
+Для кожної реакції є температура, за якої продукт має повну чистоту; вона змінюється на кілька кельвінів кожної зміни, тож перед виготовленням партії випробуй невелику кількість. Що далі температура від потрібної, то нижча чистота — аж до 40% на краю діапазону. Продукт не може бути чистішим за вихідні речовини. Реакція відбувається, щойно виконано останню умову, тож доведи суміш до потрібної температури перед додаванням останнього складника.
 
-- **Cocaine:** 3 coca alkaloid, 1 sodium carbonate, 1 acetone. Above 310K, best at 330K.
-- **Crack:** 5 cocaine, 1 sodium carbonate, 1 water. Above 370K, best at 385K. One rock per 5u of cocaine.
-- **Heroin:** 2 opium, 1 vinegar, 1 ammonia. Above 330K, best at 350K.
-- **Opium resin:** chill opium below 270K, best at 250K, then add a splash of water to set it. One lump per 5u.
-- **Crystal:** chill desoxyephedrine below 240K, best at 220K, then add a splash of acetone to set it. One shard per 5u.
-- **Redline:** ephedrine, phosphorus and plasma above 340K make the base, best at 360K. Then 2 base, 1 epinephrine and 1 iron, best at 300K.
-- **Anvil:** bicaridine, silicon and lithium above 320K make the base, best at 340K. Then 2 base, 1 tramadol and 1 mercury, best at 290K.
-- **Halo:** happiness, oil and potassium above 300K make the base, best at 310K. Then 2 base, 1 ammonia and 1 copper, best at 340K.
-- **Chorus:** Lattice residue (ground exotic matter), space drugs and ethanol below 290K make the base, best at 270K. Then 2 base, 1 mindbreaker toxin and 1 iodine, best at 310K.
+- **Кокаїн:** 3 алкалоїду коки, 1 карбонату натрію, 1 ацетону. Вище 310 K, найкраще — за 330 K.
+- **Крек:** 5 кокаїну, 1 карбонату натрію, 1 води. Вище 370 K, найкраще — за 385 K. Один камінь із 5u кокаїну.
+- **Героїн:** 2 опіуму, 1 оцту, 1 аміаку. Вище 330 K, найкраще — за 350 K.
+- **Опійна смола:** охолоди опіум нижче 270 K, найкраще — до 250 K, а потім додай трохи води, щоб він затвердів. Один шматок із 5u.
+- **Кристал:** охолоди дезоксиедрин нижче 240 K, найкраще — до 220 K, а потім додай трохи ацетону, щоб він затвердів. Один уламок із 5u.
+- **Редлайн:** ефедрин, фосфор і плазма за температури понад 340 K утворюють основу; найкраще — за 360 K. Потім 2 основи, 1 адреналіну й 1 заліза — найкраще за 300 K.
+- **Ковадло:** бікадрин, кремній і літій за температури понад 320 K утворюють основу; найкраще — за 340 K. Потім 2 основи, 1 трамадолу й 1 ртуті — найкраще за 290 K.
+- **Гало:** щастя, олива й калій за температури понад 300 K утворюють основу; найкраще — за 310 K. Потім 2 основи, 1 аміаку й 1 міді — найкраще за 340 K.
+- **Хор:** залишок Латтиці (подрібнена екзотична речовина), космічні наркотики й етанол за температури нижче 290 K утворюють основу; найкраще — за 270 K. Потім 2 основи, 1 токсину руйнівника розуму й 1 йоду — найкраще за 310 K.
 
-## Neuroware
+## Нейропрограми
 
-A synthetic's brain doesn't register chemicals, so its drugs are programs. Use a **data stick** on a synthetic to load its program: two seconds on yourself, four on someone else, and they get a warning. An organic brain has no port.
+Мозок синтетика не сприймає хімікати, тому наркотики для нього — це програми. Використай **носій даних** на синтетику, щоб завантажити програму: дві секунди — на собі, чотири — на іншому, який отримає попередження. В органічного мозку немає порту.
 
-A program gives the same high, crash and habit as the drug it copies, shown on the optics as its own kind of glitch:
+Програма дає те саме сп'яніння, післядію й залежність, що й відповідний наркотик; на оптиці це видно як окремий тип збою:
 
-- **Whiteline**: cocaine.
-- **Null Loop**: heroin.
-- **Burst**: crystal.
-- **Damper**: Anvil.
-- **Choir.sig**: Chorus.
-- **Idle**: cannabis, and legal like it.
-- **Halo** and **Redline** go by their own names. On a synthetic, Redline costs charge and heat instead of the heart.
+- **Whiteline:** кокаїн.
+- **Null Loop:** героїн.
+- **Burst:** кристал.
+- **Damper:** Ковадло.
+- **Choir.sig:** Хор.
+- **Idle:** канабіс; програма легальна, як і він.
+- **Halo** і **Redline** мають власні назви. У синтетика Редлайн витрачає заряд і нагріває тіло замість того, щоб шкодити серцю.
 
-Sticks have **integrity**, which works like grade. A weak stick delivers less, and the missing part makes the program glitch with brief stuns, forced beeps, scrambled speech and fake faults. Using a loaded stick on a blank copies it at 85% of the original's integrity, with one load. Each copy uses up one of the original's loads and a tenth of its integrity, so a stick makes no more copies than it has loads, and a copy's single load can be run or copied, not both. Street copies are several generations down.
+Носії мають **цілісність**, що працює як чистота. Слабкий носій передає меншу дозу, а відсутня частина спричиняє збої програми: коротке оглушення, примусові сигнали, спотворення мовлення й фальшиві помилки. Завантажений носій, використаний на порожньому, копіює програму з 85% початкової цілісності й одним завантаженням. Кожне копіювання витрачає одне завантаження оригіналу й десяту частину його цілісності, тож із носія не зробити більше копій, ніж у нього завантажень; одне завантаження копії можна або запустити, або скопіювати, але не те й інше. Вуличні копії пережили кілька поколінь перезаписів.
 
-A blank can also read the real thing. Use a blank stick on a baggie, a rock, a brick, a vial or a beaker of a drug and hold still for three seconds: the drug is used up and the stick holds its program, with the drug's grade as its integrity and up to three loads. Good product makes a good stick.
+Порожній носій може зчитати й справжній наркотик. Використай його на пакетику, камені, брикеті, флаконі чи мензурці з наркотиком і не рухайся три секунди: наркотик витратиться, а носій збереже програму з чистотою речовини та щонайбільше трьома завантаженнями. Якісний продукт дає якісний носій.
 
-Blank sticks print at an autolathe. Blank and loaded sticks also turn up in maintenance and salvage, and the dealers sell both.
+Порожні носії друкуються на автолаті. Порожні й завантажені також можна знайти в технічних приміщеннях і серед брухту, а ще придбати в торговців.
 
-Alt-click a stick, or use its menu, to set how much of a load one use gives: a quarter, half or all of it.
+Клацни по носію з Alt або відкрий його меню, щоб вибрати дозу за одне використання: чверть, половину чи все завантаження.
 
-### Drinks and Smokes
+### Напої й куриво
 
-Synthetics can drink and smoke too, and it is all legal. The Booze-O-Mat sells a drink on a stick and the cigarette machine sells a smoke, with blanks beside it. One load of drink makes a synthetic drunk and two make it blind drunk. Rarer drinks and smokes turn up among bottles, cigarettes and salvage.
+Синтетики також можуть пити й курити, і це все легально. У Booze-O-Mat продають напій на носії, а в автоматі з цигарками — куриво та порожні носії поруч. Одного завантаження напою вистачає на легке сп'яніння синтетика, двох — на сильне. Рідкісні напої й куриво трапляються серед пляшок, цигарок і брухту.
 
-A blank also reads an open drink or a cigarette. Strong drink fills more loads than weak. The **pocket stick**, in a synthetic contractor's trinkets, works like a hip flask: it wipes itself when it runs out so it can be filled again. It takes legal programs only, and nothing copies off it.
+Порожній носій також зчитує відкоркований напій чи цигарку. Міцний напій займає більше завантажень, ніж слабкий. **Кишеньковий носій** із дрібничок синтетика-контрактора працює як фляга: після використання він очищається й готовий до повторного заповнення. Він приймає лише легальні програми, і з нього не можна копіювати.
 
-### On the Readout
+### Показники
 
-A synthetic with the Wolfmed HUD sees what is running as fault lines. **MUTE SOFTWARE** on the chassis panel hides them. Damage still shows, and so does an overdose. A **reboot** from the chassis panel kills every running program and ends the high, drink included, but not the habit.
+Синтетик із медичним інтерфейсом Wolfmed бачить запущені програми як рядки помилок. Дія **ВИМКНУТИ ПРОГРАМНЕ ЗАБЕЗПЕЧЕННЯ** на панелі корпусу приховує їх. Пошкодження й передозування все одно видно. **Перезавантаження** на панелі корпусу вимикає всі запущені програми й завершує сп'яніння, зокрема алкогольне, але не скасовує залежність.
 
-## The Law
+## Закон
 
-Possession is a citation and trafficking an impound. The drug is the contraband, whatever it is in: a beaker, syringe, pill or storage tank of it is marked and sold the same as a baggie, and packing it in a crate changes nothing. Loading neuroware into someone who didn't agree to it is a crime against their person.
+Зберігання наркотиків карається штрафом, а торгівля — конфіскацією. Контрабандою є сам наркотик, у якій би формі він не був: мензурку, шприц, пігулку чи його бак позначать і продаватимуть так само, як пакетик; пакування в ящик нічого не змінює. Завантаження нейропрограми без згоди — злочин проти особи.
 
-A baggie of cocaine sells for about fifteen hundred at full grade, and a pristine stick for more. Selling it through cargo makes you hot. A buyer pays full price up to a point and less and less past it, and that point is never quite where it was last time, so a stockpile sold in one go fetches a fraction of its worth, and it takes time for the heat to cool. The buyer's manner tells you where you stand before you sell. Caelestinus Security, the TSF and the PDV hear of every sale: only where it was while you are cold, then the class of your ship, then what you look like, though never your name. Keep selling past that and customs puts a warrant on the bounty board in your name, which grows with everything more you sell, stays there after you have cooled off and pays whoever brings you down. Smuggling crates heat you the same way, and the two add up. A ship carrying a large stockpile shows it on every radar in reach, and security is paid for what it seizes by what it is worth. The money finds its way to the Ashfall Reavers: enough of it brings their next reinforcements and their spread forward. The street dealers and the Reaver runners don't ask. No buyer takes narcotics at a sale pallet in the last half hour of a shift.
+Пакетик кокаїну продається приблизно за півтори тисячі за повної чистоти, а бездоганний носій коштує ще більше. Продаж через вантажний відділ привертає увагу. Покупець платить повну ціну до певної межі, а далі дедалі менше; ця межа щоразу інша, тож разовий продаж великих запасів приносить лише частину вартості й потрібен час, щоб увага спала. Ставлення покупця підкаже, чого чекати, ще до продажу. Охорона Келестінуса, ТСФ і ПДВ дізнаються про кожен продаж: поки увага низька — лише місце; потім — клас твого корабля, а далі — твій вигляд, але ніколи не ім'я. Якщо продовжиш, митниця розмістить ордер на винагороду на твоє ім'я на дошці розшуку. Винагорода зростатиме з кожним новим продажем, залишиться після спадання уваги й дістанеться тому, хто тебе затримає. Контрабандні ящики привертають увагу так само, і вона сумується. Великий запас вантажу на кораблі видно на кожному радарі в зоні досяжності, а охороні платять за конфіскацію відповідно до його вартості. Гроші доходять до Рейверів Попелу: накопиченої суми вистачить, щоб привести їхнє підкріплення й розширити їхній вплив. Вуличні торговці й кур'єри Рейверів не ставлять запитань. Покупці не приймають наркотики на вантажному палеті протягом останніх пів години зміни.

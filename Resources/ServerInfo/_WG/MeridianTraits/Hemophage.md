@@ -1,75 +1,75 @@
-  # Hemophages
+  # Гемофаги
 
-  A hemophage lives off a black, pulsing tumor where its heart used to be. It doesn't eat, drink or breathe, but the tumor uses blood all the time, and the hemophage has to keep drinking blood to stay alive. The tumor can't be removed.
+  На місці серця гемофага пульсує чорна пухлина, яка підтримує його життя. Гемофаг не їсть, не п'є звичайних напоїв і не дихає, але пухлина постійно витрачає кров. Щоб вижити, гемофаг мусить її пити. Видалити пухлину неможливо.
 
-  To play one, open Organs in the character studio and pick the **Hemophage tumor** on a character with ordinary red blood or Shadekin dark blood. It costs no points. Set its food and drink to **Keeps it down** and the tumor puts up with ordinary food and drink, so you can eat with everyone else without throwing up. That food is cover, not a meal: it gives you nothing, and each meal leaves you a little nauseous.
+  Щоб зіграти за гемофага, відкрийте розділ «Органи» в редакторі персонажа й виберіть **«Гемофагова пухлина»** для персонажа зі звичайною червоною кров'ю або темною кров'ю шадекіна. Риса не коштує очок. Виберіть для їжі й напоїв режим **«Їжа й напої не викликають блювання, але й не живлять»**. Так можна їсти разом з іншими без блювоти. Це лише прикриття: звичайна їжа не насичує, а після кожного прийому їжі трохи нудить.
 
-  ## Hunger
+  ## Голод
 
-  Your blood is one pool: a full bloodstream of 300u, plus a reserve of up to about 235u on top. You start at 430u. The hunger alert shows your stage, and the blood alert shows how full you are; click the blood alert for the exact amount.
-  - **Sated**, 450u and up. Your reserve is full.
-  - **Fed**, 360u to 450u. Blood to spare.
-  - **Hungry**, 300u to 360u. The reserve is nearly gone. You look pale, and now and then your stomach drops.
-  - **Starving**, below 300u. The tumor is using your own bloodstream. You're slower, your powers don't work, and you feel the usual effects of blood loss: dizziness and slurred speech, then collapse as the bloodstream runs low. Below 120u the tumor makes you convulse where others can see, and at 60u it kills you.
+  Кров обліковується разом: 300 од. у кровотоці та ще до приблизно 235 од. у запасі. Ви починаєте з 430 од. Індикатор голоду показує стадію, а індикатор крові — наповнення. Натисніть індикатор крові, щоб дізнатися точний об'єм.
+  - **Ситість** — від 450 од. Запас повний.
+  - **Насичення** — від 360 до 450 од. Крові вдосталь.
+  - **Голод** — від 300 до 360 од. Запас майже вичерпано. Ви бліднете й час від часу відчуваєте спазм у животі.
+  - **Виснаження** — нижче 300 од. Пухлина вже витрачає кров із кровотоку. Ви сповільнюєтеся, здібності перестають діяти, з'являються запаморочення й невиразна мова, а далі ви знепритомнієте. Нижче 120 од. починаються помітні для інших судоми, а за 60 од. ви гинете.
 
-  The tumor uses blood faster the harder you work: about 0.4u a minute lying still, 0.8u standing, 1.5u walking and up to 4u running or fighting. Taking it easy, the reserve you start with lasts around two hours before you start to starve; a bite from a person buys you roughly half an hour more. A hiding place doesn't stop the hunger, but resting there slows it right down.
+  Що активніші ви, то швидше пухлина витрачає кров. Лежачи нерухомо ви витрачаєте близько 0,4 од. на хвилину, стоячи — 0,8 од., при ходьбі — 1,5 од., а в бігу чи бою — до 4 од. Якщо берегти сили, початкового запасу вистачить приблизно на дві години до виснаження. Один укус людини дасть ще приблизно пів години. У сховку голод не минає, але відпочинок значно сповільнює витрату крові.
 
-  Drinking red blood (haemoglobin) straight from a living person **satiates** you for 30 minutes: the tumor uses half as much blood, and your nausea eases.
+  Червона кров (гемоглобін) безпосередньо від живого донора **втамовує голод** на 30 хвилин. Пухлина споживає вдвічі менше крові, а нудота слабшає.
 
-  ## Where Blood Comes From
+  ## Джерела крові
 
-  Any blood will do, but not all blood is worth the same.
-  - **A living person** is best. Their blood fills you by its full worth, and it brings that blood's own boon and cost (see below).
-  - **Bottled, injected, dripped or cooked blood** is thin. It fills you at 60% of its worth and brings no boon and no cost. A cup of another species' blood stays down; it is just thin.
-  - **Universal globin**, the magenta fluid in a universal globin pack, fills you by its full worth however you take it: a 30u pack gives you 30u. It brings no boon, and it leaves you nauseous.
-  - **Animal blood**, monkeys and kobolds included, is poor. It fills you at half its volume, never past one bloodstream (300u), and it turns your stomach.
+  Підходить будь-яка кров, але поживність залежить від джерела.
+  - **Живий донор** — найкраще джерело. Його кров поповнює запас на повну поживність і має свої сприятливі та побічні ефекти, описані нижче.
+  - **Кров із посудини, шприца, крапельниці чи страви** поповнює запас на 60% від звичайної поживності й не має додаткових ефектів. Кров іншого виду можна випити з чашки, але її поживність так само знижена.
+  - **Універсальний глобін**, пурпурова рідина з пакета, засвоюється повністю незалежно від способу введення. Пакет на 30 од. дає 30 од. крові. Інших переваг немає, а після нього нудить.
+  - **Кров тварин**, зокрема мавп і кобольдів, поповнює запас на половину свого об'єму й лише до 300 од. у кровотоці. Від неї нудить.
 
-  You can't feed on the dead, on a chaplain, or on someone with garlic in their blood. Ordinary food comes back up, and so does any drink that isn't mostly blood, Bloody Mary, Bloodshot, Taste Suppressor or iron. The blood dishes stay down. A dose of Taste Suppressor, or a dormant tumor, lets you keep anything down for a while.
+  Не можна живитися з мертвих, капелана або того, у кого в крові є часник. Звичайна їжа й більшість напоїв викликають блювоту. Можна пити напої переважно з крові, «Криваву Мері», Bloodshot, пригнічувач смаку або залізо. Страви з крові теж засвоюються. Доза пригнічувача смаку або спляча пухлина тимчасово дають змогу їсти й пити будь-що.
 
-  ## Feeding on Someone
+  ## Як живитися з донора
 
-  **Ask to Feed** asks a person next to you whether you can drink from them. They get a prompt to accept or decline, and 20 seconds to answer. If they accept, you drink for three seconds without holding them down, and either of you stepping away stops it; willing blood fills you 10% better. A refusal, no answer and someone who can't be fed on all look the same to you, and nobody else sees anything. You can ask the same person again only after 90 seconds, whatever they said.
+  **Попросити крові** надсилає персонажу поруч запит на згоду. Він може погодитись або відмовитись протягом 20 секунд. За згоди ви п'єте кров три секунди, не утримуючи донора. Будь-хто з вас може відійти, щоб зупинити процес. Кров за згодою поповнює запас на 10% краще. Відмова, відсутність відповіді й неможливість живитися з цілі виглядають для вас однаково. Інші гравці не бачать запиту. Повторно звернутися до тієї самої цілі можна лише через 90 секунд, незалежно від відповіді.
 
-  **Drain Victim** is the bite. Pull someone and use it: for three seconds they can't move, fight back or break free while you drink. A player who turns off the "Hemophages may feed on me" consent toggle can't be bitten, though they can still accept when you ask.
+  **Випити кров жертви** — примусовий укус. Схопіть ціль й застосуйте дію. Протягом трьох секунд, поки ви п'єте, вона не може рухатися, чинити опір або вирватися. Якщо гравець вимкнув згоду «Гемофаги можуть пити мою кров», його персонажа не можна вкусити. Він усе ще може погодитися на ваш запит.
 
-  One feed takes up to about 27u from the donor, and about a tenth of whatever drink, drugs or medicine is in their blood comes with it. Either way, the donor carries a bite mark for ten minutes, which anyone examining them from a step or so away (1.5 tiles) can see. Take too much and they turn pale, then pass out, then die; the tumor warns you before a bite would bleed them dry.
+  За один прийом ви випиваєте до приблизно 27 од. і отримуєте близько десятої частини напоїв, наркотиків та ліків у крові донора. Слід укусу залишається на десять хвилин. Його видно під час огляду з відстані до 1,5 клітинки. Від надмірної втрати крові донор спочатку блідне, потім непритомніє і зрештою гине. Пухлина попередить перед укусом, який може знекровити донора.
 
-  ## Blood Meals
+  ## Властивості крові
 
-  Each kind of blood is a meal. Its worth is how much of what you drink reaches your pool. Blood from a living donor also gives a boon for 20 minutes and a cost for 10 minutes. Only one meal works on you at a time: a new one with a boon or a cost replaces the last. Click the blood effects alert to see what is running and for how long.
-  - **Haemoglobin**, the red blood of most species. Full worth. Satiates you. No boon or cost beyond that.
-  - **Argentaglobin**, Shadekin. Worth 80%. Boon: you see in the dark, and you slowly heal while out of the light. Cost: bright light slows you, and flashes hit you harder.
-  - **Haemocyanin**, Arachnids, Skrell and anyone who picks it. Worth 75%. Boon: your body warms and cools half as fast. Cost: your tumor uses blood half again as fast.
-  - **Ammonoglobin**, Vox, Resomi and Avali. Worth 70%. Boon: you keep warm in the cold and cold damage mends. Cost: heat gets into you faster.
-  - **Auroglobin**, Thaven. Worth 70%. Boon: pain is dulled. Cost: you see shifting colours.
-  - **Haemolymph**, Moths and Chitinids. Worth 60%. Boon: radiation protection. Cost: you slow down once your body cools.
-  - **Sulfoglobin**, Goblins. Worth 50%. Boon: you slowly shake off poison. Cost: you talk like a goblin, and now and then you throw up.
-  - **Cytoplasm**, slime people. Worth 40%, and it leaves you very nauseous. Boon: your bleeding slows. Cost: you stutter, and now and then you throw up.
-  - **Phytoglobin**, Diona sap. Worth 30%. Boon: your tumor uses blood more slowly. Cost: you move slowly.
-  - **Gluten**, gingerbread people. Worth 20%, and only from a living gingerbread person: sugar in food or drink is not blood. Boon: a burst of speed. Cost: a slow crash once the rush ends.
-  - **Deep-blue**, Moyo. It costs you blood instead of giving it, and it poisons you. Boon: a couple of minutes of dark sight.
-  - **Chlorocruorin**, picked by some characters. Worth 85%. Boon: your bleeding slows a little. Cost: salt thirst, so your tumor uses blood a fifth faster.
-  - **Haemerythrin**, picked. Worth 85%. Boon: you heal a little while asleep. No cost.
-  - **Pinnaglobin**, picked. Worth 85%. Boon: you heal a little while lying down, asleep or buckled in. No cost.
-  - **Melanocruorin**, picked. Worth 85%. Boon: heat gets into you more slowly. No cost.
-  - **Coboglobin**, picked. Worth 85%. Boon: radiation hurts you less. No cost.
-  - **Haemovanadin**, picked. Worth 85%. Boon: acid burns slowly mend. No cost.
-  - **Cryoglobin**, picked. Worth 85%. Boon: cold gets into you more slowly. No cost.
-  - **Zombie blood**. Worthless. It poisons you, turns your stomach and may make you throw up.
-  - **Hydraulic fluid**, IPCs and synths. You can't drink it.
-  - **Animal blood**. Worth 50%, never past one bloodstream, and it turns your stomach. No boon.
-  - **Anything else** that passes for blood is worth 30% and turns your stomach.
+  Поживність визначає, яка частка випитої крові поповнить запас. Кров живого донора може також дати перевагу на 20 хвилин і побічний ефект на 10 хвилин. Діє лише один прийом крові. Новий прийом із перевагою або побічним ефектом замінює попередній. Натисніть індикатор ефектів крові, щоб побачити, що діє та скільки часу залишилось.
+  - **Гемоглобін** — червона кров більшості видів. Поживність повна. Втамовує голод. Інших ефектів немає.
+  - **Аргентаглобін** — кров шадекінів. Поживність 80%. Ви бачите в темряві й повільно відновлюєтеся без світла, але яскраве світло сповільнює вас, а спалахи діють сильніше.
+  - **Гемоціанін** — кров арахнідів, скрелів та інших персонажів, які її вибрали. Поживність 75%. Тіло нагрівається й охолоджується вдвічі повільніше, а пухлина витрачає кров у півтора раза швидше.
+  - **Амоноглобін** — кров воксів, ресомі й авалі. Поживність 70%. На холоді ви лишаєтеся в теплі, а ушкодження від холоду гояться. Від спеки ви нагріваєтеся швидше.
+  - **Ауроглобін** — кров тавенів. Поживність 70%. Притуплює біль, але кольори перед очима змінюються.
+  - **Гемолімфа** — кров молей і хітинідів. Поживність 60%. Захищає від радіації, але ви сповільнюєтеся, коли тіло охолоджується.
+  - **Сульфоглобін** — кров гоблінів. Поживність 50%. Отруєння повільно минає, але ви говорите як гоблін і час від часу блюєте.
+  - **Цитоплазма** — кров слизолюдів. Поживність 40%, спричиняє сильну нудоту. Кровотеча сповільнюється, але ви заїкаєтеся й час від часу блюєте.
+  - **Фітоглобін** — сік діон. Поживність 30%. Пухлина повільніше витрачає кров, а ви повільніше рухаєтеся.
+  - **Глютен** — кров пряникових людей. Поживність 20% і лише від живого донора. Цукор зі страв або напоїв кров'ю не вважається. Спочатку ви пришвидшуєтеся, а коли приплив сил минає — поступово сповільнюєтеся.
+  - **Deep-Blue** — кров мойо. Вона забирає кров із вашого запасу й отруює вас, але на кілька хвилин дає змогу бачити в темряві.
+  - **Хлорокруорин** — обраний тип крові деяких персонажів. Поживність 85%. Трохи сповільнює кровотечу, але спричиняє спрагу до солі, тож пухлина витрачає кров на п'яту частину швидше.
+  - **Гемеритрин** — обраний тип крові. Поживність 85%. Ви трохи відновлюєтеся уві сні. Побічних ефектів немає.
+  - **Піннаглобін** — обраний тип крові. Поживність 85%. Ви трохи відновлюєтеся, коли лежите, спите або пристебнуті. Побічних ефектів немає.
+  - **Меланокруорин** — обраний тип крові. Поживність 85%. Ви повільніше нагріваєтеся. Побічних ефектів немає.
+  - **Кобоглобін** — обраний тип крові. Поживність 85%. Радіація менше шкодить. Побічних ефектів немає.
+  - **Гемованадин** — обраний тип крові. Поживність 85%. Опіки від кислоти повільно гояться. Побічних ефектів немає.
+  - **Кріоглобін** — обраний тип крові. Поживність 85%. Ви повільніше охолоджуєтеся. Побічних ефектів немає.
+  - **Кров зомбі** не живить. Вона отруює й викликає нудоту та іноді блювоту.
+  - **Гідравлічну рідину** ІПК і синтів пити не можна.
+  - **Кров тварин** — поживність 50%, лише до повного кровотоку. Спричиняє нудоту й не дає переваг.
+  - **Інші замінники крові** мають поживність 30% і викликають нудоту.
 
-  The [Blood Chemistry](WGBloodChemistry) page says which species has which blood.
+  На сторінці [«Хімія крові»](WGBloodChemistry) перелічено типи крові кожного виду.
 
-  ## Powers
+  ## Здібності
 
-  - **Drain Victim** and **Ask to Feed**, above. Drain Victim comes from the tumor's hold on your tongue.
-  - **Dormant State** puts the tumor to sleep. It uses a tenth of the blood and you can eat ordinary food, but you're slow, you take three times the damage and your other powers stop. Waking it takes a moment, and you have to wait before you can sleep it again.
-  - **Hemokinetic Regeneration** slowly heals bruises, cuts and burns for blood. It heals at half speed once you're badly hurt, and stops when you start starving.
-  - **Hemokinetic Clot** spends some blood to stop your worst bleeding wound. The wound opens again if that limb is hurt. It doesn't work while you're starving.
-  - **Master of the House** takes your lungs back from the tumor: you breathe again, move slower and have half your stamina. If you're starving, your blood slowly comes back up to a full bloodstream (300u), but no further. It's a way to survive with nobody to feed on.
+  - **Випити кров жертви** й **Попросити крові** описано вище. Кусати жертву дає змогу пухлина, яка керує язиком.
+  - **Сплячий стан** присипляє пухлину. Вона витрачає десяту частину звичного об'єму крові, і ви можете їсти звичайну їжу, але рухаєтеся повільніше, отримуєте втричі більше ушкоджень і втрачаєте доступ до інших здібностей. Пухлина прокидається із затримкою, а перед повторним присиплянням треба зачекати.
+  - **Гемокінетична регенерація** витрачає кров і повільно заліковує забої, порізи й опіки. За тяжких ушкоджень загоєння сповільнюється вдвічі, а при виснаженні припиняється.
+  - **Гемокінетичний згусток** витрачає кров, щоб зупинити найсильнішу кровотечу. Рана відкриється знову, якщо ушкодити ту саму кінцівку. Під час виснаження здібність недоступна.
+  - **Господар тіла** повертає контроль над легенями. Ви знову дихаєте, але рухаєтеся повільніше й маєте вдвічі меншу витривалість. Якщо ви виснажені, кров повільно відновлюється до повного кровотоку (300 од.). Так можна вижити без донора.
 
-  ## For Medics
+  ## Для медиків
 
-  A health analyzer shows a line under its readings: the tumor beating where the heart should be, and the blood held in the reserve, in units. A hemophage's wounds bleed a little faster than most, and its blood doesn't come back on its own. A universal globin pack, by hand or on an IV drip, feeds a hemophage fully (a 30u pack gives 30u) but leaves them nauseous. A drip or syringe of blood works too, as thin blood. The quickest fix is a willing donor.
+  Під результатами аналізатор здоров'я показує пухлину, що пульсує замість серця, та запас крові в одиницях. Рани гемофага кровоточать дещо швидше за звичайні, а кров сама не відновлюється. Із пакета універсального глобіну, введеного вручну чи через крапельницю, гемофаг засвоює повний об'єм (30 од. із пакета на 30 од.), але від нього нудить. Кров зі шприца або крапельниці також допоможе, хоча її поживність знижена. Найшвидше допоможе донор, який погодиться дати кров.
