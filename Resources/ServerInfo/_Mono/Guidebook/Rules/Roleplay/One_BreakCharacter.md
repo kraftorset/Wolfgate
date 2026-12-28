@@ -1,16 +1,10 @@
-# Roleplay Rule 1
-## Do not break character.
+# Правило рольової гри 1
+## Не виходьте з ролі.
 
-- Consistently adhere to the established setting in your character's name, background, and mannerisms.
-
-- Ensure your character's behavior aligns with the context and their species or current state of being.
-
-- Borgs breaking their laws falls under this rule.
-
-- Spamming emotes repeatedly to the point emotes flood chats is considered a rulebreak under this rule.
--- Even if it doesn't flood chats, you may be requested to stop.
-
-- Avoid using netspeak or shortened versions of words that are common in text. Words like "BRB" "RQ" "LOL" "LMFAO" are considered rulebreaks.
-
-- [color=#d93c3c]Outright refusal or lack of intent to roleplay or interact with others is a violation of this rule.[/color]
-
+- Дотримуйтеся усталеного сетингу в імені, біографії та манері поведінки персонажа.
+- Поведінка персонажа має відповідати обставинам, його виду й поточному стану.
+- Порушення законів боргами теж вважається порушенням цього правила.
+- Якщо спам емоутами засмічує чат, це порушення правила.
+-- Адміністрація може попросити вас зупинитися, навіть якщо чат ще не засмічено.
+- Не використовуйте мережевий жаргон і поширені текстові скорочення на кшталт «BRB», «RQ», «LOL» чи «LMFAO».
+- [color=#d93c3c]Відмова від рольової гри або взаємодії з іншими гравцями порушує це правило.[/color]

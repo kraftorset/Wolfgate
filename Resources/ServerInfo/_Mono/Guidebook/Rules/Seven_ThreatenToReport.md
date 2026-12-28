@@ -1,8 +1,8 @@
-# Core Rule 7.
-## Do not threaten to report a player.
+# Основне правило 7
+## Не погрожуйте поскаржитися на гравця.
 
-Threatening, or saying that you will ahelp or report someone, is a rulebreak under this rule. 
+Погроза звернутися до адміністрації або повідомлення про намір поскаржитися порушує це правило.
 
-Instead of saying that you will report or ahelp someone, a better substitute would be reporting them instead of saying anything at all.
+Замість того щоб казати, що поскаржитеся чи напишете адміністрації, краще просто надіслати скаргу.
 
-*This rule **[color=#d93c3c]does not[/color]** discourage you from using the admin help system. It simply asks of you to not state or threaten ahelping.*
+*Це правило **[color=#d93c3c]не[/color]** забороняє звертатися по допомогу до адміністрації. Воно лише просить не заявляти про намір поскаржитися й не погрожувати цим.*

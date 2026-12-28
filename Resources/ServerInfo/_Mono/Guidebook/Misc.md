@@ -1,2 +1,2 @@
-  # Misc
-  This entry contains information about various minor topics.
+  # Інше
+  Тут зібрано матеріали на різні теми.

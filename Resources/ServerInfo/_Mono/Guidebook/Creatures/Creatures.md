@@ -1,4 +1,4 @@
-  # Creatures of the Sector
+  # Істоти сектора
 
-  There are many unique species across the Colossus sector, friendly or deadly, it's best you know about what you're about to face.
+  У секторі Колосс мешкає багато незвичних видів. Одні приязні, інші смертельно небезпечні. Варто знати, з ким можете зіткнутися.
 

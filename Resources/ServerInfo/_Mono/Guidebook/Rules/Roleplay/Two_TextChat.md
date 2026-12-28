@@ -1,9 +1,8 @@
-# Roleplay Rule 2
-## Avoid misusing in-character text chat.
+# Правило рольової гри 2
+## Не використовуйте текстовий чат персонажа не за призначенням.
 
-- Do not use in-character (IC) chat for [color=#d93c3c]out-of-character (OOC) communication[/color].
-- Avoid explicitly mentioning [color=#b8860b]game mechanics[/color] in IC chat.
-- Keep all IC communication [color=#2e9e4f]immersive[/color] and relevant to the roleplay setting.
+- Не використовуйте чат персонажа (IC) для [color=#d93c3c]спілкування поза роллю (OOC)[/color].
+- Не згадуйте в чаті IC [color=#b8860b]ігрові механіки[/color].
+- Зберігайте [color=#2e9e4f]атмосферність[/color] і відповідність сетингу в усьому спілкуванні IC.
 
-*[color=#2e9e4f]Maintain the separation between IC and OOC to preserve immersion and fair play.[/color]*
-
+*[color=#2e9e4f]Розділяйте IC та OOC, щоб зберегти атмосферу й чесність гри.[/color]*

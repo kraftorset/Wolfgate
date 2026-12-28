@@ -1,37 +1,37 @@
-  # Cortical Borer
+  # Мозковий бурильник
 
   <Box>
     <GuideEntityEmbed Entity="MobCorticalBorer"/>
   </Box>
-  Cortical Borers are a worm-like parasitic species that inhabit the Colossus sector. They burrow into one's brain and feed off the body. It's said they can speak to their host, often try to persuade them to do certain things for unknown reasons.
+  Мозкові бурильники — червоподібні паразити сектора Колосс. Вони проникають у мозок і живляться за рахунок носія. Кажуть, бурильник може говорити з носієм і часто з невідомих причин переконує його робити певні речі.
 
-  ### Inject Chemicals
+  ### Уведення реагентів
   <Box>
     <GuideEntityEmbed Entity="Beaker"/>
   </Box>
-  The Cortical Borer injects reagents into its host, could be useful, could be harmful...
+  Мозковий бурильник вводить носієві реагенти. Вони можуть допомогти або зашкодити.
 
-  ### Check Blood
+  ### Аналіз крові
   <Box>
     <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
   </Box>
-  The Cortical Borer can use the host's blood to inspect its condition.
+  Бурильник може перевірити стан носія, проаналізувавши його кров.
 
-  ### Take Control
+  ### Захоплення керування
   <Box>
     <GuideEntityEmbed Entity="OrganHumanBrain"/>
   </Box>
-  The Cortical Borer takes control of the host fully for 40 seconds.
+  Бурильник повністю перебирає керування носієм на 40 секунд.
 
-  ### Lay Egg
+  ### Відкладання яйця
   <Box>
     <GuideEntityEmbed Entity="CorticalBorerEgg"/>
   </Box>
-  While the Cortical Borer has full control of it's host's body, it can lay an egg and force its host to vomit it out.
+  Повністю керуючи тілом, бурильник може відкласти яйце й змусити носія виблювати його.
 
-  ## How do I Stop them?
+  ## Як їх зупинити
   <Box>
     <GuideEntityEmbed Entity="JugSugar"/>
     <GuideEntityEmbed Entity="ClothingHeadHelmetHardsuitBasic"/>
   </Box>
-  While these creatures can be helpful, there is still a risk in letting them into your body. Wearing a helmet will prevent them from entering your body at all. Ingesting sugar will prevent it from getting into your body and suppress the abilities of one already inside. They can be removed from your body with a surgery to the brain, but it's recommended to consume sugar first, lest they take over your body during the procedure.
+  Ці істоти іноді допомагають, але впускати їх у тіло ризиковано. Шолом не дає їм проникнути. Цукор також заважає проникненню й пригнічує здібності паразита, який уже всередині. Видалити його можна операцією на мозку. У грі варто спершу дати носієві цукор, інакше бурильник може перехопити керування тілом під час операції.

@@ -1,8 +1,7 @@
-# Core Rule 5
-## English is the required language for all communication.
+# Основне правило 5
+## Для спілкування обов’язково використовуйте англійську.
 
-- [color=#d93c3c]**All communication on the server—both in-character (IC) and out-of-character (OOC) must be in English.**[/color]
-- This includes [color=#b8860b]roleplay[/color], [color=#b8860b]OOC chat[/color], [color=#b8860b]ahelp[/color], and [color=#b8860b]staff messages[/color].
+- [color=#d93c3c]**Усе спілкування на сервері — і в ролі (IC), і поза роллю (OOC) — має вестися англійською.**[/color]
+- Це стосується [color=#b8860b]рольової гри[/color], [color=#b8860b]чату OOC[/color], [color=#b8860b]звернень до адміністрації[/color] та [color=#b8860b]повідомлень персоналу[/color].
 
-*[color=#2e9e4f]This ensures clear communication between players and staff, and helps maintain a fair, inclusive environment.[/color]*
-
+*[color=#2e9e4f]Так гравцям і персоналу легше порозумітися, а середовище гри лишається чесним і привітним для всіх.[/color]*

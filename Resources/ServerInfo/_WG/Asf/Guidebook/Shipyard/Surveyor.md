@@ -1,24 +1,24 @@
-# ASF 'Surveyor'
+# «Surveyor» АСФ
 
-[color=#a4885c]Ship Size:[/color] Small
+[color=#a4885c]Розмір корабля:[/color] малий
 
-[color=#a4885c]Recommended Crew:[/color] 1
+[color=#a4885c]Рекомендований екіпаж:[/color] 1
 
-[color=#a4885c]Power Gen Type:[/color] Uranium
+[color=#a4885c]Джерело живлення:[/color] уран
 
-[color=#a4885c]Base Power Draw:[/color] 70 kW (35 kW per generator)
+[color=#a4885c]Базове споживання:[/color] 70 кВт (35 кВт на генератор)
 
-[color=#a4885c]Expeditions:[/color] No
+[color=#a4885c]Експедиції:[/color] недоступні
 
-[color=#a4885c]IFF Console:[/color] None
+[color=#a4885c]Консоль IFF:[/color] немає
 
-"a ubiquitous ASF mining shuttle, seen all throughout their expanding territories, equipped with two M12 mining lasers and two side-mounted Flutter lasers. The Surveyor follows ASF design principles: crew safety, redundant systems and defensive design, with wide turret arcs, powerful forward thrusters, and common use of shield generators. 
+Поширений шахтарський шатл на територіях АСФ. Має два гірничі лазери M12 і два бортові лазери Flutter. У проєкті дотримано принципів АСФ: безпека екіпажу, резервування систем і оборона. Турелі мають широкі сектори, носові рушії — високу потужність, а генератори щита входять до стандартного оснащення.
 
-The generators are split apart on opposite sides of the ship, preventing any one critical hit from completely disabling the ship, and the cockpit is located dead-center with most critical systems, allowing the pilot to survive and escape even severe damage.  
+Генератори рознесені по різних бортах, щоб один вдалий удар не знеструмив корабель. Кабіна й більшість важливих систем розміщені в центрі, тож пілот може вижити й утекти навіть після серйозних ушкоджень.
 
-A relatively peaceful faction, the ASF have a severe lack of military shipyards, and so many of their most common hulls are refitted civilian ships. As such, the armor and defensive weaponry on the Surveyor is particularly light, relying more on shields and evasiveness to avoid combat and flee to safe locations."
+АСФ — відносно мирна фракція з малою кількістю військових корабелень. Більшість поширених моделей — переобладнані цивільні судна. У «Surveyor» легка броня й оборонна зброя. Щити й маневровість дають змогу ухилитися від бою та відійти в безпечне місце.
 
-## Cockpit Signals
+## Сигнали з кабіни
 
-Signal 1 on the cockpit will shut the front blast doors, useful for resyncing in case of a jammed door, or to brace for combat.
+Сигнал 1 у кабіні зачиняє передні броньовані затвори. Це допомагає відновити їхню синхронну роботу після заклинювання або підготуватися до бою.
 

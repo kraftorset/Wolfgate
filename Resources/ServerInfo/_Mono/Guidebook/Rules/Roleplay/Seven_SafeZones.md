@@ -1,36 +1,35 @@
-# Roleplay Rule 6
-## Safe Zones: Sanctuary and Conduct
+# Правило рольової гри 6
+## Безпечні зони: притулок і поведінка
 
-[color=#2e9e4f]**Safe Zones**[/color] (Colossus Central, Medical Dispatch, and a 256m radius around each) are neutral sanctuary areas for all players, regardless of group or affiliation.
+[color=#2e9e4f]**Безпечні зони**[/color] — Центральна станція «Колосс», Медична диспетчерська й простір у радіусі 256 м довкола кожної. Це нейтральні притулки для всіх гравців, незалежно від групи чи належності.
 
-[color=#b8860b]**Admin Summary:**[/color]
-- Safe Zones are neutral and protect everyone unless you cause trouble.
-- Do not steal PDAs, ID's, ships, or supplies off of ships.
-- Do not attack ships unless they were in combat no more than 2 minutes prior.
-- Contraband is only actionable if used or if the contraband holder is causing trouble.
-- Troublemakers are handed to CO Security Guards, not factions or groups.
-- Use non-lethal force when practical; lethal force is acceptable if non-lethal would put you or others at serious risk.
-- If you wish to launch an attack that can harm uninvolved persons, send several warnings for a minimum of 5 minutes.
-- Staff may intervene in cases of abuse or unclear situations.
+[color=#b8860b]**Коротко для адміністрації:**[/color]
+- Безпечні зони нейтральні й захищають усіх, якщо ті не влаштовують проблем.
+- Не крадіть КПК, посвідчення, кораблі чи припаси з кораблів.
+- Не нападайте на кораблі, якщо вони не брали участі в бою протягом останніх 2 хвилин.
+- Контрабанда є приводом для дій, лише якщо її використовують або її власник порушує порядок.
+- Порушників передають офіцерам безпеки командування, а не фракціям чи групам.
+- За можливості застосовуйте несмертельну силу; смертельна сила допустима, якщо несмертельна наражає вас чи інших на серйозну небезпеку.
+- Якщо плануєте напад, що може зашкодити стороннім, неодноразово попередьте про нього щонайменше за 5 хвилин.
+- У разі зловживань чи неясних обставин може втрутитися персонал.
 
-[color=#d93c3c]Actions within safezones that will result in administrative action:[/color]
--- Stealing PDAs, ID's and/or ship vouchers
--- Stealing ships and/or supplies off of them
--- Attacking ships that were not in combat within the last 2 minutes
-  
-[color=#b8860b]**Actions that will lead to [color=#d93c3c]removal[/color] of your safezone protection:**[/color]
--- Crimes on the safezone (Trespass, Vandalism of the station)
--- Being in safezone radius while having an active [color=#d93c3c]command[/color] bounty on yourself.
--- Being in safezone radius as ghost-role antagonist (Cortical borer, Asakim, Chimera, ADM/ADC, Xenonids).
--- Failure to comply with station head requirements (Overseer for Colossus Central, as an example).
+[color=#d93c3c]Дії в безпечних зонах, за які застосовуються адміністративні заходи:[/color]
+-- Крадіжка КПК, посвідчень або ваучерів на кораблі.
+-- Крадіжка кораблів чи припасів із них.
+-- Напад на кораблі, що не брали участі в бою протягом останніх 2 хвилин.
 
-- If you cause trouble in a Safe Zone or it's radius (see above), you [color=#b8860b]forfeit protection[/color] and may be detained. [color=#b8860b]**Detained individuals must be handed over to CC Judges or the Overseer for processing, not to any faction or group.**[/color]
+[color=#b8860b]**Дії, через які вас [color=#d93c3c]позбавлять[/color] захисту безпечної зони:**[/color]
+-- Злочини в безпечній зоні (незаконне проникнення, вандалізм на станції).
+-- Перебування в безпечній зоні, коли за вашу голову призначено активну [color=#d93c3c]командну[/color] винагороду.
+-- Перебування там у ролі антагоніста-привида (кортикального бора, асакіма, химери, АСО чи ксеноніда).
+-- Невиконання вимог керівництва станції (наприклад, наглядача Центральної станції «Колосс»).
 
-- [color=#b8860b]**Use non-lethal force for arrests and detainment when practical. If non-lethal options would put you or others at serious risk, using lethal force is acceptable.**[/color]
+- Якщо ви порушуєте порядок у безпечній зоні чи довкола неї (див. вище), ви [color=#b8860b]втрачаєте захист[/color] і вас можуть затримати. [color=#b8860b]**Затриманих потрібно передати суддям Целестінуса або наглядачу для розгляду справи, а не фракції чи групі.**[/color]
 
-- [color=#b8860b]**If you wish to launch an attack on a safezone which may lead to deaths or damage to those not involved, you must send several warnings to evacuate the safezone for a minimum of 5 minutes[/color]**
+- [color=#b8860b]**Для затримання й арешту за можливості використовуйте несмертельну силу. Якщо несмертельні засоби наражатимуть вас чи інших на серйозну небезпеку, допустима смертельна сила.**[/color]
 
-- [color=#2e9e4f]**Contraband is allowed in Safe Zones.**[/color] It is only actionable if used or if you are causing trouble. Wearing or carrying immediate gear is tolerated; stashing or distributing is not. Destroying turrets that detect contraband is allowed, but causes your safezone protection removal.
+- [color=#b8860b]**Якщо ви плануєте напад на безпечну зону, що може спричинити смерть чи шкоду стороннім, неодноразово попередьте про евакуацію щонайменше за 5 хвилин.**[/color]
 
-- Entering a Safe Zone does not end ongoing fights or consequences, you **may continue fights** if it moves into a safezone, while attempting to **minimize** damage to the safezone.
+- [color=#2e9e4f]**Контрабанда в безпечних зонах дозволена.**[/color] Вживати заходів можна, лише якщо її використовують або ви порушуєте порядок. Носити чи мати при собі безпосередньо потрібне спорядження можна, але ховати його чи поширювати не можна. Турелі, що виявляють контрабанду, дозволено знищувати, але тоді ви втратите захист безпечної зони.
 
+- Вхід до безпечної зони не припиняє боїв чи їхніх наслідків. Якщо бій перемістився туди, його **можна продовжити**, намагаючись **мінімізувати** шкоду безпечній зоні.

@@ -1,43 +1,43 @@
 <Document>
-  # Missile Weapons Specifications
-  Notes:
-  - Munition range and ammo capacity is taken from the standard magazine and ammunition that comes loaded with the weapon.
-  - For munitions that accelerate over time (such as missiles), range is a rough estimate.
-  - For munitions that are fired at a static speed (such as normal weapons), range is simply just the launch velocity * projectile lifetime.
-  - RPS may not be accurate due to it being capped by server tick speed (usually 20 or 30 ticks/second).
-  - Most, albeit not all, missile weapons use physical ammunition and must be loaded by hand or autoloader system. They do not have an infinite fallback.
-  - Most, albeit not all, missile weapons have a homing system, tracking to a grid's piloting console or drone core. The level of tracking depends on the warhead. You can't lock on, so mind your friends!
+  # Характеристики ракетної зброї
+  Примітки
+  - Дальність і місткість наведено для штатного магазина й боєприпасів, якими зброю заряджено спочатку.
+  - Дальність боєприпасів, які розганяються в польоті, зокрема ракет, наведено приблизно.
+  - Дальність боєприпасів із постійною швидкістю дорівнює початковій швидкості, помноженій на час польоту.
+  - Реальний темп стрільби може відрізнятися. Його обмежує частота оновлення сервера, зазвичай 20 або 30 тактів за секунду.
+  - Більшість ракетних установок використовує фізичні боєприпаси. Їх заряджають вручну або автоматом заряджання. Необмежених запасних боєприпасів немає.
+  - Більшість ракет наводиться на консоль пілотування або ядро дрона. Точність наведення залежить від боєголовки. Вибрати ціль для захоплення не можна, тож стежте за союзниками!
 
-  ## Specifications (as of 22-Dec-2026)
+  ## Характеристики станом на 22 грудня 2026 року
   <Table Columns="6">
     <ColorBox>
       <Box>
-        Name
+        Назва
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Ammo Capacity
+        Боєзапас
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Firerate
+        Темп стрільби
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Munition Range
+        Дальність
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Velocity
+        Швидкість
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Size Class
+        Клас розміру
       </Box>
     </ColorBox>
     <!--Vanyk-->
@@ -48,27 +48,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        30 (CART.)
+        30 (контейн.)
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.8 RPS
+        0,8 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2,000 meters
+        2000 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        210 m/s
+        210 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Light
+        Легкий
       </Box>
     </ColorBox>
     <!--Vespera-->
@@ -79,27 +79,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        78 (CART.)
+        78 (контейн.)
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        16 RPS
+        16 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2,000 meters
+        2000 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        180 m/s
+        180 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Medium
+        Середній
       </Box>
     </ColorBox>
     <!--Tovek-->
@@ -110,58 +110,58 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2 (CART.)
+        2 (контейн.)
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.2 RPS
+        0,2 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        ~812 meters
+        ~812 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        125 m/s
+        125 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Medium
+        Середній
       </Box>
     </ColorBox>
     <!--Torps-->
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        ASM-220 (HE TORP)
+        ASM-220 (фугасна торпеда)
       </Box>
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        4 (CART.)
+        4 (контейн.)
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.1 RPS
+        0,1 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        ~1747 meters
+        ~1747 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        70 m/s
+        70 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Heavy
+        Важкий
       </Box>
     </ColorBox>
     <!--New stuff-->
@@ -172,58 +172,58 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Variable
+        Змінний
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.8 RPS
+        0,8 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2000 meters
+        2000 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Variable
+        Змінний
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Heavy
+        Важкий
       </Box>
     </ColorBox>
     <!--Syndie Serpent-->
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Serpent Torpedo Launcher
+        Торпедна установка Serpent
       </Box>
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        N/A
+        —
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.5 RPS
+        0,5 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2000 meters
+        2000 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Variable
+        Змінний
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Medium
+        Середній
       </Box>
     </ColorBox>
     <!--SRM Vanquisher-->
@@ -234,27 +234,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Vanquisher (Cart)
+        Vanquisher (контейнер)
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.1 RPS
+        0,1 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2000 meters
+        2000 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Variable
+        Змінний
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Heavy
+        Важкий
       </Box>
     </ColorBox>
   </Table>

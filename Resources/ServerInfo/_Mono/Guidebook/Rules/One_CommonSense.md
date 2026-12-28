@@ -1,9 +1,8 @@
-# Core Rule 1
-## Use common sense.
+# Основне правило 1
+## Керуйтеся здоровим глуздом.
 
-- The expected behavior is not limited to these rules.
-- If you are in doubt as to whether something is against the rules, [color=#b8860b]consult an admin[/color].
-- When in doubt, act in [color=#2e9e4f]good faith[/color] and consider the [color=#b8860b]spirit of the rules[/color].
+- Правилами не обмежується вся належна поведінка.
+- Якщо сумніваєтеся, чи порушує щось правила, [color=#b8860b]зверніться до адміністратора[/color].
+- У разі сумнівів дійте [color=#2e9e4f]добросовісно[/color] й зважайте на [color=#b8860b]дух правил[/color].
 
-*[color=#2e9e4f]Common sense and good judgment are expected at all times.[/color]*
-
+*[color=#2e9e4f]Завжди очікується здоровий глузд і розважливість.[/color]*

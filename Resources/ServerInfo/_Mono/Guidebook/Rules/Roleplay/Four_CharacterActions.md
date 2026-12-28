@@ -1,11 +1,11 @@
-# Roleplay Rule 4
-## Do not name yourself well known people or things.
+# Правило рольової гри 4
+## Не називайте себе на честь відомих людей або явищ.
 
-*[color=#2e9e4f]You can always admin help for permission to use a name, you should do this when you're uncertain if a name is allowed.[/color]*
+*[color=#2e9e4f]Якщо сумніваєтеся, чи можна використовувати ім’я, зверніться до адміністрації та попросіть дозволу.[/color]*
 
-- You should [color=#d93c3c]**not**[/color] be naming yourself after things that an average person would know about. Note that "things" mostly refers to popular memes, people, animals, etc. Not a name like "John" or "William"
--- Names such as Charlie Kirk, Harriet Tubman, Skibidi Toilet, and so on are a rule break.
+- [color=#d93c3c]**Не називайте персонажа на честь того, що відома пересічній людині.**[/color] Під «чимось» маються на увазі здебільшого популярні меми, люди, тварини тощо, але не звичайні імена на кшталт «Джон» чи «Вільям».
+-- Імена на кшталт Чарлі Кірка, Гаррієт Табмен, «Скібіді Туалет» тощо порушують правило.
 
-- You should **[color=#d93c3c]avoid[/color]** making the name sound like the famous person, such as "Keyonu Reeves" or "Jo Byeden"
+- [color=#d93c3c]**Не намагайтеся зробити ім’я схожим на ім’я відомої людини**[/color], наприклад «Кейону Рівз» чи «Джо Байден».
 
-*[color=#b8860b]An admin can request you to change your name if they believe it sounds similar to something well known, their decision on this is final unless overridden by someone in a higher rank.[/color]*
+*[color=#b8860b]Адміністратор може попросити вас змінити ім’я, якщо воно схоже на відоме. Його рішення остаточне, якщо його не скасує хтось зі старшим званням.[/color]*

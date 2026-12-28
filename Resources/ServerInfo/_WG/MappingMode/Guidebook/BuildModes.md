@@ -1,114 +1,114 @@
-  # Build Modes
+# Режими побудови
 
-  Press 1 to 9, or click a mode on the mode bar. The Keys tab lists the mouse actions of every mode.
+Натисніть 1–9 або клацніть режим на панелі режимів. На вкладці «Клавіші» перелічено дії миші для кожного режиму.
 
-  <Table Columns="3">
-    <Box HorizontalAlignment="Left">**1**</Box>
-    <Box HorizontalAlignment="Left">Place</Box>
-    <Box HorizontalAlignment="Left">Put down what you picked in the palette.</Box>
-    <Box HorizontalAlignment="Left">**2**</Box>
-    <Box HorizontalAlignment="Left">Erase</Box>
-    <Box HorizontalAlignment="Left">Remove one thing, or everything in a box.</Box>
-    <Box HorizontalAlignment="Left">**3**</Box>
-    <Box HorizontalAlignment="Left">Select</Box>
-    <Box HorizontalAlignment="Left">Select, move, rotate, mirror, copy and paste.</Box>
-    <Box HorizontalAlignment="Left">**4**</Box>
-    <Box HorizontalAlignment="Left">Fill</Box>
-    <Box HorizontalAlignment="Left">Flood connected tiles with your tile.</Box>
-    <Box HorizontalAlignment="Left">**5**</Box>
-    <Box HorizontalAlignment="Left">Shape</Box>
-    <Box HorizontalAlignment="Left">Draw a line, rectangle or circle.</Box>
-    <Box HorizontalAlignment="Left">**6**</Box>
-    <Box HorizontalAlignment="Left">Pick</Box>
-    <Box HorizontalAlignment="Left">Eyedropper.</Box>
-    <Box HorizontalAlignment="Left">**7**</Box>
-    <Box HorizontalAlignment="Left">Template</Box>
-    <Box HorizontalAlignment="Left">Move and scale the PNG template.</Box>
-    <Box HorizontalAlignment="Left">**8**</Box>
-    <Box HorizontalAlignment="Left">Pipe</Box>
-    <Box HorizontalAlignment="Left">Draw gas pipes and place atmos devices.</Box>
-    <Box HorizontalAlignment="Left">**9**</Box>
-    <Box HorizontalAlignment="Left">Link</Box>
-    <Box HorizontalAlignment="Left">Signal links, device lists and access.</Box>
-    <Box HorizontalAlignment="Left">**0**</Box>
-    <Box HorizontalAlignment="Left">Tools</Box>
-    <Box HorizontalAlignment="Left">Wrench, bolts, weld, lock, panel and door.</Box>
-  </Table>
+<Table Columns="3">
+  <Box HorizontalAlignment="Left">**1**</Box>
+  <Box HorizontalAlignment="Left">Розміщення</Box>
+  <Box HorizontalAlignment="Left">Поставити вибране з палітри.</Box>
+  <Box HorizontalAlignment="Left">**2**</Box>
+  <Box HorizontalAlignment="Left">Стирання</Box>
+  <Box HorizontalAlignment="Left">Прибрати один об’єкт або все в рамці.</Box>
+  <Box HorizontalAlignment="Left">**3**</Box>
+  <Box HorizontalAlignment="Left">Виділення</Box>
+  <Box HorizontalAlignment="Left">Виділяти, переміщати, обертати, віддзеркалювати, копіювати й вставляти.</Box>
+  <Box HorizontalAlignment="Left">**4**</Box>
+  <Box HorizontalAlignment="Left">Заливка</Box>
+  <Box HorizontalAlignment="Left">Заповнити з’єднані плитки вибраною плиткою.</Box>
+  <Box HorizontalAlignment="Left">**5**</Box>
+  <Box HorizontalAlignment="Left">Фігура</Box>
+  <Box HorizontalAlignment="Left">Малювати лінію, прямокутник чи коло.</Box>
+  <Box HorizontalAlignment="Left">**6**</Box>
+  <Box HorizontalAlignment="Left">Вибір</Box>
+  <Box HorizontalAlignment="Left">Піпетка.</Box>
+  <Box HorizontalAlignment="Left">**7**</Box>
+  <Box HorizontalAlignment="Left">Шаблон</Box>
+  <Box HorizontalAlignment="Left">Переміщати й масштабувати PNG-шаблон.</Box>
+  <Box HorizontalAlignment="Left">**8**</Box>
+  <Box HorizontalAlignment="Left">Труби</Box>
+  <Box HorizontalAlignment="Left">Прокладати газові труби й ставити пристрої атмосфери.</Box>
+  <Box HorizontalAlignment="Left">**9**</Box>
+  <Box HorizontalAlignment="Left">З’єднання</Box>
+  <Box HorizontalAlignment="Left">Сигнальні з’єднання, списки пристроїв і доступ.</Box>
+  <Box HorizontalAlignment="Left">**0**</Box>
+  <Box HorizontalAlignment="Left">Інструменти</Box>
+  <Box HorizontalAlignment="Left">Гайковий ключ, болти, зварювання, замок, панель і двері.</Box>
+</Table>
 
-  Right click drops a drag in progress. Escape drops what you're doing; press it again to go back to Place. Picking anything in the palette or the quick-select bar switches to Place, so pick first, then change mode.
+Права кнопка скасовує поточне перетягування. Escape скасовує поточну дію; натисніть ще раз, щоб повернутися до розміщення. Вибір об’єкта в палітрі чи на панелі швидкого вибору перемикає режим на розміщення, тож спершу виберіть об’єкт, а потім режим.
 
-  ## Place (1)
+## Розміщення (1)
 
-  - **Left click**: place what you hold.
-  - **Right click**: erase the entity under the cursor if you hold an entity, the tile if you hold a tile. Holding a decal, it erases decals.
-  - **Middle click**: eyedropper.
-  - **R** or **Ctrl+wheel**: turn it. Decals turn by 90 degrees.
-  - **Escape**: stop placing.
+- **Ліва кнопка**: розмістити об’єкт, який тримаєте.
+- **Права кнопка**: стерти сутність під курсором, якщо тримаєте сутність; якщо плитку — стерти плитку. Якщо тримаєте декаль, стираються декалі.
+- **Середня кнопка**: піпетка.
+- **R** або **Ctrl+коліщатко**: обертати. Декалі обертаються на 90 градусів.
+- **Escape**: припинити розміщення.
 
-  Properties has the placement mode and **Replace**, as in the spawn menu.
+У властивостях є режим розміщення й параметр **Замінювати**, як у меню створення.
 
-  ## Erase (2)
+## Стирання (2)
 
-  Set what it removes under **Erase** in Properties: Everything (the default), Entities, Tiles or Decals. The cursor readout shows the current choice.
+У властивостях у полі **Стирання** виберіть, що прибирати: усе (типово), сутності, плитки чи декалі. Поточний вибір видно біля курсора.
 
-  - **Click**: remove one thing. Everything takes the entity under the cursor, or the tile when there is none.
-  - **Drag**: remove everything of that kind in the box.
-  - **Right click**: open **Delete under cursor**, a list of what's there by name and prototype. Pick one to remove it.
+- **Клацання**: прибрати один об’єкт. У режимі «Усе» прибирається сутність під курсором, а якщо її немає — плитка.
+- **Перетягування**: прибрати все цього типу в рамці.
+- **Права кнопка**: відкрити **Видалити під курсором** — список об’єктів із назвами й прототипами. Виберіть один, щоб видалити.
 
-  ## Select (3)
+## Виділення (3)
 
-  Click or drag to select, then move, turn, mirror, copy or delete. See Selecting and editing.
+Клацніть або перетягніть, щоб виділити, а потім перемістіть, оберніть, віддзеркальте, скопіюйте чи видаліть. Див. «Виділення та редагування».
 
-  ## Fill (4)
+## Заливка (4)
 
-  Hold a tile. Click a tile on a grid and every connected tile of that type becomes yours. See Shapes, fill and erase.
+Візьміть плитку. Клацніть плитку на сітці, щоб замінити всі з’єднані плитки того типу вибраною. Див. «Фігури, заливка й стирання».
 
-  ## Shape (5)
+## Фігура (5)
 
-  Drag a line, rectangle or circle of the tile or entity you hold. See Shapes, fill and erase.
+Перетягуйте, щоб намалювати вибраною плиткою чи сутністю лінію, прямокутник або коло. Див. «Фігури, заливка й стирання».
 
-  ## Pick (6)
+## Вибір (6)
 
-  Click anything. You hold it, at its rotation, and go back to Place. A click on bare floor picks the floor tile.
+Клацніть об’єкт, щоб узяти його з поточним кутом і повернутися до розміщення. Клацніть чисту підлогу, щоб вибрати плитку підлоги.
 
-  ## Template (7)
+## Шаблон (7)
 
-  Drag the template image. See Templates and references.
+Перетягуйте зображення шаблону. Див. «Шаблони й довідкові мапи».
 
-  ## Pipe (8)
+## Труби (8)
 
-  Drag to lay pipes. See Atmos and pipes.
+Перетягуйте, щоб прокласти труби. Див. «Атмосферні системи й труби».
 
-  ## Link (9)
+## З’єднання (9)
 
-  Click machines to wire them up. See Wiring.
+Клацайте по машинах, щоб з’єднати їх проводкою. Див. «Проводка».
 
-  ## Tools (0)
+## Інструменти (0)
 
-  Pick a tool in Properties, then click. The line by the cursor says what it would change.
+Виберіть інструмент у властивостях і клацніть. Рядок біля курсора описує зміни.
 
-  - **Wrench** anchors or unanchors. Anchoring snaps it to its tile and refuses a tile that's already blocked.
-  - **Bolts** bolts or unbolts a door. No power needed.
-  - **Weld** welds or unwelds a door, vent, scrubber or locker. Close it first.
-  - **Lock** locks or unlocks a locker, crate or machine.
-  - **Panel** opens or closes a maintenance panel.
-  - **Door** opens or closes a door straight away. Unweld it first.
+- **Гайковий ключ** закріплює або відкріплює. Закріплений об’єкт прив’язується до плитки; якщо плитка вже зайнята, дію не буде виконано.
+- **Болти** загвинчують або відкручують двері. Живлення не потрібне.
+- **Зварювання** заварює або розварює двері, вентиляційний отвір, скрубер чи шафку. Спершу їх треба закрити.
+- **Замок** замикає або відмикає шафку, ящик чи машину.
+- **Панель** відкриває або закриває сервісну панель.
+- **Двері** одразу відчиняє або зачиняє двері. Спершу їх треба розварити.
 
-  Every click is one undo step. Ghosts don't get hands: use Test map to try things with a real character.
+Кожне клацання — окремий крок скасування. Привиди не мають рук: випробуйте об’єкти на тестовій мапі за допомогою справжнього персонажа.
 
-  ## Other Keys
+## Інші клавіші
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Ctrl+Z**</Box>
-    <Box HorizontalAlignment="Left">Undo</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+Y**, **Ctrl+Shift+Z**</Box>
-    <Box HorizontalAlignment="Left">Redo</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+S**</Box>
-    <Box HorizontalAlignment="Left">Quicksave to your library</Box>
-    <Box HorizontalAlignment="Left">**Page Up**, **Page Down**</Box>
-    <Box HorizontalAlignment="Left">Go up or down a level</Box>
-    <Box HorizontalAlignment="Left">**M**</Box>
-    <Box HorizontalAlignment="Left">Selection on or off</Box>
-    <Box HorizontalAlignment="Left">**Tab**</Box>
-    <Box HorizontalAlignment="Left">Next tool in Link mode</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Ctrl+Z**</Box>
+  <Box HorizontalAlignment="Left">Скасувати</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+Y**, **Ctrl+Shift+Z**</Box>
+  <Box HorizontalAlignment="Left">Повторити</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+S**</Box>
+  <Box HorizontalAlignment="Left">Швидко зберегти до бібліотеки</Box>
+  <Box HorizontalAlignment="Left">**Page Up**, **Page Down**</Box>
+  <Box HorizontalAlignment="Left">Перейти на рівень вище чи нижче</Box>
+  <Box HorizontalAlignment="Left">**M**</Box>
+  <Box HorizontalAlignment="Left">Увімкнути чи вимкнути виділення</Box>
+  <Box HorizontalAlignment="Left">**Tab**</Box>
+  <Box HorizontalAlignment="Left">Наступний інструмент у режимі з’єднань</Box>
+</Table>

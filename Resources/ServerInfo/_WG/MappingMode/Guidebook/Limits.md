@@ -1,62 +1,62 @@
-  # Limits and Rules
+# Обмеження й правила
 
-  The server enforces these limits. The numbers below are the defaults; the host can change them. The Session tab's status line shows your session's live grid, entity and area limits.
+Сервер застосовує наведені обмеження. Числа нижче — типові значення; власник сервера може їх змінити. У рядку стану вкладки «Сесія» показано поточні обмеження сесії на сітки, сутності й площу.
 
-  ## Your Map
+## Ваша мапа
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Map area**</Box>
-    <Box HorizontalAlignment="Left">256 by 256 tiles, centred on the map's origin. A border marks it.</Box>
-    <Box HorizontalAlignment="Left">**Grids**</Box>
-    <Box HorizontalAlignment="Left">6 per member, 8 per session at most.</Box>
-    <Box HorizontalAlignment="Left">**Entities**</Box>
-    <Box HorizontalAlignment="Left">25000 across all your session's levels, 30 on one tile.</Box>
-    <Box HorizontalAlignment="Left">**Decals**</Box>
-    <Box HorizontalAlignment="Left">16 on one tile.</Box>
-    <Box HorizontalAlignment="Left">**Z-levels**</Box>
-    <Box HorizontalAlignment="Left">3 per session.</Box>
-    <Box HorizontalAlignment="Left">**Members**</Box>
-    <Box HorizontalAlignment="Left">8 per session.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Площа мапи**</Box>
+  <Box HorizontalAlignment="Left">256 на 256 плиток із центром у початку координат мапи. Межу позначено рамкою.</Box>
+  <Box HorizontalAlignment="Left">**Сітки**</Box>
+  <Box HorizontalAlignment="Left">6 на учасника, не більше 8 на сесію.</Box>
+  <Box HorizontalAlignment="Left">**Сутності**</Box>
+  <Box HorizontalAlignment="Left">25 000 на всіх рівнях сесії, 30 на одній плитці.</Box>
+  <Box HorizontalAlignment="Left">**Декалі**</Box>
+  <Box HorizontalAlignment="Left">16 на одній плитці.</Box>
+  <Box HorizontalAlignment="Left">**Z-рівні**</Box>
+  <Box HorizontalAlignment="Left">3 на сесію.</Box>
+  <Box HorizontalAlignment="Left">**Учасники**</Box>
+  <Box HorizontalAlignment="Left">8 на сесію.</Box>
+</Table>
 
-  ## One Edit
+## Одна дія
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Area**</Box>
-    <Box HorizontalAlignment="Left">4096 tiles for a selection, shape, fill or erase.</Box>
-    <Box HorizontalAlignment="Left">**Entities**</Box>
-    <Box HorizontalAlignment="Left">2000, contents included, for a copy, paste, delete, erase or undo.</Box>
-    <Box HorizontalAlignment="Left">**Decals**</Box>
-    <Box HorizontalAlignment="Left">4096 for a copy or paste.</Box>
-    <Box HorizontalAlignment="Left">**Speed**</Box>
-    <Box HorizontalAlignment="Left">60 placements, tiles, erases and decals a second. Past that they're dropped.</Box>
-    <Box HorizontalAlignment="Left">**Undo**</Box>
-    <Box HorizontalAlignment="Left">30 steps per mapper.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Площа**</Box>
+  <Box HorizontalAlignment="Left">4096 плиток для виділення, фігури, заливки чи стирання.</Box>
+  <Box HorizontalAlignment="Left">**Сутності**</Box>
+  <Box HorizontalAlignment="Left">2000, включно з вмістом, для копіювання, вставлення, видалення, стирання чи скасування.</Box>
+  <Box HorizontalAlignment="Left">**Декалі**</Box>
+  <Box HorizontalAlignment="Left">4096 для копіювання чи вставлення.</Box>
+  <Box HorizontalAlignment="Left">**Швидкість**</Box>
+  <Box HorizontalAlignment="Left">60 дій розміщення, роботи з плитками, стирання й декалями за секунду. Надлишкові дії відкидаються.</Box>
+  <Box HorizontalAlignment="Left">**Скасування**</Box>
+  <Box HorizontalAlignment="Left">30 кроків на мапера.</Box>
+</Table>
 
-  ## Your Library
+## Ваша бібліотека
 
-  50 maps, 256 MiB in all, 25 versions per map. Uploads and reference files up to 1.5 MiB. Templates up to 16 MiB, 8 MiB to share.
+50 мап, загалом 256 МіБ і 25 версій кожної мапи. Файли завантаження та сітки для довідки — до 1,5 МіБ. Шаблони — до 16 МіБ, а для спільного використання — до 8 МіБ.
 
-  ## When You Hit One
+## Якщо досягли обмеження
 
-  You get a popup at the cursor, and the Mapping window or lobby shows a line naming the limit. A placement past a limit is reverted. A paste, reference or upload that would go past one is refused whole.
+Біля курсора з’явиться сповіщення, а у вікні мапування чи лобі — рядок із назвою обмеження. Дію розміщення, що перевищила обмеження, буде скасовано. Вставлення, довідкову мапу чи завантаження, що перевищили б обмеження, буде відхилено цілком.
 
-  ## Things You Can't Place
+## Що не можна розміщувати
 
-  Anything that reaches past your own map is refused at placement and paste, and stripped from references, uploads and opened maps with a count:
+Об’єкти, що виходять за межі вашої мапи, не можна розміщувати чи вставляти; їх буде вилучено з довідкових мап, завантажень і відкритих мап із підрахунком:
 
-  - Singularities, tesla balls, event horizons and gravity wells.
-  - Ghost roles and ghost role spawners.
-  - Game rules and station events.
-  - Things that announce themselves to the server when they spawn.
-  - Radios that hear every channel.
-  - Things players can warp to and follow, such as the nuke, the disk and Nar'Sie.
+- Сингулярності, кулі Тесли, горизонти подій і гравітаційні колодязі.
+- Ролі привида та точки їх появи.
+- Ігрові правила й події станції.
+- Об’єкти, що повідомляють сервер про своє створення.
+- Рації, які приймають усі канали.
+- Об’єкти, до яких гравці можуть переміститися або за якими можуть стежити, як-от ядерний пристрій, диск і Нар’Сі.
 
-  Hidden and abstract prototypes are refused too. Entities need a grid; lay floor first.
+Приховані й абстрактні прототипи також заборонено. Сутності потребують сітки: спершу розмістіть підлогу.
 
-  Mobs can be placed but don't save. Use their spawners. See Placing things.
+Мобів можна розміщувати, але вони не зберігаються. Використовуйте точки появи. Див. «Розміщення об’єктів».
 
-  ## Problems
+## Проблеми
 
-  If something breaks, or someone is wrecking your map, press **AHelp** on the menu bar.
+Якщо щось зламалося або хтось руйнує вашу мапу, натисніть **Звернення до адміністрації** на панелі меню.

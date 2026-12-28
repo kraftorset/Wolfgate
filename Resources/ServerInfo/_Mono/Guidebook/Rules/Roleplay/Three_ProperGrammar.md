@@ -1,9 +1,8 @@
-# Roleplay Rule 3
-## Type with proper grammar in in-character text chat.
+# Правило рольової гри 3
+## Пишіть грамотно в текстовому чаті персонажа.
 
-- Use correct [color=#b8860b]capitalization[/color], [color=#b8860b]punctuation[/color], and [color=#b8860b]spelling[/color] in all in-character (IC) communication to the best of your ability.
-- Avoid using [color=#d93c3c]contemporary internet slang[/color], abbreviations (e.g., "brb," "pls," "tf"), or text emojis (e.g., ":D," ":)") in IC chat. While some common slang and abbreviations may be automatically converted to proper words, not all are covered—so always strive to use proper language yourself.
-- Strive for [color=#2e9e4f]clarity[/color] and [color=#2e9e4f]immersion[/color] in your IC writing.
+- Намагайтеся правильно вживати [color=#b8860b]великі літери[/color], [color=#b8860b]розділові знаки[/color] й [color=#b8860b]орфографію[/color] в усьому спілкуванні персонажа (IC).
+- Не використовуйте [color=#d93c3c]сучасний інтернет-сленг[/color], скорочення (наприклад, «brb», «pls», «tf») або текстові емодзі (наприклад, «:D», «:)») у чаті IC. Частина поширених скорочень автоматично замінюється на повні слова, але не всі, тож пишіть грамотно самостійно.
+- Прагніть до [color=#2e9e4f]зрозумілого[/color] й [color=#2e9e4f]атмосферного[/color] тексту IC.
 
-*[color=#2e9e4f]Good grammar helps everyone understand and enjoy the story.[/color]*
-
+*[color=#2e9e4f]Грамотне мовлення допомагає всім розуміти історію й отримувати від неї задоволення.[/color]*

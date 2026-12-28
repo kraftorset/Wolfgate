@@ -1,65 +1,64 @@
-# Wolfgate Rules
+# Правила Wolfgate
 
-## Foreword
+## Передмова
 
-*Wolfgate began from the code of **Monolith**, and our ruleset is based on theirs.*
+*Wolfgate створено на основі коду **Monolith**, і наші правила спираються на їхні.*
 
-Servers are often a diluted mess of rules and restrictions that hinder players' creative abilities and freedom to craft their own experiences.
+Часто правила й обмеження на серверах розмиті та надмірні, через що гравцям складніше творчо грати й самостійно створювати історії.
 
-We do expect, at the very least, that you **stay in-character, adhere to the setting, and engage in quality roleplay to the best of your abilities**.
+Ми очікуємо від вас принаймні, що ви **залишатиметеся в ролі, дотримуватиметеся сетингу й якнайкраще підтримуватимете якісну рольову гру**.
 
-This ensures your enjoyment and enhances the experience for the other players around you.
+Це допоможе вам отримати задоволення від гри й покращить досвід інших гравців поруч.
 
-**Please make sure to also read [the lore primer](lore:BasicLore) to better understand your character's circumstances and context to the round.**
+**Також прочитайте [короткий вступ до лору](lore:BasicLore), щоб краще зрозуміти обставини персонажа й контекст зміни.**
 
-# Rule List
+# Перелік правил
 
-All of the below rules apply at all times, including between rounds, in-game, and elsewhere in our community.
+Усі наведені нижче правила діють завжди: між змінами, у грі та в інших місцях спільноти.
 
-[color=#d93c3c]*If any of the links do not work, use the guidebook version on the escape or (Numpad 0) menus.*[/color]
-[color=#d93c3c]*These rules are expected to be read in their entirety.*[/color]
+[color=#d93c3c]*Якщо посилання не працюють, скористайтеся версією довідника в меню виходу або меню (цифрова клавіатура 0).*[/color]
+[color=#d93c3c]*Ці правила потрібно прочитати повністю.*[/color]
 
-## Core Rules
-These are the core rules of Wolfgate:
-- 0. [Players must be, and act, 18 or above to play Wolfgate.](MonolithRuleCoreZeroAgeThreshold)
-- 1. [Use common sense.](MonolithRuleCoreOneCommonSense)
-- 2. [Respect each other.](MonolithRuleCoreTwoRespect)
-- 3. [Do not engage in cheating or exploits.](MonolithRuleCoreThreeCheatingExploits)
-- 4. [Do not use alternative accounts.](MonolithRuleCoreFourAlternativeAccounts)
-- 5. [All communication must be in English.](MonolithRuleCoreFiveLanguages)
-- 6. [Do not abuse the Admin Help System.](MonolithRuleCoreSixAhelp)
-- 7. [Do not threaten to report a player.](MonolithRuleCoreSevenThreatenToReport)
+## Основні правила
+Це основні правила Wolfgate:
+- 0. [Гравцеві має бути щонайменше 18 років, і він має поводитися відповідно.](MonolithRuleCoreZeroAgeThreshold)
+- 1. [Керуйтеся здоровим глуздом.](MonolithRuleCoreOneCommonSense)
+- 2. [Поважайте одне одного.](MonolithRuleCoreTwoRespect)
+- 3. [Не шахраюйте й не зловживайте помилками гри.](MonolithRuleCoreThreeCheatingExploits)
+- 4. [Не використовуйте додаткові облікові записи.](MonolithRuleCoreFourAlternativeAccounts)
+- 5. [Спілкуйтеся англійською.](MonolithRuleCoreFiveLanguages)
+- 6. [Не зловживайте системою звернень до адміністрації.](MonolithRuleCoreSixAhelp)
+- 7. [Не погрожуйте поскаржитися на гравця.](MonolithRuleCoreSevenThreatenToReport)
 
-## Roleplay Rules
-These are the roleplay rules of Wolfgate:
-- 1. [Do not break character.](MonolithRuleRoleplayOneBreakCharacter)
-- 2. [Avoid misusing in-character text chat.](MonolithRuleRoleplayTwoTextChat)
-- 3. [Type with proper grammar in in-character text chat.](MonolithRuleRoleplayThreeProperGrammar)
-- 4. [Do not name yourself well known people or things.](MonolithRuleRoleplayFourCharacterActions)
-- 5. [Do not metagame.](MonolithRuleRoleplaySixMetagame)
-- 6. [Safe Zones](MonolithRuleRoleplaySevenSafeZones)
-- 7. [Do not abandon your faction role.](MonolithRuleRoleplayEightFactionRoles)
-- 8. [Commanders have higher standards.](MonolithRuleRoleplayNineCommandingRoles)
+## Правила рольової гри
+Це правила рольової гри у Wolfgate:
+- 1. [Не виходьте з ролі.](MonolithRuleRoleplayOneBreakCharacter)
+- 2. [Не використовуйте текстовий чат персонажа не за призначенням.](MonolithRuleRoleplayTwoTextChat)
+- 3. [Пишіть грамотно в текстовому чаті персонажа.](MonolithRuleRoleplayThreeProperGrammar)
+- 4. [Не називайте себе на честь відомих людей або явищ.](MonolithRuleRoleplayFourCharacterActions)
+- 5. [Не метагейміть.](MonolithRuleRoleplaySixMetagame)
+- 6. [Безпечні зони.](MonolithRuleRoleplaySevenSafeZones)
+- 7. [Не відмовляйтеся від ролі у своїй фракції.](MonolithRuleRoleplayEightFactionRoles)
+- 8. [До командирів висуваються вищі вимоги.](MonolithRuleRoleplayNineCommandingRoles)
 
-## Conflict Rules
-These are the conflict rules of Wolfgate:
-- 1. [Avoid random deathmatch.](MonolithRuleConflictOneRandomDeathmatch)
-- 2. [Adhere to the new life rule.](MonolithRuleConflictTwoNewLife)
-- 3. [Engage in fair play when making demands.](MonolithRuleConflictThreeFairPlay)
-- 4. [Follow the conditions for portstriking.](MonolithRuleConflictFourPortStriking)
-- 5. [Follow the conditions for declaring war.](WGRuleConflictFiveDeclaringWar)
-- 6. [Go easy on new players.](WGRuleConflictSixNewPlayers)
-- 7. [Play xenonids as a hive.](WGRuleConflictSevenXenonids)
+## Правила конфлікту
+Це правила конфлікту у Wolfgate:
+- 1. [Уникайте випадкових боїв на смерть.](MonolithRuleConflictOneRandomDeathmatch)
+- 2. [Дотримуйтеся правила нового життя.](MonolithRuleConflictTwoNewLife)
+- 3. [Висуваючи вимоги, грайте чесно.](MonolithRuleConflictThreeFairPlay)
+- 4. [Дотримуйтеся умов ударів по портах.](MonolithRuleConflictFourPortStriking)
+- 5. [Дотримуйтеся умов оголошення війни.](WGRuleConflictFiveDeclaringWar)
+- 6. [Не тисніть на нових гравців.](WGRuleConflictSixNewPlayers)
+- 7. [Грайте за ксенонідів як за рій.](WGRuleConflictSevenXenonids)
 
-## Admin Decisions
-- [color=#b8860b]**All admin decisions are final.**[/color]
-- Rules are enforced to the [color=#b8860b]spirit of the rules[/color] and subject to admin interpretation.
-- Admins may disregard any/all rules if they deem it in the best interest of the current round, the server, and/or the community.
-- Admins are accountable for their actions. Abuse of admin privileges will be dealt with by staff.
+## Рішення адміністрації
+- [color=#b8860b]**Рішення адміністрації остаточні.**[/color]
+- Правила застосовуються відповідно до їхнього [color=#b8860b]духу[/color] та на розсуд адміністрації.
+- Адміністрація може не застосовувати окремі чи всі правила, якщо вважатиме це найкращим для поточної зміни, сервера або спільноти.
+- Адміністрація відповідає за свої дії. Зловживання адміністративними повноваженнями розглядатиме персонал.
 
-## General Information
-- Disconnecting from or ignoring/evading admin-helps will result in an [color=#d93c3c]appeal-only ban[/color].
-- Admins are not obligated to cover player losses, deaths or delays.
--- This includes, but is not limited to: ship deeds, money, respawns and revivals.
--- Any action taken is at the staff's discretion, and depends on the circumstances.
-
+## Загальна інформація
+- Вихід із гри, ігнорування чи ухилення від звернень адміністрації призведе до [color=#d93c3c]блокування з можливістю оскарження[/color].
+- Адміністрація не зобов’язана відшкодовувати втрати, смерть чи затримки гравців.
+-- Зокрема, це стосується купчих на кораблі, грошей, відроджень і реанімацій.
+-- Рішення про будь-які дії ухвалює персонал залежно від обставин.

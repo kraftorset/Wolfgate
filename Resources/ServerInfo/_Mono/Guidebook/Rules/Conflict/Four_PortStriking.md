@@ -1,20 +1,20 @@
-# Conflict Rule 4
-## Outpost striking is not allowed.
-**See the [Safe Zones rule](MonolithRuleRoleplaySevenSafeZones) for areas that are always protected from strikes.**
+# Правило конфлікту 4
+## Заборонено атакувати форпости.
+**Див. [правило безпечних зон](MonolithRuleRoleplaySevenSafeZones): ці зони завжди захищено від атак.**
 
-Faction outposts (e.g., [color=#1a9fb5]Halcyon[/color]) are [color=#d93c3c]**not allowed**[/color] to be struck until [color=#b8860b]a High Command announcement[/color] allowing it has been given, or if [color=#b8860b]admin permission[/color] has been given.
--- The announcement is the war level going [color=#d93c3c]**HOT**[/color] (see [Conflict Rule 5](WGRuleConflictFiveDeclaringWar)). Strikes stop if it goes back to COLD.
--- For clarity, a "strike" in this context refers to any (organized or unorganized) hostile action intended to damage outposts, seize control, eliminate its occupants, or damage docked/undocked ships within a range of 256 meters that were not recently ([color=#b8860b]**2 minutes**[/color]) in combat.
--- Action should be taken to avoid camping spawn areas inside the outposts if possible.
+Атакувати фракційні форпости (наприклад, [color=#1a9fb5]Гальсіон[/color]) [color=#d93c3c]**заборонено**[/color], доки [color=#b8860b]вище командування не оголосить[/color] про дозвіл або його не надасть [color=#b8860b]адміністрація[/color].
+-- Оголошенням вважається перехід рівня війни в стан [color=#d93c3c]**ГАРЯЧО**[/color] (див. [правило конфлікту 5](WGRuleConflictFiveDeclaringWar)). Якщо рівень знову стане ХОЛОДНИМ, атаки слід припинити.
+-- Для ясності: тут «атака» — будь-яка організована чи спонтанна ворожа дія, мета якої пошкодити форпост, захопити його, знищити мешканців або пошкодити пристиковані чи відстиковані кораблі в радіусі 256 метрів, що не брали участі в бою протягом останніх [color=#b8860b]**2 хвилин**[/color].
+-- Намагайтеся не чатувати біля місць появи всередині форпостів.
 
-Mobile bases (e.g., [color=#a4885c]PDV Jupiter[/color]) do [color=#d93c3c]**not**[/color] fall under these rules.
--- While the war level is COLD, [Conflict Rule 1](MonolithRuleConflictOneRandomDeathmatch) still applies to them.
+Мобільні бази (наприклад, [color=#a4885c]«Юпітер» ПДВ[/color]) під ці правила [color=#d93c3c]**не**[/color] підпадають.
+-- Поки рівень війни ХОЛОДНИЙ, на них усе одно поширюється [правило конфлікту 1](MonolithRuleConflictOneRandomDeathmatch).
 
-[color=#b8860b]Ships are **exempted** from this rule when they escape combat to their port. It is permitted to attack docked ships if they were in combat within the last two minutes, though you should [/color][color=#d93c3c]minimize[/color][color=#b8860b] damage to the port itself.[/color]
+[color=#b8860b]Кораблі **звільнено від цього правила**, якщо вони відступили після бою до свого порту. Дозволено атакувати пристиковані кораблі, якщо вони брали участь у бою протягом останніх двох хвилин, але слід [/color][color=#d93c3c]мінімізувати[/color][color=#b8860b] шкоду самому порту.[/color]
 
-[color=#d9730d]Prison breaks[/color] from detained players both in and out of the faction do [color=#d93c3c]**not**[/color] fall under these rules.
--- [color=#d9730d]Detained players[/color] can damage where they're being held, make a path to an exit forcefully, injure others, and steal ships from outposts to escape **if necessary**.
--- Detained players may receive help from outside players as long as they cause minimal damage to the station and its occupants. (examples of excessive damage: entering through Halcyon civ docks and killing every marine in briefing/cryo before even locating the prisoner, going to sabotage power/server/silo/etc.)
--- While the war level is COLD, [Conflict Rule 1](MonolithRuleConflictOneRandomDeathmatch) still applies to helpers from the other faction.
--- If anyone is killed, bodies should not be intentionally hidden or made unrecoverable. **You do not** have to revive anyone.
--- You should [color=#d93c3c]**not**[/color] be sabotaging an outpost. Such as cutting wires, destroying shields, generators, or gunnery consoles. (Cutting lv wires to disable doors for prying or cutting wires on doors on the escape route is permitted however.)
+[color=#d9730d]Втечі з ув’язнення[/color] затриманих гравців — як із тієї самої, так і з іншої фракції — під ці правила [color=#d93c3c]**не**[/color] підпадають.
+-- [color=#d9730d]Затримані гравці[/color] можуть пошкодити місце утримання, силою прокласти шлях до виходу, поранити інших і викрасти корабель із форпосту, щоб утекти, **якщо це потрібно**.
+-- Затриманим можуть допомагати інші гравці, якщо ті завдають якнайменшої шкоди станції та її мешканцям. Надмірна шкода: проникнути через цивільні доки Гальсіона й убити всіх морпіхів у залі інструктажів чи кріозалі, ще не знайшовши в’язня; зламати електроживлення, сервер, шахту тощо.
+-- Поки рівень війни ХОЛОДНИЙ, до помічників з іншої фракції все ще застосовується [правило конфлікту 1](MonolithRuleConflictOneRandomDeathmatch).
+-- Якщо когось убито, навмисно ховати тіло чи унеможливлювати його повернення не можна. **Реанімувати нікого не потрібно.**
+-- [color=#d93c3c]**Не**[/color] саботуйте форпост: не перерізайте дроти, не руйнуйте щити, генератори чи консолі артилерії. Водночас можна перерізати низьковольтні кабелі, щоб знеструмити двері й підважити їх, або дроти дверей на шляху до втечі.

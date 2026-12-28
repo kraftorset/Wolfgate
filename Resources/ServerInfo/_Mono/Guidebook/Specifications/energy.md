@@ -1,41 +1,41 @@
 <Document>
-  # Energy Weapons Specifications
-  Notes:
-  - For munitions that accelerate over time (such as missiles), range is a rough estimate.
-  - For munitions that are fired at a static speed (such as normal weapons), range is simply just the launch velocity * projectile lifetime.
-  - RPS may not be accurate due to it being capped by server tick speed (usually 20 or 30 ticks/second).
-  - Energy weapons do not interact with the ammunition system.
+  # Характеристики енергетичної зброї
+  Примітки
+  - Дальність боєприпасів, які розганяються в польоті, зокрема ракет, наведено приблизно.
+  - Дальність боєприпасів із постійною швидкістю дорівнює початковій швидкості, помноженій на час польоту.
+  - Реальний темп стрільби може відрізнятися. Його обмежує частота оновлення сервера, зазвичай 20 або 30 тактів за секунду.
+  - Енергетична зброя не використовує систему боєприпасів.
 
-  ## Specifications (as of 22-Dec-2026)
+  ## Характеристики станом на 22 грудня 2026 року
   <Table Columns="6">
     <ColorBox>
       <Box>
-        Name
+        Назва
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Projectile Type
+        Тип снаряда
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Firerate
+        Темп стрільби
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Munition Range
+        Дальність
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Velocity
+        Швидкість
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Size Class
+        Клас розміру
       </Box>
     </ColorBox>
     <!--Marauder-->
@@ -46,58 +46,58 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        PROJ
+        Снаряд
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.7 RPS
+        0,7 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        1800 meters
+        1800 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        180 m/s
+        180 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Medium
+        Середній
       </Box>
     </ColorBox>
     <!--Autopulser-->
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Type-54C Autopulser
+        Автоматична імпульсна гармата Type-54C
       </Box>
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        PROJ
+        Снаряд
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        20 RPS
+        20 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        900~ meters
+        900~ м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        320 m/s
+        320 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Medium
+        Середній
       </Box>
     </ColorBox>
     <!--Glassing beam-->
@@ -108,27 +108,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        CONT. BEAM
+        Безперервний промінь
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        13 RPS
+        13 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        4080 meters
+        4080 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        170 m/s
+        170 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Super heavy
+        Надважкий
       </Box>
     </ColorBox>
     <!--Rubicon-->
@@ -139,27 +139,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        PROJ
+        Снаряд
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.2 RPS
+        0,2 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        1120~ meters
+        1120~ м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        170 m/s
+        170 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Light
+        Легкий
       </Box>
     </ColorBox>
     <!--DYMERE-->
@@ -170,27 +170,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        PROJ
+        Снаряд
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.75 RPS
+        0,75 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        2120~ meters
+        2120~ м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        295 m/s
+        295 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Super heavy
+        Надважкий
       </Box>
     </ColorBox>
     <!--Phalanx-->
@@ -201,27 +201,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        HITSCAN
+        Миттєве влучання
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        15 RPS
+        15 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        512 meters
+        512 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        N/A
+        —
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Light
+        Легкий
       </Box>
     </ColorBox>
     <!--Apollo-->
@@ -232,58 +232,58 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        HITSCAN
+        Миттєве влучання
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        25 RPS
+        25 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        600 meters
+        600 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        N/A
+        —
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Heavy
+        Важкий
       </Box>
     </ColorBox>
     <!--Prometheus-->
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        TPC Prometheus Laser Cannon
+        Лазерна гармата TPC Prometheus
       </Box>
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        HITSCAN
+        Миттєве влучання
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.8 RPS
+        0,8 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        1000 meters
+        1000 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        N/A
+        —
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Medium
+        Середній
       </Box>
     </ColorBox>
     <!--Cerberus-->
@@ -294,27 +294,27 @@
     </ColorBox>
     <ColorBox Color="#b58818">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        PROJ
+        Снаряд
       </Box>
     </ColorBox>
     <ColorBox Color="#5a9926">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        0.5 RPS
+        0,5 постр./с
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        1800 meters
+        1800 м
       </Box>
     </ColorBox>
     <ColorBox Color="#8f2b65">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        180 m/s
+        180 м/с
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Heavy
+        Важкий
       </Box>
     </ColorBox>
   </Table>

@@ -1,26 +1,26 @@
-# ASF 'Revelation'
+# «Revelation» АСФ
 
-[color=#a4885c]Ship Size:[/color] Medium
+[color=#a4885c]Розмір корабля:[/color] середній
 
-[color=#a4885c]Recommended Crew:[/color] 2-3
+[color=#a4885c]Рекомендований екіпаж:[/color] 2–3
 
-[color=#a4885c]Power Gen Type:[/color] NRF (Plasma)
+[color=#a4885c]Джерело живлення:[/color] NRF (плазма)
 
-[color=#a4885c]Base Power Draw:[/color] 85 kW
+[color=#a4885c]Базове споживання:[/color] 85 кВт
 
-[color=#a4885c]Expeditions:[/color] No
+[color=#a4885c]Експедиції:[/color] недоступні
 
-[color=#a4885c]IFF Console:[/color] None
+[color=#a4885c]Консоль IFF:[/color] немає
 
-"A prototype ASF deep-space research vessel, built with self-sufficiency in mind. Kitted with a hyper-efficient Pinch reactor, an MS-100 shield generator, moderate armament to attack and collect datacores from Monolith drones, a single mining laser and ore magnet, a small tractor beam to mitigate ramming attacks, a small salvage bay, a lightly equipped research lab, and enough amenities to stay sane in the void for days at a time. The kitchen does not come stocked - remember to pack your own food and drinks!  Equipped with two ASF Hummingbirds and two Flutters, its defensive capabilities are not to be taken lightly. However, due to budget constraints, the armor is particularly light and the engines are slightly underpowered. Exploration beyond the shallowest fringes of the Colossus Sector is inadvisable without support."
+Прототип автономного дослідного корабля АСФ для далекого космосу. Має високоефективний реактор Pinch, генератор щита MS-100, зброю для боїв із дронами Моноліту й збирання ядер даних, гірничий лазер і магніт для руди. Невеликий тяговий промінь допомагає проти таранів. Є відсік утилізації, невелика лабораторія й усе необхідне на кілька днів у космосі. Камбуз порожній, тож візьміть їжу й напої. Два Hummingbird і два Flutter забезпечують належний захист, але через бюджетні обмеження броня легка, а двигуни дещо слабкі. Далекі райони Колосса краще не досліджувати без підтримки.
 
-## Tractor Beam
+## Тяговий промінь
 
-The Revelation is equipped with a small tractor beam, meant for slowing or stopping incoming ramming drones. However, use of the tractor beam requires massive amounts of energy in a very short time, which cannot be easily supplied by unupgraded substations with slow ramp-up. If you find your tractor beam is shutting down before slowing or halting targets, try upgrading the three substations located at the nose of the vessel, which power the tractor beam array.
+Невеликий тяговий промінь «Revelation» сповільнює або зупиняє дрони, що йдуть на таран. Імпульс споживає багато енергії одразу, а звичайні підстанції нарощують потужність повільно. Якщо промінь вимикається раніше, ніж зупиняє ціль, модернізуйте три носові підстанції, які його живлять.
 
-A copilot is STRONGLY recommended to operate the tractor beam, as well as to watch sensors. Flying into the endless abyss is more fun with friends!
+Другий пілот стане в пригоді для керування променем і стеження за датчиками. У безодню цікавіше летіти разом.
 
-## Cockpit Signals
+## Сигнали з кабіни
 
-Attached to the cockpit are two signals, on channels one and two. Channel one closes the lounge window's blast doors, and channel two closes the salvage bay blast doors. Buttons present in each room can toggle them open or closed; the cockpit specifically only closes them, for quick lockdown in case of combat.
+У кабіні є два сигнальні канали. Перший закриває броньовані затвори вікна в кают-компанії, другий — затвори відсіку утилізації. Кнопки в цих відсіках відчиняють і закривають затвори. З кабіни їх можна лише швидко закрити в разі бою.
 

@@ -1,52 +1,52 @@
-  # Placing Things
+# Розміщення об’єктів
 
-  ## Palette
+## Палітра
 
-  The palette on the left has three tabs: **Entities**, **Tiles** and **Decals**. Type in the search box to filter. Click an entry to hold it; you switch to Place.
+Ліворуч розташована палітра з трьома вкладками: **Сутності**, **Плитки** й **Декалі**. Введіть текст у поле пошуку, щоб відфільтрувати список. Клацніть запис, щоб узяти його; режим перемкнеться на розміщення.
 
-  - Tiles and Decals have **All**, **Favourites** and **Recent** filters. Right click an entry to favourite it.
-  - Entities use the spawn menu's own favourite star.
-  - The **Recent** strip holds the last 12 things you picked from any tab.
-  - Right click any entry for **Add to quick select**.
+- Для плиток і декалей є фільтри **Усі**, **Улюблені** й **Недавні**. Клацніть запис правою кнопкою, щоб додати його до улюблених.
+- Для сутностей використовується зірочка улюбленого з меню створення.
+- Смуга **Недавні** містить останні 12 вибраних об’єктів з усіх вкладок.
+- Клацніть будь-який запис правою кнопкою й виберіть **Додати до швидкого вибору**.
 
-  Properties shows what you hold. Its **★** button adds it to the quick-select bar.
+У властивостях показано, що ви тримаєте. Кнопка **★** додає цей об’єкт до панелі швидкого вибору.
 
-  ## Entities
+## Сутності
 
-  Hold an entity and left click to place it. R or Ctrl+wheel turns it before you place it. Entities go on a grid; lay floor first.
+Візьміть сутність і клацніть лівою кнопкою, щоб розмістити її. R або Ctrl+коліщатко обертають її перед розміщенням. Сутності можна ставити на сітку; спершу покладіть підлогу.
 
-  ## Tiles
+## Плитки
 
-  Hold a tile and left click. A tile in space joins the nearest grid on that level, or starts the level's first grid. To start another grid, press **New grid** on the Grids tab first; it lasts for one placement. For whole floors use Shape or Fill.
+Візьміть плитку й клацніть лівою кнопкою. Плитка в космосі приєднається до найближчої сітки цього рівня або створить першу сітку рівня. Щоб створити іншу сітку, спершу натисніть **Нова сітка** на вкладці «Сітки»; налаштування діє лише для одного розміщення. Для цілої підлоги використовуйте режими «Фігура» або «Заливка».
 
-  ## Decals
+## Декалі
 
-  The Decals tab has the decal placer's settings under the list:
+Під списком на вкладці «Декалі» розташовані параметри інструмента:
 
-  - **Custom Color** and the sliders set the colour. **Palette** picks a colour set; click a swatch to use that colour.
-  - **Snap To Tile** lines the decal up with the tile grid.
-  - **Rotation**, **Draw Depth** and **Cleanable** work as in the decal placer. **Use Automatic Settings** takes the decal's own defaults.
+- **Власний колір** і повзунки задають колір. **Палітра** вибирає набір кольорів; клацніть зразок, щоб використати його.
+- **Прив’язати до плитки** вирівнює декаль за сіткою плиток.
+- **Обертання**, **Глибина малювання** й **Можна прибрати** працюють як у звичайному інструменті декалей. **Автоматичні параметри** використовує типові значення декалі.
 
-  Left click places. Right click erases decals. R or Ctrl+wheel turns it 90 degrees. A tile holds 16 decals at most.
+Ліва кнопка розміщує декаль, права — стирає. R або Ctrl+коліщатко обертають її на 90 градусів. На одній плитці може бути не більше 16 декалей.
 
-  ## Quick-Select Bar
+## Панель швидкого вибору
 
-  The bar along the bottom holds pages of ten slots. Click a slot to hold its entry.
+На панелі внизу є сторінки по десять комірок. Клацніть комірку, щоб узяти її об’єкт.
 
-  - Drag a slot onto another to swap them.
-  - Right click a slot to rename it, remove it or move it to another page.
-  - The number tabs are pages. **+** adds a page. Right click a page tab to delete it.
-  - The set menu switches between sets. **+** makes a set, **✎** renames it, **×** deletes it.
-  - **Add picks** puts everything you eyedrop onto the shown page.
+- Перетягніть одну комірку на іншу, щоб поміняти їх місцями.
+- Клацніть комірку правою кнопкою, щоб перейменувати її, вилучити або перенести на іншу сторінку.
+- Числові вкладки відповідають сторінкам. **+** додає сторінку. Клацніть вкладку сторінки правою кнопкою, щоб видалити її.
+- Меню наборів перемикає набори. **+** створює набір, **✎** перейменовує, **×** видаляє.
+- **Додати вибране** додає до поточної сторінки все, що ви вибрали піпеткою.
 
-  The first set starts with the game's default mapping entries. The bar is saved on your computer.
+Перший набір містить типові об’єкти мапування з гри. Панель зберігається на вашому комп’ютері.
 
-  ## Eyedropper
+## Піпетка
 
-  Middle click in Place mode, press 6 for Pick mode, or press **Eyedropper** in the Tools tab. Click an entity to hold it at the same rotation, or bare floor to hold that tile.
+Клацніть середньою кнопкою в режимі розміщення, натисніть 6 для режиму вибору або виберіть **Піпетка** на вкладці «Інструменти». Клацніть сутність, щоб узяти її з тим самим обертанням, або чисту підлогу, щоб узяти плитку.
 
-  ## Mobs Need Spawners
+## Мобам потрібні точки появи
 
-  Mobs never save into a map file. You can place one and see it, but it is gone from the saved and downloaded map. Maps use spawner markers, named **SpawnMob...**, which make the mob when a round starts.
+Моби не зберігаються у файлах мап. Ви можете розмістити моба й побачити його, але після збереження чи завантаження мапи його не буде. Для появи мобів на мапах використовують позначки спавнерів із назвами **SpawnMob…**.
 
-  The first time you place a mob, a warning names its spawner. The palette marks such entries with an amber **!**. Use **Use spawner instead** in its right-click menu, or **Use spawner** in Properties. Some mobs have no spawner yet; the warning says so.
+Під час першого розміщення моба з’явиться попередження з назвою спавнера. У палітрі такі записи позначено бурштиновим **!**. Виберіть **Використати спавнер натомість** у контекстному меню або **Використати спавнер** у властивостях. Для деяких мобів спавнера ще немає; про це повідомить попередження.

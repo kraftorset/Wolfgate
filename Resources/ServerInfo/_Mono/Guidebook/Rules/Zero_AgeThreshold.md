@@ -1,9 +1,7 @@
-# Core Rule 0
-## Players must be, and act, 18 or above to play Wolfgate.
+# Основне правило 0
+## Щоб грати у Wolfgate, гравцеві має бути щонайменше 18 років, і він має поводитися відповідно.
 
-*[color=#b8860b]If you are proven to be intentionally withholding information that a player is under 18 in Wolfgate, you may be banned under this rule.[/color]*
+*[color=#b8860b]Якщо буде доведено, що ви навмисно приховали від адміністрації інформацію про вік гравця до 18 років, вас можуть заблокувати за цим правилом.[/color]*
 
-- A player's real-life chronological age must be 18 years old to play the server. Secondly, [color=#b8860b]you must act as if you are 18 or above.[/color] 
-
-- Players with immature personalities [color=#d93c3c]can be removed with admin discretion under this rule.[/color]
-
+- Гравцеві має виповнитися 18 років. Також [color=#b8860b]ви маєте поводитися як дорослий[/color].
+- Адміністрація може [color=#d93c3c]відсторонити гравців із незрілою поведінкою на власний розсуд[/color].

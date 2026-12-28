@@ -1,28 +1,28 @@
-  # For Admins
+# Для адміністрації
 
-  The mode is the cvar wg.mapping_mode.enabled. Turning it off autosaves and closes every session and sends everyone to the lobby. The limits are cvars under wg.mapping_mode.
+Режим вмикає cvar `wg.mapping_mode.enabled`. Після вимкнення всі сесії автоматично зберігаються й закриваються, а гравці повертаються до лобі. Обмеження задають cvar-параметри `wg.mapping_mode`.
 
-  ## Watching Sessions
+## Спостереження за сесіями
 
-  Admins see **Observe** in the lobby. It puts you on a private admin map. From there tpto with a player's name reaches any mapper, or use wg_mappingmode_tp. **Return to lobby** in the Mapping window brings you back.
+У лобі адміністраторам доступна кнопка **Спостерігати**. Вона переносить вас на приватну адміністративну мапу. Звідти команда `tpto` з ім’ям гравця переносить до будь-якого мапера; також можна скористатися `wg_mappingmode_tp`. Кнопка **Повернутися до лобі** у вікні мапування повертає вас назад.
 
-  An admin with the Mapping flag can edit any session's map and isn't held to the limits. The mapping command and the Tools tab's **Save / load maps...** stay admin only.
+Адміністратор із прапорцем Mapping може редагувати мапу будь-якої сесії без обмежень. Команда мапування й пункт **Зберегти / завантажити мапи…** на вкладці «Інструменти» доступні лише адміністрації.
 
-  ## Commands
+## Команди
 
-  All need the Mapping flag and are admin logged.
+Для всіх команд потрібен прапорець Mapping; їх використання записується в журнал адміністрації.
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**wg_mappingmode_list**</Box>
-    <Box HorizontalAlignment="Left">Every session with its code, owner, members, maps, unsaved changes and last save.</Box>
-    <Box HorizontalAlignment="Left">**wg_mappingmode_tp** code</Box>
-    <Box HorizontalAlignment="Left">Go to a session's ground level.</Box>
-    <Box HorizontalAlignment="Left">**wg_mappingmode_close** code</Box>
-    <Box HorizontalAlignment="Left">Autosave a session to its owner's library and close it.</Box>
-    <Box HorizontalAlignment="Left">**wg_mappingmode_kick** player</Box>
-    <Box HorizontalAlignment="Left">Remove a player from their session.</Box>
-    <Box HorizontalAlignment="Left">**wg_mappingmode_save** code</Box>
-    <Box HorizontalAlignment="Left">Save a session to its owner's library.</Box>
-    <Box HorizontalAlignment="Left">**wg_mappingmode_purge** code prototype</Box>
-    <Box HorizontalAlignment="Left">Delete every entity of one prototype on a session's maps. For things that slipped past the limits. Players and observers stay.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**wg_mappingmode_list**</Box>
+  <Box HorizontalAlignment="Left">Список усіх сесій із кодами, власниками, учасниками, мапами, незбереженими змінами й часом останнього збереження.</Box>
+  <Box HorizontalAlignment="Left">**wg_mappingmode_tp** code</Box>
+  <Box HorizontalAlignment="Left">Перейти на нижній рівень мапи сесії.</Box>
+  <Box HorizontalAlignment="Left">**wg_mappingmode_close** code</Box>
+  <Box HorizontalAlignment="Left">Зберегти сесію до бібліотеки власника й закрити її.</Box>
+  <Box HorizontalAlignment="Left">**wg_mappingmode_kick** player</Box>
+  <Box HorizontalAlignment="Left">Вилучити гравця з його сесії.</Box>
+  <Box HorizontalAlignment="Left">**wg_mappingmode_save** code</Box>
+  <Box HorizontalAlignment="Left">Зберегти сесію до бібліотеки її власника.</Box>
+  <Box HorizontalAlignment="Left">**wg_mappingmode_purge** code prototype</Box>
+  <Box HorizontalAlignment="Left">Видалити з усіх мап сесії всі сутності одного прототипу. Для об’єктів, що обійшли обмеження. Гравці й спостерігачі лишаються.</Box>
+</Table>

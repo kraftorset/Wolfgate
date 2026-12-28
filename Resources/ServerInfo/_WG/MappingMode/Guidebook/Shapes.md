@@ -1,55 +1,55 @@
-  # Shapes, Fill and Erase
+# Фігури, заливка й стирання
 
-  ## Shape (5)
+## Фігура (5)
 
-  Pick a tile or an entity in the palette, then press 5. Decals can't be drawn as shapes.
+Виберіть плитку або сутність у палітрі й натисніть 5. Декалі не можна малювати як фігури.
 
-  Pick the shape in Properties under **Shape**: Line, Rectangle or Circle. Under **Draw**, **Fill** makes it solid and **Border** draws only its edge.
+У властивостях у розділі **Фігура** виберіть лінію, прямокутник або коло. У розділі **Малювання** параметр **Заливка** зафарбовує фігуру, а **Контур** малює лише її краї.
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Drag**</Box>
-    <Box HorizontalAlignment="Left">Draw it. A preview shows until you let go.</Box>
-    <Box HorizontalAlignment="Left">**Shift** while dragging</Box>
-    <Box HorizontalAlignment="Left">Square rectangle, round circle</Box>
-    <Box HorizontalAlignment="Left">**Right click**</Box>
-    <Box HorizontalAlignment="Left">Switch Fill and Border, or drop a drag</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+wheel**</Box>
-    <Box HorizontalAlignment="Left">Turn the entities you draw</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Перетягування**</Box>
+  <Box HorizontalAlignment="Left">Малює фігуру. Попередній перегляд видно до відпускання кнопки.</Box>
+  <Box HorizontalAlignment="Left">**Shift під час перетягування**</Box>
+  <Box HorizontalAlignment="Left">Квадратний прямокутник, кругле коло</Box>
+  <Box HorizontalAlignment="Left">**Права кнопка**</Box>
+  <Box HorizontalAlignment="Left">Перемкнути заливку й контур або скасувати перетягування</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+коліщатко**</Box>
+  <Box HorizontalAlignment="Left">Обертати намальовані сутності</Box>
+</Table>
 
-  A circle is the ellipse that fits the dragged box. One shape covers at most 4096 tiles.
+Коло — це еліпс, вписаний у рамку перетягування. Одна фігура охоплює не більше 4096 плиток.
 
-  ## Which Grid It Lands On
+## На яку сітку потрапить фігура
 
-  The shape goes on the grid under the start of the drag, else the grid under its end, else a grid it touches. The preview snaps to that grid's tiles.
+Фігура розміщується на сітці під початком перетягування, а якщо такої немає — на сітці під його кінцем або на сітці, якої вона торкається. Попередній перегляд прив’язується до плиток цієї сітки.
 
-  - Floor drawn past a grid's edge makes the grid bigger.
-  - Floor drawn in space joins the nearest grid, or starts a new one after **New grid** or on an empty level.
-  - Entities need a grid. Cells with no floor are skipped and the popup says how many. Lay the floor first.
+- Підлога, намальована за краєм сітки, збільшує її.
+- Підлога, намальована в космосі, приєднається до найближчої сітки або створить нову після натискання **Нова сітка** чи на порожньому рівні.
+- Для сутностей потрібна сітка. Комірки без підлоги буде пропущено, а сповіщення покаже їх кількість. Спершу покладіть підлогу.
 
-  ## Fill (4)
+## Заливка (4)
 
-  Hold a tile and click a tile on a grid. Every tile of the clicked type connected to it becomes your tile. Click empty space inside a grid to fill the connected empty cells, up to the grid's outer edge. The fill stops at 4096 tiles and says so.
+Візьміть плитку й клацніть по плитці на сітці. Усі з’єднані плитки вибраного типу зміняться на ваш тип. Клацніть порожнє місце всередині сітки, щоб залити з’єднані порожні комірки до зовнішнього краю сітки. Заливка зупиниться після 4096 плиток і повідомить про це.
 
-  ## Erase (2)
+## Стирання (2)
 
-  Set the target in Properties under **Erase**:
+Виберіть ціль у властивостях у розділі **Стирання**:
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Everything**</Box>
-    <Box HorizontalAlignment="Left">Entities, then decals, then the floor. The default.</Box>
-    <Box HorizontalAlignment="Left">**Entities**</Box>
-    <Box HorizontalAlignment="Left">Only entities.</Box>
-    <Box HorizontalAlignment="Left">**Tiles**</Box>
-    <Box HorizontalAlignment="Left">Only the floor.</Box>
-    <Box HorizontalAlignment="Left">**Decals**</Box>
-    <Box HorizontalAlignment="Left">Only decals.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Усе**</Box>
+  <Box HorizontalAlignment="Left">Спершу сутності, потім декалі, а тоді підлога. Типово.</Box>
+  <Box HorizontalAlignment="Left">**Сутності**</Box>
+  <Box HorizontalAlignment="Left">Лише сутності.</Box>
+  <Box HorizontalAlignment="Left">**Плитки**</Box>
+  <Box HorizontalAlignment="Left">Лише підлога.</Box>
+  <Box HorizontalAlignment="Left">**Декалі**</Box>
+  <Box HorizontalAlignment="Left">Лише декалі.</Box>
+</Table>
 
-  - **Click**: removes one thing. Big sprites, such as a 2x2 machine, can be clicked anywhere on them.
-  - **Drag**: removes everything of that kind in the box, up to 4096 tiles. A drag can start in space to clear loose things floating off a grid.
-  - **Right click**: opens **Delete under cursor**, a list of everything under the cursor by name and prototype. Pick one to remove it. Where sprites overlap and the click hits none exactly, the list opens by itself.
+- **Клацання**: прибирає один об’єкт. Великі спрайти, наприклад машина на 2×2 плитки, можна прибрати клацанням у будь-якому місці на них.
+- **Перетягування**: прибирає всі об’єкти цього типу в рамці, не більше ніж на 4096 плитках. Можна почати перетягування в космосі, щоб прибрати об’єкти, що плавають поза сіткою.
+- **Права кнопка**: відкриває **Видалити під курсором** — список об’єктів під курсором із назвами й прототипами. Виберіть один, щоб видалити. Якщо спрайти перекриваються й клацання точно не зачіпає жодного, список відкриється автоматично.
 
-  Everything removes its entities, decals and floor as separate steps, so undo brings them back one at a time.
+У режимі «Усе» сутності, декалі й підлога стираються окремими кроками, тож їх можна відновлювати по черзі.
 
-  Players, ghosts and other mappers are never erased.
+Гравців, привидів та інших маперів стерти неможливо.

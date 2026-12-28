@@ -1,62 +1,62 @@
-  # Saving, Library and Downloads
+# Збереження, бібліотека й завантаження
 
-  Maps save into your library on the server. To use a map anywhere else, download it.
+Мапи зберігаються до вашої бібліотеки на сервері. Щоб використовувати мапу деінде, завантажте її.
 
-  ## Saving
+## Збереження
 
-  - **Quicksave**: the floppy icon on the menu bar, or Ctrl+S. Saves under the session's name. It's off for 10 seconds after each press.
-  - **Save** tab of the Mapping window: type a name in **Save as** and press **Save now**. A blank name uses the session's name.
+- **Швидке збереження**: значок дискети на панелі меню або Ctrl+S. Зберігає під назвою сесії. Після кожного натискання кнопку вимкнено на 10 секунд.
+- Вкладка **Зберегти** у вікні мапування: введіть назву в полі **Зберегти як** і натисніть **Зберегти зараз**. Якщо поле порожнє, використовується назва сесії.
 
-  Every save goes into your own library, whoever owns the session. A save is a new version; older versions stay.
+Кожне збереження потрапляє до вашої бібліотеки незалежно від того, хто володіє сесією. Кожне збереження створює нову версію; старі лишаються.
 
-  The Save tab shows your last save, the next autosave check and any unsaved changes.
+На вкладці «Зберегти» показано останнє збереження, час наступної перевірки автозбереження й незбережені зміни.
 
-  ## Autosave
+## Автозбереження
 
-  The session owner sets **Autosave** in the Session tab: Off, or every 1, 2, 5, 10 or 15 minutes. It starts at 2 minutes. Autosaves go into the owner's library, and only when something changed. A round restart saves every session with unsaved changes.
+Власник сесії задає параметр **Автозбереження** на вкладці «Сесія»: вимкнено або кожні 1, 2, 5, 10 чи 15 хвилин. Типово — 2 хвилини. Автозбереження потрапляють до бібліотеки власника й відбуваються лише за наявності змін. Після перезапуску зміни з незбереженими даними в усіх сесіях буде збережено.
 
-  ## Library
+## Бібліотека
 
-  **My maps** in the lobby and the **Library** tab list your maps, with how much of your space you've used.
+У розділах **Мої мапи** в лобі та **Бібліотека** показано ваші мапи й обсяг використаного місця.
 
-  - **Open**: start a new session from the newest version. You leave the session you were in.
-  - **Download**: copy the newest version to your computer.
-  - **Ship**: download it as a ship. See below.
-  - **Versions**: list every version, each with its own Open, Download, Ship and Delete. A version is marked saved, autosave or upload, and ship grid when it can download as a ship.
-  - **Delete**: press it twice. On a map it deletes every version.
+- **Відкрити**: почати нову сесію з найновішої версії. Ви вийдете з поточної сесії.
+- **Завантажити**: скопіювати найновішу версію на комп’ютер.
+- **Корабель**: завантажити як корабель. Докладніше нижче.
+- **Версії**: показати всі версії з окремими кнопками «Відкрити», «Завантажити», «Корабель» і «Видалити». Версії позначено як збережені, автозбережені чи завантажені; готові кораблі мають відповідну позначку.
+- **Видалити**: натисніть двічі. Видалення мапи прибирає всі її версії.
 
-  Each map keeps 25 versions. Past that, autosaves are removed first. The newest version is never removed. A library holds 50 maps and 256 MiB; when it's full, saves are refused until you delete something.
+Для кожної мапи зберігається 25 версій. Коли їх більше, спершу видаляються автозбереження. Найновіша версія не видаляється. Бібліотека вміщує 50 мап і 256 МіБ; коли місце закінчиться, збереження буде відхилено, доки ви щось не видалите.
 
-  ## Downloads
+## Завантаження
 
-  **Downloads go to** picks where files land:
+У полі **Завантажувати до** виберіть місце для файлів:
 
-  - **Data folder**: the Mapping folder of the game's data folder, in a folder per map and version. **Open folder** shows it.
-  - **Save to...**: a save dialog opens for each file. Type the file name yourself; the row tells you which file it wants. The game can only write outside its data folder this way, so it asks once per file.
+- **Папка даних**: папка Mapping у папці даних гри, з окремою папкою для кожної мапи й версії. Кнопка **Відкрити папку** відкриває її.
+- **Зберегти до…**: для кожного файла відкриється діалог збереження. Введіть назву файла самостійно; у рядку буде вказано потрібну назву. Так гра може записати файл поза папкою даних, тож для кожного файла потрібне підтвердження.
 
-  File names:
+Назви файлів:
 
-  - One level holding one grid: the map name with .yml. That's the grid file and loads into the game as a ship.
-  - One level with several grids or none: the map name with .yml, as a whole map file.
-  - Several levels: one file per level, the map name with _z and the level number, such as _z0 for the ground.
+- Один рівень з однією сіткою: назва мапи з розширенням `.yml`. Це файл сітки, який можна завантажити в гру як корабель.
+- Один рівень із кількома сітками чи без них: файл усієї мапи, названий за мапою з розширенням `.yml`.
+- Кілька рівнів: окремий файл на кожен рівень із назвою мапи, суфіксом `_z` і номером рівня, наприклад `_z0` для основного.
 
-  ## Ships
+## Кораблі
 
-  **Ship** in the library, or **Download as ship** in the Save tab, sends two files: the grid as the map name with .yml, and a vessel prototype as the map name with .vessel.yml. Download as ship takes the newest saved version of the name in Save as, or of the session's name when that's blank, so save first.
+Кнопка **Корабель** у бібліотеці або **Завантажити як корабель** на вкладці «Зберегти» створює два файли: сітку з назвою мапи й розширенням `.yml`, а також прототип судна з назвою мапи й розширенням `.vessel.yml`. Дія бере найновішу збережену версію назви з поля «Зберегти як» або назви сесії, якщо поле порожнє, тож спершу збережіть мапу.
 
-  The map must be exactly one grid. A version with no grid or several grids is refused, and the message says why. A version saved before ship files existed needs opening and saving again.
+Мапа має містити рівно одну сітку. Версію без сітки або з кількома сітками буде відхилено з поясненням. Версію, збережену до появи файлів кораблів, треба знову відкрити й зберегти.
 
-  The vessel file is a starting point. Its price, size, class and engine are guesses from the grid. Write the description, check every field, and rename the id if the header says it's taken.
+Файл судна — лише початкова заготовка. Ціна, розмір, клас і двигун оцінюються за сіткою. Додайте опис, перевірте всі поля й змініть ID, якщо в заголовку сказано, що його вже зайнято.
 
-  To add the ship to the game, as the vessel file's header says:
+Щоб додати корабель у гру, як зазначено в заголовку файла судна:
 
-  - Put the grid file in Resources/SharedMaps/_WG/Community/ as the map name in lower case with _ between words.
-  - Put the vessel file in Resources/Prototypes/_WG/Community/ under the same name.
+- Помістіть файл сітки в `Resources/SharedMaps/_WG/Community/`, назвавши його ім’ям мапи в нижньому регістрі зі словами, розділеними `_`.
+- Помістіть файл судна до `Resources/Prototypes/_WG/Community/` під тією самою назвою.
 
-  ## Uploading
+## Завантаження на сервер
 
-  **Upload map**, in the lobby and the Library tab, sends a .yml map file from your computer into your library as a new upload version named after the file. Then **Open** it.
+Кнопка **Завантажити мапу** в лобі й на вкладці «Бібліотека» переносить `.yml` файл мапи з комп’ютера до вашої бібліотеки як нову версію з назвою файла. Потім натисніть **Відкрити**.
 
-  - Files up to 1.5 MiB. Wait 30 seconds between uploads.
-  - The server checks the file and keeps its own copy. Things that can't be used in mapping mode are removed and counted.
-  - If the file uses prototypes this server doesn't have, the row says how many and names them. **Load anyway** stores the map without those entities. **Cancel**, or two minutes with no answer, drops it.
+- Файли — до 1,5 МіБ. Між завантаженнями зачекайте 30 секунд.
+- Сервер перевіряє файл і зберігає власну копію. Об’єкти, заборонені в режимі мапування, вилучаються й підраховуються.
+- Якщо файл використовує відсутні на сервері прототипи, у рядку буде показано їх кількість і назви. Кнопка **Усе одно завантажити** збереже мапу без цих сутностей. Натисніть **Скасувати** або не відповідайте дві хвилини, щоб скасувати завантаження.

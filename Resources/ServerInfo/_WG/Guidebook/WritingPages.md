@@ -1,104 +1,103 @@
 <!--
-The writing guide. Each section shows the Markdown, then the result, so this page also proves every construct still
-parses. Anything that breaks shows a red error box here.
+Посібник з написання сторінок. У кожному розділі спершу наведено Markdown, а потім результат: ця сторінка також перевіряє, що всі конструкції розбираються. Якщо щось не працює, тут з’явиться червоне вікно помилки.
 -->
 
-# Writing Guide Pages
+# Написання сторінок довідника
 
-Guide pages are Markdown files under `Resources/ServerInfo`, one per guide entry. A blank line starts a new paragraph. The full rules are in `Docs/_WG/Guidebook/page-format.md`.
+Сторінки довідника — це файли Markdown у `Resources/ServerInfo`, по одному на кожен запис довідника. Порожній рядок починає новий абзац. Повні правила описано в `Docs/_WG/Guidebook/page-format.md`.
 
-## Headings
+## Заголовки
 
-Start a line with `#`, `##` or `###` for a heading. The outline and the anchors for links come from headings, so keep one idea per heading. A heading shows exactly what you type, so keep markup out of it.
+Починайте рядок із `#`, `##` або `###`, щоб створити заголовок. Зміст і посилання-якорі формуються за заголовками, тож присвячуйте кожному одну думку. Заголовок показується саме так, як його написано, тому не додавайте в нього розмітку.
 
-## Text
+## Текст
 
-`**bold**` gives **bold**, `*italic*` gives *italic* and `***both***` gives ***both***. Backticks show text in a fixed-width font, exactly as typed: \`Ctrl\` gives `Ctrl`. A span starts and ends on the same line.
+`**жирний**` робить текст **жирним**, `*курсив*` — *курсивним*, а `***обидва***` — ***жирним курсивом***. Зворотні лапки показують текст моноширинним шрифтом, саме як його набрано: \`Ctrl\` дає `Ctrl`. Фрагмент має починатися й закінчуватися в одному рядку.
 
-A star or backtick with no partner on its line shows as it is. If one would pair up by mistake, put a backslash before it. Do the same for a `\<` or a `\[` that is meant as text.
+Зірочка або зворотна лапка без пари в рядку показується як є. Якщо символ помилково спарувався б, поставте перед ним зворотну скісну риску. Так само екрануйте `\<` або `\[`, якщо це звичайний текст.
 
-Bracket tags from the old format still work anywhere in a page. Use them where Markdown has no word for it: `\[color=#5FBF73]green\[/color]` gives [color=#5FBF73]green[/color], and `\[keybind="OpenGuidebook"/]` shows the player's own key for an action: [keybind="OpenGuidebook"/].
+Теги у квадратних дужках зі старого формату працюють у будь-якому місці сторінки. Використовуйте їх, коли для потрібного оформлення немає засобу Markdown: `\[color=#5FBF73]зелений\[/color]` дає [color=#5FBF73]зелений[/color], а `\[keybind="OpenGuidebook"/]` показує призначену гравцеві клавішу дії: [keybind="OpenGuidebook"/].
 
-## Lists
+## Списки
 
-A line starting with a dash is a list item, and two dashes make a sub-item:
-- The first item.
-- The second item.
--- A sub-item under it.
+Рядок із дефіса стає пунктом списку, а два дефіси — вкладеним пунктом:
+- Перший пункт.
+- Другий пункт.
+-- Вкладений пункт.
 
-## Links
+## Посилання
 
-`\[the glossary](WGGlossary)` opens another page by its entry ID: [the glossary](WGGlossary). Add `#heading-slug` to the ID to open the page at a heading. A link's hover shows the start of the page it opens.
+`\[глосарій](WGGlossary)` відкриває іншу сторінку за її ID: [глосарій](WGGlossary). Додайте до ID `#slug-заголовка`, щоб відкрити сторінку на потрібному заголовку. Підказка посилання показує початок сторінки, яку воно відкриває.
 
-`\[Kyphrus](lore:Kyphrus)` opens a page of the lore book instead: [Kyphrus](lore:Kyphrus).
+`\[Кіфрус](lore:Kyphrus)` відкриває сторінку книги лору: [Кіфрус](lore:Kyphrus).
 
-Every page lists its related pages and the pages that link to it at the bottom. To suggest pages yourself, give the entry a `related:` list in its `guideEntry` prototype.
+Унизу кожної сторінки перелічено пов’язані сторінки та сторінки, що ведуть на неї. Щоб самостійно запропонувати пов’язані сторінки, додайте список `related:` до прототипу `guideEntry`.
 
-## Glossary Terms
+## Терміни глосарія
 
-The first time a page uses a term from the glossary, it is drawn in a softer colour with its definition on hover. Nothing is needed in the page for this. To add a term, add a line to the glossary page in the form it describes at its top.
+Під час першої згадки терміна з глосарія його буде виділено приглушеним кольором, а наведення курсора покаже визначення. Для цього не потрібно нічого додавати на сторінку. Щоб додати термін, створіть рядок на сторінці глосарія у форматі, описаному на її початку.
 
-## Callouts
+## Виноски
 
-Lines starting with `>` make a callout when the first one is `> \[!TIP]`, `> \[!WARNING]` or `> \[!NOTE]`:
+Рядки з `>` утворюють виноску, якщо перший із них має вигляд `> \[!TIP]`, `> \[!WARNING]` або `> \[!NOTE]`:
 
 > [!TIP]
-> Keep a callout to a sentence or two.
+> Виноска має бути завдовжки одне-два речення.
 
 > [!WARNING]
-> Use a warning only when a mistake costs the player something.
+> Попереджайте лише про помилки, що можуть чогось коштувати гравцеві.
 
 > [!NOTE]
-> A note, for anything else worth setting apart.
+> Примітка для інших важливих уточнень.
 
-## Pictures
+## Зображення
 
-`!\[A caption](/Textures/Logo/logo.png)` shows a picture with a caption under it:
+`!\[Підпис](/Textures/Logo/logo.png)` показує зображення з підписом унизу:
 
-![A picture with its caption](/Textures/Logo/logo.png)
+![Зображення з підписом](/Textures/Logo/logo.png)
 
-For a sprite, use the tag and give the RSI as the path with a state. `Scale="2"` draws it twice as large:
-<GuideImage Path="/Textures/Objects/Tools/emag.rsi" State="icon" Scale="2" Caption="An RSI state at twice its size"/>
+Щоб показати спрайт, скористайтеся тегом і задайте шлях до RSI та стан. `Scale="2"` збільшує його вдвічі:
+<GuideImage Path="/Textures/Objects/Tools/emag.rsi" State="icon" Scale="2" Caption="Стан RSI, збільшений удвічі"/>
 
-## Layout
+## Макет
 
-Component tags lay things out. `\<Box\>` puts its children in a row, centred:
+Теги компонентів керують розташуванням. `\<Box\>` розміщує дочірні елементи в ряд по центру:
 <Box>
-  <GuideEntityEmbed Entity="ClothingHandsGlovesColorYellow" Caption="Insulated gloves"/>
+  <GuideEntityEmbed Entity="ClothingHandsGlovesColorYellow" Caption="Ізольовані рукавички"/>
 </Box>
 
-`\<GuideEntityEmbed Entity="..." Caption="..."/\>` shows an item card. Players can examine it, and when the item has its own guide page, a link under the card opens it.
+`\<GuideEntityEmbed Entity="..." Caption="..."/\>` показує картку предмета. Її можна оглянути; якщо предмет має власну сторінку довідника, посилання під карткою відкриє її.
 
-`\<ColorBox Color="#1E2128" OutlineColor="#6FA3E0"\>` draws a filled box with an outline around one child:
+`\<ColorBox Color="#1E2128" OutlineColor="#6FA3E0"\>` малює зафарбований блок із рамкою навколо одного дочірнього елемента:
 <ColorBox Color="#1E2128" OutlineColor="#6FA3E0">
   <Box Margin="6">
-    A box with a blue outline.
+    Блок із синьою рамкою.
   </Box>
 </ColorBox>
 
-`\<Table Columns="2"\>` fills its children into columns, left to right:
+`\<Table Columns="2"\>` розміщує дочірні елементи в стовпці зліва направо:
 <Table Columns="2">
-  <Box HorizontalAlignment="Left">**Tag**</Box>
-  <Box HorizontalAlignment="Left">**Use**</Box>
+  <Box HorizontalAlignment="Left">**Тег**</Box>
+  <Box HorizontalAlignment="Left">**Призначення**</Box>
   <Box HorizontalAlignment="Left">Box</Box>
-  <Box HorizontalAlignment="Left">A row of things.</Box>
+  <Box HorizontalAlignment="Left">Ряд елементів.</Box>
 </Table>
 
-`\<Collapsible Title="..."\>` hides its children under a header button. Add `Open="true"` to start it open:
-<Collapsible Title="Show the details">
-  Long tables, full recipe lists and rarely needed detail can live here.
+`\<Collapsible Title="..."\>` ховає дочірні елементи під кнопкою-заголовком. Додайте `Open="true"`, щоб блок був розгорнутий спочатку:
+<Collapsible Title="Показати подробиці">
+  Довгі таблиці, повні списки рецептів і рідко потрібні подробиці можна сховати тут.
 </Collapsible>
-<Collapsible Title="This one starts open" Open="true">
-  It closes when you press its header.
+<Collapsible Title="Цей блок спочатку розгорнутий" Open="true">
+  Натисніть заголовок, щоб його згорнути.
 </Collapsible>
 
-`\<Steps\>` numbers each child down the left. Put each step in its own `\<Box\>`:
+`\<Steps\>` нумерує дочірні елементи ліворуч. Кожен крок потрібно помістити в окремий `\<Box\>`:
 <Steps>
-  <Box HorizontalAlignment="Left">Open the shipyard console.</Box>
-  <Box HorizontalAlignment="Left">Insert your ID card.</Box>
-  <Box HorizontalAlignment="Left">Pick a ship and buy it.</Box>
+  <Box HorizontalAlignment="Left">Відкрийте консоль верфі.</Box>
+  <Box HorizontalAlignment="Left">Вставте посвідчення.</Box>
+  <Box HorizontalAlignment="Left">Виберіть і придбайте корабель.</Box>
 </Steps>
 
-## Comments
+## Коментарі
 
-`\<!-- ... --\>` is a comment that never shows. Comment lines at the very top of a page are kept out of its contents. Elsewhere, start a line with the comment, and never put one first inside a tag such as a box.
+`\<!-- ... --\>` — коментар, який не показується. Коментарі на початку сторінки не потрапляють до її вмісту. В інших місцях ставте коментар на початку рядка й не розміщуйте його першим усередині тегу, наприклад у блоці.

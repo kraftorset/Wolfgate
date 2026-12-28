@@ -1,49 +1,49 @@
-  # Wiring
+# Проводка
 
-  <Box>
-    <GuideEntityEmbed Entity="SignalButton" Caption="Signal button"/>
-    <GuideEntityEmbed Entity="AirAlarm" Caption="Air alarm"/>
-  </Box>
+<Box>
+  <GuideEntityEmbed Entity="SignalButton" Caption="Кнопка сигналу"/>
+  <GuideEntityEmbed Entity="AirAlarm" Caption="Повітряна тривога"/>
+</Box>
 
-  You have no hands, so the multitool and network configurator are out. Link mode does their job by clicking, and what you set is saved with the map.
+У вас немає рук, тож мультитул і налаштовувач мереж недоступні. Режим з’єднання виконує їхню роботу клацанням, а задані параметри зберігаються разом із мапою.
 
-  Press 9 for Link mode. It has three tools. Pick one in Properties or press Tab to cycle them. Escape drops the source or list you have selected. Every change is one undo step.
+Натисніть 9, щоб увімкнути режим з’єднання. У ньому є три інструменти. Виберіть один у властивостях або натисніть Tab, щоб перемикатися. Escape скасовує вибране джерело чи список. Кожна зміна — окремий крок скасування.
 
-  ## Signals
+## Сигнали
 
-  For buttons, levers and sensors driving doors, lights and machines.
+Для кнопок, важелів і сенсорів, що керують дверима, світлом і машинами.
 
-  - Click the source, such as a button.
-  - Click the sink, such as a door. The **Signal links** window opens with the source's ports down the side and the sink's across the top.
-  - Tick the pairs you want. **Link defaults** ticks the game's usual pairs. **Unlink all** clears them.
-  - Press **Apply**. Exactly the ticked pairs are linked.
+- Клацніть джерело, наприклад кнопку.
+- Клацніть приймач, наприклад двері. Відкриється вікно **Сигнальні з’єднання**: порти джерела буде розміщено збоку, а приймача — згори.
+- Позначте потрібні пари. **Типові з’єднання** позначає звичні для гри пари. **Від’єднати все** знімає всі позначки.
+- Натисніть **Застосувати**. З’єднаються рівно позначені пари.
 
-  Right click a sink to unlink it from the selected source. Click the source again to drop it. The source's links are drawn while it is selected. The source's range still applies; too far apart and it says so.
+Клацніть правою кнопкою по приймачу, щоб від’єднати його від вибраного джерела. Ще раз клацніть джерело, щоб скасувати вибір. Поки джерело вибране, показуються його з’єднання. Дальність джерела не змінюється; якщо воно надто далеко, з’явиться відповідне повідомлення.
 
-  Doors are sources and sinks. To start from a door with a source already selected, press Escape first.
+Двері можуть бути і джерелом, і приймачем. Щоб почати з дверей, коли вже вибрано інше джерело, спершу натисніть Escape.
 
-  ## Devices
+## Пристрої
 
-  For air alarms, fire alarms and sensor consoles, and the vents, scrubbers, sensors and firelocks they watch.
+Для повітряних і пожежних тривог, консолей сенсорів, а також вентиляційних отворів, скруберів, сенсорів і протипожежних дверей, за якими вони стежать.
 
-  - Click the air alarm or other device list.
-  - Click a device to add it. Click it again, or right click it, to take it out.
-  - Drag a box to add every device in it.
+- Клацніть повітряну тривогу чи інший список пристроїв.
+- Клацніть пристрій, щоб додати його. Клацніть ще раз або правою кнопкою, щоб вилучити.
+- Перетягніть рамку, щоб додати всі пристрої всередині неї.
 
-  Devices must be on the same map as the list. A list holds 32 devices. Lines run from the list to its devices.
+Пристрої мають бути на тій самій мапі, що й список. Список може містити 32 пристрої. Лінії з’єднують список із пристроями.
 
-  ## Access
+## Доступ
 
-  For doors, lockers and anything else with an access reader.
+Для дверей, шафок та інших об’єктів зі зчитувачем доступу.
 
-  - Click the door. The **Access** window lists access levels by group.
-  - Tick the levels that open it. Anyone with one of them gets in. None ticked opens it to everyone.
-  - Press **Apply**.
+- Клацніть двері. У вікні **Доступ** рівні доступу згруповано за категоріями.
+- Позначте рівні, що відчиняють двері. Потрапити всередину зможе кожен, хто має хоча б один із них. Якщо нічого не вибрати, двері відчинятимуться для всіх.
+- Натисніть **Застосувати**.
 
-  **Apply to selection** sets every door and reader in your current selection from Select mode. **Copy from last** ticks what you applied last. **Clear** unticks everything.
+Кнопка **Застосувати до виділеного** задає рівні доступу для всіх дверей і зчитувачів у поточному виділенні з режиму виділення. **Скопіювати попереднє** позначає останні застосовані рівні. **Очистити** знімає всі позначки.
 
-  An airlock keeps its access in its electronics, which only appear when the map is used in a round. Until then the door holds the setting and passes it on.
+Повітряний шлюз зберігає рівень доступу в електроніці, що з’являється лише під час використання мапи в зміні. До того двері зберігають параметр і передають його електроніці.
 
-  ## Seeing Links
+## Перегляд з’єднань
 
-  Turn on **Links (signals, device lists)** in the Layers tab to see every link on your level. Signal links are amber, device lists blue.
+Увімкніть **З’єднання (сигнали, списки пристроїв)** на вкладці «Шари», щоб побачити всі з’єднання рівня. Сигнальні з’єднання жовтогарячі, списки пристроїв — сині.

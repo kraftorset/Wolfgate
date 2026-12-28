@@ -1,20 +1,20 @@
-# Conflict Rule 7
-## Play xenonids as a hive
+# Правило конфлікту 7
+## Грайте за ксенонідів як за рій
 
-*[color=#b8860b]Xenonids are a team antagonist. They are clever animals with one mind: the hive's.[/color]*
+*[color=#b8860b]Ксеноніди — командні антагоністи. Це кмітливі тварини з одним розумом — розумом рою.[/color]*
 
-- **At the nest**, around your hive's core or eggs, you can attack intruders on sight.
+- **Біля гнізда**, навколо ядра рою чи яєць, можна одразу нападати на чужинців.
 
-- **Anywhere else, let your prey know it is being hunted.** Hiss, stalk or show yourself, and give them at least [color=#b8860b]**10 seconds**[/color] to run or fight before you strike.
--- You don't need to if they shoot first or are already hunting the hive.
+- **В інших місцях дайте здобичі зрозуміти, що її переслідують.** Шипіть, вистежуйте чи покажіться та дайте їй щонайменше [color=#b8860b]**10 секунд**[/color] на втечу або підготовку до бою.
+-- Це не потрібно, якщо вона стріляє першою або вже полює на рій.
 
-- **Infect before you kill.** Drag hosts back to the nest. Don't kill people who are down, and don't wipe out a crew for the sake of it.
--- Don't camp docks, cryosleep or spawn areas.
+- **Заражайте, перш ніж убивати.** Тягніть носіїв до гнізда. Не вбивайте непритомних і не винищуйте екіпаж лише заради цього.
+-- Не чатуюйте біля доків, кріокапсул чи місць появи.
 
-- **No friends outside the hive.** Don't talk to, trade with, carry for or take rides from anyone who isn't a xenonid.
--- Players can't side with the hive either. Don't bring it hosts, move xenonids around or raise them for black goo.
--- Catching and holding a xenonid for research is [color=#2e9e4f]fine[/color], and so is carrying a sealed egg to a buyer. Treat a captive as a hazard, not a pet.
+- **Не дружіть із тими, хто не належить до рою.** Не розмовляйте, не торгуйте, не перевозьте й не подорожуйте з тими, хто не є ксенонідом.
+-- Гравцям також не можна ставати на бік рою. Не приводьте йому носіїв, не перевозьте ксенонідів і не вирощуйте їх заради чорного слизу.
+-- Спіймати й утримувати ксеноніда для досліджень [color=#2e9e4f]можна[/color], як і перевезти покупцеві герметично запечатане яйце. Ставтеся до полоненого як до небезпечної істоти, а не як до улюбленця.
 
-- Anyone can attack a xenonid [color=#d93c3c]**on sight**[/color].
+- Будь-хто може [color=#d93c3c]**одразу напасти**[/color] на ксеноніда.
 
-- Xenonids must follow the [faction base rules](MonolithRuleConflictFourPortStriking), [safe zone rules](MonolithRuleRoleplaySevenSafeZones) and [new player rules](WGRuleConflictSixNewPlayers). Safe zones don't protect them.
+- Ксеноніди мають дотримуватися [правил для фракційних баз](MonolithRuleConflictFourPortStriking), [правил безпечних зон](MonolithRuleRoleplaySevenSafeZones) і [правил для нових гравців](WGRuleConflictSixNewPlayers). Безпечні зони їх не захищають.

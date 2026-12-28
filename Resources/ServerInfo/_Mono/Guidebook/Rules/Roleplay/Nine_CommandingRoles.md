@@ -1,27 +1,27 @@
 <Document>
 
-# Roleplay Rule 8
-## Commanders have higher standards
+# Правило рольової гри 8
+## До командирів висуваються вищі вимоги
 
-*[color=#b8860b]Commanders are roles like Colonel, Grand Vizier, Overseer, and the Director of Care. Roles that are "next in line" to being a commander such as Asvarans, Captains, Densavars, and Fireteam Leaders also fall under this rule.[/color]*
+*[color=#b8860b]До командирських посад належать полковник, великий візир, наглядач і директор медичної служби. Це правило також стосується наступних за старшинством посад, як-от асваран, капітан, денсавар і лідер вогневої групи.[/color]*
 
-- Role abandonment is [color=#d93c3c]**prohibited**[/color] for commanding roles without any proper RP reasons.
--- This does **not** include leaving the round in a cryopod or leaving after you died. 
+- [color=#d93c3c]**Командирам заборонено відмовлятися від своєї ролі без належної причини в межах рольової гри.**[/color]
+-- Це **не** стосується виходу зі зміни через кріокапсулу або після смерті.
 
-- Giving out orders or doing actions that **intentionally** harm your faction outpost or station are a rulebreak.
+- Накази чи дії, що **навмисно** шкодять форпосту або станції вашої фракції, порушують правила.
 
-- Commanders should hand out [color=#2e9e4f]payrolls[/color] to lower ranks within the station or faction they're in command of. 
--- You can still pay yourself, but it should not be more than [color=#2e9e4f]**50,000 thalers**[/color] higher than the average pay you give out.
+- Командири мають розподіляти [color=#2e9e4f]зарплату[/color] між підлеглими на станції чи у фракції, якою керують.
+-- Можна виплатити гроші й собі, але не більше ніж на [color=#2e9e4f]**50 000 талерів**[/color] понад середню виплату підлеглим.
 
-[color=#2e9e4f]Allowed examples[/color]:
--- Paying yourself 150,000 thalers after giving 8 out of 10 of your workforce 100,000 thalers
--- A commander ordering someone to go on rogue silicon expeditions to get research and bluespace parts.
--- Leaving the game after you have died, or going into cryosleep & ghosting.
+[color=#2e9e4f]Дозволені приклади[/color]:
+-- Виплата собі 150 000 талерів після виплати 100 000 талерів вісьмом із десяти підлеглих.
+-- Наказ командира вирушити в експедицію проти збунтованих силіконів за дослідницькими матеріалами й блюспейс-деталями.
+-- Вихід із гри після смерті або перехід у кріосон із подальшим виходом у привиди.
 
-[color=#d93c3c]Examples of rulebreaks[/color]:
--- The Director of Care helping borers spread on Medical Dispatch
--- A commander taking all the thalers for themselves out of their funds.
--- A commander doing expeditions with no organized effort to lead their workforce.
--- [Declaring war](WGRuleConflictFiveDeclaringWar) with no RP reason.
+[color=#d93c3c]Приклади порушень[/color]:
+-- Директор медичної служби допомагає борам поширитися на Медичній диспетчерській.
+-- Командир забирає собі всі талери з фракційного фонду.
+-- Командир вирушає в експедиції, не організувавши роботу підлеглих.
+-- [Оголошення війни](WGRuleConflictFiveDeclaringWar) без причини в межах рольової гри.
 
 </Document>

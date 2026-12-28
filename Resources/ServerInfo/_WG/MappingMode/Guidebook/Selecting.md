@@ -1,59 +1,59 @@
-  # Selecting and Editing
+# Виділення та редагування
 
-  Press 3 for Select mode. M, or **Enable selection tools** in the Tools tab, also turns it on and off.
+Натисніть 3, щоб увімкнути режим виділення. Клавіша M або кнопка **Увімкнути інструменти виділення** на вкладці «Інструменти» також перемикає його.
 
-  ## Selecting
+## Виділення
 
-  - **Click an entity**: select it.
-  - **Click bare floor**: select that tile and everything on it.
-  - **Shift+click**: add or take out an entity or a tile.
-  - **Drag**: select every tile in the box and everything on them. The drag can start in space; it takes the first grid it reaches.
-  - **Right click**: drop the drag, then the paste, then the selection. Escape drops the selection.
+- **Клацнути сутність**: виділити її.
+- **Клацнути чисту підлогу**: виділити плитку й усе на ній.
+- **Shift+клацання**: додати сутність або плитку до виділення чи вилучити з нього.
+- **Перетягнути**: виділити всі плитки в рамці й усе на них. Перетягування можна почати в космосі; буде вибрано першу сітку на шляху.
+- **Права кнопка миші**: скасувати перетягування, потім вставлення, потім виділення. Escape скасовує виділення.
 
-  Selected tiles travel with the selection. Moving, rotating, mirroring, copying and deleting take the floor too.
+Виділені плитки переміщуються разом із виділенням. Переміщення, обертання, дзеркальне відображення, копіювання й видалення також захоплюють підлогу.
 
-  ## Editing
+## Редагування
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Drag the selection**</Box>
-    <Box HorizontalAlignment="Left">Move it. R while dragging turns it.</Box>
-    <Box HorizontalAlignment="Left">**R**</Box>
-    <Box HorizontalAlignment="Left">Rotate clockwise</Box>
-    <Box HorizontalAlignment="Left">**F**</Box>
-    <Box HorizontalAlignment="Left">Mirror left to right</Box>
-    <Box HorizontalAlignment="Left">**Shift+F**</Box>
-    <Box HorizontalAlignment="Left">Mirror top to bottom</Box>
-    <Box HorizontalAlignment="Left">**Delete**</Box>
-    <Box HorizontalAlignment="Left">Delete it</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+C**</Box>
-    <Box HorizontalAlignment="Left">Copy</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+X**</Box>
-    <Box HorizontalAlignment="Left">Cut</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+V**</Box>
-    <Box HorizontalAlignment="Left">Paste</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Перетягнути виділення**</Box>
+  <Box HorizontalAlignment="Left">Перемістити. R під час перетягування обертає його.</Box>
+  <Box HorizontalAlignment="Left">**R**</Box>
+  <Box HorizontalAlignment="Left">Обертати за годинниковою стрілкою</Box>
+  <Box HorizontalAlignment="Left">**F**</Box>
+  <Box HorizontalAlignment="Left">Віддзеркалити зліва направо</Box>
+  <Box HorizontalAlignment="Left">**Shift+F**</Box>
+  <Box HorizontalAlignment="Left">Віддзеркалити згори донизу</Box>
+  <Box HorizontalAlignment="Left">**Delete**</Box>
+  <Box HorizontalAlignment="Left">Видалити</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+C**</Box>
+  <Box HorizontalAlignment="Left">Копіювати</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+X**</Box>
+  <Box HorizontalAlignment="Left">Вирізати</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+V**</Box>
+  <Box HorizontalAlignment="Left">Вставити</Box>
+</Table>
 
-  The Tools tab has the same actions as buttons.
+Ті самі дії доступні кнопками на вкладці «Інструменти».
 
-  Paste shows a preview on the cursor. R turns it. Click to put it down. Shift+click puts it down and keeps the preview for another copy. Right click drops it. A paste in space lands on the grid it was copied from, or on the nearest grid if that one is gone.
+Під час вставлення біля курсора показується попередній перегляд. Клавіша R обертає його. Клацніть, щоб розмістити об’єкт. Shift+клацання розміщує його, але лишає попередній перегляд для наступної копії. Права кнопка скасовує вставлення. Вставлений у космос об’єкт потрапляє на сітку, з якої його скопіювали, або на найближчу сітку, якщо попередньої вже немає.
 
-  Mirroring flips rotations, pipe fittings and one-sided decals. Lopsided sprites, such as a chair's armrest or a sign's text, keep their look.
+Дзеркальне відображення змінює напрямок обертання, трубні з’єднання й односторонні декалі. Асиметричні спрайти, наприклад підлокітник крісла чи текст на табличці, зберігають вигляд.
 
-  ## Undo
+## Скасування
 
-  Ctrl+Z undoes, Ctrl+Y or Ctrl+Shift+Z redoes. It works in every mode and covers placing, erasing, tiles, decals, shapes, pipes, links and the selection tools.
+Ctrl+Z скасовує дію, Ctrl+Y або Ctrl+Shift+Z повторює її. Це працює в кожному режимі для розміщення, стирання, плиток, декалей, фігур, труб, з’єднань і інструментів виділення.
 
-  - Each mapper has their own history of 30 steps. The oldest go first.
-  - History is lost when you disconnect.
-  - Adding or removing a z-level can't be undone.
-  - A mob that was erased can't be brought back, and mobs can't be copied.
+- Кожен мапер має власну історію на 30 кроків. Спершу зникають найстаріші.
+- Після від’єднання історія втрачається.
+- Додавання чи вилучення Z-рівня не можна скасувати.
+- Стертого моба не можна відновити, а мобів не можна копіювати.
 
-  ## Size Limits
+## Обмеження розміру
 
-  A selection or an erase covers at most 4096 tiles. One copy, paste, delete or undo step touches at most 2000 entities, contents included. A copy or paste carries at most 4096 decals. Anything over a limit is refused whole.
+Виділення чи стирання охоплює не більше 4096 плиток. Одне копіювання, вставлення, видалення чи скасування зачіпає не більше 2000 сутностей, включно з їхнім вмістом. Копіювання чи вставлення переносить не більше 4096 декалей. Дію, що перевищує обмеження, буде відхилено цілком.
 
-  ## Whole Grids
+## Цілі сітки
 
-  Every grid on the Grids tab has a **Delete** button, and **Delete the grid under me** picks the grid you are over. Either one takes you to the grid and shows its tiles and entities in red, then asks you to confirm. Undo brings it back. Grids over 256 by 256 tiles have to be selected and deleted in parts.
+На вкладці «Сітки» біля кожної сітки є кнопка **Видалити**; кнопка **Видалити сітку під мною** вибирає сітку, над якою ви перебуваєте. В обох випадках вас перенесе до сітки, а її плитки й сутності підсвітяться червоним; потім потрібно підтвердити дію. Її можна скасувати. Сітки розміром понад 256 на 256 плиток потрібно виділяти й видаляти частинами.
 
-  **Hide walls** in the Tools tab hides every wall for you, so you can see and click what's behind them.
+Кнопка **Приховати стіни** на вкладці «Інструменти» ховає всі стіни для вас, щоб було видно й можна було клацнути об’єкти за ними.

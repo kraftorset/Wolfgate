@@ -1,20 +1,19 @@
-# Roleplay Rule 5
-## Do not metagame.
+# Правило рольової гри 5
+## Не метагейміть.
 
-*[color=#2e9e4f]Keep IC and OOC knowledge separate to ensure fair and immersive gameplay.[/color]*
+*[color=#2e9e4f]Розділяйте знання персонажа (IC) і гравця (OOC), щоб гра лишалася чесною та атмосферною.[/color]*
 
-- Do not use [color=#d93c3c]out-of-character (OOC) information[/color] to gain in-character (IC) advantages or knowledge.
--- Your character should only know what they have learned through [color=#2e9e4f]roleplay[/color] and in-game events.
+- Не використовуйте [color=#d93c3c]інформацію поза роллю (OOC)[/color], щоб здобути перевагу чи знання в ролі (IC).
+-- Персонаж має знати лише те, про що довідався під час [color=#2e9e4f]рольової гри[/color] та ігрових подій.
 
-- While metacomming (the act of communicating via external apps such as Discord voice-chats, Skype, Zoom, and OSRS) is [color=#2e9e4f]allowed[/color] normally, it is [color=#d93c3c]not[/color] allowed during PVP combat, including **ship combat and ground combat**.
--- Note that metacomming in PVE (Player V. Entity) combat is allowed under this rule. Player-controlled dungeon bosses are still considered entities under this rule.
+- Спілкуватися поза грою через сторонні програми (Discord, Skype, Zoom, OSRS тощо) зазвичай [color=#2e9e4f]дозволено[/color], але [color=#d93c3c]заборонено[/color] під час боїв гравців між собою, зокрема **боїв кораблів і наземних боїв**.
+-- Спілкування поза грою під час боїв гравців із НІП дозволено. Керовані гравцями боси підземель у цьому правилі вважаються НІП.
 
-[color=#2e9e4f]Allowed examples[/color]:
--- A player-controlled dungeon boss attacks you during an expedition. You metacomm with your crew to organize each other.
--- Knowing faintly about Chimera, such as their kudzu tiles or infectious properties & the cure to revert Chimera.
+[color=#2e9e4f]Дозволені приклади[/color]:
+-- Під час експедиції на вас нападає керований гравцем бос підземелля. Ви спілкуєтеся з екіпажем поза грою, щоб скоординувати дії.
+-- Нечітко знати про химер, наприклад про заражені ними клітини виноградного плюща та їхню здатність заражати, а також про ліки.
 
-[color=#d93c3c]Examples of rulebreaks[/color]:
--- Communicating with others in a Discord channel during PVP combat to gain an advantage.
--- Having perfect knowledge of things that would be "rare" IC such as ADS laws.
--- Using information from ghost about enemy gear before respawning.
-
+[color=#d93c3c]Приклади порушень[/color]:
+-- Спілкування в каналі Discord під час бою гравців між собою заради переваги.
+-- Досконало знати те, що в ролі було б рідкістю, наприклад закони АСО.
+-- Використовувати інформацію про спорядження ворога, побачену у ролі привида, після відродження.

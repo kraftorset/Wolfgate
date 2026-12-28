@@ -1,23 +1,23 @@
-  # Mapping Server
+# Сервер мапування
 
-  This server is a mapping workshop. Rounds never start. You build maps and ships on your own map with the mapping tools, save them to your library on the server and download them to your computer.
+Цей сервер — майстерня мап. Зміни не починаються. Створюйте мапи й кораблі на власній мапі за допомогою інструментів мапування, зберігайте їх до серверної бібліотеки й завантажуйте на свій комп’ютер.
 
-  Others can join your map with its join code and build with you.
+Інші гравці можуть приєднатися до вашої мапи за кодом і будувати разом із вами.
 
-  ## Read in This Order
+## Читайте в такому порядку
 
-  - **Getting started**: the lobby, what you are and the screen.
-  - **Build modes**: the nine modes and their clicks.
-  - **Placing things**: palette, decals, quick-select bar, mobs.
-  - **Selecting and editing**: move, rotate, mirror, copy, undo.
-  - **Shapes, fill and erase**: drawing and clearing areas.
-  - **Atmos and pipes**: Pipe mode and atmos devices.
-  - **Wiring**: signal links, air alarms and door access.
-  - **Z-levels**: maps with floors above and below.
-  - **Templates and references**: tracing a PNG, copying from game ships.
-  - **Saving, library and downloads**: getting your map out.
-  - **Playing together**: join codes and members.
-  - **Limits and rules**: what the server stops you doing.
-  - **For admins**: observing and the console commands.
+- **Початок роботи**: лобі, ваша роль і екран.
+- **Режими побудови**: дев’ять режимів і дії в кожному.
+- **Розміщення об’єктів**: палітра, декалі, панель швидкого вибору й моби.
+- **Виділення та редагування**: переміщення, обертання, дзеркальне відображення, копіювання й скасування.
+- **Фігури, заливка й стирання**: малювання та очищення областей.
+- **Атмосферні системи й труби**: режим труб і пристрої атмосфери.
+- **Проводка**: сигнальні з’єднання, повітряні тривоги й доступ до дверей.
+- **Z-рівні**: мапи з рівнями вище й нижче.
+- **Шаблони й довідкові мапи**: креслення за PNG і копіювання ігрових кораблів.
+- **Збереження, бібліотека й завантаження**: як зберегти мапу на свій пристрій.
+- **Спільне будівництво**: коди приєднання й учасники.
+- **Обмеження й правила**: що сервер забороняє робити.
+- **Для адміністрації**: спостереження й консольні команди.
 
-  The **Guide** button in the lobby panel and the Keys tab, and the **?** on the Mapping window, open this guide.
+Кнопка **Довідка** в панелі лобі, вкладка «Клавіші» й кнопка **?** у вікні мапування відкривають цей посібник.

@@ -1,60 +1,60 @@
-  # Atmos and Pipes
+# Атмосферні системи й труби
 
-  <Box>
-    <GuideEntityEmbed Entity="GasVentPump" Caption="Air vent"/>
-    <GuideEntityEmbed Entity="GasVentScrubber" Caption="Air scrubber"/>
-  </Box>
+<Box>
+  <GuideEntityEmbed Entity="GasVentPump" Caption="Повітряний вентиляційний отвір"/>
+  <GuideEntityEmbed Entity="GasVentScrubber" Caption="Повітряний скрубер"/>
+</Box>
 
-  Press 8 for Pipe mode. You don't need to hold anything; Pipe mode picks the right pipe pieces itself.
+Натисніть 8, щоб увімкнути режим труб. Нічого тримати не потрібно: режим сам добирає потрібні деталі труб.
 
-  ## Drawing
+## Прокладання
 
-  Drag along the floor. Pipes are laid along the path with halves at loose ends and straights, bends, T pieces and four-ways where it meets itself or other pipes.
+Перетягуйте по підлозі. Труби прокладаються вздовж шляху: на вільних кінцях ідуть половинки, а в місцях перетину з собою чи іншими трубами — прямі, вигини, трійники й хрестовини.
 
-  - Drag back over the path to shorten it.
-  - A closed loop takes two drags.
-  - A single click lays a half. It points at a pipe beside it with Auto-join on, else along the facing. R or Ctrl+wheel turns the facing; it starts north.
-  - Pipes need floor. A path over a cell with no floor is refused whole.
+- Проведіть назад по шляху, щоб скоротити його.
+- Щоб замкнути контур, перетягніть двічі.
+- Одне клацання прокладає половинку. За ввімкненого автоз’єднання вона дивиться на сусідню трубу, інакше — у напрямку орієнтації. R або Ctrl+коліщатко повертають її; початковий напрямок — на північ.
+- Трубам потрібна підлога. Шлях, що проходить крізь комірку без підлоги, буде відхилено цілком.
 
-  ## Options in Properties
+## Властивості
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Colour**</Box>
-    <Box HorizontalAlignment="Left">Distro, Waste (scrubbers), Air, Mix, Custom or Auto.</Box>
-    <Box HorizontalAlignment="Left">**Layer**</Box>
-    <Box HorizontalAlignment="Left">1 (primary), 2 (secondary) or 3 (tertiary). Pipes on different layers share a tile without connecting.</Box>
-    <Box HorizontalAlignment="Left">**Auto-join**</Box>
-    <Box HorizontalAlignment="Left">Connect to pipes pointing at the path, and turn the pipe past either end into a T or four-way.</Box>
-    <Box HorizontalAlignment="Left">**Replace**</Box>
-    <Box HorizontalAlignment="Left">Rebuild a plain pipe on the path with the new connections. Off leaves it as it is.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Колір**</Box>
+  <Box HorizontalAlignment="Left">Розподільна, відпрацьована (скрубери), повітря, суміш, власний або автоматичний.</Box>
+  <Box HorizontalAlignment="Left">**Шар**</Box>
+  <Box HorizontalAlignment="Left">1 (основний), 2 (другорядний) або 3 (третинний). Труби різних шарів займають ту саму плитку, не з’єднуючись.</Box>
+  <Box HorizontalAlignment="Left">**Автоз’єднання**</Box>
+  <Box HorizontalAlignment="Left">З’єднуватися з трубами, що дивляться на шлях, і перетворювати трубу за кінцем на трійник чи хрестовину.</Box>
+  <Box HorizontalAlignment="Left">**Замінювати**</Box>
+  <Box HorizontalAlignment="Left">Перебудовувати звичайну трубу на шляху з новими з’єднаннями. Якщо вимкнено, не змінює її.</Box>
+</Table>
 
-  Colours:
+Кольори:
 
-  - **Distro** (blue, #0055CC): the supply line that feeds the vents.
-  - **Waste (scrubbers)** (red, #990000): the line the scrubbers feed.
-  - **Air** (cyan, #03FCD3) and **Mix** (gold, #947507): the spray painter's air and mix colours.
-  - **Custom**: type a hex colour in **Hex**.
-  - **Auto**: take the colour of the first pipe the path joins.
+- **Розподільна** (синя, #0055CC): магістраль, що подає повітря до вентиляційних отворів.
+- **Відпрацьована (скрубери)** (червона, #990000): магістраль, до якої під’єднано скрубери.
+- **Повітря** (блакитна, #03FCD3) і **Суміш** (золота, #947507): кольори повітря й суміші в розпилювачі.
+- **Власний**: введіть HEX-код кольору в поле **HEX**.
+- **Автоматичний**: узяти колір першої труби, з якою з’єднався шлях.
 
-  Use Pipe mode for layers 2 and 3. Place mode refuses pipes on those layers.
+Для шарів 2 і 3 використовуйте режим труб. Режим розміщення не дозволяє ставити труби на цих шарах.
 
-  A draw that skips cells says how many and why: pipes left alone with Replace off, or devices in the way. Devices are never rebuilt.
+Якщо під час прокладання пропущено комірки, сповіщення вкаже кількість і причину: труби залишено без змін, бо вимкнено заміну, або на шляху заважають пристрої. Пристрої не перебудовуються.
 
-  ## Painting a Network
+## Фарбування мережі
 
-  Middle click a pipe, or press **Paint a network** and left click one. That pipe and everything connected to it on its layer takes the current colour. Auto can't paint; pick a colour. Pumps, valves and filters split networks, so paint stops at them.
+Клацніть середньою кнопкою по трубі або натисніть **Пофарбувати мережу** й клацніть лівою кнопкою. Колір усіх з’єднаних із нею труб її шару зміниться на поточний. Автоматичний колір не можна застосувати для фарбування; виберіть інший. Насоси, клапани й фільтри розділяють мережі, тож фарбування зупиниться біля них.
 
-  ## Atmos Devices
+## Пристрої атмосфери
 
-  The **Atmos devices** box in Properties has vents, scrubbers, ports, injectors, pumps, valves, filters, mixers, thermomachines, heat exchangers, pipe sensors and the half pipe, which works as a cap.
+У розділі **Пристрої атмосфери** у властивостях є вентиляційні отвори, скрубери, порти, інжектори, насоси, клапани, фільтри, змішувачі, термомашини, теплообмінники, трубні сенсори й половинна труба, яку можна використовувати як заглушку.
 
-  - Pick one, then left click a cell. It goes on the current layer in the current colour.
-  - With Auto-join on it turns so its ports meet the pipes around it. Off, it faces the facing.
-  - A plain pipe beside it gains the side it needs.
-  - With Replace on it swaps out a plain pipe on that cell.
-  - Right click or Escape goes back to drawing pipes.
+- Виберіть пристрій і клацніть лівою кнопкою по комірці. Він розміститься на поточному шарі й матиме поточний колір.
+- За ввімкненого автоз’єднання пристрій повертається так, щоб його порти з’єдналися з навколишніми трубами. Якщо вимкнено, він дивиться в напрямку орієнтації.
+- Сусідня звичайна труба отримає потрібне бокове з’єднання.
+- Якщо ввімкнено заміну, звичайну трубу в цій комірці буде замінено.
+- Права кнопка або Escape повертає до прокладання труб.
 
-  Some devices only fit layer 1; the popup says so. Other variants are in the Entities tab.
+Деякі пристрої підходять лише для шару 1; про це повідомить сповіщення. Інші варіанти є на вкладці «Сутності».
 
-  Every draw, paint or device is one undo step. Pipes are subfloor; the Layers tab hides or shows them.
+Кожне прокладання, фарбування чи розміщення пристрою — окремий крок скасування. Труби розташовано під підлогою; їх видимість перемикається на вкладці «Шари».

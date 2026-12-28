@@ -1,21 +1,20 @@
-# Conflict Rule 5
-## Breaking the Accord
+# Правило конфлікту 5
+## Розірвання угоди
 
-*[color=#b8860b]Every round starts with the Caelestinus Accord in force: the TSF and the PDV are at peace. Declaring war breaks the Accord. Your PDA shows the war level.[/color]*
+*[color=#b8860b]Кожна зміна починається з чинною Целестінуською угодою: ТСФ і ПДВ перебувають у мирі. Оголошення війни розриває угоду. Рівень війни показано у вашому КПК.[/color]*
 
-- Only the [color=#1a9fb5]Colonel[/color] and the [color=#a4885c]Grand Vizier[/color] can declare war, using their **war declarators**.
--- War starts when **both** have declared. The war level is then [color=#d93c3c]**HOT**[/color].
--- If only one side declares, nothing changes. They can use the declarator again to take it back.
+- Оголосити війну можуть лише [color=#1a9fb5]полковник[/color] і [color=#a4885c]великий візир[/color] за допомогою **консолі оголошення війни**.
+-- Війна починається, коли оголосять **обидві** сторони. Рівень війни зміниться на [color=#d93c3c]**ГАРЯЧУ**[/color].
+-- Якщо оголосить лише одна сторона, нічого не зміниться. Вона може скористатися консоллю ще раз, щоб відкликати заяву.
 
-- You need an [color=#2e9e4f]RP reason[/color] to declare war, and you should make demands or try to talk first.
--- Declaring with no reason falls under the [commander rule](MonolithRuleRoleplayNineCommandingRoles).
+- Для оголошення війни потрібна [color=#2e9e4f]рольова причина[/color]; спершу слід висунути вимоги або спробувати домовитися.
+-- Оголошення без причини порушує [правило для командирів](MonolithRuleRoleplayNineCommandingRoles).
 
-- Ending a war works the same way: both sides use their declarators again and the war level goes back to [color=#1a9fb5]**COLD**[/color].
--- When that happens, stop fighting and stop [striking outposts](MonolithRuleConflictFourPortStriking).
+- Щоб завершити війну, обидві сторони знову користуються консолями; рівень повертається до [color=#1a9fb5]**ХОЛОДНОГО**[/color].
+-- Після цього припиніть бій і [перестаньте атакувати форпости](MonolithRuleConflictFourPortStriking).
 
-- In an **Escalation** round, talks break down 30 minutes in. The war level goes [color=#d93c3c]**HOT**[/color] and the declarators can't end it.
+- У зміні **Ескалація** переговори припиняються за 30 хвилин. Рівень війни стає [color=#d93c3c]**ГАРЯЧИМ**[/color], і консолями не можна її завершити.
 
-- While COLD, factions can hire contractors for escort, transport and info, but [color=#d93c3c]**not**[/color] to attack the other faction for them.
+- Під час ХОЛОДНОЇ війни фракції можуть наймати підрядників для супроводу, перевезень і збору інформації, але [color=#d93c3c]**не**[/color] для нападу на іншу фракцію від їхнього імені.
 
-- No Colonel or Grand Vizier this round? Ahelp if the war level needs to change.
-
+- Якщо цього раунду немає полковника чи великого візира, зверніться до адміністрації, якщо потрібно змінити рівень війни.

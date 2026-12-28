@@ -1,10 +1,9 @@
-# Conflict Rule 2
-## Adhere to the new life rule.
+# Правило конфлікту 2
+## Дотримуйтеся правила нового життя.
 
-[color=#b8860b]**After death, your memory and behavior depend on how you return:**[/color]
-- [color=#2e9e4f]**Revival (defib, medical intervention, medical cloner):**[/color] You regain full memory of your previous life, but details about who killed you, how, and with what should remain vague or obscure. You may remember some general aspects, but not specific names, vessels, or clear identifying information.
-- [color=#d93c3c]**Respawn:**[/color] Forget the last 30 minutes before death. Do not seek revenge, keep grudges, act on information related to your death or the last 30 minutes. Do not start unprovoked combat with player, crew or group that caused Your character death within 1 hour from respawning. You may remember earlier events, but may not return for your previous life’s items. You should also avoid returning to the location of your death during an ongoing situation (such as a battle or standoff).
--- Ghostrole Antagonists (Chimera, ADM/ADC, Asakim, Borers, etc.,) are generally exempt from the above unless clear abuse is showcased.
-- [color=#b8860b]**You may not respawn as the same character on an opposing faction.**[/color]
-- [color=#d93c3c]**Faction Vs Faction**[/color] conflicts won't apply default combat restrictions on respawn, but you shouldn't engage in combat (unless forced) for the next [color=#d93c3c]**15 minutes**[/color] after respawning. This only applies while the war level is HOT.
-
+[color=#b8860b]**Після смерті пам’ять і поведінка залежать від того, як ви повернулися до життя:**[/color]
+- [color=#2e9e4f]**Реанімація (дефібрилятор, медичне втручання, медичний клонер):**[/color] Ви повністю пам’ятаєте попереднє життя, але маєте нечітко пам’ятати, хто, як і чим вас убив. Можна пам’ятати загальні обставини, але не конкретні імена, кораблі чи чіткі прикмети.
+- [color=#d93c3c]**Відродження:**[/color] Забудьте останні 30 хвилин перед смертю. Не шукайте помсти, не тримайте образ, не дійте на підставі відомостей про смерть або ті 30 хвилин. Протягом години після відродження не починайте бій без провокації з гравцем, екіпажем чи групою, що спричинили смерть вашого персонажа. Давніші події пам’ятати можна, але не можна повертатися по речі з попереднього життя. Також не повертайтеся до місця смерті, поки там триває ситуація (наприклад, бій або протистояння).
+-- Зазвичай це не стосується антагоністів у ролі привида (химера, АСО, асакім, бори тощо), якщо тільки цим не зловживають явно.
+- [color=#b8860b]**Не можна відродитися тим самим персонажем у ворожій фракції.**[/color]
+- У конфліктах [color=#d93c3c]**фракція проти фракції**[/color] після відродження стандартні бойові обмеження не діють, але наступні [color=#d93c3c]**15 хвилин**[/color] не вступайте в бій, якщо вас до цього не примусили. Це правило діє лише під час ГАРЯЧОЇ війни.

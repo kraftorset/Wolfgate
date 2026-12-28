@@ -1,61 +1,61 @@
-  # DOCKYARD 'MOTLEY ANNE'
+  # Пересувна корабельня «Motley Anne»
   <Box>
   <GuideEntityEmbed Entity="ConveyorBelt"/>
   <GuideEntityEmbed Entity="AFInterceptor"/>
   <GuideEntityEmbed Entity="AirlockShuttleSyndicateRogueLocked"/>
   </Box>
-    [color=#a4885c]Ship Size:[/color] Medium
+    [color=#a4885c]Розмір корабля:[/color] середній
 
-	[color=#a4885c]Recommended Crew:[/color] 1-3
+	[color=#a4885c]Рекомендований екіпаж:[/color] 1–3
 
-	[color=#a4885c]Power Gen Type:[/color] IRE
+	[color=#a4885c]Джерело живлення:[/color] реактор IRE
 
-	[color=#a4885c]Expeditions:[/color] None
+	[color=#a4885c]Експедиції:[/color] недоступні
 
-	[color=#a4885c]IFF Console:[/color] Included
+	[color=#a4885c]Консоль IFF:[/color] є
 
-    [color=#a4885c]Voucher:[/color] Required
+    [color=#a4885c]Ваучер:[/color] потрібен
 
 
-  "The Motley Anne is a mobile dockyard manufactured on demand by the House Ikarus's Economic Divisions military production line for Vanguard use. It provides a closer back line for engagements in order to safely and quickly resupply.
+  «Motley Anne» — пересувна корабельня, яку військова виробнича лінія економічного підрозділу Дому Ікара виготовляє на замовлення для Авангарду. Вона дає змогу поповнювати припаси швидко й безпечно, ближче до місця бою.
 
-IED's expert logistics sector has determined that in order to produce the Motley efficiently, rather than expending military salaries, resource quotas must be met to make up for the dip in labor and supply costs."
+Логісти підрозділу встановили, що ефективніше виконати план постачання ресурсів, щоб покрити витрати на роботу й матеріали, ніж витрачати на це платню військових.
 
-  # PREFLIGHT CHECKLIST
+  # Перевірка перед польотом
 
-  ## 1. Power supply
+  ## 1. Живлення
 
-  ## 1.1. Battery units
+  ## 1.1. Накопичувачі
   <Box>
   <GuideEntityEmbed Entity="SMESBasic"/>
   <GuideEntityEmbed Entity="SubstationBasic"/>
   <GuideEntityEmbed Entity="APCBasic"/>
   </Box>
 
-  - Check that the dual IRE setup is in place.
-  - Check that the SMES unit is anchored to the floor.
-  - Check that the substation unit is anchored to the floor.
-  - Check that the rear APC unit's Main Breaker is toggled on.
-  - Check the APC units current Load\* (W).
-  - Check that the front APC unit's Main Breaker is toggled on.
-  - Check the APC units' current Load\* (W).
+  - Переконайтеся, що обидві установки IRE на місці.
+  - Переконайтеся, що накопичувач SMES прикріплений до підлоги.
+  - Переконайтеся, що підстанція прикріплена до підлоги.
+  - Увімкніть головний вимикач на кормовому контролері живлення.
+  - Перевірте поточне навантаження на контролері живлення\* (Вт).
+  - Увімкніть головний вимикач на носовому контролері живлення.
+  - Перевірте поточне навантаження на контролерах живлення\* (Вт).
 
-  ## 1.2. IRE unit.
+  ## 1.2. Реактор IRE
   <Box>
   <GuideEntityEmbed Entity="AmeController"/>
   <GuideEntityEmbed Entity="AmeJar"/>
   </Box>
 
-  - Check that the IRE unit has at least one core.
-  - Make sure the injector is adjacent to the shielding.
-  - Check that the IRE unit is connected to the cable terminal of your SMES via HV.
-  - Check the fuel remaining of the IRE unit.
-  - Set the IRE unit output power to 2 injections.
-  - Enable Injection.
+  - Перевірте, що в реакторі IRE є щонайменше одне ядро.
+  - Переконайтеся, що інжектор стоїть безпосередньо біля захисної оболонки.
+  - Перевірте високовольтне з’єднання реактора з кабельним терміналом SMES.
+  - Перевірте залишок палива в реакторі.
+  - Установіть потужність реактора на 2 впорскування.
+  - Увімкніть впорскування.
 
-  ## 2. Atmospherics
+  ## 2. Атмосферика
 
-  ## 2.1. Distribution Loop
+  ## 2.1. Контур подачі
   <Box>
   <GuideEntityEmbed Entity="OxygenCanister"/>
   <GuideEntityEmbed Entity="NitrogenCanister"/>
@@ -63,37 +63,37 @@ IED's expert logistics sector has determined that in order to produce the Motley
   <GuideEntityEmbed Entity="GasPressurePump"/>
   </Box>
 
-  - Check that the O2 canister is anchored to the BLUE connector port.
-  - Check that the N2 canister is anchored to the RED connector port.
-  - Check that the gas mixer is set to the correct mixing ratio (~22% Oxygen, ~78% Nitrogen).
-  - Check that the gas mixer is set to 101.325kPa.
-  - Enable gas mixer.
+  - Перевірте, що балон O2 закріплено на СИНЬОМУ з’єднувальному порту.
+  - Перевірте, що балон N2 закріплено на ЧЕРВОНОМУ з’єднувальному порту.
+  - Перевірте співвідношення газів у змішувачі. Потрібно приблизно 22% кисню та 78% азоту.
+  - Перевірте, що тиск на змішувачі становить 101,325 кПа.
+  - Увімкніть змішувач.
 
-  ## 3. Other checks
+  ## 3. Інші перевірки
   <Box>
   <GuideEntityEmbed Entity="Gyroscope"/>
   <GuideEntityEmbed Entity="GravityGeneratorMini"/>
   <GuideEntityEmbed Entity="MiniStationAnchor"/>
   </Box>
 
-  - Check that the gyroscope is anchored, powered, and enabled.
-  - Check that the mini gravity generator is anchored, powered, and enabled.
-  - Check that the station anchor is not active until needed.
+  - Перевірте, що гіроскоп закріплений, має живлення й увімкнений.
+  - Перевірте, що малий генератор гравітації закріплений, має живлення й увімкнений.
+  - Переконайтеся, що станційний якір вимкнено до моменту, коли він знадобиться.
 
-  ## Fighters
+  ## Винищувачі
 
   <Box>
   <GuideEntityEmbed Entity="PDVMotleyAnneCarrierComputer"/>
   </Box>
 
 
-  - The fighters produced by Motley Anne are controlled using an advanced integrated and semi-automated flight system. The onboard AI servers allow the ships to perform basic commands using the console within Motley Anne's bridge.
-  - Some fighters require manual loading of ammunition to function properly. Read descriptions often!
+  - Винищувачами, виготовленими на «Motley Anne», керує вбудована напівавтоматична система польоту. Сервери ШІ дають змогу надсилати основні команди з консолі на містку «Motley Anne».
+  - Деякі винищувачі треба заряджати вручну. Читайте описи!
 
-  ## Sidenotes
+  ## Примітки
 
-   - The Motley Anne comes with gas miners for resupply at any time.
-   - The SMES array located in the engineering section has room for additional batteries to be charged and used elsewhere.
-   - The small compartment in the dockyard can be used for a silo to provide universal materials to the mech stations.
-   - The dockyard is intended to hold artillery for fighters to resupply quickly and redeploy from their respective ports.
-   - The server inside the dockyard compartment comes with universal ammo for producing fighter bomber artillery.
+   - На «Motley Anne» є газозбірники для поповнення запасів.
+   - У масиві SMES в інженерному відсіку можна зарядити запасні акумулятори й використати їх деінде.
+   - У невеликому відсіку корабельні можна поставити силос, щоб подавати універсальні матеріали до станцій обслуговування мехів.
+   - Корабельня має зберігати боєприпаси для винищувачів, щоб вони швидко поповнювали запаси у своїх доках і поверталися до бою.
+   - Сервер у відсіку корабельні має універсальні боєприпаси для виготовлення озброєння винищувачів-бомбардувальників.

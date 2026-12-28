@@ -1,76 +1,76 @@
-  # Armor Mechanics
+  # Як працює броня
 
-  ## Coefficient Resistance
+  ## Коефіцієнт захисту
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitM82c"/>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitPirateScaf"/>
   </Box>
 
-  Most armor found in the Colossus sector protects the wearer by reducing incoming damage through multiplying the damage by a [color=orange]coefficient[/color].
+  Більшість броні в секторі Колосс зменшує отримані пошкодження, множачи їх на [color=orange]коефіцієнт[/color].
 
 
-    Example: a [color=red]30[/color] pierce damage bullet hits a player wearing armor with a [color=cyan]0.6[/color] pierce coefficient (which the armor displays in game as "Reduces damage by 40%")
+    Наприклад, куля з [color=red]30[/color] од. колотих пошкоджень влучає в гравця в броні з коефіцієнтом [color=cyan]0,6[/color] проти колотих пошкоджень. У грі це показано як «Зменшує пошкодження на 40%».
 
-    Calculation: [color=orange]30 * 0.6 = 18[/color]
+    Розрахунок: [color=orange]30 * 0,6 = 18[/color]
 
-    Thus the armor wearer ultimately receives [color=red]18[/color] pierce damage (or the base damage reduced by 40%, as is stated in the armor description.)
-
-
-  This can become more complicated, though, when a player is wearing multiple items that grant it armor protection.
-  In such an example, armor resistance is \*not\* additive - instead, it is multiplicative as so:
+    Отже, гравець отримає [color=red]18[/color] од. колотих пошкоджень. Це на 40% менше за початкове значення.
 
 
-    Example: [color=red]30[/color] pierce damage bullet hits a player wearing three pieces of armor, each with a [color=cyan]0.6[/color] pierce damage coefficient.
+  З кількома предметами броні розрахунок складніший.
+  Коефіцієнти броні \*не\* додаються. Їх перемножують:
 
-    Calculation: [color=orange](((30 * 0.6) * 0.6) * 0.6) = 6.48, [/color]or[color=orange] 30 * 0.6 = 18... 18 * 0.6 = 10.8... 10.8 * 0.6 = 6.48[/color]
 
-    Thus the armor wearer ultimately receives [color=red]6.48[/color] pierce damage.
+    Наприклад, куля з [color=red]30[/color] од. колотих пошкоджень влучає в гравця з трьома предметами броні. Кожен має коефіцієнт [color=cyan]0,6[/color] проти колотих пошкоджень.
 
-  ## Conventional Shields
+    Розрахунок: [color=orange](((30 * 0,6) * 0,6) * 0,6) = 6,48[/color] або [color=orange]30 * 0,6 = 18… 18 * 0,6 = 10,8… 10,8 * 0,6 = 6,48[/color]
+
+    Отже, гравець отримає [color=red]6,48[/color] од. колотих пошкоджень.
+
+  ## Звичайні щити
 
   <Box>
     <GuideEntityEmbed Entity="RiotShield"/>
   </Box>
 
-  Handheld shields function similarly to "normal" armor, in that they use a coefficient to provide resistance. However, their main distinction comes from the fact that they have a seperate health pool and resistances from the player, that a percent of damage taken by the holder can be routed to.
-  If this health pool runs out, conventional shields will usually enter a "broken" state, where they lose functionality.
+  Ручні щити, як і звичайна броня, використовують коефіцієнт захисту. Однак у них є власний запас міцності й опори. Частина пошкоджень, що припали б на гравця, переходить на щит.
+  Коли запас міцності вичерпується, звичайний щит зазвичай ламається й перестає діяти.
 
 
-    Example: a [color=red]30[/color] pierce damage bullet hits a player holding a shield that absorbs [color=cyan]50%[/color] of incoming damage.
+    Наприклад, куля з [color=red]30[/color] од. колотих пошкоджень влучає в гравця зі щитом, який поглинає [color=cyan]50%[/color] пошкоджень.
 
-    50% of damage is applied to the shield's health pool, and the rest is applied to the player (and then subjected to their armor calculations.)
+    50% віднімається від міцності щита, а решта припадає на гравця. До цієї частини вже застосовуються коефіцієнти його броні.
 
-    Thus the shield wielded ultimately recieves [color=red]15[/color] pierce damage, and the shield recieves 15 damage.
+    Отже, гравець отримає [color=red]15[/color] од. колотих пошкоджень, і щит отримає 15 од. пошкоджень.
 
-    Shields also usually have normal Coefficient resistance but it only defends the shield's health. This effectively increases the shield's effective health pool, by making it take less damage from certain sources.
+    Щити зазвичай також мають коефіцієнти захисту. Вони захищають лише міцність щита. Завдяки цьому щит витримує більше пошкоджень певних типів.
 
 
-  ## Energy Shields
+  ## Енергетичні щити
 
   <Box>
     <GuideEntityEmbed Entity="EnergyShield"/>
   </Box>
 
-  Energy shields function very similarly to conventional shields. Their main difference comes from the fact that they usually operate using an internal battery that can recharge over time. This only means that they have health regeneration.
+  Енергетичні щити діють подібно до звичайних, але зазвичай живляться від внутрішнього елемента, який поступово заряджається. Так відновлюється їхній запас міцності.
 
-  When their energy runs out (either due to EMP or damage taken), they will shut down and stop protecting the wielder until their battery is fully charged.
+  Коли заряд вичерпається через ЕМІ чи пошкодження, щит вимкнеться й не захищатиме, доки не зарядиться повністю.
 
-  ## Reflection
+  ## Відбиття
 
   <Box>
     <GuideEntityEmbed Entity="WeaponHFKatana"/>
   </Box>
 
-  A few shields (and weapons) have the ability to reflect incoming projectiles (usually lasers). When this occurs (with a chance per projectile depending on the item stats) damage is not recieved and the projectile is reflected back with a random direction offset.
+  Деякі щити та зброя можуть відбивати снаряди, зазвичай лазерні. Шанс визначається окремо для кожного снаряда й залежить від властивостей предмета. У разі відбиття пошкоджень немає, а снаряд летить назад із випадковим відхиленням.
 
-  ## Shielded Armor
+  ## Броня зі щитом
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitAshenElite"/>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitNfsdExperimental"/>
   </Box>
 
-  Some armors have energy shields built in. These follow the same mechanics as energy shields, with their battery counting as the shields' health pool.
-  To activate their shield, alt-click the armor while it is equipped, or toggle it in the right-click context menu.
+  Деякі обладунки мають вбудований енергетичний щит. Він працює так само, як звичайний енергетичний щит, а заряд елемента слугує запасом міцності.
+  Щоб активувати щит, натисніть на вдягнену броню з Alt або виберіть перемикач у контекстному меню.
 

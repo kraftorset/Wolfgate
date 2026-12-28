@@ -1,37 +1,37 @@
-  # Playing Together
+# Спільне будівництво
 
-  ## Join Codes
+## Коди приєднання
 
-  Every session has a six character join code. Find it in the Session tab of the Mapping window, or under Session in Properties. **Copy** copies it. Give it to the people you want; they type it under **Join a session** in the lobby.
+Кожна сесія має шестисимвольний код приєднання. Його можна знайти на вкладці «Сесія» у вікні мапування або в розділі «Сесія» у властивостях. Кнопка **Копіювати** копіює його. Передайте код іншим гравцям; у лобі вони вводять його в полі **Приєднатися до сесії**.
 
-  The owner can press **New code** to replace it. The old code stops working. Members already in stay in.
+Власник може натиснути **Новий код**, щоб замінити код. Старий код перестане працювати, а наявні учасники залишаться в сесії.
 
-  A session holds 8 members, members who are away included.
+У сесії може бути 8 учасників, зокрема ті, хто тимчасово від’єднався.
 
-  ## Owner
+## Власник
 
-  The player who made or opened the map owns the session. The owner can:
+Власником сесії стає гравець, який створив або відкрив мапу. Власник може:
 
-  - Press **Remove** next to a member. A removed player can't join that session again.
-  - Change Autosave. Autosaves go into the owner's library.
-  - Replace the join code.
+- Натиснути **Вилучити** поруч з учасником. Вилучений гравець більше не зможе приєднатися до цієї сесії.
+- Змінити автозбереження. Автозбереження потрапляють до бібліотеки власника.
+- Замінити код приєднання.
 
-  When the owner leaves, the member who has been in longest becomes owner.
+Коли власник виходить, ним стає учасник, який перебуває в сесії найдовше.
 
-  You can own one session at a time.
+Ви можете володіти лише однією сесією водночас.
 
-  ## Leaving and Coming Back
+## Вихід і повернення
 
-  **Leave session** in the Session tab takes you back to the lobby. Save first. You can only come back with the join code.
+Кнопка **Вийти із сесії** на вкладці «Сесія» повертає вас до лобі. Спершу збережіть мапу. Повернутися можна лише за кодом приєднання.
 
-  If you disconnect you stay a member. Back in the lobby, press **Rejoin** under Your sessions.
+Після від’єднання ви лишаєтеся учасником. Повернувшись до лобі, натисніть **Переприєднатися** в розділі «Ваші сесії».
 
-  A session closes as soon as its last member leaves, autosaving first if anything changed. If every member is away it waits 5 minutes before it closes.
+Сесія закривається, щойно її залишить останній учасник; якщо були зміни, спершу відбудеться автозбереження. Якщо всі учасники від’єднані, сесія зачекає 5 хвилин і закриється.
 
-  ## Sharing the Work
+## Спільна робота
 
-  Everyone in a session builds on the same maps and can change anything on them. Each of you has your own undo history, so Ctrl+Z only takes back your own edits. Each of you saves into your own library.
+Усі учасники будують на тих самих мапах і можуть змінювати на них будь-що. Кожен має власну історію скасування, тож Ctrl+Z скасовує лише ваші зміни. Кожен зберігає мапи до своєї бібліотеки.
 
-  Other mappers can't erase, select, move or delete you. Deleting a grid or level someone stands on moves them off it first.
+Інші мапери не можуть вас стерти, виділити, перемістити чи видалити. Якщо видалити сітку або рівень, на якому хтось стоїть, його спершу перемістить звідти.
 
-  The PNG template is per player until someone shares it. See Templates and references.
+PNG-шаблон належить окремому гравцеві, доки його не поширять. Див. «Шаблони й довідкові мапи».

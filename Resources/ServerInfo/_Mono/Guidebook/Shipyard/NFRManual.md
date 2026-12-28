@@ -1,38 +1,38 @@
-  # NUCLEAR FISSION REACTOR VESSEL OPERATION MANUAL
+  # Корабельний реактор поділу NFR
   <Box>
-    [color=#999999]*DISTRIBUTED BY INTERNATIONAL SPACEFLIGHT NUCLEAR COMMISSION - 23-04-2357*[/color]
+    [color=#999999]*ВИДАНО МІЖНАРОДНОЮ КОМІСІЄЮ З ЯДЕРНОЇ ЕНЕРГІЇ В КОСМОПЛАВСТВІ, 23-04-2357*[/color]
   </Box>
 
-  ## STARTUP
-  [color=#999999]SKIP STEP 2 AND 3 FOR RESTARTS W/O REFUELING[/color]
+  ## Запуск
+  [color=#999999]ПРОПУСТІТЬ КРОКИ 2 І 3, ЯКЩО ПЕРЕЗАПУСКАЄТЕ БЕЗ ЗАПРАВЛЕННЯ[/color]
 
-  - 1 - Ensure that the reactor and turbine controls are independent, and that turbine RPM is not linked to control rod insertion.
-  - 2 - Turn on the [color=cyan]**PRIMARY COOLANT PUMP**[/color]
-  - 3 - Insert fuel rods into designated spots.
-    -- Assuming (0,0) is the topleft corner, for a [color=cyan]**standard 5x5 grid**[/color] reactor layout, this is (1,1), (3,1), (1,3) and (3,3).
-    -- Assuming (0,0) is the topleft corner, for a [color=cyan]**standard 7x7 grid**[/color] reactor layout, this is (1,4), (3,4), and (5,4).
-  - 4 - Raise the control rods to 70%-50% insertion.
-  - 5 - Monitor turbine RPM until temperature & RPM are holding stable.
-  - 6 (FOR CREWS LACKING SUFFICIENT STAFF) - Connect the turbine [color=Cyan]high RPM[/color] port to the reactor [color=OrangeRed]**control rod down**[/color] signal port, and connect the turbine [color=Cyan]low RPM[/color] port to the reactor [color=OrangeRed]**control rod up**[/color] signal port.
-    -- Automatic control rod insertion is not recommended for turbine flow rates exceeding 200.
-    -- Automatic control rod insertion is not recommended for larger reactors.
+  - 1 — Перевірте, що керування реактором і турбіною незалежні, а оберти турбіни не пов’язані з положенням керувальних стрижнів.
+  - 2 — Увімкніть [color=cyan]**ОСНОВНУ ПОМПУ ОХОЛОДЖЕННЯ**[/color].
+  - 3 — Уставте паливні стрижні в призначені клітинки.
+    -- Якщо верхня ліва клітинка має координати (0,0), то в ігровій схемі [color=cyan]**5×5**[/color] це (1,1), (3,1), (1,3) і (3,3).
+    -- За тієї самої початкової точки (0,0) для схеми [color=cyan]**7×7**[/color] це (1,4), (3,4) і (5,4).
+  - 4 — Підніміть керувальні стрижні до глибини занурення 70–50%.
+  - 5 — Стежте за обертами турбіни, доки температура й оберти не стабілізуються.
+  - 6 (ЯКЩО БРАКУЄ ЕКІПАЖУ) — З’єднайте вихід турбіни [color=Cyan]високих обертів[/color] із входом реактора [color=OrangeRed]**опустити керувальні стрижні**[/color], а вихід [color=Cyan]низьких обертів[/color] — із входом [color=OrangeRed]**підняти керувальні стрижні**[/color].
+    -- Автоматичне керування положенням стрижнів не рекомендоване за витрати турбіни понад 200.
+    -- Для більших реакторів автоматичне керування стрижнями також не рекомендоване.
 
-  ## GAS COOLANT REFILL
-  [color=#999999]USE INCASE OF EMPTY RESERVE CANISTER[/color]
+  ## Поповнення газового теплоносія
+  [color=#999999]ЯКЩО ЗАПАСНИЙ БАЛОН ПОРОЖНІЙ[/color]
 
-  - 1 If the primary gas coolant loop is empty, refill with 1-2 H2O canisters depending on layout size.
-    -- Filling a gas loop with >2 canisters is not recommended for standard operation. Always check with an analyzer before pumping.
-  - 2 If the emergency gas coolant reserve is empty, have a CO2, Frezon, or other neutron-absorbing gas canister to replace the empty reserve.
+  - 1 Якщо основний контур газового охолодження порожній, заповніть його з 1–2 балонів H2O залежно від розміру контуру.
+    -- Для стандартної роботи не рекомендовано заливати понад 2 балони. Перед закачуванням перевірте газоаналізатором.
+  - 2 Якщо аварійний запас газового теплоносія вичерпано, замініть балон на CO2, фрезон або інший ігровий газ, що поглинає нейтрони.
 
-  ## EMERGENCY TURBINE SHUTDOWN
-  [color=#999999]USE INCASE OF TURBINE RPM OVERLOAD[/color]
+  ## Аварійне вимкнення турбіни
+  [color=#999999]ЯКЩО ОБЕРТИ ТУРБІНИ ПЕРЕВИЩИЛИ МЕЖУ[/color]
 
-  - 1 Set the turbine FLOW RATE to 100
-  - 2 Maximize the STATOR LOAD to remove as much energy as possible from the gas.
+  - 1 Установіть ВИТРАТУ турбіни на 100.
+  - 2 Доведіть НАВАНТАЖЕННЯ СТАТОРА до максимуму, щоб забрати з газу якомога більше енергії.
 
-  ## SIDENOTES
+  ## Примітки
 
-  - For operator and engineer safety, remote consoles and radiation protection equipment is recommended.
-  - Protective gloves are required for handling reactor rods with a temperature exceeding 80c/353k.
-  -- No protection is currently available for rods exceeding temperatures of 500c/773k.
+  - Для захисту оператора й інженерів використовуйте дистанційні консолі й протирадіаційне спорядження.
+  - Для роботи зі стрижнями гарячішими за 80 °C (353 К) потрібні захисні рукавички.
+  -- У грі немає захисту для стрижнів гарячіших за 500 °C (773 К).
 

@@ -1,25 +1,25 @@
-  # Z-Levels
+# Z-рівні
 
-  A map can have floors above and below the ground level. Each level is its own map stacked on the others. The level below shows through empty space, as in a round.
+На мапі можуть бути рівні над і під основним. Кожен рівень — окрема мапа, накладена на інші. Крізь порожній простір видно рівень нижче, як під час зміни.
 
-  ## Adding and Moving
+## Додавання й переміщення
 
-  The Z-levels section of the Tools tab lists your levels. Level 0 is the ground.
+У розділі «Z-рівні» вкладки «Інструменти» перелічено ваші рівні. Рівень 0 — основний.
 
-  - **Add above** and **Add below** put an empty level next to the one you're on.
-  - Click a level in the list to go there. **Up** and **Down**, or Page Up and Page Down, move one level. Properties has Up and Down too.
-  - **Remove** deletes your level and everything on it. It asks for a second click and can't be undone.
+- Кнопки **Додати вище** й **Додати нижче** створюють порожній рівень над або під поточним.
+- Натисніть рівень у списку, щоб перейти на нього. **Вгору** й **Униз** або Page Up і Page Down переміщують на один рівень. У властивостях також є кнопки «Вгору» й «Униз».
+- **Вилучити** видаляє рівень і все на ньому. Потрібне повторне підтвердження; дію не можна скасувати.
 
-  A session has at most 3 levels. Adding or removing levels isn't in the undo history.
+У сесії може бути не більше 3 рівнів. Додавання й вилучення рівнів не зберігаються в історії скасування.
 
-  Your PNG template shows only on the level you loaded it on.
+PNG-шаблон видно лише на рівні, куди його завантажили.
 
-  ## Lining Up Levels
+## Вирівнювання рівнів
 
-  Every level uses the same world tiles, and Up and Down keep you where you are, so build over what shows through from below. Every grid sits on whole world tiles at a right angle: anything placed, pasted or loaded off them, ships and maps included, moves onto them by itself. The **World grid** layer draws those tiles. The **Depth perspective** layer draws the levels below smaller, as on a planet; it's off by default so levels line up on screen. The Grids tab lists the grids on every level.
+Усі рівні використовують ті самі світові плитки. Кнопки «Вгору» й «Униз» залишають вас на тому самому місці, тож будуйте поверх видимого рівня нижче. Кожна сітка лежить під прямим кутом на цілих світових плитках: розміщені, вставлені чи завантажені об’єкти, зокрема кораблі й мапи, автоматично вирівнюються за ними. Шар **Світова сітка** показує ці плитки. Шар **Перспектива глибини** зменшує рівні нижче, як на планеті; типово його вимкнено, щоб рівні збігалися на екрані. На вкладці «Сітки» показано сітки всіх рівнів.
 
-  ## Saving and Downloading
+## Збереження й завантаження
 
-  Every level saves with the map. A download of a map with several levels gives one file per level, named after the map with _z and the level number, so level 0 ends in _z0.
+Усі рівні зберігаються разом із мапою. Якщо завантажити мапу з кількома рівнями, для кожного створиться окремий файл із назвою мапи, суфіксом `_z` і номером рівня; файл основного рівня закінчується на `_z0`.
 
-  A ship download needs exactly one grid across every level.
+Для завантаження корабля потрібна рівно одна сітка на всіх рівнях.

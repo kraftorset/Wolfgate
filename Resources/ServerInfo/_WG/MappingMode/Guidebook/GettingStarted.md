@@ -1,52 +1,52 @@
-  # Getting Started
+# Початок роботи
 
-  ## Lobby
+## Лобі
 
-  The lobby shows the **Mapping workshop** panel in place of the ready button.
+Замість кнопки готовності в лобі показано панель **Майстерня мапування**.
 
-  - **New map**: type a name, press **Create**. Names are 1 to 48 letters, digits, spaces, dashes or underscores. You get an empty map and a six character join code.
-  - **Join a session**: type someone's join code, press **Join**.
-  - **Your sessions**: sessions you are still a member of. Press **Rejoin** after a disconnect.
-  - **My maps**: your library. **Open** starts a session from a saved map. See Saving, library and downloads.
+- **Нова мапа**: введіть назву й натисніть **Створити**. Назва має містити від 1 до 48 літер, цифр, пробілів, дефісів або символів підкреслення. Створиться порожня мапа й шестисимвольний код приєднання.
+- **Приєднатися до сесії**: введіть чийсь код приєднання й натисніть **Приєднатися**.
+- **Ваші сесії**: сесії, учасником яких ви лишаєтеся. Після від’єднання натисніть **Переприєднатися**.
+- **Мої мапи**: ваша бібліотека. Кнопка **Відкрити** починає сесію зі збереженою мапою. Див. «Збереження, бібліотека й завантаження».
 
-  You are in one session at a time. Creating, joining or opening a map takes you out of the one you were in.
+Ви можете бути лише в одній сесії водночас. Створення, приєднання чи відкриття мапи виводить із попередньої сесії.
 
-  ## What You Are
+## Ваша роль
 
-  In a session you are a mapping observer. You fly through walls and build with the mapping tools. You can't pick things up, use machines, attack, emote or speak in local chat. Other mappers can't erase, select or move you.
+У сесії ви спостерігач-мапер. Ви пролітаєте крізь стіни й будуєте за допомогою інструментів мапування. Не можна піднімати предмети, користуватися машинами, нападати, використовувати емоуты чи говорити в локальному чаті. Інші мапери не можуть вас стерти, виділити чи перемістити.
 
-  Move with your movement keys. The mouse wheel zooms when the current mode doesn't use it.
+Переміщуйтеся клавішами руху. Коліщатко миші змінює масштаб, якщо його не використовує поточний режим.
 
-  A new map is empty space. Pick a floor in the Tiles tab and click in space to start a grid, or draw a rectangle of floor in Shape mode. Floor laid in space after that joins the nearest grid.
+Нова мапа — це порожній космос. Виберіть підлогу на вкладці «Плитки» й клацніть у космосі, щоб почати сітку, або намалюйте прямокутник підлоги в режимі фігур. Подальша підлога в космосі приєднується до найближчої сітки.
 
-  ## The Screen
+## Екран
 
-  - **Left**: the palette, with Entities, Tiles and Decals tabs.
-  - **Middle**: the view. The mode bar starts bottom left. The quick-select bar runs along the bottom with the cursor readout beside it.
-  - **Right**: the Properties, Tools, Layers, Template and Keys tabs, with chat under them.
-  - **Top**: the menu bar. **Mapping** (map icon) opens the Mapping window. **Quicksave** (floppy icon, Ctrl+S) saves to your library. Guidebook, AHelp and bug report stay. Gameplay buttons are hidden.
+- **Ліворуч**: палітра з вкладками «Сутності», «Плитки» й «Декалі».
+- **Посередині**: поле огляду. Панель режимів унизу ліворуч. Панель швидкого вибору внизу, поруч із нею — дані під курсором.
+- **Праворуч**: вкладки «Властивості», «Інструменти», «Шари», «Шаблон» і «Клавіші»; під ними чат.
+- **Угорі**: панель меню. **Мапування** (піктограма мапи) відкриває вікно мапування. **Швидке збереження** (піктограма дискети, Ctrl+S) зберігає до бібліотеки. Довідник, звернення до адміністрації й звіт про помилку лишаються доступними. Кнопки режимів гри приховано.
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Properties**</Box>
-    <Box HorizontalAlignment="Left">What you hold, the current mode's options, z-levels and the session.</Box>
-    <Box HorizontalAlignment="Left">**Tools**</Box>
-    <Box HorizontalAlignment="Left">Selection, eyedropper, clipboard, undo, Hide walls and z-levels.</Box>
-    <Box HorizontalAlignment="Left">**Layers**</Box>
-    <Box HorizontalAlignment="Left">Show or hide walls, subfloor, decals, markers, lighting, links, the world grid and depth perspective. Only you see this.</Box>
-    <Box HorizontalAlignment="Left">**Template**</Box>
-    <Box HorizontalAlignment="Left">The PNG you trace over.</Box>
-    <Box HorizontalAlignment="Left">**Keys**</Box>
-    <Box HorizontalAlignment="Left">Every mapping key with your current bindings.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Властивості**</Box>
+  <Box HorizontalAlignment="Left">Обраний об’єкт, параметри поточного режиму, Z-рівні й сесія.</Box>
+  <Box HorizontalAlignment="Left">**Інструменти**</Box>
+  <Box HorizontalAlignment="Left">Виділення, піпетка, буфер обміну, скасування, приховування стін і Z-рівні.</Box>
+  <Box HorizontalAlignment="Left">**Шари**</Box>
+  <Box HorizontalAlignment="Left">Показувати чи ховати стіни, підпідлогу, декалі, маркери, освітлення, з’єднання, світову сітку й перспективу глибини. Це бачите лише ви.</Box>
+  <Box HorizontalAlignment="Left">**Шаблон**</Box>
+  <Box HorizontalAlignment="Left">PNG-зображення, за яким можна креслити.</Box>
+  <Box HorizontalAlignment="Left">**Клавіші**</Box>
+  <Box HorizontalAlignment="Left">Усі клавіші мапування з вашими поточними призначеннями.</Box>
+</Table>
 
-  The cursor readout names the tile, grid, floor and entity under the cursor and what the current mode will do.
+Біля курсора вказано плитку, сітку, підлогу й сутність під ним, а також дію поточного режиму.
 
-  The Mapping window has five tabs. **Session** holds the join code, members, autosave and Leave session. **Grids** lists your grids. **Reference** previews and places reference grids. **Save** saves and downloads. **Library** lists your maps. The escape menu's **Mapping** entry opens it too.
+У вікні мапування є п’ять вкладок. На **Сесії** — код приєднання, учасники, автозбереження й вихід. **Сітки** показує ваші сітки. **Довідкові мапи** дає змогу переглядати й розміщувати сітки як зразки. **Зберегти** зберігає й завантажує файли. **Бібліотека** показує ваші мапи. Відкрити це вікно можна також пунктом **Мапування** в меню Escape.
 
-  ## Moving Panels
+## Переміщення панелей
 
-  Every docked panel has an **Undock** button that puts it in its own window. Close the window or press **Dock it back** to return it. The window's pop-out button moves it onto another monitor.
+У кожної закріпленої панелі є кнопка **Від’єднати**, що переносить її в окреме вікно. Закрийте вікно або натисніть **Закріпити назад**, щоб повернути панель. Кнопка розгортання вікна переносить його на інший монітор.
 
-  Undock every panel on one side and that side closes, giving the view its width. If the right side closes, chat floats at the top right of the view.
+Якщо від’єднати всі панелі з одного боку, цей бік звільниться й поле огляду розшириться. Коли звільнити правий бік, чат переміститься вгорі праворуч поля огляду.
 
-  Drag the mode bar by its grab handle. Let go near an edge and it snaps there. **Reset layout** in the Session tab puts it back.
+Перетягуйте панель режимів за ручку. Відпустіть біля краю, щоб закріпити. Кнопка **Скинути макет** на вкладці «Сесія» повертає її на місце.

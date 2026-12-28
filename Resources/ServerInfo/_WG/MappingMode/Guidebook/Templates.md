@@ -1,66 +1,66 @@
-  # Templates and References
+# Шаблони й довідкові мапи
 
-  ## PNG Template
+## PNG-шаблон
 
-  A template is a picture you trace over, such as a floor plan or a sprite of a ship. It's drawn under the map or over it at the size, angle and opacity you set.
+Шаблон — це зображення, наприклад план підлоги чи спрайт корабля, за яким можна креслити. Його розміщують під мапою або над нею, задаючи масштаб, кут і прозорість.
 
-  Open the Template tab and press **Load PNG**. The image lands centred on your view. A new load replaces the old one.
+Відкрийте вкладку «Шаблон» і натисніть **Завантажити PNG**. Зображення з’явиться по центру поля огляду. Новий файл замінює попередній.
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Show**</Box>
-    <Box HorizontalAlignment="Left">Hide or show it.</Box>
-    <Box HorizontalAlignment="Left">**Lock**</Box>
-    <Box HorizontalAlignment="Left">Dragging, the wheel and the arrows leave it alone.</Box>
-    <Box HorizontalAlignment="Left">**Layer**</Box>
-    <Box HorizontalAlignment="Left">Under the map or Over the map.</Box>
-    <Box HorizontalAlignment="Left">**Centre (tiles)**</Box>
-    <Box HorizontalAlignment="Left">Where its middle sits.</Box>
-    <Box HorizontalAlignment="Left">**Scale**</Box>
-    <Box HorizontalAlignment="Left">X and Y. **Keep proportions** changes both together.</Box>
-    <Box HorizontalAlignment="Left">**Pixels per tile**</Box>
-    <Box HorizontalAlignment="Left">Size at scale 1. 32 matches a game sprite.</Box>
-    <Box HorizontalAlignment="Left">**Rotation**</Box>
-    <Box HorizontalAlignment="Left">In degrees.</Box>
-    <Box HorizontalAlignment="Left">**Opacity**</Box>
-    <Box HorizontalAlignment="Left">How see-through it is.</Box>
-    <Box HorizontalAlignment="Left">**Reset**</Box>
-    <Box HorizontalAlignment="Left">Default scale, rotation and opacity, centred on your view.</Box>
-    <Box HorizontalAlignment="Left">**Clear**</Box>
-    <Box HorizontalAlignment="Left">Remove your template and its saved copy.</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Показувати**</Box>
+  <Box HorizontalAlignment="Left">Сховати чи показати шаблон.</Box>
+  <Box HorizontalAlignment="Left">**Зафіксувати**</Box>
+  <Box HorizontalAlignment="Left">Перетягування, коліщатко й стрілки його не змінюють.</Box>
+  <Box HorizontalAlignment="Left">**Шар**</Box>
+  <Box HorizontalAlignment="Left">Під мапою або над мапою.</Box>
+  <Box HorizontalAlignment="Left">**Центр (плитки)**</Box>
+  <Box HorizontalAlignment="Left">Положення середини шаблону.</Box>
+  <Box HorizontalAlignment="Left">**Масштаб**</Box>
+  <Box HorizontalAlignment="Left">За X і Y. **Зберігати пропорції** змінює обидва значення разом.</Box>
+  <Box HorizontalAlignment="Left">**Пікселів на плитку**</Box>
+  <Box HorizontalAlignment="Left">Розмір за масштабу 1. Значення 32 відповідає спрайту в грі.</Box>
+  <Box HorizontalAlignment="Left">**Обертання**</Box>
+  <Box HorizontalAlignment="Left">У градусах.</Box>
+  <Box HorizontalAlignment="Left">**Непрозорість**</Box>
+  <Box HorizontalAlignment="Left">Наскільки прозорий шаблон.</Box>
+  <Box HorizontalAlignment="Left">**Скинути**</Box>
+  <Box HorizontalAlignment="Left">Типові масштаб, кут і прозорість; центр — у полі огляду.</Box>
+  <Box HorizontalAlignment="Left">**Очистити**</Box>
+  <Box HorizontalAlignment="Left">Вилучити шаблон і збережену копію.</Box>
+</Table>
 
-  Press 7 for Template mode to move it with the mouse:
+Натисніть 7, щоб увімкнути режим шаблону й керувати зображенням мишею:
 
-  <Table Columns="2">
-    <Box HorizontalAlignment="Left">**Drag**</Box>
-    <Box HorizontalAlignment="Left">Move</Box>
-    <Box HorizontalAlignment="Left">**Ctrl+drag**</Box>
-    <Box HorizontalAlignment="Left">Scale</Box>
-    <Box HorizontalAlignment="Left">**Shift+drag**</Box>
-    <Box HorizontalAlignment="Left">Rotate</Box>
-    <Box HorizontalAlignment="Left">**Wheel**</Box>
-    <Box HorizontalAlignment="Left">Scale</Box>
-    <Box HorizontalAlignment="Left">**Arrow keys**</Box>
-    <Box HorizontalAlignment="Left">Nudge one pixel. Shift nudges eight.</Box>
-    <Box HorizontalAlignment="Left">**Right click**, **Escape**</Box>
-    <Box HorizontalAlignment="Left">Drop the drag and put it back</Box>
-  </Table>
+<Table Columns="2">
+  <Box HorizontalAlignment="Left">**Перетягування**</Box>
+  <Box HorizontalAlignment="Left">Перемістити</Box>
+  <Box HorizontalAlignment="Left">**Ctrl+перетягування**</Box>
+  <Box HorizontalAlignment="Left">Змінити масштаб</Box>
+  <Box HorizontalAlignment="Left">**Shift+перетягування**</Box>
+  <Box HorizontalAlignment="Left">Обертати</Box>
+  <Box HorizontalAlignment="Left">**Коліщатко**</Box>
+  <Box HorizontalAlignment="Left">Змінити масштаб</Box>
+  <Box HorizontalAlignment="Left">**Клавіші зі стрілками**</Box>
+  <Box HorizontalAlignment="Left">Зсунути на один піксель. Shift — на вісім.</Box>
+  <Box HorizontalAlignment="Left">**Права кнопка**, **Escape**</Box>
+  <Box HorizontalAlignment="Left">Скасувати перетягування й повернути шаблон</Box>
+</Table>
 
-  The template shows only on the level you loaded it on. It's kept on your computer under the session's name and comes back whenever you enter a session of that name. A PNG can be up to 16 MiB and 8192 pixels a side.
+Шаблон видно лише на рівні, куди його завантажили. Він зберігається на вашому комп’ютері під назвою сесії й повертається, коли ви входите до сесії з такою назвою. PNG може важити до 16 МіБ і мати розмір до 8192 пікселів на бік.
 
-  ## Sharing a Template
+## Спільне використання шаблону
 
-  Your template is yours alone until you press **Share with session**. Then every member sees it, and anyone can move, scale or turn it for everyone. Opacity, Show and Lock stay your own. A new share replaces the last one. **Unshare** takes it away for everyone.
+Шаблон бачите лише ви, доки не натиснете **Поділитися із сесією**. Тоді його побачать усі учасники, а кожен зможе переміщувати, масштабувати чи обертати його для всіх. Налаштування прозорості, видимості й фіксації лишаються особистими. Новий спільний шаблон замінює попередній. **Припинити спільний доступ** прибирає його для всіх.
 
-  A shared template is saved with the map and comes back when the version is opened. Downloads and uploads leave it out. Shares are up to 8 MiB.
+Спільний шаблон зберігається разом із мапою та повертається після відкриття версії. Під час завантаження мап і файлів його не додають. Розмір — до 8 МіБ.
 
-  ## Reference Grids
+## Довідкові сітки
 
-  A reference is a copy of a game ship, a game map or a level of one of your own maps, dropped onto your map to look at or copy from.
+Довідкова сітка — копія ігрового корабля, мапи чи рівня однієї з ваших мап, яку можна розмістити на мапі для перегляду або копіювання.
 
-  - Open the Mapping window's **Reference** tab. Picking a file previews its floor plan and size.
-  - Pick a source: **My library**, **Ship grids** or **Maps**. Search narrows the list.
-  - Pick a file and press **Place**.
-  - An outline follows the cursor. R turns it. Click to put it down. Escape or right click drops it.
+- Відкрийте вкладку **Довідкові мапи** у вікні мапування. Після вибору файла буде показано план підлоги й розмір.
+- Виберіть джерело: **Моя бібліотека**, **Сітки кораблів** або **Мапи**. Пошук звужує список.
+- Виберіть файл і натисніть **Розмістити**.
+- Контур рухатиметься за курсором. R повертає його. Клацніть, щоб розмістити. Escape або права кнопка скасовує дію.
 
-  You have 60 seconds to place it. One reference loads at a time across the server; if another is loading, try again in a moment. Files over 1.5 MiB are refused, which lets every ship through and keeps stations out. A reference is ordinary map content and counts against your limits. Delete it when you're done with it.
+На розміщення є 60 секунд. Одночасно на сервері завантажується одна довідкова сітка; якщо зараз завантажують іншу, спробуйте трохи згодом. Файли понад 1,5 МіБ відхиляються: цього вистачає для всіх кораблів, але не для станцій. Довідкова мапа стає звичайним вмістом і враховується в обмеженнях. Видаліть її, коли закінчите.

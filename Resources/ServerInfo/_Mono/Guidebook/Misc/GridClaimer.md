@@ -1,18 +1,18 @@
-  # Claiming Debris
+  # Закріплення уламків
   <Box>
     <GuideEntityEmbed Entity="BannerNGC"/>
     <GuideEntityEmbed Entity="BannerSHM"/>
     <GuideEntityEmbed Entity="BannerNanotrasen"/>
     <GuideEntityEmbed Entity="BannerCargo"/>
   </Box>
-  Sometimes, you might want to make a wreck or an asteroid into your new home.
-  Unfortunately, if you try to do just that, you will find that if you go away from it, it will very likely get permanently lost.
+  З уламків корабля чи астероїда можна облаштувати новий дім.
+  Якщо просто залишити такий об’єкт і відлетіти, він може зникнути назавжди.
 
-  Banners can help you avoid that.
-  Interact with the banner to claim the grid (make sure the banner is anchored and stays anchored!), preventing it from despawning even when you go away.
-  If you're done with the grid, interact with the banner again.
+  Цього можна уникнути за допомогою прапора.
+  Взаємодійте з прапором, щоб закріпити сітку. Прапор має бути прикріплений і залишатися на місці. Тоді сітка не зникне, навіть якщо ви відлетите.
+  Якщо сітка більше не потрібна, знову взаємодійте з прапором.
 
-  The following grids may be claimed:
-  - Event grids (VGroids, unidentified vessels, etc.)
-  - Debris
-  - Asteroids
+  Можна закріплювати такі сітки:
+  - Об’єкти подій, як-от астероїди «Вайпера» й невідомі кораблі.
+  - Уламки.
+  - Астероїди.

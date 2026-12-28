@@ -1,15 +1,15 @@
-  # Chimeras and Letoferol
+  # Химери й летоферол
 
-Chimeras are the result of a bioweapon chemical known as **[color=#a84387]Letoferol[/color]**.
+Химери з’являються внаслідок дії ігрового реагенту **[color=#a84387]летоферолу[/color]**, який використовують як біозброю.
 
   <Box>
     <GuideEntityEmbed Entity="SyringeLetoferol"/>
     <GuideEntityEmbed Entity="MobLetoferolHorror"/>
   </Box>
 
-There are 2 types of Letoferol:
- - There is *[color=#ebba34]natural Letoferol[/color]*, which is the pure form made in Chimeras. It is their bloodstream, and it is injected with their spike and melee attacks.
- - However, to get your infection in the first place, there is of course the base lab-grown *[color=#a84387]Letoferol[/color]*, which is a weaker kind, but still dangerous.
+Є 2 різновиди летоферолу:
+ - *[color=#ebba34]Природний летоферол[/color]* — чиста форма, яку виробляють химери. Він циркулює в їхній крові й потрапляє в жертву під час влучання шипів або удару впритул.
+ - Початкове зараження спричиняє лабораторний *[color=#a84387]летоферол[/color]*. Він слабший за природний, але все одно небезпечний.
 
   <GuideReagentEmbed Reagent="Letoferol"/>
   <GuideReagentEmbed Reagent="NaturalLetoferol"/>
@@ -18,38 +18,38 @@ There are 2 types of Letoferol:
     <GuideEntityEmbed Entity="ChimeraFleshKudzu"/>
   </Box>
 
-Natural Letoferol will spread biomass on tiles it's exposed to. This can make killing a Chimera a difficult task, as this biomass will spread and slowdown non-Chimeras on it.
- - To avoid the spread of biomass, options that don't involve bleeding are suggested (such as chemicals, acid or fire).
+Природний летоферол поширює біомасу по клітинках, яких торкнувся. Химеру через це важче знищити, бо біомаса розростається й сповільнює решту істот.
+ - Щоб біомаса не ширилася, використовуйте ігрові засоби, які не викликають кровотечі, наприклад реагенти, кислоту чи вогонь.
 
-Both types of Letoferol will not turn people into Chimera outside of critical condition. 
-  
-## Mesotaxinide and Mesophenerol
+Обидва різновиди летоферолу перетворюють персонажа на химеру лише в критичному стані.
 
-  There are 2 cures for a Chimera infection, the advanced [color=#437ca8]**Mesotaxinide**[/color], and the much simpler, but less effective [color=#4ca832]**Mesophenerol**[/color].
-   - Mesotaxinide will do extreme damage on contact with Chimeras, so a spray or nozzle with the substance is the absolute best option for killing Chimeras.
-   - To create Mesotaxinide, you can use [color=#a85832]protoletoferol[/color] from putting [color=#ebba34]natural Letoferol[/color] or normal [color=#a84387]Letoferol[/color] in a electrolysis machine.
-   - Protoletoferol is mostly harmless, and its only use is for Mesotaxinide.
+## Мезотаксинід і мезофенерол
+
+  Є 2 засоби проти зараження: складніший [color=#437ca8]**мезотаксинід**[/color] і простіший, але менш дієвий [color=#4ca832]**мезофенерол**[/color].
+   - Мезотаксинід завдає химерам великої шкоди при контакті. Його зручно наносити розпилювачем.
+   - Для мезотаксиніду потрібен [color=#a85832]протолетоферол[/color]. У грі його отримують, помістивши [color=#ebba34]природний летоферол[/color] або звичайний [color=#a84387]летоферол[/color] у машину електролізу.
+   - Протолетоферол майже нешкідливий і використовується лише для мезотаксиніду.
 
   <GuideReagentEmbed Reagent="Mesotaxinide"/>
   <GuideReagentEmbed Reagent="Mesophenerol"/>
   <GuideReagentEmbed Reagent="ProtoLetoferol"/>
 
-## Ruling, Goals, and Abilities
+## Правила, цілі й здібності
 
-  As a Chimera, your goal is simply to infect as many as possible, at any cost.
+  Ваше завдання в ролі химери — заразити якомога більше персонажів за будь-яку ціну.
 
-  - To help you with this task, you can access a hivemind with the **"+"** prefix before your chat messages.
-  - Chimeras are also capable of complex interactions, including **[color=#40648f]surgery[/color]**, **[color=cyan]flying ships[/color]**, and even using **[color=orange]gunnery consoles[/color]**.
-  - However, you will have severely reduced accuracy with ranged weapons even if you can hold and use them.
-  - Your [color=yellow]bone spike[/color] ability will fire a spread of 7 letoferol-tipped bone spikes. It may not be enough to infect, but it'll still do decent damage to your opponents from the effects of Natural Letoferol in a bloodstream.
-  - Chimeras also have a few slots for storage, and have access to an internal 5x5 storage.
-  - Unarmed slashing will inject 2.5u of Natural Letoferol to someone. You can do a lot of difficult to heal, lasting damage if you can stack enough Letoferal inside someone, and turn them if they fall into critical condition with enough still inside. However, both of the above cures also purge Letoferal from inside the bloodstream.
+  - Химери спілкуються через колективний розум. Додайте **«+»** перед повідомленням у чаті.
+  - Химери можуть виконувати складні дії, зокрема **[color=#40648f]оперувати[/color]**, **[color=cyan]пілотувати кораблі[/color]** й користуватися **[color=orange]консолями наведення[/color]**.
+  - Хоча химери можуть тримати й використовувати дальнобійну зброю, точність їхніх пострілів значно нижча.
+  - Здібність [color=yellow]«Кістяний шип»[/color] випускає 7 шипів із летоферолом. Їх може не вистачити для зараження, але природний летоферол у крові завдасть помітної шкоди.
+  - Химери мають кілька комірок спорядження і внутрішнє сховище 5×5.
+  - Різаний удар без зброї вводить 2,5 од. природного летоферолу. Велика кількість спричиняє тривалі пошкодження, які важко вилікувати. У критичному стані за достатньої кількості реагенту жертва перетвориться. Обидва згадані засоби також виводять летоферол із крові.
 
-  **[color=red]Chimeras are still affected by [faction base rules](MonolithRuleConflictFourPortStriking) and [safezone rules](MonolithRuleRoleplaySevenSafeZones)[/color]**
+  **[color=red]На химер досі поширюються [правила фракційних баз](MonolithRuleConflictFourPortStriking) і [правила безпечних зон](MonolithRuleRoleplaySevenSafeZones).[/color]**
 
-## Organs
+## Органи
 
-  Most of a Chimera's abilities are in its [color=yellow]organs[/color].
+  Більшість здібностей химери забезпечують її [color=yellow]органи[/color].
 
   <Box>
     <GuideEntityEmbed Entity="OrganChimeraHeart"/>
@@ -58,5 +58,5 @@ Both types of Letoferol will not turn people into Chimera outside of critical co
     <GuideEntityEmbed Entity="OrganChimeraLiver"/>
   </Box>
 
-  These organs are impossible to surgically remove as they disintegrate into traces of Letoferol upon being touched.
+  Ці органи неможливо видалити хірургічно. Від дотику вони розпадаються, залишаючи сліди летоферолу.
 

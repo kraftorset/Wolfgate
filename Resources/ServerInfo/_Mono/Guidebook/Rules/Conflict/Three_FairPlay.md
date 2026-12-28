@@ -1,22 +1,22 @@
-# Conflict Rule 3
-## Demands And Piracy
+# Правило конфлікту 3
+## Вимоги та піратство
 
-- Players must be given a reasonable time ([color=#b8860b]**at least 10 seconds**[/color]) to react to demands before capture, serious injury, or death is inflicted in **less-intense** conflict such as between Civilians and Factions/other Civilians, or between TSF and PDV while the war level is COLD.
+- У **конфліктах меншої інтенсивності**, як-от між цивільними й фракціями або іншими цивільними, а також між ТСФ і ПДВ під час ХОЛОДНОЇ війни, дайте гравцям достатньо часу ([color=#b8860b]**щонайменше 10 секунд**[/color]), щоб відреагувати на вимоги. Лише потім можна захоплювати, тяжко ранити або вбивати.
 
-- TSF can stop and search ships for PDV contraband. This is a demand like any other: give them time to comply, and only use force if they refuse, run or shoot.
+- ТСФ може зупиняти й обшукувати кораблі в пошуках контрабанди ПДВ. Це звичайна вимога: дайте час підкоритися й застосовуйте силу, лише якщо екіпаж відмовиться, спробує втекти або відкриє вогонь.
 
-- Use [color=#2e9e4f]roleplay[/color] and [color=#2e9e4f]escalation[/color]; avoid making impossible or unclear demands.
--- For example, saying "Give me your shuttle and ID!" [color=#2e9e4f]is a clear demand[/color]. Saying "GIVE ME EVERYTHING" is [color=#d93c3c]not a clear demand[/color]. You must **specify** what you want, like [color=#b8860b]Shuttles, money, ID's, armor, etc.[/color]
+- Дотримуйтеся [color=#2e9e4f]рольової гри[/color] та [color=#2e9e4f]ескалації[/color]. Уникайте нездійсненних або нечітких вимог.
+-- Наприклад, «Віддайте шатл і посвідчення!» — [color=#2e9e4f]чітка вимога[/color]. «ВІДДАВАЙТЕ ВСЕ!» — [color=#d93c3c]незрозуміла вимога[/color]. **Уточніть**, чого хочете: [color=#b8860b]шатл, гроші, посвідчення, броню тощо[/color].
 
-- Don't steal a PDA just to annoy someone. You need an [color=#2e9e4f]RP reason[/color], such as a robbery, an arrest or a Blackwire job.
--- Don't destroy it or throw it into space. When you're done, give it back or leave it where its owner can find it.
+- Не крадіть КПК лише щоб дошкулити комусь. Потрібна [color=#2e9e4f]рольова причина[/color], наприклад пограбування, арешт чи завдання «Блеквайра».
+-- Не ламайте КПК і не викидайте його в космос. Коли закінчите, поверніть його або залиште там, де власник зможе знайти.
 
-- Shipgun usage during [color=#d93c3c]piracy[/color] should be a last resort, boarding methods should be prioritized and [color=#b8860b]EMPs[/color] can be used to assist in boarding.
+- Під час [color=#d93c3c]піратства[/color] корабельні гармати використовуйте в останню чергу. Спершу надавайте перевагу абордажу. Для його підтримки можна застосовувати [color=#b8860b]ЕМІ[/color].
 
-- Players who are pirated should have a way to continue their gameplay. Although if they attack you, it is [color=#d93c3c]not[/color] a requirement to revive them or bring them to medical personnel.
--- "Continue their gameplay" means leaving them a smaller shuttle, leaving them in space with a hardsuit, oxygen, and a radio to call for help, or keeping their thrusters and power source intact. Basically, **leave a way for them to get back to civilization.**
--- Slavery is [color=#2e9e4f]allowed[/color], but [color=#b8860b]borging players[/color] is [color=#d93c3c]forbidden[/color] **unless** the person(s) being pirated attack the pirate(s).
+- Після пограбування гравці повинні мати змогу продовжити гру. Якщо вони напали на вас, [color=#d93c3c]не[/color] обов'язково їх реанімувати чи доставляти до медиків.
+-- Можна залишити їм менший шатл, лишити їх у космосі зі скафандром, киснем і рацією або зберегти їхні рушії й джерело живлення. **Залиште їм спосіб повернутися до цивілізації.**
+-- Рабство [color=#2e9e4f]дозволено[/color], але [color=#b8860b]перетворювати гравців на боргів[/color] [color=#d93c3c]заборонено[/color], **крім випадків**, коли жертви пограбування напали на піратів.
 
-- Forcing players to pay their own ransom or withdraw [color=#2e9e4f]money[/color] from ATM's is considered a [color=#d93c3c]rulebreak[/color] unless **deposited during the piracy to avoid payment towards the pirates**.
+- Примушувати гравців платити за власний викуп чи знімати [color=#2e9e4f]гроші[/color] в банкоматі — [color=#d93c3c]порушення[/color]. Виняток діє, якщо вони **внесли гроші під час пограбування, щоб не віддавати їх піратам**.
 
-*[color=#2e9e4f]You are allowed to stealthily board players ships without saying anything beforehand, but you cannot instantly attack people and must give them the chance to hand over goods.[/color]*
+*[color=#2e9e4f]Можна непомітно піднятися на корабель гравців без попередження, але не можна одразу нападати: дайте їм можливість віддати майно.[/color]*
