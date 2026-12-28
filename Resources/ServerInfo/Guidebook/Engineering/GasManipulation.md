@@ -1,8 +1,8 @@
-﻿  # Gas Manipulation
-  Atmos has a wide variety of tools and equipment at their disposal for the manipulation of gasses throughout the station.
+﻿  # Робота з газом
+  В атмосферного відділу є чимало інструментів і пристроїв для керування газами по всій станції.
 
-  **Warning: unanchoring (unwrenching) most devices containing gas will [color=red]leak gas[/color] into the atmosphere.**
-  You can safely unanchor [canisters](GasCanisters), [portable scrubbers](PortableScrubber), [condensers](GasCondensing), and [thermomachines](Thermomachines).
+  **Увага: відкручування більшості пристроїв із газом призведе до [color=red]витоку газу[/color] в атмосферу.**
+  Безпечно відкручувати можна [балони](GasCanisters), [переносні скрубери](PortableScrubber), [конденсатори](GasCondensing) і [термомашини](Thermomachines).
 
   <Box>
     <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
@@ -12,10 +12,10 @@
     <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
   </Box>
   <Box>
-    ## Pipes
+    ## Труби
   </Box>
   <Box>
-    [color=#999999][italic]Distributing gasses from one place to another[italic][/color]
+    [color=#999999][italic]Переміщення газів[italic][/color]
   </Box>
 
   <Box>
@@ -23,10 +23,10 @@
     <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
   </Box>
   <Box>
-    ## Pumps
+    ## Помпи
   </Box>
   <Box>
-    [color=#999999][italic]Forcing the movement of gasses from one place to another[italic][/color]
+    [color=#999999][italic]Примусове переміщення газів[italic][/color]
   </Box>
 
   <Box>
@@ -37,10 +37,10 @@
     <GuideEntityEmbed Entity="PortableScrubber" Caption=""/>
   </Box>
   <Box>
-    ## Atmosphere Input and Output
+    ## Впуск і відведення газу
   </Box>
   <Box>
-    [color=#999999][italic]Inserting and extracting gasses from a present (or non-present) atmosphere[italic][/color]
+    [color=#999999][italic]Подача й відведення газу з атмосфери[italic][/color]
   </Box>
 
   <Box>
@@ -51,10 +51,10 @@
     <GuideEntityEmbed Entity="GasPressureRegulator" Caption=""/>
   </Box>
   <Box>
-    ## Valves
+    ## Клапани
   </Box>
   <Box>
-    [color=#999999][italic]Controlling the flow of gas through pipes[italic][/color]
+    [color=#999999][italic]Керування потоком газу в трубах[italic][/color]
   </Box>
 
   <Box>
@@ -62,10 +62,10 @@
     <GuideEntityEmbed Entity="GasFilter" Caption=""/>
   </Box>
   <Box>
-    ## Mixing and Filtering
+    ## Змішування та фільтрація
   </Box>
   <Box>
-    [color=#999999][italic]Manipulating the composition of gas[italic][/color]
+    [color=#999999][italic]Зміна складу газу[italic][/color]
   </Box>
 
   <Box>
@@ -77,10 +77,10 @@
     <GuideEntityEmbed Entity="GasPort" Caption=""/>
   </Box>
   <Box>
-    ## Gas Canisters
+    ## Газові балони
   </Box>
   <Box>
-    [color=#999999][italic]Storing and transporting gas for easy use by the crew[italic][/color]
+    [color=#999999][italic]Зручне зберігання й транспортування газу для екіпажу[italic][/color]
   </Box>
 
   <Box>
@@ -90,18 +90,18 @@
     <GuideEntityEmbed Entity="HeatExchanger" Caption=""/>
   </Box>
   <Box>
-    ## Thermomachines and Radiators
+    ## Термомашини й радіатори
   </Box>
   <Box>
-    [color=#999999][italic]Manipulating the temperature of gasses in a pipenet or atmosphere[italic][/color]
+    [color=#999999][italic]Зміна температури газів у трубопровідній мережі або атмосфері[italic][/color]
   </Box>
 
   <Box>
     <GuideEntityEmbed Entity="BaseGasCondenser" Caption=""/>
   </Box>
   <Box>
-    ## Gas Condensing
+    ## Конденсація газу
   </Box>
   <Box>
-    [color=#999999][italic]Condensing gasses for further use[italic][/color]
+    [color=#999999][italic]Конденсація газів для подальшого використання[italic][/color]
   </Box>

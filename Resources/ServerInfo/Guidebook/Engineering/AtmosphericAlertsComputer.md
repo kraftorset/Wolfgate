@@ -1,28 +1,28 @@
-﻿  # Atmospheric Alerts Computer
-  The Atmospheric Alerts Computer is a computer that shows information on all air alarms and fire alarms across the station.
+﻿  # Консоль атмосферних тривог
+  Консоль атмосферних тривог показує інформацію з усіх повітряних і пожежних сигналізацій станції.
 
   <Box>
     <GuideEntityEmbed Entity="ComputerAlert"/>
   </Box>
 
-  It is a useful tool for quickly identifying areas that require attention.
+  Вона допомагає швидко знайти зони, яким потрібна увага.
 
-  The Atmospheric Alerts Computer is often found in Atmospherics, and is used by Atmospherics Technicians to monitor atmospheres across the entire station.
-  However, it is also a good indicator for general engineers to gauge station damage.
+  Консоль зазвичай розташована в атмосферному відділі. Атмосферні техніки стежать за нею за атмосферою по всій станції.
+  Вона також допомагає інженерам оцінити пошкодження станції.
 
-  The computer displays lists of Air Alarms in [color=orange]Warning[/color] and [color=red]Danger[/color] levels. Additionally, the computer displays the location of all air alarms, color-coded based on their current status.
+  Консоль показує список повітряних сигналізацій зі статусом [color=orange]Попередження[/color] або [color=red]Небезпека[/color], а також місце розташування всіх сигналізацій, позначене кольором відповідно до їхнього стану.
 
-  Air alarms with the normal status are hidden by default.
-  You can toggle the visibility of normal air alarms by adjusting the filters at the bottom of the interface.
+  За замовчуванням сигналізації зі звичайним станом приховані.
+  Їхню видимість можна перемкнути фільтрами внизу інтерфейсу.
 
-  The map draws a box around the area that the air alarm is monitoring, which can help identify the area that is in danger.
-  This box will change color based on the status of the air alarm.
+  На мапі рамка позначає зону, яку контролює сигналізація, і допомагає знайти небезпечну ділянку.
+  Колір рамки змінюється відповідно до стану сигналізації.
 
-  If an Air Alarm is unpowered, it is shown as greyed out on the list and on the map.
+  Якщо повітряна сигналізація знеструмлена, у списку й на мапі її буде затемнено.
 
-  Clicking on an air alarm on the list or on the map will show detailed information about the atmosphere in that area, which can help gauge the type of emergency that is occurring.
+  Натисніть сигналізацію у списку або на мапі, щоб переглянути докладні дані про атмосферу в цій зоні та оцінити характер аварії.
 
-  A list of triggered [fire alarms](FireAndGasControl) is also displayed on the Atmospheric Alerts Computer in a separate tab, which can be used to quickly identify areas that might be on fire.
+  В окремій вкладці консолі також показано спрацьовані [пожежні сигналізації](FireAndGasControl), щоб швидко знаходити можливі осередки пожежі.
 
-  You can silence specific alarms (such as alarms that monitor burn chambers and freezers) by clicking on the alarm in the list and pressing the "Silence alerts" button.
-  This will hide the alarm from the list, but it will still be visible on the map.
+  Щоб вимкнути сповіщення окремої сигналізації (наприклад, тієї, що контролює камеру згоряння або морозильник), натисніть її у списку, а потім кнопку «Вимкнути сповіщення».
+  Сигналізація зникне зі списку, але залишиться видимою на мапі.

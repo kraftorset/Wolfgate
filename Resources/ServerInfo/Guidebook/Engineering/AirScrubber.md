@@ -1,28 +1,28 @@
-﻿  # Air Scrubber
-  The air scrubber is essential in maintaining an atmosphere free of waste gasses emitted by breathing creatures and atmospheric upsets.
-  Its primary job is to scrub unwanted gasses from the atmosphere it's exposed to.
+﻿  # Скрубер
+  Скрубер допомагає очищати атмосферу від відпрацьованих газів, що утворюються під час дихання та атмосферних аварій.
+  Його основне завдання — видаляти небажані гази з відкритої атмосфери.
   <Box>
     <GuideEntityEmbed Entity="GasVentScrubber"/>
   </Box>
-  The air scrubber requires [power](Power) through a nearby [LV cable](VoltageNetworks) to function.
+  Для роботи скруберу потрібне [живлення](Power) від сусіднього [кабелю низької напруги](VoltageNetworks).
 
-  The default behavior of an air scrubber is to scrub all gasses except Nitrogen and Oxygen from the atmosphere it's exposed to. It will continue this behavior unless directed by a [linked](Networking) [air alarm](AirAlarms).
+  За замовчуванням скрубер видаляє з відкритої атмосфери всі гази, крім азоту й кисню, доки [під’єднана](Networking) [повітряна сигналізація](AirAlarms) не надішле іншу команду.
 
-  The scrubber can be welded with any welding tool to stop it from functioning.
+  Скрубер можна вимкнути, заваривши його будь-яким зварювальним інструментом.
 
-  ## Configuration Options
-  When [linked](Networking) to an [air alarm](AirAlarms), air scrubbers gain more functionality.
+  ## Параметри
+  Після [з’єднання](Networking) з [повітряною сигналізацією](AirAlarms) скрубер отримує додаткові функції.
 
-  The target gasses for scrubbing can be defined in the "Gas filters" dropdown. Keep in mind this resets if you change [air alarm](AirAlarms) modes.
+  Цільові гази для видалення можна вибрати у списку «Газові фільтри». Зміна режиму [повітряної сигналізації](AirAlarms) скидає цей параметр.
 
-  Air scrubbers have two "direction" options: Scrubbing and Siphoning.
-  - Scrubbing scrubs gasses as defined in the gas filters.
-  - Siphoning ignores all gas filters, and sucks all gasses out of the atmosphere.
+  Скрубер має два режими напрямку: очищення та відкачування.
+  - Очищення видаляє гази, вибрані в газових фільтрах.
+  - Відкачування ігнорує газові фільтри й видаляє з атмосфери всі гази.
 
-  Both of these modes are limited by the Rate setting, which defines the rate (in litres) at which the scrubber sucks gasses from its exposed atmosphere.
+  В обох режимах швидкість задає параметр «Швидкість» — об’єм газу в літрах, який скрубер забирає з відкритої атмосфери.
 
-  Air scrubbers also have a "WideNet" setting, which expands the radius of the scrubber's operating range. Normally, the scrubber scrubs the atmosphere on the single tile it's exposed to.
-  In WideNet mode, the scrubber scrubs gas from the 4 tiles surrounding the scrubber, as shown:
+  У скрубера також є режим «Широка зона», що збільшує радіус дії. Зазвичай скрубер очищає атмосферу лише на клітинці, до якої відкритий.
+  У режимі «Широка зона» скрубер очищає газ на чотирьох сусідніх клітинках, як показано нижче:
 
   <Box>
     <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
@@ -36,9 +36,9 @@
     <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
   </Box>
 
-  This effectively multiplies its total speed, as air scrubbers will now preform their scrubbing work on 5 tiles at once.
+  Так загальна швидкість очищення зростає: скрубер працює одразу на п’яти клітинках.
 
-  Scrubbers [linked](Networking) to an [air alarm](AirAlarms) in auto mode will automatically enable WideNet mode under the [air alarm's](AirAlarms) "Filtering (Wide)" mode when a high concentration of unwanted gasses is detected in the atmosphere.
+  Скрубери, [під’єднані](Networking) до [повітряної сигналізації](AirAlarms) в автоматичному режимі, увімкнуть «Широку зону», коли [повітряна сигналізація](AirAlarms) перейде в режим «Фільтрація (широка)» через високу концентрацію небажаних газів.
 
-  WideNet is extremely useful in quickly scrubbing large amounts of tritium from plasma burn chambers.
+  Режим «Широка зона» допомагає швидко видалити великі обсяги тритію з плазмових камер згоряння.
 

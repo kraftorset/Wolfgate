@@ -1,21 +1,21 @@
-﻿  # Gas Mining and Storage
-  Gasses are often permanently used. Whether they are lost to [space](Spacing) or used in a burn chamber, the station needs to be able to produce more gas to replace what is lost.
-  It also needs to store this gas in a safe and efficient manner.
+﻿  # Видобуток і зберігання газу
+  Газ постійно витрачається: він може вийти у [космос](Spacing) або піти на камеру згоряння. Станція має виробляти запасний газ.
+  Також газ потрібно безпечно й ефективно зберігати.
 
-  ## Gas Miners
-  Gas miners are used to replenish the station's gas supply. They are found in the gas storage tanks in Atmospherics.
+  ## Газові видобувачі
+  Газові видобувачі поповнюють запаси станції. Вони розташовані в резервуарах для газу в атмосферному відділі.
 
   <Box>
     <GuideEntityEmbed Entity="GasMinerOxygenStation"/>
     <GuideEntityEmbed Entity="GasMinerNitrogenStation"/>
   </Box>
 
-  Gas miners constantly produce room temperature gas and push it into the exposed atmosphere. They require no power to function, and never stop working unless they have reached the defined **cutoff pressure**.
+  Газові видобувачі постійно виробляють газ кімнатної температури й подають його у відкриту атмосферу. Живлення їм не потрібне; вони працюють, доки не досягнуть заданого **граничного тиску**.
 
-  You can see more information about the gas miners by inspecting them using [color=yellow]**[keybind="ExamineEntity"]**[/color].
-  Try inspecting the gas miners presented above.
+  Щоб дізнатися більше про газові видобувачі, огляньте їх за допомогою [color=yellow]**[keybind="ExamineEntity"]**[/color].
+  Спробуйте оглянути показані вище газові видобувачі.
 
-  Gas miners come in tiers, with the larger versions having a higher pressure cutoff than the smaller versions.
+  Газові видобувачі мають кілька рівнів: більші моделі мають вищий граничний тиск.
 
   <Box>
     <GuideEntityEmbed Entity="GasMinerNitrogen" Caption="300 kPa"/>
@@ -23,10 +23,10 @@
     <GuideEntityEmbed Entity="GasMinerNitrogenStationLarge" Caption="4500 kPa"/>
   </Box>
 
-  If gas miners are ever unanchored from the station, they can be reanchored using a regular wrench.
+  Якщо газовий видобувач відкрутити від станції, його можна закріпити знову звичайним гайковим ключем.
 
-  ## Gas Storage
-  Gas storage tanks are used to store gas produced by the gas miners, and to make it available to other processes. They are found in Atmospherics.
+  ## Зберігання газу
+  Резервуари зберігають газ, вироблений газовими видобувачами, і подають його в інші системи. Вони розташовані в атмосферному відділі.
 
   <Box>
     <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
@@ -51,14 +51,14 @@
   </Box>
 
   <Box>
-    [color=#999999][italic]An example of a small gas holding tank[italic][/color]
+    [color=#999999][italic]Приклад невеликого резервуара для газу[italic][/color]
   </Box>
 
-  Various atmos processes insert and remove gasses from the gas storage tanks.
-  For example:
-  - The gas miner provides fresh gasses to the gas storage tanks, if there is room.
-  - The recyclernet injects reclaimed gasses into the gas storage tanks for reuse.
-  - Setups like the distronet and burn chamber remove gasses from the gas storage tanks.
+  Різні системи атмосферики подають газ у резервуари та забирають його звідти.
+  Наприклад:
+  - Газовидобувач подає свіжий газ у резервуар, якщо там є місце.
+  - Мережа рециркуляції подає в резервуари відновлений газ для повторного використання.
+  - Системи подачі та камера згоряння забирають газ із резервуарів.
 
-  Gas storage tanks are designed to be able to be measured using a [Gas Analyzer](AtmosTools).
-  Because the outflow vent is a [passive vent](PassiveVent), you can use a [gas analyzer](AtmosTools) to measure the gas content of the [pump's](Pumps) input, which is drawing from the gas storage tank.
+  Рівень газу в резервуарах можна виміряти [газоаналізатором](AtmosTools).
+  Оскільки вихідний вентиляційний отвір — [пасивний](PassiveVent), [газоаналізатором](AtmosTools) можна виміряти вміст газу на вході [помпи](Pumps), що забирає його з резервуара.

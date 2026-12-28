@@ -1,4 +1,4 @@
-  # Gas Canisters
+  # Газові балони
   <Box>
     <GuideEntityEmbed Entity="AirCanister"/>
     <GuideEntityEmbed Entity="OxygenCanister"/>
@@ -10,19 +10,19 @@
     <GuideEntityEmbed Entity="GasPort"/>
   </Box>
 
-  Gas canisters are a way to store gas in a portable container for easy transport.
-  They can store [color=orange][protodata="StorageCanister" comp="GasCanister" member="Volume"/] liters[/color] of gas.
+  Газові балони — переносні ємності для зручного зберігання й транспортування газу.
+  Їхня місткість — [color=orange][protodata="StorageCanister" comp="GasCanister" member="Volume"/] літрів газу[/color].
 
-  You can connect handheld tanks to a gas canister to refill them using the release valve on the canister.
-  The release valve also has a adjustable pressure regulator to control the pressure of the handheld tank connected.
+  Під’єднайте ручний балон до газового балона й наповніть його через випускний клапан.
+  Випускний клапан також має регулятор тиску для під’єднаного ручного балона.
 
-  Opening the release valve on a canister with no handheld tank connected will release gas into the atmosphere, at the specified regulator pressure.
+  Якщо відкрити випускний клапан без під’єднаного ручного балона, газ виходитиме в атмосферу з тиском, заданим регулятором.
 
-  **Be sure to close the release valve before you eject your handheld tank!**
+  **Перед тим як від’єднати ручний балон, обов’язково закрийте випускний клапан!**
 
-  ## Connector Ports
-  Gas canisters and [portable scrubbers](PortableScrubber) can be connected to a [pipenet](PipeNetworks) by anchoring (wrenching) the device on top of a connector.
-  When connected, gas will be free to move in and out of the canister to balance pressure, temperature, and composition.
+  ## З’єднувальні порти
+  Газові балони та [переносні скрубери](PortableScrubber) можна з’єднати з [трубопровідною мережею](PipeNetworks), закріпивши пристрій гайковим ключем на з’єднувачі.
+  Після з’єднання газ вільно переміщується в балон і з нього, вирівнюючи тиск, температуру та склад.
 
-  A pump can be used to insert or extract gas from a canister, useful for filling or emptying a canister entirely.
+  Помпою можна закачати газ у балон або відкачати його, повністю наповнивши чи спорожнивши балон.
 

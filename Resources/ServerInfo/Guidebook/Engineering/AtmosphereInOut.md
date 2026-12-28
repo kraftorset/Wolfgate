@@ -1,5 +1,5 @@
-﻿  #Atmosphere Input and Output
-  Inserting and extracting gasses from a present (or non-present) atmosphere is an essential part of Atmos' job.
+﻿  #Впуск і відведення газу
+  Подача й відведення газів із наявної (або відсутньої) атмосфери — важлива частина роботи атмосферики.
   <Box>
     <GuideEntityEmbed Entity="GasVentPump"/>
     <GuideEntityEmbed Entity="GasPassiveVent"/>
@@ -8,12 +8,12 @@
     <GuideEntityEmbed Entity="PortableScrubber"/>
   </Box>
 
-  With these devices, Atmos can insert, extract, or scrub unwanted gasses from any atmosphere they would like.
-  This allows the maintaining of a safe, breathable atmosphere.
+  Цими пристроями атмосферики можуть подавати, відкачувати або очищати від небажаних газів будь-яку атмосферу.
+  Так можна підтримувати безпечну атмосферу, придатну для дихання.
 
-  Some of these devices require [power](Power) to function, and can be linked to an [air alarm.](AirAlarms)
+  Для роботи деяким із цих пристроїв потрібне [живлення](Power); їх можна з’єднати з [повітряною сигналізацією](AirAlarms).
 
-  [Linking](Networking) compatible devices to an air alarm unlocks more configuration options and functionality. Otherwise, these devices follow their default behavior as defined in the subguides.
+  [З’єднання](Networking) сумісних пристроїв із повітряною сигналізацією відкриває додаткові параметри й функції. Без з’єднання пристрої працюють за замовчуванням, як описано у відповідних довідках.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm"/>

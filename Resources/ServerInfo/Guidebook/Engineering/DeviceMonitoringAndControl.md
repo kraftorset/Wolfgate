@@ -1,27 +1,27 @@
-﻿  # Device Monitoring and Control
-  Given the station-wide nature of the atmospherics network, it is important to have a way to monitor and control devices from a central location.
+﻿  # Контроль і керування пристроями
+  Оскільки атмосферна мережа охоплює всю станцію, важливо мати змогу контролювати пристрої та керувати ними з одного місця.
 
-  Using these systems, Atmospherics can monitor and control the atmosphere across the entire station.
+  Ці системи дають атмосферному відділу змогу контролювати атмосферу й керувати нею по всій станції.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
     <GuideEntityEmbed Entity="AirSensor" Caption=""/>
   </Box>
   <Box>
-    ## Air Alarms
+    ## Повітряні сигналізації
   </Box>
   <Box>
-    [color=#999999][italic]Wide area monitoring and control over atmos devices[italic][/color]
+    [color=#999999][italic]Контроль і керування пристроями атмосферики на великих ділянках[italic][/color]
   </Box>
 
   <Box>
     <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
   </Box>
   <Box>
-    ## Atmospheric Alerts Computer
+    ## Консоль атмосферних тривог
   </Box>
   <Box>
-    [color=#999999][italic]Station-wide monitoring of air alarms[italic][/color]
+    [color=#999999][italic]Контроль повітряних сигналізацій по всій станції[italic][/color]
   </Box>
 
   <Box>
@@ -29,9 +29,9 @@
     <GuideEntityEmbed Entity="GasPipeSensor" Caption=""/>
   </Box>
   <Box>
-    ## Atmospheric Network Monitor
+    ## Монітор атмосферної мережі
   </Box>
   <Box>
-    [color=#999999][italic]Monitoring of whole pipe networks[italic][/color]
+    [color=#999999][italic]Контроль цілих трубопровідних мереж[italic][/color]
   </Box>
 

@@ -1,8 +1,8 @@
-﻿  # Atmospherics Systems
-  Atmos has a wide variety of devices catered to moving, managing, and otherwise manipulating gas.
-  These devices often work together to maintain a safe, breathable atmosphere for the crew, or to achieve a common task.
+﻿  # Системи атмосферики
+  В атмосферному відділі є різні пристрої для переміщення, контролю та обробки газу.
+  Вони часто працюють разом, щоб підтримувати безпечну атмосферу, придатну для дихання, або виконувати спільне завдання.
 
-  This section delves into the various systems that Atmos has at their disposal, how they interconnect, and how they are ideally used.
+  У цьому розділі описано системи атмосферики, їхні з’єднання та призначення.
 
 
   <Box>
@@ -15,10 +15,10 @@
     <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
   </Box>
   <Box>
-    ## Pipe Networks
+    ## Трубопровідні мережі
   </Box>
   <Box>
-    [color=#999999][italic]Interconnected pipes with a common task — commonly called Pipenets[italic][/color]
+    [color=#999999][italic]З’єднані труби для спільного завдання — трубопровідні мережі[italic][/color]
   </Box>
 
   <Box>
@@ -26,10 +26,10 @@
     <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
   </Box>
   <Box>
-    ## Device Monitoring and Control
+    ## Контроль і керування пристроями
   </Box>
   <Box>
-    [color=#999999][italic]Monitoring and control over devices that manage a local atmosphere[italic][/color]
+    [color=#999999][italic]Контроль пристроїв, що керують атмосферою окремої зони[italic][/color]
   </Box>
 
   <Box>
@@ -37,10 +37,10 @@
     <GuideEntityEmbed Entity="FireAlarm" Caption=""/>
   </Box>
   <Box>
-    ## Fire and Gas Control
+    ## Контроль пожеж і газу
   </Box>
   <Box>
-    [color=#999999][italic]Devices to control and prevent gas leaks and fires[italic][/color]
+    [color=#999999][italic]Пристрої для контролю та запобігання витокам газу й пожежам[italic][/color]
   </Box>
 
   <Box>
@@ -48,9 +48,9 @@
     <GuideEntityEmbed Entity="AirCanister" Caption=""/>
   </Box>
   <Box>
-    ## Gas Mining and Storage
+    ## Видобуток і зберігання газу
   </Box>
   <Box>
-    [color=#999999][italic] Devices to mine new gas for the station to use, and store it for later[italic][/color]
+    [color=#999999][italic] Пристрої для видобутку газу для станції та його зберігання[italic][/color]
   </Box>
 

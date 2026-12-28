@@ -1,6 +1,6 @@
-﻿  # Fire and Gas Control
-  Unfortunately, [fires](Fires), [spacing](Spacing), and other [atmospheric upsets](AtmosphericUpsets) are a common occurrence on the station.
-  These upsets can quickly spread throughout the station and make the atmosphere uninhabitable for the crew.
+﻿  # Контроль пожеж і газу
+  На жаль, [пожежі](Fires), [розгерметизації](Spacing) та інші [атмосферні аварії](AtmosphericUpsets) на станції трапляються часто.
+  Вони можуть швидко поширитися станцією та зробити атмосферу непридатною для екіпажу.
 
   <Box>
     <GuideEntityEmbed Entity="Firelock"/>
@@ -9,33 +9,33 @@
     <GuideEntityEmbed Entity="FireAlarm"/>
   </Box>
 
-  To combat this, stations have a variety of devices to help prevent these upsets from spreading.
+  Для цього на станціях є різні пристрої, що стримують поширення аварій.
 
-  ## Firelocks
-  Firelocks are a simple and effective way to prevent fires from spreading throughout the station.
+  ## Протипожежні шлюзи
+  Протипожежні шлюзи — простий і дієвий засіб, що не дає пожежі поширитися станцією.
 
-  Based on conditions sensed by the firelock, or through instruction from a connected [air](AirAlarms) or fire alarm, they can close off sections of the station to prevent the spread of dangerous conditions.
+  За показами власних датчиків або командою під’єднаної [повітряної](AirAlarms) чи пожежної сигналізації вони можуть ізолювати частини станції, стримуючи небезпечні умови.
 
-  ## Station Sectioning
-  Firelocks are intentionally placed in key areas to divide the station into sections. Open spaces like hallways or promenades are divided into smaller sections. This prevents the spread of dangerous conditions to the entire station through connected rooms, hallways, and other open spaces.
+  ## Поділ станції на відсіки
+  Шлюзи навмисно встановлюють у важливих місцях, щоб розділити станцію на відсіки. Відкриті простори, як-от коридори й променади, поділяються на менші ділянки. Так небезпечні умови не поширюються всією станцією через суміжні кімнати, коридори та інші відкриті зони.
 
-  ## Basic Operation
-  When not connected to an [air alarm](AirAlarms) or fire alarm, firelocks will function based on the conditions they sense. Firelocks will drop (close) if:
-  - The temperature between the two sides of the firelock is different by [color=orange][protodata="Firelock" comp="Firelock" member="TemperatureThreshold"/] K[/color] or more.
-  - The pressure between the two sides of the firelock is different by [color=orange][protodata="Firelock" comp="Firelock" member="PressureThreshold"/] kPa[/color] or more.
+  ## Основи роботи
+  Якщо шлюз не під’єднаний до [повітряної сигналізації](AirAlarms) чи пожежної сигналізації, він реагує на власні датчики. Шлюз опускається (зачиняється), якщо:
+  - температура з двох боків шлюзу відрізняється на [color=orange][protodata="Firelock" comp="Firelock" member="TemperatureThreshold"/] K[/color] або більше.
+  - тиск з двох боків шлюзу відрізняється на [color=orange][protodata="Firelock" comp="Firelock" member="PressureThreshold"/] kPa[/color] або більше.
 
-  If these conditions continue, the firelock will enter lockout mode. Firelocks in lockout mode will have [color=red]red[/color] lights and cannot be pried open by hand. They can only be opened by people with Engineering access or by using a crowbar.
+  Якщо ці умови зберігаються, шлюз переходить у режим блокування. На заблокованому шлюзі світяться [color=red]червоні[/color] індикатори, і його не можна відкрити силою. Відкрити його можуть лише особи з інженерним доступом або ломом.
 
-  Firelocks in lockout mode cannot be opened by using Engineering access if they are unpowered. Only a crowbar can open an unpowered firelock in lockout mode.
+  Якщо заблокований шлюз знеструмлений, інженерний доступ не допоможе — відкрити його можна лише ломом.
 
-  If the conditions between the two sides of the firelock return to within acceptable differences, the firelock will disable lockout mode, and can be opened by anyone.
-  Note that this only means that the conditions are the same on both sides of the firelock, not that they are safe.
+  Коли різниця умов з обох боків шлюзу повернеться до допустимого рівня, режим блокування вимкнеться, і шлюз зможе відкрити будь-хто.
+  Це означає лише, що умови з обох боків однакові, а не те, що вони безпечні.
 
-  A common example of this is a firelock that has released due to both sides being exposed to space.
+  Наприклад, шлюз може розблокуватися, якщо з обох боків вакуум.
 
-  ## Connecting to Air and Fire Alarms
-  Firelocks can be connected to [air alarms](AirAlarms) and fire alarms to receive instructions on when to drop.
-  Firelocks use the [List system](Networking), and you can connect these devices using a multitool or network configurator.
+  ## Під’єднання до повітряних і пожежних сигналізацій
+  Шлюзи можна під’єднати до [повітряних сигналізацій](AirAlarms) і пожежних сигналізацій, щоб отримувати команди на зачинення.
+  Шлюзи використовують [систему списків](Networking). Під’єднати пристрої можна мультитулом або мережевим конфігуратором.
 
   <Box>
     <GuideEntityEmbed Entity="Firelock" Caption=""/>
@@ -45,31 +45,31 @@
     <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
   </Box>
 
-  Each firelock has its own unique address. The process for connecting air vents, scrubbers, and sensors to air alarms is very similar.
+  Кожен шлюз має унікальну адресу. Повітряні сигналізації під’єднують до вентиляційних отворів, скруберів і датчиків майже так само.
 
-  ## Operation Under Air Alarms
-  When connected to an air alarm, firelocks will also drop under the command of the connected [air alarm](AirAlarms).
+  ## Робота з повітряною сигналізацією
+  Під’єднаний шлюз зачиняється за командою [повітряної сигналізації](AirAlarms).
 
-  Firelocks will drop if the air alarm reaches a [color=red]Danger[/color] alert state. Firelocks will remain dropped until the air alarm returns to a [color=green]Green[/color] alert state.
+  Шлюз зачиниться, якщо повітряна сигналізація перейде в стан [color=red]Небезпека[/color], і залишатиметься зачиненим, доки стан не зміниться на [color=green]Зелений[/color].
 
-  Firelocks that are in lockout mode will not raise even if the air alarm returns to a [color=green]Green[/color] alert state. Even if the pressure difference is resolved, the firelock will remain dropped until the air alarm re-sends a green alert state.
+  Заблоковані шлюзи не піднімуться, навіть якщо сигналізація повернеться до стану [color=green]Зелений[/color]. Навіть після вирівнювання тиску шлюз залишатиметься зачиненим, доки сигналізація повторно не надішле зелений сигнал.
 
-  ## Operation Under Fire Alarms
-  When connected to a fire alarm, firelocks will drop if the fire alarm is triggered. Firelocks will remain dropped until the fire alarm is reset.
+  ## Робота з пожежною сигналізацією
+  Під’єднаний до пожежної сигналізації шлюз зачиниться, коли вона спрацює, і залишатиметься зачиненим до її скидання.
 
-  ## Fire Alarms
-  Fire alarms are devices that can be used to centrally control all connected firelocks.
+  ## Пожежні сигналізації
+  Пожежні сигналізації дають змогу централізовано керувати всіма під’єднаними протипожежними шлюзами.
 
   <Box>
     <GuideEntityEmbed Entity="FireAlarm"/>
   </Box>
 
-  Devices with sensors can be [linked](Networking) to fire alarms, which will trigger the fire alarm if the sensor enters the [color=red]Danger[/color] temperature threshold as defined by its sensors.
+  Пристрої з датчиками можна [з’єднати](Networking) з пожежною сигналізацією. Вона спрацює, якщо датчик зафіксує температурний поріг [color=red]Небезпеки[/color].
 
-  When the fire alarm is triggered, all connected firelocks will be overridden with a [color=red]Danger[/color] alert state and will drop.
+  Коли пожежна сигналізація спрацьовує, вона надсилає всім під’єднаним шлюзам стан [color=red]Небезпека[/color], і ті зачиняються.
 
-  The alarm will automatically clear itself when the sensor returns to a [color=green]Normal[/color] temperature threshold.
+  Сигналізація автоматично скидається, коли датчик повертається до температурного порогу [color=green]Норма[/color].
 
-  You can trigger and reset a fire alarm manually by interacting with it.
+  Пожежну сигналізацію можна вручну активувати й скинути, взаємодіючи з нею.
 
-  This can be used to quickly drop firelocks in a room manually, or to raise them after an upset has been resolved.
+  Це дає змогу вручну швидко зачинити шлюзи в приміщенні або підняти їх після усунення аварії.

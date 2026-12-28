@@ -1,28 +1,28 @@
-  # Atmos Tools
-  Atmospheric Technicians have the same core toolset as Engineers, but they also have access to two new tools, the Holofan Projector and the Gas Analyzer.
+  # Інструменти атмосферики
+  Атмосферні техніки мають той самий основний набір інструментів, що й інженери, а також два додаткові: проєктор голофану та газоаналізатор.
 
   <Box>
     <GuideEntityEmbed Entity="HolofanProjector"/>
     <GuideEntityEmbed Entity="GasAnalyzer"/>
   </Box>
 
-  ## Holofan Projector
-  The Holofan Projector is a tool that can project a barrier of hard-light which blocks air and gas flow, while still allowing people to pass through.
+  ## Проєктор голофану
+  Проєктор голофану створює бар’єр із твердого світла, який перекриває рух повітря й газу, але пропускає людей.
 
   <Box>
     <GuideEntityEmbed Entity="HolofanProjector"/>
     <GuideEntityEmbed Entity="HoloFan"/>
   </Box>
 
-  This is super useful for moving in between [firelock buffers](FireAndGasControl) without leaking gas between rooms, as well a signifying to regular crew that a room may be unsafe for entry.
-  It can also be used for forming a temporary barrier to allow crew to quickly move between a spaced and unspaced area without risk of leaking air from other rooms.
+  Він дуже корисний для проходу крізь [протипожежні шлюзи](FireAndGasControl) без витоку газу між приміщеннями, а також попереджає екіпаж, що в приміщенні може бути небезпечно.
+  Ним можна створити тимчасовий бар’єр, щоб екіпаж міг швидко перейти між герметичною та розгерметизованою зонами, не випускаючи повітря з інших приміщень.
 
-  It has an internal charge that will deplete with each use, but it can be recharged by taking out the power cell and inserting it into a cell charger or recharger.
+  Внутрішній заряд витрачається з кожним використанням. Щоб зарядити пристрій, вийміть елемент живлення та вставте його в зарядний пристрій.
 
-  Holofans that are placed adjacent to a [firelock](FireAndGasControl) will deactivate the firelock lockout, allowing the firelock to be opened by hand.
+  Голофан, розміщений поруч із [протипожежним шлюзом](FireAndGasControl), вимкне його блокування, і шлюз можна буде відкрити вручну.
 
-  ## Gas Analyzer
-  The Gas Analyzer is a tool that can be used to analyze the gas composition of an exposed atmosphere, or any [atmospheric device](GasManipulation) containing gas.
+  ## Газоаналізатор
+  Газоаналізатор визначає склад газу у відкритій атмосфері або в будь-якому [пристрої атмосферики](GasManipulation), що містить газ.
 
   <Box>
     <GuideEntityEmbed Entity="GasAnalyzer"/>
@@ -36,15 +36,15 @@
     <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
   </Box>
 
-  You can use the Gas Analyzer by clicking on a gas-containing [device](GasManipulation), or by clicking on the air in the room.
+  Скористайтеся газоаналізатором, натиснувши на [пристрій](GasManipulation) із газом або на повітря в приміщенні.
 
-  When used, the gas analyzer will report on:
-  - The volume of the device measured (not the volume of the gas!)
-  - The total pressure of the gas, in kPa
-  - The temperature of the gas, in Kelvin (K) and Celsius (C)
-  - The precise composition of the gas in molar amounts, and as a percentage of the total gas volume
+  Газоаналізатор показує:
+  - об’єм пристрою (а не об’єм газу!);
+  - загальний тиск газу в кПа;
+  - температуру газу в кельвінах (К) і градусах Цельсія (°C);
+  - точний склад газу в молях і у відсотках від загального об’єму газу.
 
-  At the bottom of the UI, the gas analyzer will display a visual indication of the different [gasses](Gasses) present in the composition, as well as their relative concentrations.
+  Унизу інтерфейсу газоаналізатор показує, які [гази](Gasses) є в суміші та якою є їхня відносна концентрація.
 
-  When the gas analyzer is analyzing binary and trinary [devices](GasManipulation) (devices with two and three inputs/outputs), it will display the composition of each input/output separately. This is useful for troubleshooting gas [mixing and filtering](MixingAndFiltering) setups.
+  Під час аналізу дво- й триканальних [пристроїв](GasManipulation) (із двома або трьома входами/виходами) він окремо показує склад на кожному вході й виході. Це допомагає діагностувати системи [змішування та фільтрації газу](MixingAndFiltering).
 

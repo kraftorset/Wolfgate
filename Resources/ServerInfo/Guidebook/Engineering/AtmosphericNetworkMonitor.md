@@ -1,45 +1,45 @@
-﻿  # Atmospheric Network Monitor
-  The Atmospheric Network Monitor is a computer that shows information on monitored [pipe networks](PipeNetworks) across the station.
+﻿  # Монітор атмосферної мережі
+  Монітор атмосферної мережі показує дані про контрольовані [трубопровідні мережі](PipeNetworks) станції.
 
   <Box>
     <GuideEntityEmbed Entity="ComputerAtmosMonitoring"/>
   </Box>
 
-  It is a useful tool for quickly gauging the tempreature, pressure, and gas composition of station [pipe networks](PipeNetworks), as well as how they spread throughout the station.
+  Це зручний інструмент для швидкої перевірки температури, тиску й складу газу в [трубопровідних мережах](PipeNetworks) станції, а також їхнього розташування.
 
-  ## Listed Networks
-  The Atmospheric Network Monitor displays a list of all monitored [pipe networks](PipeNetworks) on the station.
+  ## Список мереж
+  Монітор атмосферної мережі показує список усіх контрольованих [трубопровідних мереж](PipeNetworks) станції.
 
-  Each network is color-coded and named based on the name and color of the Gas Pipe Sensor that is monitoring it.
-  To change the name or color of a network, you can rename it with a labeler, or change the color using a spray painter.
+  Кожна мережа має колір і назву датчика газової труби, який її контролює.
+  Щоб змінити назву мережі, скористайтеся маркувальником; щоб змінити колір — фарборозпилювачем.
 
-  Clicking on a network will show detailed information about the network, as well as highlighting the network on the station map.
+  Натисніть мережу, щоб переглянути докладні дані про неї та підсвітити її на мапі станції.
 
-  This information includes the molar amount of the gas in the entire network, as well as the composition of the gas in the network.
-  This can prove extremely useful for monitoring important networks like the Distro pipenet, which can not function correctly if below certain pressures.
+  Дані містять кількість газу в молях у всій мережі та його склад.
+  Це особливо корисно для контролю важливих мереж, як-от мережі подачі, яка не працює належно за недостатнього тиску.
 
-  ## Station Map
-  The Atmospheric Network Monitor displays the location of all [pipe networks](PipeNetworks) on the station map, as well as any pipe-based devices.
-  Note that the pipe network doesn't need to have an attached Gas Pipe Sensor to be visible on the map.
+  ## Мапа станції
+  Монітор атмосферної мережі показує на мапі станції всі [трубопровідні мережі](PipeNetworks) та пристрої на трубах.
+  Щоб мережа була видимою на мапі, до неї не обов’язково під’єднувати датчик газової труби.
 
-  These devices are colored on the map based on their color on the station, which can help identify seperate [pipe networks](PipeNetworks), and the devices that are connected to them.
+  На мапі пристрої мають той самий колір, що й на станції. Це допомагає розрізняти окремі [трубопровідні мережі](PipeNetworks) та під’єднані до них пристрої.
 
-  Pipe based devices are grouped together on the map's legend based on their function:
-  - A **Network Opening** is a device that connects a pipe network to the station's atmosphere. Think [Air Vents](AirVent), [Passive Vents](PassiveVent), and [Air Injectors](AirInjector).
-  - An **Air Scrubber** is just an [Air Scrubber](AirScrubber).
-  - A **Flow Regulator** is a device that controls the flow of gas through a pipe network. Think [Gas Pumps](Pumps), [Gas Valves](Valves), and [Gas Mixers/Filters](MixingAndFiltering). The arrow on the device indicates the direction of gas flow. This also often determines where a pipe network is seperated or split.
-  - A **Thermoregulator** is any device that does something to the temperature of the gas in a pipe network. Think [Thermomachines](Thermomachines), [Radiators](Radiators), and even Medical Cryopods.
+  У легенді мапи трубопровідні пристрої згруповані за призначенням:
+  - A **Відкриття мережі** — пристрій, що з’єднує трубопровідну мережу з атмосферою станції. Наприклад, [вентиляційні отвори](AirVent), [пасивні отвори](PassiveVent) та [повітряні інжектори](AirInjector).
+  - **Скрубер** — це [скрубер](AirScrubber).
+  - **Регулятор потоку** керує рухом газу в мережі. Це можуть бути [газові помпи](Pumps), [газові клапани](Valves) та [газові змішувачі й фільтри](MixingAndFiltering). Стрілка на пристрої показує напрямок потоку й часто вказує, де мережа розділяється.
+  - **Терморегулятор** — будь-який пристрій, що змінює температуру газу в мережі: [термомашина](Thermomachines), [радіатор](Radiators) або навіть медична кріокапсула.
 
-  ## Gas Pipe Sensors
-  Atmospheric Network Monitors collect data on [pipe networks](PipeNetworks) through Gas Pipe Sensors.
+  ## Датчики газових труб
+  Монітор атмосферної мережіs collect data on [pipe networks](PipeNetworks) through Датчики газових труб.
 
   <Box>
     <GuideEntityEmbed Entity="GasPipeSensor"/>
   </Box>
 
-  By default, the station should have gas pipe sensors on all major [pipe networks](PipeNetworks). Examples include the Distro and Waste networks.
+  Зазвичай датчики газових труб установлені на всіх основних [трубопровідних мережах](PipeNetworks), наприклад на мережах подачі та відведення.
 
-  If you wish to monitor a new network, you can construct a gas pipe sensor and it will automatically be visible on the Atmospheric Network Monitor.
-  Make sure you construct the sensor on the pipe network you want to monitor.
-  [Pipe networks](PipeNetworks) can easily be seperated by a simple Gas Pump or Valve, which can cause the sensor to report data on a completely different network.
+  Щоб контролювати нову мережу, побудуйте на ній датчик газової труби — він автоматично з’явиться на моніторі атмосферної мережі.
+  Установіть датчик саме на тій трубопровідній мережі, яку хочете контролювати.
+  Проста газова помпа або клапан можуть розділити [трубопровідні мережі](PipeNetworks), через що датчик показуватиме дані зовсім іншої мережі.
 

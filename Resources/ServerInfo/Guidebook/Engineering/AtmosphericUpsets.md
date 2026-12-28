@@ -1,17 +1,17 @@
-﻿  # Atmospheric Upsets
-  Atmospheric upsets are deviations from the normal atmospheric conditions that should be maintained on the station.
+﻿  # Атмосферні аварії
+  Атмосферні аварії — це відхилення від нормальних умов, які потрібно підтримувати на станції.
 
-  These upsets can be caused by a variety of factors, such as [fires](Fires), [spacing](Spacing), or other events that can quickly spread throughout the station and make the atmosphere uninhabitable for the crew.
+  Їх можуть спричинити різні чинники, як-от [пожежі](Fires), [розгерметизація](Spacing) та інші події, що швидко поширюються станцією й роблять атмосферу непридатною для екіпажу.
 
-  For reference, the normal atmospheric conditions on the station are 101.3 kPa of pressure and 293.15 K (20°C) of temperature.
-  The standard station mix is also 78% nitrogen, 22% oxygen.
+  Для довідки: нормальний тиск на станції — 101.3 kPa, а температура — 293.15 K (20°C).
+  Стандартна суміш станції містить 78% азоту та 22% кисню.
 
-  ## Damage Control
-  For all atmospheric emergencies, it's important to act quickly to prevent the spread of dangerous conditions, and to contain the spread as much as possible.
+  ## Ліквідація наслідків
+  Під час будь-якої атмосферної аварії важливо діяти швидко: не допустити поширення небезпечних умов і за можливості локалізувати їх.
 
-  Opening [firelocks](FireAndGasControl) to the exposed area will often lead to you having to fix *two* problems instead of one.
+  Відкривши [протипожежні шлюзи](FireAndGasControl) до розгерметизованої зони, ви ризикуєте отримати *дві* проблеми замість однієї.
 
-  Be sure to use your [holofan projector](AtmosTools) to prevent the spread of dangerous conditions between [firelock buffers](FireAndGasControl).
+  Використовуйте [проєктор голофану](AtmosTools), щоб небезпечні умови не поширювалися між [відсіками протипожежних шлюзів](FireAndGasControl).
 
   <Box>
     <GuideEntityEmbed Entity="HolofanProjector"/>

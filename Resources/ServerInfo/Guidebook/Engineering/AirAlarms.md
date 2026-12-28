@@ -1,63 +1,63 @@
-﻿  # Air Alarms
-  The Air Alarm is a device that enables central monitoring and control over all relevant Atmos devices linked to it.
+﻿  # Повітряні сигналізації
+  Повітряна сигналізація дає змогу централізовано контролювати всі під’єднані до неї пристрої атмосферики й керувати ними.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm"/>
   </Box>
 
-  Using the Air Alarm, Atmos can quickly and efficiently manage the atmosphere in a given area.
+  За допомогою повітряної сигналізації атмосферний відділ може швидко й ефективно керувати атмосферою в певній зоні.
 
-  A room will often have an Air Alarm mounted on the wall, for quick control over multiple devices in that room.
+  Зазвичай у приміщенні на стіні встановлено повітряну сигналізацію для швидкого керування кількома пристроями.
 
-  You can see how to link devices in the [Link](Networking) guide.
+  Про з’єднання пристроїв читайте в довідці [«З’єднання»](Networking).
 
-  ## User Interface
-  Interacting with an Air Alarm will bring up a menu with 3 sections:
-  - Top: The current status of the air alarm. This includes the current pressure and temperature of the area the air alarm is monitoring.
-  - Middle: Lists of linked [Air Vents](AirVent) and [Air Scrubbers](AirScrubber), as well as all sensors reporting back to the air alarm.
-  - Bottom: Buttons to control air alarm operating modes, as well as the ability to toggle the automatic changing of modes.
+  ## Інтерфейс
+  Після взаємодії з повітряною сигналізацією відкриється меню з трьома розділами:
+  - Верхній: поточний стан сигналізації, а також тиск і температура контрольованої зони.
+  - Середній: списки під’єднаних [вентиляційних отворів](AirVent), [скруберів](AirScrubber) і всіх датчиків, що передають дані сигналізації.
+  - Нижній: кнопки керування режимами сигналізації та перемикання автоматичної зміни режимів.
 
-  ## Alarm Status
-  Air alarms quickly communicate the status of the area they are monitoring through the color of the light on the device:
-  - [color=green]Normal[/color]: The area is safe to breathe in.
-  - [color=yellow]Warning[/color]: The area is starting to deviate from the desired atmosphere, and is becoming unsafe.
-  - [color=red]Danger[/color]: The area is no longer safe, internals and/or hardsuits are required.
+  ## Стан сигналізації
+  Сигналізація швидко повідомляє про стан контрольованої зони кольором індикатора:
+  - [color=green]Норма[/color]: у зоні можна безпечно дихати.
+  - [color=yellow]Попередження[/color]: атмосфера починає відхилятися від норми й стає небезпечною.
+  - [color=red]Небезпека[/color]: зона більше не безпечна; потрібні дихальний апарат та/або скафандр.
 
-  Air alarms will automatically drop (close) linked [firelocks](FireAndGasControl) when the [color=Red]Danger[/color] status is reached.
-  These [firelocks](FireAndGasControl) will automatically raise (open) when the status returns to [color=green]Normal[/color].
+  Коли стан досягає [color=Red]Небезпека[/color], повітряна сигналізація автоматично опускає (зачиняє) під’єднані [протипожежні шлюзи](FireAndGasControl).
+  Коли стан повертається до [color=green]Норми[/color], ці [протипожежні шлюзи](FireAndGasControl) автоматично піднімаються (відчиняються).
 
-  Air alarms have [signal](Networking) outputs for each of the three statuses, which can be used to trigger other [signal](Networking) devices when the status changes.
+  Повітряні сигналізації мають [сигнальні](Networking) виходи для кожного з трьох станів. Їх можна використовувати для активації інших [сигнальних](Networking) пристроїв під час зміни стану.
 
-  ## Sensors
-  All [Air Vents](AirVent) and [Air Scrubbers](AirScrubber) have a built-in sensor, which reports back to the air alarm.
-  These sensors can be adjusted in the **Sensors** tab of the air alarm menu.
+  ## Датчики
+  Усі [вентиляційні отвори](AirVent) і [скрубери](AirScrubber) мають вбудований датчик, який передає дані сигналізації.
+  Налаштуйте ці датчики на вкладці **«Датчики»** в меню повітряної сигналізації.
 
-  An air alarm's status is directly determined by the thresholds on each sensor.
-  If a sensor reports a pressure, temperature, or gas composition outside the set thresholds, the air alarm will change its status accordingly.
+  Стан сигналізації визначається порогами кожного датчика.
+  Якщо датчик зафіксує тиск, температуру чи склад газу за межами заданих порогів, сигналізація відповідно змінить стан.
 
-  These thresholds can be adjusted and disabled as needed.
-  For example, if you are monitoring a room that naturally has a low temperature (such as a freezer) or a high temperature (such as a burn chamber), you can adjust the temperature thresholds to match the expected values.
+  Пороги можна змінювати або вимикати за потреби.
+  Наприклад, у приміщенні з природно низькою (морозильник) або високою (камера згоряння) температурою можна відповідно налаштувати температурні пороги.
 
-  An air sensor can also be constructed and [linked](Networking) to an air alarm.
+  Можна також побудувати повітряний датчик і [з’єднати](Networking) його з сигналізацією.
 
   <Box>
     <GuideEntityEmbed Entity="AirSensor"/>
   </Box>
 
-  This is useful for monitoring areas that you don't have an air vent or scrubber in already.
+  Це корисно для контролю зон, де ще немає вентиляційного отвору чи скруберу.
 
-  ## Operating Modes
-  To control connected devices quickly, air alarms feature operating modes, which quickly changes the behavior of all linked devices to achieve a desired effect.
-  - None: Disables all devices linked to the air alarm.
-  - Filtering: [Air Vents](AirVent) will be enabled with their external bound set to standard atmospheric pressure. [Air Scrubbers](AirScrubber) will be enabled and scrub all waste gasses normally.
-  - Filtering (Wide): Same as Filtering, but all linked [Air Scrubbers](AirScrubber) will enable their WideNet mode.
-  - Fill: [Air Vents](AirVent) will be enabled with their external bound set to max pressure, [color=orange][protodata="GasVentPump" comp="GasVentPump" member="MaxPressure"/] kPa[/color]. [Air Scrubbers](AirScrubber) will be disabled.
-  - Panic: [Air Vents](AirVent) will be disabled, and [Air Scrubbers](AirScrubber) will be set to siphon mode.
+  ## Режими роботи
+  Для швидкого керування під’єднаними пристроями є режими роботи, які змінюють поведінку всіх з’єднаних пристроїв для досягнення потрібного результату.
+  - Немає: вимикає всі під’єднані до сигналізації пристрої.
+  - Фільтрація: [вентиляційні отвори](AirVent) працюють зі стандартною зовнішньою межею тиску. [Скрубери](AirScrubber) працюють у звичайному режимі й видаляють відпрацьовані гази.
+  - Фільтрація (широка): як режим «Фільтрація», але всі під’єднані [скрубери](AirScrubber) вмикають режим «Широка зона».
+  - Заповнення: [вентиляційні отвори](AirVent) працюють із максимальною зовнішньою межею тиску [color=orange][protodata="GasVentPump" comp="GasVentPump" member="MaxPressure"/] кПа[/color]. [Скрубери](AirScrubber) вимикаються.
+  - Паніка: [вентиляційні отвори](AirVent) вимикаються, а [скрубери](AirScrubber) переходять у режим відкачування.
 
-  Air alarms will automatically switch between the Filtering and Filtering (Wide) modes based on the current status of the area they are monitoring.
-  - If the area reaches [color=red]Danger[/color] status or above, the air alarm will switch to Filtering (Wide) mode.
-  - If the area reaches [color=green]Normal[/color] or [color=yellow]Warning[/color] status, the air alarm will switch to Filtering mode.
+  Повітряна сигналізація автоматично перемикається між режимами «Фільтрація» та «Фільтрація (широка)» відповідно до стану контрольованої зони.
+  - Якщо зона досягає стану [color=red]Небезпека[/color] або гіршого, сигналізація вмикає режим «Фільтрація (широка)».
+  - Якщо зона має стан [color=green]Норма[/color] або [color=yellow]Попередження[/color], сигналізація вмикає режим «Фільтрація».
 
-  This behavior can be disabled by toggling the "Auto" box in the bottom section of the air alarm menu.
+  Автоматичне перемикання можна вимкнути прапорцем «Авто» внизу меню сигналізації.
 
-  Relevant tips on how to fix [spacing](Spacing) and [fires](Fires) can be found in the relevant guides.
+  Поради з усунення [розгерметизації](Spacing) та [пожеж](Fires) наведено у відповідних довідках.

@@ -1,62 +1,62 @@
-﻿  # Air Vent
-  The air vent is a standard vent, found in all rooms that you want to pressurize with a breathable atmosphere.
-  Its primary job is to transfer gasses into the atmosphere it's exposed to until it reaches a set pressure.
+﻿  # Вентиляційний отвір
+  Вентиляційний отвір — стандартний пристрій у приміщеннях, де потрібно створити тиск і подати повітря, придатне для дихання.
+  Він подає газ у відкриту атмосферу до заданого тиску.
 
   <Box>
     <GuideEntityEmbed Entity="GasVentPump"/>
   </Box>
 
-  The air vent requires [power](Power) through a nearby [LV cable](VoltageNetworks) to function.
+  Для роботи вентиляційному отвору потрібне [живлення](Power) від сусіднього [кабелю низької напруги](VoltageNetworks).
 
-  The air vent can be welded with any welding tool to stop it from functioning.
+  Вентиляційний отвір можна вимкнути, заваривши його будь-яким зварювальним інструментом.
 
-  ## Default Operation
-  The default behavior of an air vent is to simply output gas to the exposed atmosphere at a pressure of [color=orange][protodata="GasVentPump" comp="GasVentPump" member="DefaultExternalBound"/] kPa[/color].
+  ## Робота за замовчуванням
+  За замовчуванням вентиляційний отвір подає газ у відкриту атмосферу до тиску [color=orange][protodata="GasVentPump" comp="GasVentPump" member="DefaultExternalBound"/] кПа[/color].
 
-  The speed of the air vent scales with the difference between twice the connected [pipenet's](PipeNetworks) pressure and the pressure of the exposed atmosphere.
-  To put it in a word equation:
+  Швидкість вентиляційного отвору залежить від різниці між подвійним тиском у під’єднаній [трубопровідній мережі](PipeNetworks) та тиском відкритої атмосфери.
+  У вигляді формули:
   <Box>
-    *Speed = 2 × Pipenet Pressure - Exposed Atmosphere Pressure*
+    *Швидкість = 2 × тиск у мережі − тиск відкритої атмосфери*
   </Box>
 
-  For example, this means that an air vent will be unable to pump to 101.3 kPa if the gas inside the vent goes below half that.
+  Наприклад, вентиляційний отвір не зможе створити тиск 101.3 кПа, якщо тиск газу в ньому впаде нижче половини цього значення.
 
-  ## Pressure Lockout
-  Air vents will enter [color=red]pressure lockout[/color] when the pressure of the atmosphere it's exposed to is below [color=orange][protodata="GasVentPump" comp="GasVentPump" member="UnderPressureLockoutThreshold"/] kPa[/color].
-  This is to prevent wasting useful gasses to space if a room is not sealed.
-  The lights on the air vent will turn [color=yellow]yellow[/color] to highlight this change.
+  ## Блокування за тиском
+  Вентиляційний отвір переходить у стан [color=red]блокування за тиском[/color], якщо тиск відкритої атмосфери нижчий за [color=orange][protodata="GasVentPump" comp="GasVentPump" member="UnderPressureLockoutThreshold"/] кПа[/color].
+  Це не дає марно втрачати газ у космос, якщо приміщення негерметичне.
+  Індикатори вентиляційного отвору засвітяться [color=yellow]жовтим[/color].
 
-  This can be [color=green]overridden[/color] by right-clicking on the vent and selecting 'Release pressure lock out', or setting the mode to Fill on a connected [air alarm](AirAlarms).
+  Це можна [color=green]скасувати[/color], клацнувши отвором правою кнопкою й вибравши «Зняти блокування за тиском», або перемкнувши під’єднану [повітряну сигналізацію](AirAlarms) у режим заповнення.
 
-  It is important to note that air vents in [color=red]pressure lockout[/color] still very slowly leak out gas.
-  The amount of gas they leak out is relative to the current pressure of the pipenet they're connected to.
+  Зауважте, що вентиляційні отвори в стані [color=red]блокування за тиском[/color] усе одно дуже повільно випускають газ.
+  Обсяг витоку залежить від поточного тиску в під’єднаній трубопровідній мережі.
 
-  ## Configuration Options
-  When [linked](Networking) to an [air alarm](AirAlarms), air vents gain more functionality.
+  ## Параметри
+  Після [з’єднання](Networking) з [повітряною сигналізацією](AirAlarms) вентиляційний отвір отримує додаткові функції.
 
-  Air vents have two "vent direction" options: Releasing and Siphoning.
-  - Releasing simply releases gasses into the atmosphere from the connected pipenet.
-  - Siphoning sucks the air out of the atmosphere and into the connected pipenet. The lights on the air vent will turn [color=red]red[/color] to highlight this change.
+  Вентиляційний отвір має два режими: випуск і відкачування.
+  - Випуск подає газ із під’єднаної трубопровідної мережі в атмосферу.
+  - Відкачування забирає повітря з атмосфери в під’єднану мережу. Індикатори вентиляційного отвору засвітяться [color=red]червоним[/color].
 
-  ## Pressure Bounds
-  Air vents have a pressure bound system, which controls the pressure at which an air vent will pressurize an atmosphere, or draw from a connected pipenet. These limits are taken into account in both releasing and siphoning modes.
+  ## Межі тиску
+  Система меж тиску визначає, до якого тиску вентиляційний отвір наповнює атмосферу або забирає газ із під’єднаної мережі. Межі діють в обох режимах.
 
-  The "PressureBound" setting has four options:
-  - ExternalBound makes the air vent respect the pressure limits defined in the External bound entry.
-  - InternalBound makes the air vent respect the pressure limits defined in the Internal bound entry.
-  - Both makes the air vent respect the pressure limits defined in both the External and Internal bound entries.
-  - NoBound makes the air vent respect no limit.
+  Параметр «Межа тиску» має чотири значення:
+  - Зовнішня межа змушує отвір дотримуватися значення зовнішньої межі.
+  - Внутрішня межа змушує отвір дотримуватися значення внутрішньої межі.
+  - Обидві змушує отвір дотримуватися значень зовнішньої та внутрішньої меж.
+  - Без меж вимикає обмеження тиску.
 
-  When the vent is in releasing mode:
-  - If the External bound pressure is set to 101.3 kPa, the air vent will not pressurize the atmosphere above 101.3 kPa.
-  - If the Internal bound pressure is set to 50 kPa, the air vent will not draw gas from the connected pipe if its pressure is below 50 kPa.
+  У режимі випуску:
+  - Якщо зовнішню межу задано як 101.3 кПа, отвір не підніме тиск атмосфери вище 101.3 кПа.
+  - Якщо внутрішню межу задано як 50 кПа, отвір не забиратиме газ із труби, якщо тиск у ній нижчий за 50 кПа.
 
-  When the vent is in siphoning mode:
-  - If the External bound pressure is set to 101.3 kPa, the air vent will siphon gasses until the atmosphere reaches 101.3 kPa.
-  - If the Internal bound pressure is set to 50 kPa, the air vent will not push gasses into the pipenet if its pressure is above 50 kPa.
+  У режимі відкачування:
+  - Якщо зовнішню межу задано як 101.3 кПа, отвір відкачуватиме газ, доки тиск атмосфери не впаде до 101.3 кПа.
+  - Якщо внутрішню межу задано як 50 кПа, отвір не подаватиме газ у мережу, якщо тиск у ній перевищує 50 кПа.
 
-  If you're still confused about PressureBounds, here's a simple way to think about it:
-  - You can think of the External bound as the upper limit for the exposed atmosphere. "I will not pressurize the exposed atmosphere past this pressure, or draw from the atmosphere below this pressure."
-  - You can think of the Internal bound as the lower limit for the connected pipenet. "I will not draw from my source below this pressure, or push air into the pipenet above this pressure."
-  - The "Pressure bound" settings simply define which limits to respect or ignore.
+  Якщо межі тиску досі незрозумілі, ось просте пояснення:
+  - Зовнішня межа — це межа тиску відкритої атмосфери: «Я не підніматиму тиск вище цього значення й не відкачуватиму газ нижче нього».
+  - Внутрішня межа — це межа тиску під’єднаної мережі: «Я не забиратиму газ із джерела нижче цього тиску й не подаватиму його в мережу вище цього тиску».
+  - Параметр «Межі тиску» визначає, які обмеження враховувати.
 
