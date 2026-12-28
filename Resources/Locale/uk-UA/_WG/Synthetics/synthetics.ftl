@@ -1,19 +1,19 @@
 # Synthetics: shared strings. Each system keeps its own file beside this one.
-wg-synthetics-not-synthetic = Only a synthetic chassis has one of those.
+wg-synthetics-not-synthetic = Такий компонент є лише в синтетичному шасі.
 
 # The radiation collector (WGRadCollectorSystem).
-wg-rad-collector-saturated = Radiation collector full. Radiation is reaching your core.
-wg-rad-collector-burnt-out = Radiation collector burnt out. Radiation is corrupting your core.
-wg-rad-collector-missing = No radiation collector. Radiation is corrupting your core.
-wg-rad-collector-examine-charge = Charge: [color=yellow]{ $percent }%[/color] of capacity.
-wg-rad-collector-examine-integrity = Integrity: [color=yellow]{ $percent }%[/color]. A welder restores it; at zero it burns out.
-wg-rad-collector-examine-venting = It is venting its charge.
-wg-rad-collector-weld-full = It is already at full integrity.
-wg-rad-collector-welded = You weld the collector. Integrity { $percent }%.
-wg-synthetic-line-rad-saturated = RAD COLLECTOR FULL
-wg-synthetic-advice-rad-saturated = PULL COLLECTOR TO VENT
-wg-synthetic-line-rad-missing = NO RAD COLLECTOR: CORE EXPOSED
-wg-synthetic-advice-rad-missing = FIT A RADIATION COLLECTOR
+wg-rad-collector-saturated = Радіаційний колектор заповнений. Випромінювання досягає вашого ядра.
+wg-rad-collector-burnt-out = Радіаційний колектор згорів. Випромінювання пошкоджує ваше ядро.
+wg-rad-collector-missing = Радіаційного колектора немає. Випромінювання пошкоджує ваше ядро.
+wg-rad-collector-examine-charge = Заряд: [color=yellow]{ $percent }%[/color] від повної ємності.
+wg-rad-collector-examine-integrity = Цілісність: [color=yellow]{ $percent }%[/color]. Її можна відновити зварювальним апаратом. За нульової цілісності колектор згорить.
+wg-rad-collector-examine-venting = Колектор скидає заряд.
+wg-rad-collector-weld-full = Цілісність колектора вже відновлено повністю.
+wg-rad-collector-welded = Ви заварюєте пошкодження колектора. Цілісність: { $percent }%.
+wg-synthetic-line-rad-saturated = РАДІАЦІЙНИЙ КОЛЕКТОР ЗАПОВНЕНО
+wg-synthetic-advice-rad-saturated = ВИЙМІТЬ КОЛЕКТОР, ЩОБ СКИНУТИ ЗАРЯД
+wg-synthetic-line-rad-missing = КОЛЕКТОРА НЕМАЄ: ЯДРО ПІД ОПРОМІНЕННЯМ
+wg-synthetic-advice-rad-missing = ВСТАНОВІТЬ РАДІАЦІЙНИЙ КОЛЕКТОР
 
 metabolism-group-wg-contaminant = Contaminant
 wg-synth-contaminant-1 = Your coolant lines feel thick and sluggish.

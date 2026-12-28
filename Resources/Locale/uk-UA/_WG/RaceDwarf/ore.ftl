@@ -1,15 +1,15 @@
-wg-dwarf-knock-verb = Sound the Rock
-wg-dwarf-knock-verb-message = Knock on it and listen for a vein farther off than you can see.
-wg-dwarf-knock-wait = Your ears still ring from the last knock.
-wg-dwarf-knock-hand = Knock with a pickaxe or your bare knuckles.
-wg-dwarf-knock-nothing = The rock tells you nothing.
-wg-dwarf-knock-found = { $sound }, { $distance } to the { $direction }.
-wg-dwarf-knock-near = not far
-wg-dwarf-knock-off = some way off
-wg-dwarf-knock-far = far off
+wg-dwarf-knock-verb = Простукати породу
+wg-dwarf-knock-verb-message = Постукайте по каменю й прислухайтеся. Жилу можна почути далі, ніж побачити.
+wg-dwarf-knock-wait = Після попереднього удару ще дзвенить у вухах.
+wg-dwarf-knock-hand = Постукайте кайлом або голими кісточками пальців.
+wg-dwarf-knock-nothing = Камінь нічого не виказує.
+wg-dwarf-knock-found = { $sound }. Відстань: { $distance }. Напрямок: { $direction }.
+wg-dwarf-knock-near = поблизу
+wg-dwarf-knock-off = на певній відстані
+wg-dwarf-knock-far = далеко
 
 # The start of wg-dwarf-knock-found.
-wg-dwarf-ring-soft-metal = A soft, warm ring, like gold or copper
-wg-dwarf-ring-hard-metal = A hard ring, like iron
-wg-dwarf-ring-crystal = A high, clear note, like crystal
-wg-dwarf-ring-dull = A dull thud, like coal
+wg-dwarf-ring-soft-metal = М’який теплий дзвін, наче від золота чи міді
+wg-dwarf-ring-hard-metal = Твердий дзвін, наче від заліза
+wg-dwarf-ring-crystal = Висока чиста нота, наче від кристала
+wg-dwarf-ring-dull = Глухий стукіт, наче від вугілля

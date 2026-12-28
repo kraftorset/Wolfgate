@@ -1,16 +1,20 @@
-wg-dwarf-mark-verb = Strike Your Mark
-wg-dwarf-mark-verb-message = Weld your name, { $name }, into your own work. It can't be changed or taken off.
-wg-dwarf-mark-unlit = You need a lit welder in your hand.
-wg-dwarf-mark-hidden = Your mark is your real name, and nobody here can see that it's yours.
-wg-dwarf-mark-done = Your mark is on it for good.
-wg-dwarf-mark-examine = It bears the maker's mark of [color=#d9a25b]{ $name }[/color].
-wg-dwarf-mark-age-new = You can tell it was made just now.
-wg-dwarf-mark-age-minutes = You can tell it was made { $count ->
-        [one] a minute
-       *[other] { $count } minutes
-    } ago.
-wg-dwarf-mark-age-hours = You can tell it was made { $count ->
-        [one] an hour
-       *[other] { $count } hours
-    } ago.
-wg-dwarf-mark-age-days = You can tell it was made { $count } days ago.
+wg-dwarf-mark-verb = Поставити клеймо
+wg-dwarf-mark-verb-message = Випаліть на власному виробі своє ім’я, { $name }. Змінити або стерти клеймо неможливо.
+wg-dwarf-mark-unlit = Візьміть увімкнений зварювальний апарат у руку.
+wg-dwarf-mark-hidden = Ваше клеймо містить справжнє ім’я. Тут ніхто не впізнає його як ваше.
+wg-dwarf-mark-done = Ваше клеймо залишиться на виробі назавжди.
+wg-dwarf-mark-examine = На виробі клеймо майстра: [color=#d9a25b]{ $name }[/color].
+wg-dwarf-mark-age-new = Видно, що виріб зробили щойно.
+wg-dwarf-mark-age-minutes = Виріб зроблено { $count ->
+        [one] { $count } хвилину
+        [few] { $count } хвилини
+        [many] { $count } хвилин
+       *[other] { $count } хвилини
+    } тому.
+wg-dwarf-mark-age-hours = Виріб зроблено { $count ->
+        [one] { $count } годину
+        [few] { $count } години
+        [many] { $count } годин
+       *[other] { $count } години
+    } тому.
+wg-dwarf-mark-age-days = Виріб зроблено { $count } дн. тому.

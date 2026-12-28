@@ -1,45 +1,45 @@
-rmc-barricade-examine-barbed = There is a length of wire strewn across the top of this barricade.
+rmc-barricade-examine-barbed = По верху барикади протягнуто дріт.
 
-rmc-barricade-damaged-1 = [color=lightgreen]It appears to be in good shape.[/color]
-rmc-barricade-damaged-2 = [color=yellow]It's slightly damaged, but still very functional.[/color]
-rmc-barricade-damaged-3 = [color=orange]It's quite beat up, but it's holding together.[/color]
-rmc-barricade-damaged-4 = [color=red]It's crumbling apart, just a few more blows will tear it apart.[/color]
+rmc-barricade-damaged-1 = [color=lightgreen]Барикада в доброму стані.[/color]
+rmc-barricade-damaged-2 = [color=yellow]Барикада трохи пошкоджена, але придатна до використання.[/color]
+rmc-barricade-damaged-3 = [color=orange]Барикада добряче побита, але ще тримається.[/color]
+rmc-barricade-damaged-4 = [color=red]Барикада розвалюється. Ще кілька ударів, і вона впаде.[/color]
 
-rmc-folding-barricade-link-set = You set up {THE($barricade)} for linking.
-rmc-folding-barricade-link-removed = You remove the linking from {THE($barricade)}.
-rmc-folding-barricade-link-no-points = {CAPITALIZE(THE($barricade))} has no linking points.
-rmc-folding-barricade-stack-examine-deploy = [color=green]Use[/color] it in hand to deploy it where you stand, facing the way you face.
-rmc-folding-barricade-stack-examine-damaged = [color=yellow]It appears to be damaged. Weld it to repair it.[/color]
-rmc-folding-barricade-deployed-examine = [color=green]Drag[/color] it onto yourself, or use a crowbar, to collapse it.
-rmc-folding-barricade-collapse-verb = Collapse
-rmc-folding-barricade-deploy-start = You begin deploying {THE($barricade)}.
-rmc-folding-barricade-deploy-start-others = {CAPITALIZE(THE($user))} begins deploying {THE($barricade)}.
-rmc-folding-barricade-deploy-finish = You deploy {THE($barricade)}.
-rmc-folding-barricade-collapse-start = You begin collapsing {THE($barricade)}.
-rmc-folding-barricade-collapse-start-others = {CAPITALIZE(THE($user))} begins collapsing {THE($barricade)}.
-rmc-folding-barricade-collapse-finish = You collapse {THE($barricade)}.
+rmc-folding-barricade-link-set = Ви готуєте «{THE($barricade)}» до з’єднання.
+rmc-folding-barricade-link-removed = Ви роз’єднуєте «{THE($barricade)}».
+rmc-folding-barricade-link-no-points = «{CAPITALIZE(THE($barricade))}» не має точок з’єднання.
+rmc-folding-barricade-stack-examine-deploy = [color=green]Застосуйте[/color] барикаду в руці, щоб розкласти її на місці й повернути в бік, куди ви дивитеся.
+rmc-folding-barricade-stack-examine-damaged = [color=yellow]Барикада пошкоджена. Полагодьте її зварюванням.[/color]
+rmc-folding-barricade-deployed-examine = [color=green]Перетягніть[/color] барикаду на себе або застосуйте ломик, щоб скласти її.
+rmc-folding-barricade-collapse-verb = Скласти
+rmc-folding-barricade-deploy-start = Ви починаєте розкладати «{THE($barricade)}».
+rmc-folding-barricade-deploy-start-others = {CAPITALIZE(THE($user))} починає розкладати «{THE($barricade)}».
+rmc-folding-barricade-deploy-finish = Ви розкладаєте «{THE($barricade)}».
+rmc-folding-barricade-collapse-start = Ви починаєте складати «{THE($barricade)}».
+rmc-folding-barricade-collapse-start-others = {CAPITALIZE(THE($user))} починає складати «{THE($barricade)}».
+rmc-folding-barricade-collapse-finish = Ви складаєте «{THE($barricade)}».
 
-rmc-repairable-not-damaged = {CAPITALIZE(THE($target))} is not damaged.
-rmc-repairable-finish-self = You repair {THE($target)}.
+rmc-repairable-not-damaged = «{CAPITALIZE(THE($target))}» без пошкоджень.
+rmc-repairable-finish-self = Ви лагодите «{THE($target)}».
 
-rmc-construction-not-barricade-clear = There is already a barricade facing that way here.
-rmc-construction-not-proper-surface = You can't put a barricade here.
-rmc-construction-require-anchored = {CAPITALIZE(THE($ent))} has to be anchored first.
-rmc-construction-no-metal = You don't have enough material to upgrade {THE($ent)}.
-rmc-construction-downgrade = You remove the upgrade from {THE($ent)}.
-rmc-construction-upgrade-explosive = You reinforce the barricade with composite plating.
-rmc-construction-upgrade-burn = You coat the barricade with biohazard plating.
-rmc-construction-upgrade-brute = You reinforce the barricade with extra plating.
+rmc-construction-not-barricade-clear = Тут уже є барикада, повернута в цей бік.
+rmc-construction-not-proper-surface = Тут не можна поставити барикаду.
+rmc-construction-require-anchored = Спершу закріпіть «{CAPITALIZE(THE($ent))}».
+rmc-construction-no-metal = Бракує матеріалів, щоб посилити «{THE($ent)}».
+rmc-construction-downgrade = Ви знімаєте посилення з «{THE($ent)}».
+rmc-construction-upgrade-explosive = Ви посилюєте барикаду композитною обшивкою.
+rmc-construction-upgrade-burn = Ви вкриваєте барикаду протибіологічною обшивкою.
+rmc-construction-upgrade-brute = Ви посилюєте барикаду додатковою обшивкою.
 
-barbed-wire-slot-insert-full = The barricade already has barbed wire on it!
-barbed-wire-slot-insert-success = You wire the barricade with barbed wire.
-barbed-wire-damage = The barbed wire slices into your skin!
-barbed-wire-slot-wiring = You begin wiring the barricade with barbed wire...
-barbed-wire-cutting-action-begin = You begin cutting the barbed wire...
-barbed-wire-cutting-action-finish = You remove the barbed wire.
-barbed-wire-cant-climb = You can't climb over the barbed wire.
+barbed-wire-slot-insert-full = На барикаді вже є колючий дріт!
+barbed-wire-slot-insert-success = Ви обтягуєте барикаду колючим дротом.
+barbed-wire-damage = Колючий дріт розтинає вашу шкіру!
+barbed-wire-slot-wiring = Ви починаєте натягувати колючий дріт на барикаду…
+barbed-wire-cutting-action-begin = Ви починаєте перерізати колючий дріт…
+barbed-wire-cutting-action-finish = Ви знімаєте колючий дріт.
+barbed-wire-cant-climb = Ви не можете перелізти через колючий дріт.
 
-cm-entrenching-start-digging = You start digging.
-cm-entrenching-begin-filling = You begin filling the sandbags.
-cm-entrenching-stop-digging = You stop digging.
-cm-entrenching-dismantle = You start taking the sandbags apart.
+cm-entrenching-start-digging = Ви починаєте копати.
+cm-entrenching-begin-filling = Ви починаєте наповнювати мішки піском.
+cm-entrenching-stop-digging = Ви припиняєте копати.
+cm-entrenching-dismantle = Ви починаєте розбирати укріплення з мішків із піском.

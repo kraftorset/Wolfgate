@@ -21,7 +21,7 @@ wg-chassis-ui-state-isolated = ІЗОЛЬОВАНО
 wg-chassis-ui-state-loose = НЕЗАКРІПЛЕНО
 wg-chassis-ui-state-offline = ОФЛАЙН
 wg-chassis-ui-state-unpowered = БЕЗ ЖИВЛЕННЯ
-wg-chassis-ui-state-ok = OK
+wg-chassis-ui-state-ok = НОРМА
 
 wg-chassis-ui-none = --
 wg-chassis-ui-empty = ПОРОЖНЬО
@@ -85,7 +85,7 @@ wg-chassis-ui-tip-state-detached = Кінцівка знята з шасі. Кл
 
 wg-chassis-ui-tip-load = Біль, який датчики пошкоджень цієї частини передають на шасі, як частка від того, що його перевантажує. Полагодьте рани або ізолюйте частину, щоб заглушити її.
 wg-chassis-ui-tip-faults-none = Несправностей не зафіксовано.
-wg-chassis-ui-tip-fault = { $fault } - { $advice }
+wg-chassis-ui-tip-fault = { $fault } — { $advice }
 
 wg-chassis-ui-tip-band-normal = Працює в межах норми.
 wg-chassis-ui-tip-band-impaired = Зношена або пошкоджена і працює погано. Полагодьте до відмови.

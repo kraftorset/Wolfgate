@@ -27,7 +27,7 @@ lathe-menu-queue-missing-material = { $amount ->
     *[other] {NATURALFIXED($amount, 2)} {MAKEPLURAL($unit)} {$material}
 }
 lathe-menu-queue-missing-entity = {$amount} × {$material}
-lathe-menu-queue-missing-reagent = {NATURALFIXED($amount, 2)}u {$material}
+lathe-menu-queue-missing-reagent = {NATURALFIXED($amount, 2)} од. {$material}
 
 lathe-menu-recipe-ready = Готово до запуску
 lathe-menu-recipe-missing = Поставте в чергу і чекайте ресурсів

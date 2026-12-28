@@ -1,24 +1,24 @@
-rope-name-generic = rope
-rope-name-debug = rope
+rope-name-generic = мотузка
+rope-name-debug = мотузка
 
-rope-examine-empty = Nothing is tied here.
-rope-examine-entry = Tied: [color=#c8b280]{ $rope }[/color], { $length } m, { $strain }.
+rope-examine-empty = Тут нічого не прив’язано.
+rope-examine-entry = Прив’язано: [color=#c8b280]{ $rope }[/color], { $length } м. Стан: { $strain }.
 
-rope-strain-slack = slack
-rope-strain-taut = taut
-rope-strain-strained = straining
-rope-strain-critical = about to part
+rope-strain-slack = провисає
+rope-strain-taut = натягнута
+rope-strain-strained = сильно натягнута
+rope-strain-critical = ось-ось обірветься
 
-rope-verb-untie = Untie { $rope }
-rope-verb-take-in = Take in slack ({ $rope })
-rope-verb-pay-out = Pay out ({ $rope })
+rope-verb-untie = Відв’язати ({ $rope })
+rope-verb-take-in = Вибрати слабину ({ $rope })
+rope-verb-pay-out = Попустити ({ $rope })
 
-rope-popup-point-full = There is no room to tie anything else here.
-rope-popup-too-far = That is further away than this rope can reach.
-rope-popup-not-enough = There is not enough rope left on the coil.
-rope-popup-carry-start = You take the loose end off the coil.
-rope-popup-carry-cancel = You lose hold of the loose end.
-rope-popup-taut = The rope is pulled too tight to take in any slack.
-rope-popup-max-length = The rope is already at its full length.
-rope-popup-need-coil = You need a matching coil of rope in hand to pay out more.
-rope-popup-cut = You cut the rope.
+rope-popup-point-full = Тут більше нічого не прив’язати.
+rope-popup-too-far = Задалеко для цієї мотузки.
+rope-popup-not-enough = На котушці бракує мотузки.
+rope-popup-carry-start = Ви берете вільний кінець із котушки.
+rope-popup-carry-cancel = Ви випускаєте вільний кінець.
+rope-popup-taut = Мотузка надто натягнута. Слабини немає.
+rope-popup-max-length = Мотузку вже розмотано на всю довжину.
+rope-popup-need-coil = Щоб подовжити мотузку, тримайте в руці котушку з такою самою мотузкою.
+rope-popup-cut = Ви перерізаєте мотузку.

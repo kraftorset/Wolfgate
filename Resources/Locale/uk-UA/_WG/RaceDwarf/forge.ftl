@@ -1,20 +1,20 @@
-wg-dwarf-forge-category = Work the Forge
+wg-dwarf-forge-category = Кувати
 wg-dwarf-forge-verb = { $good } ({ $amount } { $metal })
-wg-dwarf-forge-steel = steel
-wg-dwarf-forge-silver = silver
+wg-dwarf-forge-steel = сталі
+wg-dwarf-forge-silver = срібла
 
-wg-dwarf-forge-start = Use the hammer on the forge when the metal glows brightest.
-wg-dwarf-forge-hit = A clean blow.
-wg-dwarf-forge-miss = Off the glow.
-wg-dwarf-forge-fine = A fine piece of work.
-wg-dwarf-forge-plain = It'll do.
-wg-dwarf-forge-botched = You botch the piece. Half the metal is ruined.
+wg-dwarf-forge-start = Ударте молотом по ковадлу, коли метал світиться найяскравіше.
+wg-dwarf-forge-hit = Влучний удар.
+wg-dwarf-forge-miss = Невчасний удар.
+wg-dwarf-forge-fine = Гарна робота.
+wg-dwarf-forge-plain = Зійде.
+wg-dwarf-forge-botched = Ви зіпсували виріб. Половину металу втрачено.
 
-wg-dwarf-forge-busy = One piece at a time.
-wg-dwarf-forge-far = Step up to the forge.
-wg-dwarf-forge-hammer = You need a hammer in hand.
-wg-dwarf-forge-metal = Hold { $amount } { $metal } in your other hand.
-wg-dwarf-forge-not-yours = That isn't your piece.
+wg-dwarf-forge-busy = Куйте по одному виробу за раз.
+wg-dwarf-forge-far = Підійдіть до ковадла.
+wg-dwarf-forge-hammer = Потрібен молот у руці.
+wg-dwarf-forge-metal = Тримайте в іншій руці { $amount } од. { $metal }.
+wg-dwarf-forge-not-yours = Цей виріб кує хтось інший.
 
-wg-dwarf-forge-examine-plain = It was hammered out by hand.
-wg-dwarf-forge-examine-fine = It was hammered out by hand, and it is [color=#d9a25b]fine work[/color].
+wg-dwarf-forge-examine-plain = Викувано вручну.
+wg-dwarf-forge-examine-fine = Викувано вручну. Це [color=#d9a25b]гарна робота[/color].

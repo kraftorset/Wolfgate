@@ -1,9 +1,9 @@
-ent-WGActionFarHowl = Long Howl
-    .desc = Stand still for two seconds and howl so that a whole ship hears it. Everyone in earshot learns which way you are. Other Canines get your name and can answer.
+ent-WGActionFarHowl = Довге виття
+    .desc = Стійте нерухомо дві секунди й завийте так, щоб почув увесь корабель. Ті, хто чує виття, дізнаються, з якого ви боку. Інші каніни також дізнаються ваше ім’я й зможуть відповісти.
 
-wg-canine-howl-ready = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "throw", "throws") } { POSS-ADJ($user) } head back.
-wg-canine-howl-heard = You hear a long howl { $where }.
-wg-canine-howl-heard-kin = { CAPITALIZE($name) } howls { $where }.
-wg-canine-howl-answered = { CAPITALIZE($name) } answers { $where }.
-wg-canine-howl-alert-name = A howl
-wg-canine-howl-alert-desc = One of your kind is howling. Click to howl back and let them know where you are.
+wg-canine-howl-ready = { CAPITALIZE(THE($user)) } { CONJUGATE-BASIC($user, "закидають", "закидає") } { POSS-ADJ($user) } голову.
+wg-canine-howl-heard = Ви чуєте довге виття { $where }.
+wg-canine-howl-heard-kin = { CAPITALIZE($name) } виє { $where }.
+wg-canine-howl-answered = { CAPITALIZE($name) } відповідає виттям { $where }.
+wg-canine-howl-alert-name = Виття
+wg-canine-howl-alert-desc = Один із ваших виє. Натисніть, щоб відповісти виттям і повідомити, де ви.

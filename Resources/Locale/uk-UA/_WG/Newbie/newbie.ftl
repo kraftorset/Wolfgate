@@ -1,14 +1,14 @@
-wg-newbie-examine = [color=lightgreen]{CAPITALIZE(SUBJECT($ent))} {CONJUGATE-BE($ent)} new around here.[/color]
+wg-newbie-examine = [color=lightgreen]{CAPITALIZE(SUBJECT($ent))} {CONJUGATE-BE($ent)} тут нещодавно.[/color]
 wg-newbie-ship-name = {$name} (L)
 wg-newbie-option-show-tag = Показувати мій тег новачка (приховування завершує захист нового гравця)
-guide-entry-wg-rule-conflict-six-new-players = Conflict Rule 6 - New Players
+guide-entry-wg-rule-conflict-six-new-players = Правило конфлікту 6 — Новачки
 
 wg-newbie-welcome-title = Ласкаво просимо до Wolfgate
 wg-newbie-welcome-text = Протягом ваших перших {$hours} годин табличка учня над головою та [bold](L)[/bold] після назви вашого корабля повідомляють іншим гравцям, що ви новачок.
 
     - Натисніть F1, щоб поставити запитання адміну через [bold]Ahelp[/bold].
     - Натисніть Numpad 0, щоб відкрити [bold]довідник[/bold] за професіями, кораблями та правилами.
-    - Conflict Rule 6 пояснює, як тег захищає вас і ваш екіпаж.
+    - Правило конфлікту 6 пояснює, як тег захищає вас і ваш екіпаж.
     - Приховування тегу в Параметрах > Додатково вимикає цей захист.
 wg-newbie-welcome-dont-show = Більше не показувати
 wg-newbie-welcome-rules = Прочитати правила для новачків

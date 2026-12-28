@@ -1,9 +1,9 @@
-reagent-name-wg-stone-ale-iron = iron stout
-reagent-desc-wg-stone-ale-iron = A black stout brewed from iron ore. It sits in a dwarf like a meal, and in anyone else like gravel.
-reagent-name-wg-stone-ale-silver = silver ale
-reagent-desc-wg-stone-ale-silver = A pale ale brewed from silver ore. It slowly clears poison out of a dwarf.
-reagent-name-wg-stone-ale-gold = gold ale
-reagent-desc-wg-stone-ale-gold = A golden ale brewed from gold ore. It dulls a dwarf's pain.
+reagent-name-wg-stone-ale-iron = залізний стаут
+reagent-desc-wg-stone-ale-iron = Чорний стаут із залізної руди. Дворфа насичує як страва, а всім іншим важить у шлунку, наче щебінь.
+reagent-name-wg-stone-ale-silver = срібний ель
+reagent-desc-wg-stone-ale-silver = Світлий ель зі срібної руди. Поступово виводить отруту з організму дворфа.
+reagent-name-wg-stone-ale-gold = золотий ель
+reagent-desc-wg-stone-ale-gold = Золотавий ель із золотої руди. Притуплює біль у дворфа.
 
-reagent-effect-guidebook-wg-stone-ale = Gives a hot drink's buff ({ $traits }) in the same slot as tea or coffee, and drunkenness for as long as it lasts.
-wg-stone-ale-grit = You spit out a mouthful of grit.
+reagent-effect-guidebook-wg-stone-ale = Дає ефект гарячого напою ({ $traits }) у тій самій комірці, що й чай або кава. Сп’яніння триває стільки ж, скільки діє ефект.
+wg-stone-ale-grit = Ви випльовуєте жменю піску.

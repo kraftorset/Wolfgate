@@ -1,17 +1,17 @@
-ent-WGActionShellKnock = Shell Knock
-    .desc = Rap out up to five words of Chittin on your shell. They carry 10 tiles, through walls, on the ship or the ground you stand on. Everyone there hears knocking and which way it comes from. Only those who understand Chittin hear words.
+ent-WGActionShellKnock = Постукати по панциру
+    .desc = Вистукайте на панцирі до п’яти слів хітинською. Стук чути крізь стіни на відстані до 10 клітинок на кораблі чи поверхні, де ви стоїте. Усі почують стук і його напрямок, а слова зрозуміють лише ті, хто знає хітинську.
 
-wg-chitinid-knock-title = Shell Knock
-wg-chitinid-knock-prompt = Up to { $words } words
-wg-chitinid-knock-long = That is too long to knock out. Keep it to { $words } short words.
-wg-chitinid-knock-nothing = You can't knock that out.
-wg-chitinid-knock-soon = Your knuckles need a moment.
-wg-chitinid-knock-language = You don't know the code.
-wg-chitinid-knock-air = Nothing carries the sound here.
+wg-chitinid-knock-title = Стук по панциру
+wg-chitinid-knock-prompt = До { $words } слів
+wg-chitinid-knock-long = Це надто довго, щоб вистукати. Укладіться в { $words } коротких слів.
+wg-chitinid-knock-nothing = Це не вдається вистукати.
+wg-chitinid-knock-soon = Дайте пальцям трохи відпочити.
+wg-chitinid-knock-language = Ви не знаєте цього коду.
+wg-chitinid-knock-air = Тут звук не поширюється.
 
-wg-chitinid-knock-seen = { CAPITALIZE(THE($user)) } raps out a rhythm.
-wg-chitinid-knock-self = You knock: "{ $words }"
-wg-chitinid-knock-words = Knocking { $where }: "{ $words }"
-wg-chitinid-knock-heard = You hear knocking { $where }.
-wg-chitinid-knock-where = to the { $direction }
-wg-chitinid-knock-where-here = right beside you
+wg-chitinid-knock-seen = { CAPITALIZE(THE($user)) } вистукує ритм.
+wg-chitinid-knock-self = Ви вистукуєте: «{ $words }»
+wg-chitinid-knock-words = Стук { $where }: «{ $words }»
+wg-chitinid-knock-heard = Ви чуєте стук { $where }.
+wg-chitinid-knock-where = зі сторони { $direction }
+wg-chitinid-knock-where-here = зовсім поруч
