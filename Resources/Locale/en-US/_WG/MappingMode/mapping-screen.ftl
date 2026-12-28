@@ -84,6 +84,11 @@ wg-mapping-screen-placement-mode = { $mode ->
     [PlaceNearby] Nearby
     [PlaceFree] Free placement
     [SnapgridCenter] Snap-grid centre
+    [AlignAtmosPipeLayers] Atmospheric pipe layer
+    [AlignPixel] Pixel grid
+    [AlignRCDConstruction] RCD construction
+    [SnapgridBorder] Snap-grid border
+    [WallmountLight] Wall-mounted light
     [WGAlignWorldTile] World tile
    *[other] {$mode}
 }

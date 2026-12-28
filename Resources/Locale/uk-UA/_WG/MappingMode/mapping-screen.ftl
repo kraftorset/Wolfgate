@@ -84,6 +84,11 @@ wg-mapping-screen-placement-mode = { $mode ->
     [PlaceNearby] Поблизу
     [PlaceFree] Вільне розміщення
     [SnapgridCenter] Центр сітки прив’язки
+    [AlignAtmosPipeLayers] Шар атмосферних труб
+    [AlignPixel] Піксельна сітка
+    [AlignRCDConstruction] Будівництво (RCD)
+    [SnapgridBorder] Край сітки прив’язки
+    [WallmountLight] Настінний світильник
     [WGAlignWorldTile] Плитка світу
    *[other] {$mode}
 }
