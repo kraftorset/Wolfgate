@@ -1,344 +1,344 @@
-marking-WGMeridianMarkingAkulaChest = Akula (Chest)
-marking-WGMeridianMarkingAkulaChest-akula_chest = Akula (Chest)
+marking-WGMeridianMarkingAkulaChest = Акула (груди)
+marking-WGMeridianMarkingAkulaChest-akula_chest = Акула (груди)
 
-marking-WGMeridianMarkingAkulaHighlightChest = Akula Highlight (Chest)
-marking-WGMeridianMarkingAkulaHighlightChest-akula_highlight_chest = Akula Highlight (Chest)
+marking-WGMeridianMarkingAkulaHighlightChest = Яскраві акценти акули (груди)
+marking-WGMeridianMarkingAkulaHighlightChest-akula_highlight_chest = Яскраві акценти акули (груди)
 
-marking-WGMeridianMarkingAkulaHighlightChestFeminine = Akula Highlight (Chest, Feminine)
-marking-WGMeridianMarkingAkulaHighlightChestFeminine-akula_highlight_chest_f = Akula Highlight (Chest, Feminine)
+marking-WGMeridianMarkingAkulaHighlightChestFeminine = Яскраві акценти акули (груди, жіночий варіант)
+marking-WGMeridianMarkingAkulaHighlightChestFeminine-akula_highlight_chest_f = Яскраві акценти акули (груди, жіночий варіант)
 
-marking-WGMeridianMarkingBackStripeChest = Back Stripe (Chest)
-marking-WGMeridianMarkingBackStripeChest-back_stripe_chest = Back Stripe (Chest)
+marking-WGMeridianMarkingBackStripeChest = Смуга на спині (груди)
+marking-WGMeridianMarkingBackStripeChest-back_stripe_chest = Смуга на спині (груди)
 
-marking-WGMeridianMarkingBatChest = Bat (Chest)
-marking-WGMeridianMarkingBatChest-bat_chest = Bat (Chest)
+marking-WGMeridianMarkingBatChest = Кажан (груди)
+marking-WGMeridianMarkingBatChest-bat_chest = Кажан (груди)
 
-marking-WGMeridianMarkingBatChestFeminine = Bat (Chest, Feminine)
-marking-WGMeridianMarkingBatChestFeminine-bat_chest_f = Bat (Chest, Feminine)
+marking-WGMeridianMarkingBatChestFeminine = Кажан (груди, жіночий варіант)
+marking-WGMeridianMarkingBatChestFeminine-bat_chest_f = Кажан (груди, жіночий варіант)
 
-marking-WGMeridianMarkingBatMarkChest = Bat Mark (Chest)
-marking-WGMeridianMarkingBatMarkChest-bat_mark_chest = Bat Mark (Chest)
+marking-WGMeridianMarkingBatMarkChest = Позначка кажана (груди)
+marking-WGMeridianMarkingBatMarkChest-bat_mark_chest = Позначка кажана (груди)
 
-marking-WGMeridianMarkingBatMarkChestFeminine = Bat Mark (Chest, Feminine)
-marking-WGMeridianMarkingBatMarkChestFeminine-bat_mark_chest_f = Bat Mark (Chest, Feminine)
+marking-WGMeridianMarkingBatMarkChestFeminine = Позначка кажана (груди, жіночий варіант)
+marking-WGMeridianMarkingBatMarkChestFeminine-bat_mark_chest_f = Позначка кажана (груди, жіночий варіант)
 
-marking-WGMeridianMarkingBeeChest = Bee (Chest)
-marking-WGMeridianMarkingBeeChest-bee_chest = Bee (Chest)
+marking-WGMeridianMarkingBeeChest = Бджола (груди)
+marking-WGMeridianMarkingBeeChest-bee_chest = Бджола (груди)
 
-marking-WGMeridianMarkingBellyOutlineChest = Belly Outline (Chest)
-marking-WGMeridianMarkingBellyOutlineChest-belly_outline_chest = Belly Outline (Chest)
+marking-WGMeridianMarkingBellyOutlineChest = Контур живота (груди)
+marking-WGMeridianMarkingBellyOutlineChest-belly_outline_chest = Контур живота (груди)
 
-marking-WGMeridianMarkingBellySlimAltTonageChest = Belly Slim (Alt) + Tonage (Chest)
-marking-WGMeridianMarkingBellySlimAltTonageChest-belly_slim_alt_tonage_chest = Belly Slim (Alt) + Tonage (Chest)
+marking-WGMeridianMarkingBellySlimAltTonageChest = Підтягнутий рельєфний живіт (варіант) (груди)
+marking-WGMeridianMarkingBellySlimAltTonageChest-belly_slim_alt_tonage_chest = Підтягнутий рельєфний живіт (варіант) (груди)
 
-marking-WGMeridianMarkingBellySlimChest = Belly Slim (Chest)
-marking-WGMeridianMarkingBellySlimChest-belly_slim_chest = Belly Slim (Chest)
+marking-WGMeridianMarkingBellySlimChest = Підтягнутий живіт (груди)
+marking-WGMeridianMarkingBellySlimChest-belly_slim_chest = Підтягнутий живіт (груди)
 
-marking-WGMeridianMarkingBodyTonageChest = Body Tonage (Chest)
-marking-WGMeridianMarkingBodyTonageChest-body_tonage_chest = Body Tonage (Chest)
+marking-WGMeridianMarkingBodyTonageChest = Рельєфна статура (груди)
+marking-WGMeridianMarkingBodyTonageChest-body_tonage_chest = Рельєфна статура (груди)
 
-marking-WGMeridianMarkingBodyWeightChest = Body Weight (Chest)
-marking-WGMeridianMarkingBodyWeightChest-body_weight_chest = Body Weight (Chest)
+marking-WGMeridianMarkingBodyWeightChest = Повна статура (груди)
+marking-WGMeridianMarkingBodyWeightChest-body_weight_chest = Повна статура (груди)
 
-marking-WGMeridianMarkingBodyWeightChestFeminine = Body Weight (Chest, Feminine)
-marking-WGMeridianMarkingBodyWeightChestFeminine-body_weight_chest_f = Body Weight (Chest, Feminine)
+marking-WGMeridianMarkingBodyWeightChestFeminine = Повна статура (груди, жіночий варіант)
+marking-WGMeridianMarkingBodyWeightChestFeminine-body_weight_chest_f = Повна статура (груди, жіночий варіант)
 
-marking-WGMeridianMarkingBovineChest = Bovine (Chest)
-marking-WGMeridianMarkingBovineChest-bovine_chest = Bovine (Chest)
+marking-WGMeridianMarkingBovineChest = Бичачий візерунок (груди)
+marking-WGMeridianMarkingBovineChest-bovine_chest = Бичачий візерунок (груди)
 
-marking-WGMeridianMarkingBurntOffGrayscaleChest = Burnt Off Grayscale (Chest)
-marking-WGMeridianMarkingBurntOffGrayscaleChest-burnt_off_grayscale_chest = Burnt Off Grayscale (Chest)
+marking-WGMeridianMarkingBurntOffGrayscaleChest = Обпалений візерунок, відтінки сірого (груди)
+marking-WGMeridianMarkingBurntOffGrayscaleChest-burnt_off_grayscale_chest = Обпалений візерунок, відтінки сірого (груди)
 
-marking-WGMeridianMarkingButtChest = Butt (Chest)
-marking-WGMeridianMarkingButtChest-butt_chest = Butt (Chest)
+marking-WGMeridianMarkingButtChest = Сідниці (груди)
+marking-WGMeridianMarkingButtChest-butt_chest = Сідниці (груди)
 
-marking-WGMeridianMarkingChitinChest = Chitin (Chest)
-marking-WGMeridianMarkingChitinChest-chitin_chest = Chitin (Chest)
+marking-WGMeridianMarkingChitinChest = Хітин (груди)
+marking-WGMeridianMarkingChitinChest-chitin_chest = Хітин (груди)
 
-marking-WGMeridianMarkingColorBandsChest = Color Bands (Chest)
-marking-WGMeridianMarkingColorBandsChest-color_bands_chest = Color Bands (Chest)
+marking-WGMeridianMarkingColorBandsChest = Кольорові смуги (груди)
+marking-WGMeridianMarkingColorBandsChest-color_bands_chest = Кольорові смуги (груди)
 
-marking-WGMeridianMarkingCorgiChest = Corgi (Chest)
-marking-WGMeridianMarkingCorgiChest-corgi_chest = Corgi (Chest)
+marking-WGMeridianMarkingCorgiChest = Корґі (груди)
+marking-WGMeridianMarkingCorgiChest-corgi_chest = Корґі (груди)
 
-marking-WGMeridianMarkingCorvidChest = Corvid (Chest)
-marking-WGMeridianMarkingCorvidChest-corvid_chest = Corvid (Chest)
+marking-WGMeridianMarkingCorvidChest = Вороновий візерунок (груди)
+marking-WGMeridianMarkingCorvidChest-corvid_chest = Вороновий візерунок (груди)
 
-marking-WGMeridianMarkingCorvidChestFeminine = Corvid (Chest, Feminine)
-marking-WGMeridianMarkingCorvidChestFeminine-corvid_chest_f = Corvid (Chest, Feminine)
+marking-WGMeridianMarkingCorvidChestFeminine = Вороновий візерунок (груди, жіночий варіант)
+marking-WGMeridianMarkingCorvidChestFeminine-corvid_chest_f = Вороновий візерунок (груди, жіночий варіант)
 
-marking-WGMeridianMarkingDalmatianChest = Dalmatian (Chest)
-marking-WGMeridianMarkingDalmatianChest-dalmatian_chest = Dalmatian (Chest)
+marking-WGMeridianMarkingDalmatianChest = Далматинець (груди)
+marking-WGMeridianMarkingDalmatianChest-dalmatian_chest = Далматинець (груди)
 
-marking-WGMeridianMarkingDatasharkChest = Datashark (Chest)
-marking-WGMeridianMarkingDatasharkChest-datashark_chest = Datashark (Chest)
+marking-WGMeridianMarkingDatasharkChest = Датаакула (груди)
+marking-WGMeridianMarkingDatasharkChest-datashark_chest = Датаакула (груди)
 
-marking-WGMeridianMarkingDeathheadGrayscaleChest = Deathhead Grayscale (Chest)
-marking-WGMeridianMarkingDeathheadGrayscaleChest-deathhead_grayscale_chest = Deathhead Grayscale (Chest)
+marking-WGMeridianMarkingDeathheadGrayscaleChest = Мертва голова, відтінки сірого (груди)
+marking-WGMeridianMarkingDeathheadGrayscaleChest-deathhead_grayscale_chest = Мертва голова, відтінки сірого (груди)
 
-marking-WGMeridianMarkingDeerChest = Deer (Chest)
-marking-WGMeridianMarkingDeerChest-deer_chest = Deer (Chest)
+marking-WGMeridianMarkingDeerChest = Олень (груди)
+marking-WGMeridianMarkingDeerChest-deer_chest = Олень (груди)
 
-marking-WGMeridianMarkingDogChest = Dog (Chest)
-marking-WGMeridianMarkingDogChest-dog_chest = Dog (Chest)
+marking-WGMeridianMarkingDogChest = Пес (груди)
+marking-WGMeridianMarkingDogChest-dog_chest = Пес (груди)
 
-marking-WGMeridianMarkingDogSpotChest = Dog Spot (Chest)
-marking-WGMeridianMarkingDogSpotChest-dog_spot_chest = Dog Spot (Chest)
+marking-WGMeridianMarkingDogSpotChest = Собачі плями (груди)
+marking-WGMeridianMarkingDogSpotChest-dog_spot_chest = Собачі плями (груди)
 
-marking-WGMeridianMarkingDrakeBoneChest = Drake Bone (Chest)
-marking-WGMeridianMarkingDrakeBoneChest-drake_bone_chest = Drake Bone (Chest)
+marking-WGMeridianMarkingDrakeBoneChest = Кістка дракона (груди)
+marking-WGMeridianMarkingDrakeBoneChest-drake_bone_chest = Кістка дракона (груди)
 
-marking-WGMeridianMarkingEeveeChest = Eevee (Chest)
-marking-WGMeridianMarkingEeveeChest-eevee_chest = Eevee (Chest)
+marking-WGMeridianMarkingEeveeChest = Іві (груди)
+marking-WGMeridianMarkingEeveeChest-eevee_chest = Іві (груди)
 
-marking-WGMeridianMarkingFennecChest = Fennec (Chest)
-marking-WGMeridianMarkingFennecChest-fennec_chest = Fennec (Chest)
+marking-WGMeridianMarkingFennecChest = Фенек (груди)
+marking-WGMeridianMarkingFennecChest-fennec_chest = Фенек (груди)
 
-marking-WGMeridianMarkingFennecChestFeminine = Fennec (Chest, Feminine)
-marking-WGMeridianMarkingFennecChestFeminine-fennec_chest_f = Fennec (Chest, Feminine)
+marking-WGMeridianMarkingFennecChestFeminine = Фенек (груди, жіночий варіант)
+marking-WGMeridianMarkingFennecChestFeminine-fennec_chest_f = Фенек (груди, жіночий варіант)
 
-marking-WGMeridianMarkingFloofChest = Floof (Chest)
-marking-WGMeridianMarkingFloofChest-floof_chest = Floof (Chest)
+marking-WGMeridianMarkingFloofChest = Пухнастість (груди)
+marking-WGMeridianMarkingFloofChest-floof_chest = Пухнастість (груди)
 
-marking-WGMeridianMarkingFoxChest = Fox (Chest)
-marking-WGMeridianMarkingFoxChest-fox_chest = Fox (Chest)
+marking-WGMeridianMarkingFoxChest = Лисиця (груди)
+marking-WGMeridianMarkingFoxChest-fox_chest = Лисиця (груди)
 
-marking-WGMeridianMarkingFoxChestFeminine = Fox (Chest, Feminine)
-marking-WGMeridianMarkingFoxChestFeminine-fox_chest_f = Fox (Chest, Feminine)
+marking-WGMeridianMarkingFoxChestFeminine = Лисиця (груди, жіночий варіант)
+marking-WGMeridianMarkingFoxChestFeminine-fox_chest_f = Лисиця (груди, жіночий варіант)
 
-marking-WGMeridianMarkingGothicGrayscaleChest = Gothic Grayscale (Chest)
-marking-WGMeridianMarkingGothicGrayscaleChest-gothic_grayscale_chest = Gothic Grayscale (Chest)
+marking-WGMeridianMarkingGothicGrayscaleChest = Готичний візерунок, відтінки сірого (груди)
+marking-WGMeridianMarkingGothicGrayscaleChest-gothic_grayscale_chest = Готичний візерунок, відтінки сірого (груди)
 
-marking-WGMeridianMarkingGuilmonChest = Guilmon (Chest)
-marking-WGMeridianMarkingGuilmonChest-guilmon_chest = Guilmon (Chest)
+marking-WGMeridianMarkingGuilmonChest = Ґілмон (груди)
+marking-WGMeridianMarkingGuilmonChest-guilmon_chest = Ґілмон (груди)
 
-marking-WGMeridianMarkingGuilmonMarkChest = Guilmon Mark (Chest)
-marking-WGMeridianMarkingGuilmonMarkChest-guilmon_mark_chest = Guilmon Mark (Chest)
+marking-WGMeridianMarkingGuilmonMarkChest = Візерунок Ґілмона (груди)
+marking-WGMeridianMarkingGuilmonMarkChest-guilmon_mark_chest = Візерунок Ґілмона (груди)
 
-marking-WGMeridianMarkingHarlequinChest = Harlequin (Chest)
-marking-WGMeridianMarkingHarlequinChest-harlequin_chest = Harlequin (Chest)
+marking-WGMeridianMarkingHarlequinChest = Арлекін (груди)
+marking-WGMeridianMarkingHarlequinChest-harlequin_chest = Арлекін (груди)
 
-marking-WGMeridianMarkingHarlequinChestFeminine = Harlequin (Chest, Feminine)
-marking-WGMeridianMarkingHarlequinChestFeminine-harlequin_chest_f = Harlequin (Chest, Feminine)
+marking-WGMeridianMarkingHarlequinChestFeminine = Арлекін (груди, жіночий варіант)
+marking-WGMeridianMarkingHarlequinChestFeminine-harlequin_chest_f = Арлекін (груди, жіночий варіант)
 
-marking-WGMeridianMarkingHarlequinReversedChest = Harlequin Reversed (Chest)
-marking-WGMeridianMarkingHarlequinReversedChest-harlequin_reversed_chest = Harlequin Reversed (Chest)
+marking-WGMeridianMarkingHarlequinReversedChest = Обернений арлекін (груди)
+marking-WGMeridianMarkingHarlequinReversedChest-harlequin_reversed_chest = Обернений арлекін (груди)
 
-marking-WGMeridianMarkingHarlequinReversedChestFeminine = Harlequin Reversed (Chest, Feminine)
-marking-WGMeridianMarkingHarlequinReversedChestFeminine-harlequin_reversed_chest_f = Harlequin Reversed (Chest, Feminine)
+marking-WGMeridianMarkingHarlequinReversedChestFeminine = Обернений арлекін (груди, жіночий варіант)
+marking-WGMeridianMarkingHarlequinReversedChestFeminine-harlequin_reversed_chest_f = Обернений арлекін (груди, жіночий варіант)
 
-marking-WGMeridianMarkingHawkChest = Hawk (Chest)
-marking-WGMeridianMarkingHawkChest-hawk_chest = Hawk (Chest)
+marking-WGMeridianMarkingHawkChest = Яструб (груди)
+marking-WGMeridianMarkingHawkChest-hawk_chest = Яструб (груди)
 
-marking-WGMeridianMarkingHuskyChest = Husky (Chest)
-marking-WGMeridianMarkingHuskyChest-husky_chest = Husky (Chest)
+marking-WGMeridianMarkingHuskyChest = Хаскі (груди)
+marking-WGMeridianMarkingHuskyChest-husky_chest = Хаскі (груди)
 
-marking-WGMeridianMarkingHuskyChestFeminine = Husky (Chest, Feminine)
-marking-WGMeridianMarkingHuskyChestFeminine-husky_chest_f = Husky (Chest, Feminine)
+marking-WGMeridianMarkingHuskyChestFeminine = Хаскі (груди, жіночий варіант)
+marking-WGMeridianMarkingHuskyChestFeminine-husky_chest_f = Хаскі (груди, жіночий варіант)
 
-marking-WGMeridianMarkingHyenaChest = Hyena (Chest)
-marking-WGMeridianMarkingHyenaChest-hyena_chest = Hyena (Chest)
+marking-WGMeridianMarkingHyenaChest = Гієна (груди)
+marking-WGMeridianMarkingHyenaChest-hyena_chest = Гієна (груди)
 
-marking-WGMeridianMarkingHyenaChestFeminine = Hyena (Chest, Feminine)
-marking-WGMeridianMarkingHyenaChestFeminine-hyena_chest_f = Hyena (Chest, Feminine)
+marking-WGMeridianMarkingHyenaChestFeminine = Гієна (груди, жіночий варіант)
+marking-WGMeridianMarkingHyenaChestFeminine-hyena_chest_f = Гієна (груди, жіночий варіант)
 
-marking-WGMeridianMarkingHyenaSideChest = Hyena Side (Chest)
-marking-WGMeridianMarkingHyenaSideChest-hyena_side_chest = Hyena Side (Chest)
+marking-WGMeridianMarkingHyenaSideChest = Візерунок гієни на боці (груди)
+marking-WGMeridianMarkingHyenaSideChest-hyena_side_chest = Візерунок гієни на боці (груди)
 
-marking-WGMeridianMarkingInsectoidChest = Insectoid (Chest)
-marking-WGMeridianMarkingInsectoidChest-insectoid_chest = Insectoid (Chest)
+marking-WGMeridianMarkingInsectoidChest = Інсектоїд (груди)
+marking-WGMeridianMarkingInsectoidChest-insectoid_chest = Інсектоїд (груди)
 
-marking-WGMeridianMarkingInsectoidTrimChest = Insectoid Trim (Chest)
-marking-WGMeridianMarkingInsectoidTrimChest-insectoid_trim_chest = Insectoid Trim (Chest)
+marking-WGMeridianMarkingInsectoidTrimChest = Окантовка інсектоїда (груди)
+marking-WGMeridianMarkingInsectoidTrimChest-insectoid_trim_chest = Окантовка інсектоїда (груди)
 
-marking-WGMeridianMarkingJackalBackFurChest = Jackal Back Fur (Chest)
-marking-WGMeridianMarkingJackalBackFurChest-jackal_back_fur_chest = Jackal Back Fur (Chest)
+marking-WGMeridianMarkingJackalBackFurChest = Шакаляче хутро на спині (груди)
+marking-WGMeridianMarkingJackalBackFurChest-jackal_back_fur_chest = Шакаляче хутро на спині (груди)
 
-marking-WGMeridianMarkingJackalBackFurAccentsChest = Jackal Back Fur Accents (Chest)
-marking-WGMeridianMarkingJackalBackFurAccentsChest-jackal_back_fur_accents_chest = Jackal Back Fur Accents (Chest)
+marking-WGMeridianMarkingJackalBackFurAccentsChest = Акценти шакалячого хутра на спині (груди)
+marking-WGMeridianMarkingJackalBackFurAccentsChest-jackal_back_fur_accents_chest = Акценти шакалячого хутра на спині (груди)
 
-marking-WGMeridianMarkingJungleGrayscaleChest = Jungle Grayscale (Chest)
-marking-WGMeridianMarkingJungleGrayscaleChest-jungle_grayscale_chest = Jungle Grayscale (Chest)
+marking-WGMeridianMarkingJungleGrayscaleChest = Джунглі, відтінки сірого (груди)
+marking-WGMeridianMarkingJungleGrayscaleChest-jungle_grayscale_chest = Джунглі, відтінки сірого (груди)
 
-marking-WGMeridianMarkingLeopardAltChest = Leopard (alt) (Chest)
-marking-WGMeridianMarkingLeopardAltChest-leopard_alt_chest = Leopard (alt) (Chest)
+marking-WGMeridianMarkingLeopardAltChest = Леопард (варіант) (груди)
+marking-WGMeridianMarkingLeopardAltChest-leopard_alt_chest = Леопард (варіант) (груди)
 
-marking-WGMeridianMarkingLeopardChest = Leopard (Chest)
-marking-WGMeridianMarkingLeopardChest-leopard_chest = Leopard (Chest)
+marking-WGMeridianMarkingLeopardChest = Леопард (груди)
+marking-WGMeridianMarkingLeopardChest-leopard_chest = Леопард (груди)
 
-marking-WGMeridianMarkingLightBellyChest = Light Belly (Chest)
-marking-WGMeridianMarkingLightBellyChest-light_belly_chest = Light Belly (Chest)
+marking-WGMeridianMarkingLightBellyChest = Світлий живіт (груди)
+marking-WGMeridianMarkingLightBellyChest-light_belly_chest = Світлий живіт (груди)
 
-marking-WGMeridianMarkingLightbearerChest = Lightbearer (Chest)
-marking-WGMeridianMarkingLightbearerChest-lightbearer_chest = Lightbearer (Chest)
+marking-WGMeridianMarkingLightbearerChest = Світлоносець (груди)
+marking-WGMeridianMarkingLightbearerChest-lightbearer_chest = Світлоносець (груди)
 
-marking-WGMeridianMarkingLoversGrayscaleChest = Lovers Grayscale (Chest)
-marking-WGMeridianMarkingLoversGrayscaleChest-lovers_grayscale_chest = Lovers Grayscale (Chest)
+marking-WGMeridianMarkingLoversGrayscaleChest = Закохані, відтінки сірого (груди)
+marking-WGMeridianMarkingLoversGrayscaleChest-lovers_grayscale_chest = Закохані, відтінки сірого (груди)
 
-marking-WGMeridianMarkingMoonflyGrayscaleChest = Moonfly Grayscale (Chest)
-marking-WGMeridianMarkingMoonflyGrayscaleChest-moonfly_grayscale_chest = Moonfly Grayscale (Chest)
+marking-WGMeridianMarkingMoonflyGrayscaleChest = Місячний метелик, відтінки сірого (груди)
+marking-WGMeridianMarkingMoonflyGrayscaleChest-moonfly_grayscale_chest = Місячний метелик, відтінки сірого (груди)
 
-marking-WGMeridianMarkingOakwormGrayscaleChest = Oakworm Grayscale (Chest)
-marking-WGMeridianMarkingOakwormGrayscaleChest-oakworm_grayscale_chest = Oakworm Grayscale (Chest)
+marking-WGMeridianMarkingOakwormGrayscaleChest = Дубовий шовкопряд, відтінки сірого (груди)
+marking-WGMeridianMarkingOakwormGrayscaleChest-oakworm_grayscale_chest = Дубовий шовкопряд, відтінки сірого (груди)
 
-marking-WGMeridianMarkingOrcaChest = Orca (Chest)
-marking-WGMeridianMarkingOrcaChest-orca_chest = Orca (Chest)
+marking-WGMeridianMarkingOrcaChest = Косатка (груди)
+marking-WGMeridianMarkingOrcaChest-orca_chest = Косатка (груди)
 
-marking-WGMeridianMarkingOrcaChestFeminine = Orca (Chest, Feminine)
-marking-WGMeridianMarkingOrcaChestFeminine-orca_chest_f = Orca (Chest, Feminine)
+marking-WGMeridianMarkingOrcaChestFeminine = Косатка (груди, жіночий варіант)
+marking-WGMeridianMarkingOrcaChestFeminine-orca_chest_f = Косатка (груди, жіночий варіант)
 
-marking-WGMeridianMarkingOtieChest = Otie (Chest)
-marking-WGMeridianMarkingOtieChest-otie_chest = Otie (Chest)
+marking-WGMeridianMarkingOtieChest = Оті (груди)
+marking-WGMeridianMarkingOtieChest-otie_chest = Оті (груди)
 
-marking-WGMeridianMarkingOtieChestFeminine = Otie (Chest, Feminine)
-marking-WGMeridianMarkingOtieChestFeminine-otie_chest_f = Otie (Chest, Feminine)
+marking-WGMeridianMarkingOtieChestFeminine = Оті (груди, жіночий варіант)
+marking-WGMeridianMarkingOtieChestFeminine-otie_chest_f = Оті (груди, жіночий варіант)
 
-marking-WGMeridianMarkingOtieSpotChest = Otie Spot (Chest)
-marking-WGMeridianMarkingOtieSpotChest-otie_spot_chest = Otie Spot (Chest)
+marking-WGMeridianMarkingOtieSpotChest = Плями Оті (груди)
+marking-WGMeridianMarkingOtieSpotChest-otie_spot_chest = Плями Оті (груди)
 
-marking-WGMeridianMarkingOtieSpotChestFeminine = Otie Spot (Chest, Feminine)
-marking-WGMeridianMarkingOtieSpotChestFeminine-otie_spot_chest_f = Otie Spot (Chest, Feminine)
+marking-WGMeridianMarkingOtieSpotChestFeminine = Плями Оті (груди, жіночий варіант)
+marking-WGMeridianMarkingOtieSpotChestFeminine-otie_spot_chest_f = Плями Оті (груди, жіночий варіант)
 
-marking-WGMeridianMarkingOtterChest = Otter (Chest)
-marking-WGMeridianMarkingOtterChest-otter_chest = Otter (Chest)
+marking-WGMeridianMarkingOtterChest = Видра (груди)
+marking-WGMeridianMarkingOtterChest-otter_chest = Видра (груди)
 
-marking-WGMeridianMarkingOtterChestFeminine = Otter (Chest, Feminine)
-marking-WGMeridianMarkingOtterChestFeminine-otter_chest_f = Otter (Chest, Feminine)
+marking-WGMeridianMarkingOtterChestFeminine = Видра (груди, жіночий варіант)
+marking-WGMeridianMarkingOtterChestFeminine-otter_chest_f = Видра (груди, жіночий варіант)
 
-marking-WGMeridianMarkingPantherChest = Panther (Chest)
-marking-WGMeridianMarkingPantherChest-panther_chest = Panther (Chest)
+marking-WGMeridianMarkingPantherChest = Пантера (груди)
+marking-WGMeridianMarkingPantherChest-panther_chest = Пантера (груди)
 
-marking-WGMeridianMarkingPossumChest = Possum (Chest)
-marking-WGMeridianMarkingPossumChest-possum_chest = Possum (Chest)
+marking-WGMeridianMarkingPossumChest = Опосум (груди)
+marking-WGMeridianMarkingPossumChest-possum_chest = Опосум (груди)
 
-marking-WGMeridianMarkingProtogenChestChest = Protogen Chest (Chest)
-marking-WGMeridianMarkingProtogenChestChest-protogen_chest_chest = Protogen Chest (Chest)
+marking-WGMeridianMarkingProtogenChestChest = Груди протогена (груди)
+marking-WGMeridianMarkingProtogenChestChest-protogen_chest_chest = Груди протогена (груди)
 
-marking-WGMeridianMarkingRaccoonChest = Raccoon (Chest)
-marking-WGMeridianMarkingRaccoonChest-raccoon_chest = Raccoon (Chest)
+marking-WGMeridianMarkingRaccoonChest = Єнот (груди)
+marking-WGMeridianMarkingRaccoonChest-raccoon_chest = Єнот (груди)
 
-marking-WGMeridianMarkingRaggedGrayscaleChest = Ragged Grayscale (Chest)
-marking-WGMeridianMarkingRaggedGrayscaleChest-ragged_grayscale_chest = Ragged Grayscale (Chest)
+marking-WGMeridianMarkingRaggedGrayscaleChest = Пошарпаний візерунок, відтінки сірого (груди)
+marking-WGMeridianMarkingRaggedGrayscaleChest-ragged_grayscale_chest = Пошарпаний візерунок, відтінки сірого (груди)
 
-marking-WGMeridianMarkingRatSpotChest = Rat Spot (Chest)
-marking-WGMeridianMarkingRatSpotChest-rat_spot_chest = Rat Spot (Chest)
+marking-WGMeridianMarkingRatSpotChest = Щурячі плями (груди)
+marking-WGMeridianMarkingRatSpotChest-rat_spot_chest = Щурячі плями (груди)
 
-marking-WGMeridianMarkingRatSpotChestFeminine = Rat Spot (Chest, Feminine)
-marking-WGMeridianMarkingRatSpotChestFeminine-rat_spot_chest_f = Rat Spot (Chest, Feminine)
+marking-WGMeridianMarkingRatSpotChestFeminine = Щурячі плями (груди, жіночий варіант)
+marking-WGMeridianMarkingRatSpotChestFeminine-rat_spot_chest_f = Щурячі плями (груди, жіночий варіант)
 
-marking-WGMeridianMarkingRedPandaChest = Red Panda (Chest)
-marking-WGMeridianMarkingRedPandaChest-red_panda_chest = Red Panda (Chest)
+marking-WGMeridianMarkingRedPandaChest = Мала панда (груди)
+marking-WGMeridianMarkingRedPandaChest-red_panda_chest = Мала панда (груди)
 
-marking-WGMeridianMarkingReddishGrayscaleChest = Reddish Grayscale (Chest)
-marking-WGMeridianMarkingReddishGrayscaleChest-reddish_grayscale_chest = Reddish Grayscale (Chest)
+marking-WGMeridianMarkingReddishGrayscaleChest = Червонуватий візерунок, відтінки сірого (груди)
+marking-WGMeridianMarkingReddishGrayscaleChest-reddish_grayscale_chest = Червонуватий візерунок, відтінки сірого (груди)
 
-marking-WGMeridianMarkingSabresuneChest = Sabresune (Chest)
-marking-WGMeridianMarkingSabresuneChest-sabresune_chest = Sabresune (Chest)
+marking-WGMeridianMarkingSabresuneChest = Сабрезуне (груди)
+marking-WGMeridianMarkingSabresuneChest-sabresune_chest = Сабрезуне (груди)
 
-marking-WGMeridianMarkingScolipedeChest = Scolipede (Chest)
-marking-WGMeridianMarkingScolipedeChest-scolipede_chest = Scolipede (Chest)
+marking-WGMeridianMarkingScolipedeChest = Сколіпід (груди)
+marking-WGMeridianMarkingScolipedeChest-scolipede_chest = Сколіпід (груди)
 
-marking-WGMeridianMarkingScolipedeSpikesChest = Scolipede Spikes (Chest)
-marking-WGMeridianMarkingScolipedeSpikesChest-scolipede_spikes_chest = Scolipede Spikes (Chest)
+marking-WGMeridianMarkingScolipedeSpikesChest = Шипи сколіпіда (груди)
+marking-WGMeridianMarkingScolipedeSpikesChest-scolipede_spikes_chest = Шипи сколіпіда (груди)
 
-marking-WGMeridianMarkingSergalChest = Sergal (Chest)
-marking-WGMeridianMarkingSergalChest-sergal_chest = Sergal (Chest)
+marking-WGMeridianMarkingSergalChest = Серґал (груди)
+marking-WGMeridianMarkingSergalChest-sergal_chest = Серґал (груди)
 
-marking-WGMeridianMarkingSergalChestFeminine = Sergal (Chest, Feminine)
-marking-WGMeridianMarkingSergalChestFeminine-sergal_chest_f = Sergal (Chest, Feminine)
+marking-WGMeridianMarkingSergalChestFeminine = Серґал (груди, жіночий варіант)
+marking-WGMeridianMarkingSergalChestFeminine-sergal_chest_f = Серґал (груди, жіночий варіант)
 
-marking-WGMeridianMarkingSharkChest = Shark (Chest)
-marking-WGMeridianMarkingSharkChest-shark_chest = Shark (Chest)
+marking-WGMeridianMarkingSharkChest = Акула (груди)
+marking-WGMeridianMarkingSharkChest-shark_chest = Акула (груди)
 
-marking-WGMeridianMarkingShepherdChest = Shepherd (Chest)
-marking-WGMeridianMarkingShepherdChest-shepherd_chest = Shepherd (Chest)
+marking-WGMeridianMarkingShepherdChest = Вівчарка (груди)
+marking-WGMeridianMarkingShepherdChest-shepherd_chest = Вівчарка (груди)
 
-marking-WGMeridianMarkingShepherdSpotChest = Shepherd Spot (Chest)
-marking-WGMeridianMarkingShepherdSpotChest-shepherd_spot_chest = Shepherd Spot (Chest)
+marking-WGMeridianMarkingShepherdSpotChest = Плями вівчарки (груди)
+marking-WGMeridianMarkingShepherdSpotChest-shepherd_spot_chest = Плями вівчарки (груди)
 
-marking-WGMeridianMarkingSimpleLightBellyChest = Simple Light Belly (Chest)
-marking-WGMeridianMarkingSimpleLightBellyChest-simple_light_belly_chest = Simple Light Belly (Chest)
+marking-WGMeridianMarkingSimpleLightBellyChest = Світлий живіт (груди)
+marking-WGMeridianMarkingSimpleLightBellyChest-simple_light_belly_chest = Світлий живіт (груди)
 
-marking-WGMeridianMarkingSimpleLightBellyChestFeminine = Simple Light Belly (Chest, Feminine)
-marking-WGMeridianMarkingSimpleLightBellyChestFeminine-simple_light_belly_chest_f = Simple Light Belly (Chest, Feminine)
+marking-WGMeridianMarkingSimpleLightBellyChestFeminine = Світлий живіт (груди, жіночий варіант)
+marking-WGMeridianMarkingSimpleLightBellyChestFeminine-simple_light_belly_chest_f = Світлий живіт (груди, жіночий варіант)
 
-marking-WGMeridianMarkingSixNipsChest = Six Nips (Chest)
-marking-WGMeridianMarkingSixNipsChest-six_nips_chest = Six Nips (Chest)
+marking-WGMeridianMarkingSixNipsChest = Шість сосків (груди)
+marking-WGMeridianMarkingSixNipsChest-six_nips_chest = Шість сосків (груди)
 
-marking-WGMeridianMarkingSkunkChest = Skunk (Chest)
-marking-WGMeridianMarkingSkunkChest-skunk_chest = Skunk (Chest)
+marking-WGMeridianMarkingSkunkChest = Скунс (груди)
+marking-WGMeridianMarkingSkunkChest-skunk_chest = Скунс (груди)
 
-marking-WGMeridianMarkingSplotchesChest = Splotches (Chest)
-marking-WGMeridianMarkingSplotchesChest-splotches_chest = Splotches (Chest)
+marking-WGMeridianMarkingSplotchesChest = Плями (груди)
+marking-WGMeridianMarkingSplotchesChest-splotches_chest = Плями (груди)
 
-marking-WGMeridianMarkingSynthCollarLightsChest = Synth Collar Lights (Chest)
-marking-WGMeridianMarkingSynthCollarLightsChest-synth_collar_lights_chest = Synth Collar Lights (Chest)
+marking-WGMeridianMarkingSynthCollarLightsChest = Підсвітка коміра синтетика (груди)
+marking-WGMeridianMarkingSynthCollarLightsChest-synth_collar_lights_chest = Підсвітка коміра синтетика (груди)
 
-marking-WGMeridianMarkingSynthLightsChest = Synth Lights (Chest)
-marking-WGMeridianMarkingSynthLightsChest-synth_lights_chest = Synth Lights (Chest)
+marking-WGMeridianMarkingSynthLightsChest = Підсвітка синтетика (груди)
+marking-WGMeridianMarkingSynthLightsChest-synth_lights_chest = Підсвітка синтетика (груди)
 
-marking-WGMeridianMarkingSynthPecsChest = Synth Pecs (Chest)
-marking-WGMeridianMarkingSynthPecsChest-synth_pecs_chest = Synth Pecs (Chest)
+marking-WGMeridianMarkingSynthPecsChest = Нагрудні панелі синтетика (груди)
+marking-WGMeridianMarkingSynthPecsChest-synth_pecs_chest = Нагрудні панелі синтетика (груди)
 
-marking-WGMeridianMarkingSynthPecsChestFeminine = Synth Pecs (Chest, Feminine)
-marking-WGMeridianMarkingSynthPecsChestFeminine-synth_pecs_chest_f = Synth Pecs (Chest, Feminine)
+marking-WGMeridianMarkingSynthPecsChestFeminine = Нагрудні панелі синтетика (груди, жіночий варіант)
+marking-WGMeridianMarkingSynthPecsChestFeminine-synth_pecs_chest_f = Нагрудні панелі синтетика (груди, жіночий варіант)
 
-marking-WGMeridianMarkingSynthScutesChest = Synth Scutes (Chest)
-marking-WGMeridianMarkingSynthScutesChest-synth_scutes_chest = Synth Scutes (Chest)
+marking-WGMeridianMarkingSynthScutesChest = Щитки синтетика (груди)
+marking-WGMeridianMarkingSynthScutesChest-synth_scutes_chest = Щитки синтетика (груди)
 
-marking-WGMeridianMarkingSynthScutesChestFeminine = Synth Scutes (Chest, Feminine)
-marking-WGMeridianMarkingSynthScutesChestFeminine-synth_scutes_chest_f = Synth Scutes (Chest, Feminine)
+marking-WGMeridianMarkingSynthScutesChestFeminine = Щитки синтетика (груди, жіночий варіант)
+marking-WGMeridianMarkingSynthScutesChestFeminine-synth_scutes_chest_f = Щитки синтетика (груди, жіночий варіант)
 
-marking-WGMeridianMarkingTajaranChest = Tajaran (Chest)
-marking-WGMeridianMarkingTajaranChest-tajaran_chest = Tajaran (Chest)
+marking-WGMeridianMarkingTajaranChest = Таяран (груди)
+marking-WGMeridianMarkingTajaranChest-tajaran_chest = Таяран (груди)
 
-marking-WGMeridianMarkingTajaranChestFeminine = Tajaran (Chest, Feminine)
-marking-WGMeridianMarkingTajaranChestFeminine-tajaran_chest_f = Tajaran (Chest, Feminine)
+marking-WGMeridianMarkingTajaranChestFeminine = Таяран (груди, жіночий варіант)
+marking-WGMeridianMarkingTajaranChestFeminine-tajaran_chest_f = Таяран (груди, жіночий варіант)
 
-marking-WGMeridianMarkingTattooButterflyChest = Tattoo - Butterfly (Chest)
-marking-WGMeridianMarkingTattooButterflyChest-tattoo_butterfly_chest = Tattoo - Butterfly (Chest)
+marking-WGMeridianMarkingTattooButterflyChest = Татуювання «Метелик» (груди)
+marking-WGMeridianMarkingTattooButterflyChest-tattoo_butterfly_chest = Татуювання «Метелик» (груди)
 
-marking-WGMeridianMarkingTattooHeartChest = Tattoo - Heart (Chest)
-marking-WGMeridianMarkingTattooHeartChest-tattoo_heart_chest = Tattoo - Heart (Chest)
+marking-WGMeridianMarkingTattooHeartChest = Татуювання «Серце» (груди)
+marking-WGMeridianMarkingTattooHeartChest-tattoo_heart_chest = Татуювання «Серце» (груди)
 
-marking-WGMeridianMarkingTattooHeartGroinChest = Tattoo - Heart (Groin) (Chest)
-marking-WGMeridianMarkingTattooHeartGroinChest-tattoo_heart_groin_chest = Tattoo - Heart (Groin) (Chest)
+marking-WGMeridianMarkingTattooHeartGroinChest = Татуювання «Серце» (пах) (груди)
+marking-WGMeridianMarkingTattooHeartGroinChest-tattoo_heart_groin_chest = Татуювання «Серце» (пах) (груди)
 
-marking-WGMeridianMarkingTattooInfinityChest = Tattoo - Infinity (Chest)
-marking-WGMeridianMarkingTattooInfinityChest-tattoo_infinity_chest = Tattoo - Infinity (Chest)
+marking-WGMeridianMarkingTattooInfinityChest = Татуювання «Нескінченність» (груди)
+marking-WGMeridianMarkingTattooInfinityChest-tattoo_infinity_chest = Татуювання «Нескінченність» (груди)
 
-marking-WGMeridianMarkingTattooTigerChest = Tattoo - Tiger (Chest)
-marking-WGMeridianMarkingTattooTigerChest-tattoo_tiger_chest = Tattoo - Tiger (Chest)
+marking-WGMeridianMarkingTattooTigerChest = Татуювання «Тигр» (груди)
+marking-WGMeridianMarkingTattooTigerChest-tattoo_tiger_chest = Татуювання «Тигр» (груди)
 
-marking-WGMeridianMarkingTattooTigerGroinChest = Tattoo - Tiger (Groin) (Chest)
-marking-WGMeridianMarkingTattooTigerGroinChest-tattoo_tiger_groin_chest = Tattoo - Tiger (Groin) (Chest)
+marking-WGMeridianMarkingTattooTigerGroinChest = Татуювання «Тигр» (пах) (груди)
+marking-WGMeridianMarkingTattooTigerGroinChest-tattoo_tiger_groin_chest = Татуювання «Тигр» (пах) (груди)
 
-marking-WGMeridianMarkingTigerSpotChest = Tiger Spot (Chest)
-marking-WGMeridianMarkingTigerSpotChest-tiger_spot_chest = Tiger Spot (Chest)
+marking-WGMeridianMarkingTigerSpotChest = Тигрові плями (груди)
+marking-WGMeridianMarkingTigerSpotChest-tiger_spot_chest = Тигрові плями (груди)
 
-marking-WGMeridianMarkingTigerSpotChestFeminine = Tiger Spot (Chest, Feminine)
-marking-WGMeridianMarkingTigerSpotChestFeminine-tiger_spot_chest_f = Tiger Spot (Chest, Feminine)
+marking-WGMeridianMarkingTigerSpotChestFeminine = Тигрові плями (груди, жіночий варіант)
+marking-WGMeridianMarkingTigerSpotChestFeminine-tiger_spot_chest_f = Тигрові плями (груди, жіночий варіант)
 
-marking-WGMeridianMarkingTigerStripeChest = Tiger Stripe (Chest)
-marking-WGMeridianMarkingTigerStripeChest-tiger_stripe_chest = Tiger Stripe (Chest)
+marking-WGMeridianMarkingTigerStripeChest = Тигрові смуги (груди)
+marking-WGMeridianMarkingTigerStripeChest-tiger_stripe_chest = Тигрові смуги (груди)
 
-marking-WGMeridianMarkingTigerStripeChestFeminine = Tiger Stripe (Chest, Feminine)
-marking-WGMeridianMarkingTigerStripeChestFeminine-tiger_stripe_chest_f = Tiger Stripe (Chest, Feminine)
+marking-WGMeridianMarkingTigerStripeChestFeminine = Тигрові смуги (груди, жіночий варіант)
+marking-WGMeridianMarkingTigerStripeChestFeminine-tiger_stripe_chest_f = Тигрові смуги (груди, жіночий варіант)
 
-marking-WGMeridianMarkingTopSurgeryScarsChest = Top Surgery Scars (Chest)
-marking-WGMeridianMarkingTopSurgeryScarsChest-top_surgery_scars_chest = Top Surgery Scars (Chest)
+marking-WGMeridianMarkingTopSurgeryScarsChest = Шрами після операції на грудях (груди)
+marking-WGMeridianMarkingTopSurgeryScarsChest-top_surgery_scars_chest = Шрами після операції на грудях (груди)
 
-marking-WGMeridianMarkingWhiteflyGrayscaleChest = Whitefly Grayscale (Chest)
-marking-WGMeridianMarkingWhiteflyGrayscaleChest-whitefly_grayscale_chest = Whitefly Grayscale (Chest)
+marking-WGMeridianMarkingWhiteflyGrayscaleChest = Білокрилка, відтінки сірого (груди)
+marking-WGMeridianMarkingWhiteflyGrayscaleChest-whitefly_grayscale_chest = Білокрилка, відтінки сірого (груди)
 
-marking-WGMeridianMarkingWitchwingGrayscaleChest = Witchwing Grayscale (Chest)
-marking-WGMeridianMarkingWitchwingGrayscaleChest-witchwing_grayscale_chest = Witchwing Grayscale (Chest)
+marking-WGMeridianMarkingWitchwingGrayscaleChest = Відьмине крило, відтінки сірого (груди)
+marking-WGMeridianMarkingWitchwingGrayscaleChest-witchwing_grayscale_chest = Відьмине крило, відтінки сірого (груди)
 
-marking-WGMeridianMarkingWolfChest = Wolf (Chest)
-marking-WGMeridianMarkingWolfChest-wolf_chest = Wolf (Chest)
+marking-WGMeridianMarkingWolfChest = Вовк (груди)
+marking-WGMeridianMarkingWolfChest-wolf_chest = Вовк (груди)
 
-marking-WGMeridianMarkingWolfSpotChest = Wolf Spot (Chest)
-marking-WGMeridianMarkingWolfSpotChest-wolf_spot_chest = Wolf Spot (Chest)
+marking-WGMeridianMarkingWolfSpotChest = Вовчі плями (груди)
+marking-WGMeridianMarkingWolfSpotChest-wolf_spot_chest = Вовчі плями (груди)
 
-marking-WGMeridianMarkingXenoChest = Xeno (Chest)
-marking-WGMeridianMarkingXenoChest-xeno_chest = Xeno (Chest)
+marking-WGMeridianMarkingXenoChest = Ксено (груди)
+marking-WGMeridianMarkingXenoChest-xeno_chest = Ксено (груди)

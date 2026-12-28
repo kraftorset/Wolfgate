@@ -1,89 +1,89 @@
-marking-WGMeridianPodHairCabbage = Cabbage Pod Hair
-marking-WGMeridianPodHairCabbage-cabbage = Cabbage Pod Hair
+marking-WGMeridianPodHairCabbage = Зачіска «Капустина»
+marking-WGMeridianPodHairCabbage-cabbage = Зачіска «Капустина»
 
-marking-WGMeridianHeadDoubleHalo = Double Halo
-marking-WGMeridianHeadDoubleHalo-double_halo = Double Halo
-marking-WGMeridianHeadDoubleHalo-double_halo_BEHIND = Double Halo
+marking-WGMeridianHeadDoubleHalo = Подвійний німб
+marking-WGMeridianHeadDoubleHalo-double_halo = Подвійний німб
+marking-WGMeridianHeadDoubleHalo-double_halo_BEHIND = Подвійний німб
 
-marking-WGMeridianPodHairFig = Fig Pod Hair
-marking-WGMeridianPodHairFig-fig = Fig Pod Hair
+marking-WGMeridianPodHairFig = Зачіска «Інжир»
+marking-WGMeridianPodHairFig-fig = Зачіска «Інжир»
 
-marking-WGMeridianHeadHalo = Halo
-marking-WGMeridianHeadHalo-halo = Halo
-marking-WGMeridianHeadHalo-halo_BEHIND = Halo
+marking-WGMeridianHeadHalo = Німб
+marking-WGMeridianHeadHalo-halo = Німб
+marking-WGMeridianHeadHalo-halo_BEHIND = Німб
 
-marking-WGMeridianPodHairHibiscus = Hibiscus Pod Hair
-marking-WGMeridianPodHairHibiscus-hibiscus = Hibiscus Pod Hair
+marking-WGMeridianPodHairHibiscus = Зачіска «Гібіскус»
+marking-WGMeridianPodHairHibiscus-hibiscus = Зачіска «Гібіскус»
 
-marking-WGMeridianPodHairIvy = Ivy Pod Hair
-marking-WGMeridianPodHairIvy-ivy = Ivy Pod Hair
+marking-WGMeridianPodHairIvy = Зачіска «Плющ»
+marking-WGMeridianPodHairIvy-ivy = Зачіска «Плющ»
 
-marking-WGMeridianHeadMooglePomLargeBack = Moogle Pom (Large, Back)
-marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_primary = Moogle Pom (Large, Back) (Primary)
-marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_secondary = Moogle Pom (Large, Back) (Secondary)
-marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_primary_BEHIND = Moogle Pom (Large, Back) (Primary)
-marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_secondary_BEHIND = Moogle Pom (Large, Back) (Secondary)
+marking-WGMeridianHeadMooglePomLargeBack = Помпон муґла (великий, ззаду)
+marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_primary = Помпон муґла (великий, ззаду) (основний шар)
+marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_secondary = Помпон муґла (великий, ззаду) (другий шар)
+marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_primary_BEHIND = Помпон муґла (великий, ззаду) (основний шар)
+marking-WGMeridianHeadMooglePomLargeBack-moogle_pom_large_back_secondary_BEHIND = Помпон муґла (великий, ззаду) (другий шар)
 
-marking-WGMeridianHeadMooglePomLargeFront = Moogle Pom (Large, Front)
-marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_primary = Moogle Pom (Large, Front) (Primary)
-marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_secondary = Moogle Pom (Large, Front) (Secondary)
-marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_primary_BEHIND = Moogle Pom (Large, Front) (Primary)
-marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_secondary_BEHIND = Moogle Pom (Large, Front) (Secondary)
+marking-WGMeridianHeadMooglePomLargeFront = Помпон муґла (великий, спереду)
+marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_primary = Помпон муґла (великий, спереду) (основний шар)
+marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_secondary = Помпон муґла (великий, спереду) (другий шар)
+marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_primary_BEHIND = Помпон муґла (великий, спереду) (основний шар)
+marking-WGMeridianHeadMooglePomLargeFront-moogle_pom_large_front_secondary_BEHIND = Помпон муґла (великий, спереду) (другий шар)
 
-marking-WGMeridianHeadMooglePomMediumBack = Moogle Pom (Medium, Back)
-marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_primary = Moogle Pom (Medium, Back) (Primary)
-marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_secondary = Moogle Pom (Medium, Back) (Secondary)
-marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_primary_BEHIND = Moogle Pom (Medium, Back) (Primary)
-marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_secondary_BEHIND = Moogle Pom (Medium, Back) (Secondary)
+marking-WGMeridianHeadMooglePomMediumBack = Помпон муґла (середній, ззаду)
+marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_primary = Помпон муґла (середній, ззаду) (основний шар)
+marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_secondary = Помпон муґла (середній, ззаду) (другий шар)
+marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_primary_BEHIND = Помпон муґла (середній, ззаду) (основний шар)
+marking-WGMeridianHeadMooglePomMediumBack-moogle_pom_medium_back_secondary_BEHIND = Помпон муґла (середній, ззаду) (другий шар)
 
-marking-WGMeridianHeadMooglePomMediumFront = Moogle Pom (Medium, Front)
-marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_primary = Moogle Pom (Medium, Front) (Primary)
-marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_secondary = Moogle Pom (Medium, Front) (Secondary)
-marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_primary_BEHIND = Moogle Pom (Medium, Front) (Primary)
-marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_secondary_BEHIND = Moogle Pom (Medium, Front) (Secondary)
+marking-WGMeridianHeadMooglePomMediumFront = Помпон муґла (середній, спереду)
+marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_primary = Помпон муґла (середній, спереду) (основний шар)
+marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_secondary = Помпон муґла (середній, спереду) (другий шар)
+marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_primary_BEHIND = Помпон муґла (середній, спереду) (основний шар)
+marking-WGMeridianHeadMooglePomMediumFront-moogle_pom_medium_front_secondary_BEHIND = Помпон муґла (середній, спереду) (другий шар)
 
-marking-WGMeridianHeadMooglePomSmallBack = Moogle Pom (Small, Back)
-marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_primary = Moogle Pom (Small, Back) (Primary)
-marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_secondary = Moogle Pom (Small, Back) (Secondary)
-marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_primary_BEHIND = Moogle Pom (Small, Back) (Primary)
-marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_secondary_BEHIND = Moogle Pom (Small, Back) (Secondary)
+marking-WGMeridianHeadMooglePomSmallBack = Помпон муґла (малий, ззаду)
+marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_primary = Помпон муґла (малий, ззаду) (основний шар)
+marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_secondary = Помпон муґла (малий, ззаду) (другий шар)
+marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_primary_BEHIND = Помпон муґла (малий, ззаду) (основний шар)
+marking-WGMeridianHeadMooglePomSmallBack-moogle_pom_small_back_secondary_BEHIND = Помпон муґла (малий, ззаду) (другий шар)
 
-marking-WGMeridianHeadMooglePomSmallFront = Moogle Pom (Small, Front)
-marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_primary = Moogle Pom (Small, Front) (Primary)
-marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_secondary = Moogle Pom (Small, Front) (Secondary)
-marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_primary_BEHIND = Moogle Pom (Small, Front) (Primary)
-marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_secondary_BEHIND = Moogle Pom (Small, Front) (Secondary)
+marking-WGMeridianHeadMooglePomSmallFront = Помпон муґла (малий, спереду)
+marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_primary = Помпон муґла (малий, спереду) (основний шар)
+marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_secondary = Помпон муґла (малий, спереду) (другий шар)
+marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_primary_BEHIND = Помпон муґла (малий, спереду) (основний шар)
+marking-WGMeridianHeadMooglePomSmallFront-moogle_pom_small_front_secondary_BEHIND = Помпон муґла (малий, спереду) (другий шар)
 
-marking-WGMeridianPodHairOrchid = Orchid Pod Hair
-marking-WGMeridianPodHairOrchid-orchid = Orchid Pod Hair
+marking-WGMeridianPodHairOrchid = Зачіска «Орхідея»
+marking-WGMeridianPodHairOrchid-orchid = Зачіска «Орхідея»
 
-marking-WGMeridianPodHairPrayer = Prayer Pod Hair
-marking-WGMeridianPodHairPrayer-prayer = Prayer Pod Hair
+marking-WGMeridianPodHairPrayer = Зачіска «Маранта»
+marking-WGMeridianPodHairPrayer-prayer = Зачіска «Маранта»
 
-marking-WGMeridianPodHairRose = Rose Pod Hair
-marking-WGMeridianPodHairRose-rose = Rose Pod Hair
+marking-WGMeridianPodHairRose = Зачіска «Троянда»
+marking-WGMeridianPodHairRose-rose = Зачіска «Троянда»
 
-marking-WGMeridianMushroomCapRound = Round Mushroom Cap
-marking-WGMeridianMushroomCapRound-round = Round Mushroom Cap
+marking-WGMeridianMushroomCapRound = Кругла шапинка гриба
+marking-WGMeridianMushroomCapRound-round = Кругла шапинка гриба
 
-marking-WGMeridianPodHairShrub = Shrub Pod Hair
-marking-WGMeridianPodHairShrub-shrub = Shrub Pod Hair
+marking-WGMeridianPodHairShrub = Зачіска «Кущик»
+marking-WGMeridianPodHairShrub-shrub = Зачіска «Кущик»
 
-marking-WGMeridianPodHairSpinach = Spinach Pod Hair
-marking-WGMeridianPodHairSpinach-spinach = Spinach Pod Hair
+marking-WGMeridianPodHairSpinach = Зачіска «Шпинат»
+marking-WGMeridianPodHairSpinach-spinach = Зачіска «Шпинат»
 
-marking-WGMeridianHeadSylveonBow = Sylveon Bow (Head)
-marking-WGMeridianHeadSylveonBow-sylveon_bow_2_primary = Sylveon Bow (Head) (Primary)
-marking-WGMeridianHeadSylveonBow-sylveon_bow_2_secondary = Sylveon Bow (Head) (Secondary)
-marking-WGMeridianHeadSylveonBow-sylveon_bow_2_tertiary = Sylveon Bow (Head) (Tertiary)
-marking-WGMeridianHeadSylveonBow-sylveon_bow_2_primary_BEHIND = Sylveon Bow (Head) (Primary)
-marking-WGMeridianHeadSylveonBow-sylveon_bow_2_secondary_BEHIND = Sylveon Bow (Head) (Secondary)
-marking-WGMeridianHeadSylveonBow-sylveon_bow_2_tertiary_BEHIND = Sylveon Bow (Head) (Tertiary)
+marking-WGMeridianHeadSylveonBow = Бант Сільвеона (голова)
+marking-WGMeridianHeadSylveonBow-sylveon_bow_2_primary = Бант Сільвеона (голова) (основний шар)
+marking-WGMeridianHeadSylveonBow-sylveon_bow_2_secondary = Бант Сільвеона (голова) (другий шар)
+marking-WGMeridianHeadSylveonBow-sylveon_bow_2_tertiary = Бант Сільвеона (голова) (третій шар)
+marking-WGMeridianHeadSylveonBow-sylveon_bow_2_primary_BEHIND = Бант Сільвеона (голова) (основний шар)
+marking-WGMeridianHeadSylveonBow-sylveon_bow_2_secondary_BEHIND = Бант Сільвеона (голова) (другий шар)
+marking-WGMeridianHeadSylveonBow-sylveon_bow_2_tertiary_BEHIND = Бант Сільвеона (голова) (третій шар)
 
-marking-WGMeridianNeckSylveonBow = Sylveon Bow (Neck)
-marking-WGMeridianNeckSylveonBow-sylveon_bow_primary = Sylveon Bow (Neck) (Primary)
-marking-WGMeridianNeckSylveonBow-sylveon_bow_secondary = Sylveon Bow (Neck) (Secondary)
-marking-WGMeridianNeckSylveonBow-sylveon_bow_tertiary = Sylveon Bow (Neck) (Tertiary)
+marking-WGMeridianNeckSylveonBow = Бант Сільвеона (шия)
+marking-WGMeridianNeckSylveonBow-sylveon_bow_primary = Бант Сільвеона (шия) (основний шар)
+marking-WGMeridianNeckSylveonBow-sylveon_bow_secondary = Бант Сільвеона (шия) (другий шар)
+marking-WGMeridianNeckSylveonBow-sylveon_bow_tertiary = Бант Сільвеона (шия) (третій шар)
 
-marking-WGMeridianPodHairVine = Vine Pod Hair
-marking-WGMeridianPodHairVine-vine = Vine Pod Hair
+marking-WGMeridianPodHairVine = Зачіска «Лоза»
+marking-WGMeridianPodHairVine-vine = Зачіска «Лоза»

@@ -1,88 +1,88 @@
-marking-WGMeridianHornsAngelerDualTone = Angeler Dual-Tone Horns
-marking-WGMeridianHornsAngelerDualTone-angeler_dual_tone_primary = Angeler Dual-Tone Horns (Primary)
-marking-WGMeridianHornsAngelerDualTone-angeler_dual_tone_secondary = Angeler Dual-Tone Horns (Secondary)
+marking-WGMeridianHornsAngelerDualTone = Двоколірні роги ангелера
+marking-WGMeridianHornsAngelerDualTone-angeler_dual_tone_primary = Двоколірні роги ангелера (основний колір)
+marking-WGMeridianHornsAngelerDualTone-angeler_dual_tone_secondary = Двоколірні роги ангелера (додатковий колір)
 
-marking-WGMeridianHornsAntlersPalmated = Antlers (Palmated)
-marking-WGMeridianHornsAntlersPalmated-antlers_palmated = Antlers (Palmated)
+marking-WGMeridianHornsAntlersPalmated = Пальчасті роги
+marking-WGMeridianHornsAntlersPalmated-antlers_palmated = Пальчасті роги
 
-marking-WGMeridianHornsAntlers = Antlers 2
-marking-WGMeridianHornsAntlers-antlers = Antlers 2
-marking-WGMeridianHornsAntlers-antlers_BEHIND = Antlers 2
+marking-WGMeridianHornsAntlers = Роги (варіант 2)
+marking-WGMeridianHornsAntlers-antlers = Роги (варіант 2)
+marking-WGMeridianHornsAntlers-antlers_BEHIND = Роги (варіант 2)
 
-marking-WGMeridianHornsBroadCurls = Broad Curls Horns
-marking-WGMeridianHornsBroadCurls-broad_curls = Broad Curls Horns
-marking-WGMeridianHornsBroadCurls-broad_curls_BEHIND = Broad Curls Horns
+marking-WGMeridianHornsBroadCurls = Широкі кучеряві роги
+marking-WGMeridianHornsBroadCurls-broad_curls = Широкі кучеряві роги
+marking-WGMeridianHornsBroadCurls-broad_curls_BEHIND = Широкі кучеряві роги
 
-marking-WGMeridianHornsBroken = Broken Horns
-marking-WGMeridianHornsBroken-broken = Broken Horns
+marking-WGMeridianHornsBroken = Зламані роги
+marking-WGMeridianHornsBroken-broken = Зламані роги
 
-marking-WGMeridianHornsBrokenLeft = Broken(left) Horns
-marking-WGMeridianHornsBrokenLeft-broken_left = Broken(left) Horns
+marking-WGMeridianHornsBrokenLeft = Зламаний лівий ріг
+marking-WGMeridianHornsBrokenLeft-broken_left = Зламаний лівий ріг
 
-marking-WGMeridianHornsBrokenRight = Broken(right) Horns
-marking-WGMeridianHornsBrokenRight-broken_right = Broken(right) Horns
+marking-WGMeridianHornsBrokenRight = Зламаний правий ріг
+marking-WGMeridianHornsBrokenRight-broken_right = Зламаний правий ріг
 
-marking-WGMeridianHornsCrippledBull = Crippled Bull Horns
-marking-WGMeridianHornsCrippledBull-crippled_bull = Crippled Bull Horns
-marking-WGMeridianHornsCrippledBull-crippled_bull_BEHIND = Crippled Bull Horns
+marking-WGMeridianHornsCrippledBull = Роги зламаного бика
+marking-WGMeridianHornsCrippledBull-crippled_bull = Роги зламаного бика
+marking-WGMeridianHornsCrippledBull-crippled_bull_BEHIND = Роги зламаного бика
 
-marking-WGMeridianHornsCurly = Curly Horns
-marking-WGMeridianHornsCurly-curly = Curly Horns
+marking-WGMeridianHornsCurly = Кучеряві роги
+marking-WGMeridianHornsCurly-curly = Кучеряві роги
 
-marking-WGMeridianHornsDragon = Dragon Horns
-marking-WGMeridianHornsDragon-dragon = Dragon Horns
+marking-WGMeridianHornsDragon = Драконячі роги
+marking-WGMeridianHornsDragon-dragon = Драконячі роги
 
-marking-WGMeridianHornsDrake = Drake Horns
-marking-WGMeridianHornsDrake-drake = Drake Horns
+marking-WGMeridianHornsDrake = Роги дрейка
+marking-WGMeridianHornsDrake-drake = Роги дрейка
 
-marking-WGMeridianHornsHighRiseHorns = High-rise Horns
-marking-WGMeridianHornsHighRiseHorns-high_rise_horns = High-rise Horns
-marking-WGMeridianHornsHighRiseHorns-high_rise_horns_BEHIND = High-rise Horns
+marking-WGMeridianHornsHighRiseHorns = Високі роги
+marking-WGMeridianHornsHighRiseHorns-high_rise_horns = Високі роги
+marking-WGMeridianHornsHighRiseHorns-high_rise_horns_BEHIND = Високі роги
 
-marking-WGMeridianHornsHopefulHorns = Hopeful Horns
-marking-WGMeridianHornsHopefulHorns-hopeful_horns = Hopeful Horns
-marking-WGMeridianHornsHopefulHorns-hopeful_horns_BEHIND = Hopeful Horns
+marking-WGMeridianHornsHopefulHorns = Роги «Надія»
+marking-WGMeridianHornsHopefulHorns-hopeful_horns = Роги «Надія»
+marking-WGMeridianHornsHopefulHorns-hopeful_horns_BEHIND = Роги «Надія»
 
-marking-WGMeridianHornsImpala = Impala Horns
-marking-WGMeridianHornsImpala-impala = Impala Horns
-marking-WGMeridianHornsImpala-impala_BEHIND = Impala Horns
+marking-WGMeridianHornsImpala = Роги імпали
+marking-WGMeridianHornsImpala-impala = Роги імпали
+marking-WGMeridianHornsImpala-impala_BEHIND = Роги імпали
 
-marking-WGMeridianHornsImpalaBig = Impala Horns (big)
-marking-WGMeridianHornsImpalaBig-impala_big = Impala Horns (big)
-marking-WGMeridianHornsImpalaBig-impala_big_BEHIND = Impala Horns (big)
+marking-WGMeridianHornsImpalaBig = Великі роги імпали
+marking-WGMeridianHornsImpalaBig-impala_big = Великі роги імпали
+marking-WGMeridianHornsImpalaBig-impala_big_BEHIND = Великі роги імпали
 
-marking-WGMeridianHornsKnight = Knight Horns
-marking-WGMeridianHornsKnight-knight = Knight Horns
+marking-WGMeridianHornsKnight = Лицарські роги
+marking-WGMeridianHornsKnight-knight = Лицарські роги
 
-marking-WGMeridianHornsLifted = Lifted Horns
-marking-WGMeridianHornsLifted-lifted = Lifted Horns
+marking-WGMeridianHornsLifted = Підняті роги
+marking-WGMeridianHornsLifted-lifted = Підняті роги
 
-marking-WGMeridianHornsOni = Oni Horns
-marking-WGMeridianHornsOni-oni = Oni Horns
-marking-WGMeridianHornsOni-oni_BEHIND = Oni Horns
+marking-WGMeridianHornsOni = Роги оні
+marking-WGMeridianHornsOni-oni = Роги оні
+marking-WGMeridianHornsOni-oni_BEHIND = Роги оні
 
-marking-WGMeridianHornsOniLarge = Oni Horns (Large)
-marking-WGMeridianHornsOniLarge-oni_large = Oni Horns (Large)
-marking-WGMeridianHornsOniLarge-oni_large_BEHIND = Oni Horns (Large)
+marking-WGMeridianHornsOniLarge = Великі роги оні
+marking-WGMeridianHornsOniLarge-oni_large = Великі роги оні
+marking-WGMeridianHornsOniLarge-oni_large_BEHIND = Великі роги оні
 
-marking-WGMeridianHornsPaintedPoints = Painted Points Horns
-marking-WGMeridianHornsPaintedPoints-painted_points = Painted Points Horns
-marking-WGMeridianHornsPaintedPoints-painted_points_BEHIND = Painted Points Horns
+marking-WGMeridianHornsPaintedPoints = Роги з розфарбованими кінчиками
+marking-WGMeridianHornsPaintedPoints-painted_points = Роги з розфарбованими кінчиками
+marking-WGMeridianHornsPaintedPoints-painted_points_BEHIND = Роги з розфарбованими кінчиками
 
-marking-WGMeridianHornsSideSweptBack = Side swept back Horns
-marking-WGMeridianHornsSideSweptBack-side_swept_back = Side swept back Horns
+marking-WGMeridianHornsSideSweptBack = Роги, зачесані набік і назад
+marking-WGMeridianHornsSideSweptBack-side_swept_back = Роги, зачесані набік і назад
 
-marking-WGMeridianHornsTicketRack = Ticket Rack Horns
-marking-WGMeridianHornsTicketRack-ticket_rack = Ticket Rack Horns
-marking-WGMeridianHornsTicketRack-ticket_rack_BEHIND = Ticket Rack Horns
+marking-WGMeridianHornsTicketRack = Роги-стійки
+marking-WGMeridianHornsTicketRack-ticket_rack = Роги-стійки
+marking-WGMeridianHornsTicketRack-ticket_rack_BEHIND = Роги-стійки
 
-marking-WGMeridianHornsUni = Uni Horns
-marking-WGMeridianHornsUni-uni = Uni Horns
-marking-WGMeridianHornsUni-uni_BEHIND = Uni Horns
+marking-WGMeridianHornsUni = Роги єдинорога
+marking-WGMeridianHornsUni-uni = Роги єдинорога
+marking-WGMeridianHornsUni-uni_BEHIND = Роги єдинорога
 
-marking-WGMeridianHornsUpwards = Upwards Horns
-marking-WGMeridianHornsUpwards-upwards = Upwards Horns
+marking-WGMeridianHornsUpwards = Роги, спрямовані догори
+marking-WGMeridianHornsUpwards-upwards = Роги, спрямовані догори
 
-marking-WGMeridianHornsWhosHorns = Who's Horns
-marking-WGMeridianHornsWhosHorns-who_s_horns = Who's Horns
-marking-WGMeridianHornsWhosHorns-who_s_horns_BEHIND = Who's Horns
+marking-WGMeridianHornsWhosHorns = Чиї роги
+marking-WGMeridianHornsWhosHorns-who_s_horns = Чиї роги
+marking-WGMeridianHornsWhosHorns-who_s_horns_BEHIND = Чиї роги

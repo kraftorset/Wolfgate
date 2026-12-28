@@ -1,2 +1,2 @@
-wg-mismatched-parts-toggle = Невідповідні частини
-wg-mismatched-parts-tooltip = Дозволяє персонажу носити мітки, волосся та бороду будь-якого виду.
+wg-mismatched-parts-toggle = Різні частини тіла
+wg-mismatched-parts-tooltip = Дозволяє персонажу носити візерунки, зачіски та бороди будь-якого виду.

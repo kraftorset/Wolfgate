@@ -1,647 +1,647 @@
-marking-WGMeridianMarkingAkulaLFoot = Akula (Left Foot)
-marking-WGMeridianMarkingAkulaLFoot-akula_l_foot = Akula (Left Foot)
+marking-WGMeridianMarkingAkulaLFoot = Акула (ліва стопа)
+marking-WGMeridianMarkingAkulaLFoot-akula_l_foot = Акула (ліва стопа)
 
-marking-WGMeridianMarkingAkulaLLeg = Akula (Left Leg)
-marking-WGMeridianMarkingAkulaLLeg-akula_l_leg = Akula (Left Leg)
+marking-WGMeridianMarkingAkulaLLeg = Акула (ліва нога)
+marking-WGMeridianMarkingAkulaLLeg-akula_l_leg = Акула (ліва нога)
 
-marking-WGMeridianMarkingAkulaRFoot = Akula (Right Foot)
-marking-WGMeridianMarkingAkulaRFoot-akula_r_foot = Akula (Right Foot)
+marking-WGMeridianMarkingAkulaRFoot = Акула (права стопа)
+marking-WGMeridianMarkingAkulaRFoot-akula_r_foot = Акула (права стопа)
 
-marking-WGMeridianMarkingAkulaRLeg = Akula (Right Leg)
-marking-WGMeridianMarkingAkulaRLeg-akula_r_leg = Akula (Right Leg)
+marking-WGMeridianMarkingAkulaRLeg = Акула (права нога)
+marking-WGMeridianMarkingAkulaRLeg-akula_r_leg = Акула (права нога)
 
-marking-WGMeridianMarkingAkulaHighlightLLeg = Akula Highlight (Left Leg)
-marking-WGMeridianMarkingAkulaHighlightLLeg-akula_highlight_l_leg = Akula Highlight (Left Leg)
+marking-WGMeridianMarkingAkulaHighlightLLeg = Яскраві акценти акули (ліва нога)
+marking-WGMeridianMarkingAkulaHighlightLLeg-akula_highlight_l_leg = Яскраві акценти акули (ліва нога)
 
-marking-WGMeridianMarkingAkulaHighlightRLeg = Akula Highlight (Right Leg)
-marking-WGMeridianMarkingAkulaHighlightRLeg-akula_highlight_r_leg = Akula Highlight (Right Leg)
+marking-WGMeridianMarkingAkulaHighlightRLeg = Яскраві акценти акули (права нога)
+marking-WGMeridianMarkingAkulaHighlightRLeg-akula_highlight_r_leg = Яскраві акценти акули (права нога)
 
-marking-WGMeridianMarkingAnkletLLeg = Anklet (Left Leg)
-marking-WGMeridianMarkingAnkletLLeg-anklet_l_leg = Anklet (Left Leg)
+marking-WGMeridianMarkingAnkletLLeg = Браслет на щиколотці (ліва нога)
+marking-WGMeridianMarkingAnkletLLeg-anklet_l_leg = Браслет на щиколотці (ліва нога)
 
-marking-WGMeridianMarkingAnkletRLeg = Anklet (Right Leg)
-marking-WGMeridianMarkingAnkletRLeg-anklet_r_leg = Anklet (Right Leg)
+marking-WGMeridianMarkingAnkletRLeg = Браслет на щиколотці (права нога)
+marking-WGMeridianMarkingAnkletRLeg-anklet_r_leg = Браслет на щиколотці (права нога)
 
-marking-WGMeridianMarkingBandsAndStripesAltLFoot = Bands and Stripes (Alt) (Left Foot)
-marking-WGMeridianMarkingBandsAndStripesAltLFoot-bands_and_stripes_alt_l_foot = Bands and Stripes (Alt) (Left Foot)
+marking-WGMeridianMarkingBandsAndStripesAltLFoot = Смуги й кільця (варіант) (ліва стопа)
+marking-WGMeridianMarkingBandsAndStripesAltLFoot-bands_and_stripes_alt_l_foot = Смуги й кільця (варіант) (ліва стопа)
 
-marking-WGMeridianMarkingBandsAndStripesAltLLeg = Bands and Stripes (Alt) (Left Leg)
-marking-WGMeridianMarkingBandsAndStripesAltLLeg-bands_and_stripes_alt_l_leg = Bands and Stripes (Alt) (Left Leg)
+marking-WGMeridianMarkingBandsAndStripesAltLLeg = Смуги й кільця (варіант) (ліва нога)
+marking-WGMeridianMarkingBandsAndStripesAltLLeg-bands_and_stripes_alt_l_leg = Смуги й кільця (варіант) (ліва нога)
 
-marking-WGMeridianMarkingBandsAndStripesAltRFoot = Bands and Stripes (Alt) (Right Foot)
-marking-WGMeridianMarkingBandsAndStripesAltRFoot-bands_and_stripes_alt_r_foot = Bands and Stripes (Alt) (Right Foot)
+marking-WGMeridianMarkingBandsAndStripesAltRFoot = Смуги й кільця (варіант) (права стопа)
+marking-WGMeridianMarkingBandsAndStripesAltRFoot-bands_and_stripes_alt_r_foot = Смуги й кільця (варіант) (права стопа)
 
-marking-WGMeridianMarkingBandsAndStripesAltRLeg = Bands and Stripes (Alt) (Right Leg)
-marking-WGMeridianMarkingBandsAndStripesAltRLeg-bands_and_stripes_alt_r_leg = Bands and Stripes (Alt) (Right Leg)
+marking-WGMeridianMarkingBandsAndStripesAltRLeg = Смуги й кільця (варіант) (права нога)
+marking-WGMeridianMarkingBandsAndStripesAltRLeg-bands_and_stripes_alt_r_leg = Смуги й кільця (варіант) (права нога)
 
-marking-WGMeridianMarkingBandsAndStripesLFoot = Bands and Stripes (Left Foot)
-marking-WGMeridianMarkingBandsAndStripesLFoot-bands_and_stripes_l_foot = Bands and Stripes (Left Foot)
+marking-WGMeridianMarkingBandsAndStripesLFoot = Смуги й кільця (ліва стопа)
+marking-WGMeridianMarkingBandsAndStripesLFoot-bands_and_stripes_l_foot = Смуги й кільця (ліва стопа)
 
-marking-WGMeridianMarkingBandsAndStripesLLeg = Bands and Stripes (Left Leg)
-marking-WGMeridianMarkingBandsAndStripesLLeg-bands_and_stripes_l_leg = Bands and Stripes (Left Leg)
+marking-WGMeridianMarkingBandsAndStripesLLeg = Смуги й кільця (ліва нога)
+marking-WGMeridianMarkingBandsAndStripesLLeg-bands_and_stripes_l_leg = Смуги й кільця (ліва нога)
 
-marking-WGMeridianMarkingBandsAndStripesRFoot = Bands and Stripes (Right Foot)
-marking-WGMeridianMarkingBandsAndStripesRFoot-bands_and_stripes_r_foot = Bands and Stripes (Right Foot)
+marking-WGMeridianMarkingBandsAndStripesRFoot = Смуги й кільця (права стопа)
+marking-WGMeridianMarkingBandsAndStripesRFoot-bands_and_stripes_r_foot = Смуги й кільця (права стопа)
 
-marking-WGMeridianMarkingBandsAndStripesRLeg = Bands and Stripes (Right Leg)
-marking-WGMeridianMarkingBandsAndStripesRLeg-bands_and_stripes_r_leg = Bands and Stripes (Right Leg)
+marking-WGMeridianMarkingBandsAndStripesRLeg = Смуги й кільця (права нога)
+marking-WGMeridianMarkingBandsAndStripesRLeg-bands_and_stripes_r_leg = Смуги й кільця (права нога)
 
-marking-WGMeridianMarkingBeeLLeg = Bee (Left Leg)
-marking-WGMeridianMarkingBeeLLeg-bee_l_leg = Bee (Left Leg)
+marking-WGMeridianMarkingBeeLLeg = Бджола (ліва нога)
+marking-WGMeridianMarkingBeeLLeg-bee_l_leg = Бджола (ліва нога)
 
-marking-WGMeridianMarkingBeeRLeg = Bee (Right Leg)
-marking-WGMeridianMarkingBeeRLeg-bee_r_leg = Bee (Right Leg)
+marking-WGMeridianMarkingBeeRLeg = Бджола (права нога)
+marking-WGMeridianMarkingBeeRLeg-bee_r_leg = Бджола (права нога)
 
-marking-WGMeridianMarkingBovineLFoot = Bovine (Left Foot)
-marking-WGMeridianMarkingBovineLFoot-bovine_l_foot = Bovine (Left Foot)
+marking-WGMeridianMarkingBovineLFoot = Бичачий візерунок (ліва стопа)
+marking-WGMeridianMarkingBovineLFoot-bovine_l_foot = Бичачий візерунок (ліва стопа)
 
-marking-WGMeridianMarkingBovineLLeg = Bovine (Left Leg)
-marking-WGMeridianMarkingBovineLLeg-bovine_l_leg = Bovine (Left Leg)
+marking-WGMeridianMarkingBovineLLeg = Бичачий візерунок (ліва нога)
+marking-WGMeridianMarkingBovineLLeg-bovine_l_leg = Бичачий візерунок (ліва нога)
 
-marking-WGMeridianMarkingBovineRFoot = Bovine (Right Foot)
-marking-WGMeridianMarkingBovineRFoot-bovine_r_foot = Bovine (Right Foot)
+marking-WGMeridianMarkingBovineRFoot = Бичачий візерунок (права стопа)
+marking-WGMeridianMarkingBovineRFoot-bovine_r_foot = Бичачий візерунок (права стопа)
 
-marking-WGMeridianMarkingBovineRLeg = Bovine (Right Leg)
-marking-WGMeridianMarkingBovineRLeg-bovine_r_leg = Bovine (Right Leg)
+marking-WGMeridianMarkingBovineRLeg = Бичачий візерунок (права нога)
+marking-WGMeridianMarkingBovineRLeg-bovine_r_leg = Бичачий візерунок (права нога)
 
-marking-WGMeridianMarkingBovineSpotLFoot = Bovine Spot (Left Foot)
-marking-WGMeridianMarkingBovineSpotLFoot-bovine_spot_l_foot = Bovine Spot (Left Foot)
+marking-WGMeridianMarkingBovineSpotLFoot = Бичачі плями (ліва стопа)
+marking-WGMeridianMarkingBovineSpotLFoot-bovine_spot_l_foot = Бичачі плями (ліва стопа)
 
-marking-WGMeridianMarkingBovineSpotRFoot = Bovine Spot (Right Foot)
-marking-WGMeridianMarkingBovineSpotRFoot-bovine_spot_r_foot = Bovine Spot (Right Foot)
+marking-WGMeridianMarkingBovineSpotRFoot = Бичачі плями (права стопа)
+marking-WGMeridianMarkingBovineSpotRFoot-bovine_spot_r_foot = Бичачі плями (права стопа)
 
-marking-WGMeridianMarkingBurntOffGrayscaleLFoot = Burnt Off Grayscale (Left Foot)
-marking-WGMeridianMarkingBurntOffGrayscaleLFoot-burnt_off_grayscale_l_foot = Burnt Off Grayscale (Left Foot)
+marking-WGMeridianMarkingBurntOffGrayscaleLFoot = Обпалений візерунок, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingBurntOffGrayscaleLFoot-burnt_off_grayscale_l_foot = Обпалений візерунок, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingBurntOffGrayscaleLLeg = Burnt Off Grayscale (Left Leg)
-marking-WGMeridianMarkingBurntOffGrayscaleLLeg-burnt_off_grayscale_l_leg = Burnt Off Grayscale (Left Leg)
+marking-WGMeridianMarkingBurntOffGrayscaleLLeg = Обпалений візерунок, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingBurntOffGrayscaleLLeg-burnt_off_grayscale_l_leg = Обпалений візерунок, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingBurntOffGrayscaleRFoot = Burnt Off Grayscale (Right Foot)
-marking-WGMeridianMarkingBurntOffGrayscaleRFoot-burnt_off_grayscale_r_foot = Burnt Off Grayscale (Right Foot)
+marking-WGMeridianMarkingBurntOffGrayscaleRFoot = Обпалений візерунок, відтінки сірого (права стопа)
+marking-WGMeridianMarkingBurntOffGrayscaleRFoot-burnt_off_grayscale_r_foot = Обпалений візерунок, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingBurntOffGrayscaleRLeg = Burnt Off Grayscale (Right Leg)
-marking-WGMeridianMarkingBurntOffGrayscaleRLeg-burnt_off_grayscale_r_leg = Burnt Off Grayscale (Right Leg)
+marking-WGMeridianMarkingBurntOffGrayscaleRLeg = Обпалений візерунок, відтінки сірого (права нога)
+marking-WGMeridianMarkingBurntOffGrayscaleRLeg-burnt_off_grayscale_r_leg = Обпалений візерунок, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingChitinLFoot = Chitin (Left Foot)
-marking-WGMeridianMarkingChitinLFoot-chitin_l_foot = Chitin (Left Foot)
+marking-WGMeridianMarkingChitinLFoot = Хітин (ліва стопа)
+marking-WGMeridianMarkingChitinLFoot-chitin_l_foot = Хітин (ліва стопа)
 
-marking-WGMeridianMarkingChitinLLeg = Chitin (Left Leg)
-marking-WGMeridianMarkingChitinLLeg-chitin_l_leg = Chitin (Left Leg)
+marking-WGMeridianMarkingChitinLLeg = Хітин (ліва нога)
+marking-WGMeridianMarkingChitinLLeg-chitin_l_leg = Хітин (ліва нога)
 
-marking-WGMeridianMarkingChitinRFoot = Chitin (Right Foot)
-marking-WGMeridianMarkingChitinRFoot-chitin_r_foot = Chitin (Right Foot)
+marking-WGMeridianMarkingChitinRFoot = Хітин (права стопа)
+marking-WGMeridianMarkingChitinRFoot-chitin_r_foot = Хітин (права стопа)
 
-marking-WGMeridianMarkingChitinRLeg = Chitin (Right Leg)
-marking-WGMeridianMarkingChitinRLeg-chitin_r_leg = Chitin (Right Leg)
+marking-WGMeridianMarkingChitinRLeg = Хітин (права нога)
+marking-WGMeridianMarkingChitinRLeg-chitin_r_leg = Хітин (права нога)
 
-marking-WGMeridianMarkingClawTipsLFoot = Claw Tips (Left Foot)
-marking-WGMeridianMarkingClawTipsLFoot-claw_tips_l_foot = Claw Tips (Left Foot)
+marking-WGMeridianMarkingClawTipsLFoot = Кінчики кігтів (ліва стопа)
+marking-WGMeridianMarkingClawTipsLFoot-claw_tips_l_foot = Кінчики кігтів (ліва стопа)
 
-marking-WGMeridianMarkingClawTipsRFoot = Claw Tips (Right Foot)
-marking-WGMeridianMarkingClawTipsRFoot-claw_tips_r_foot = Claw Tips (Right Foot)
+marking-WGMeridianMarkingClawTipsRFoot = Кінчики кігтів (права стопа)
+marking-WGMeridianMarkingClawTipsRFoot-claw_tips_r_foot = Кінчики кігтів (права стопа)
 
-marking-WGMeridianMarkingColorBandsFootLFoot = Color Bands (Foot) (Left Foot)
-marking-WGMeridianMarkingColorBandsFootLFoot-color_bands_foot_l_foot = Color Bands (Foot) (Left Foot)
+marking-WGMeridianMarkingColorBandsFootLFoot = Кольорові смуги (стопа) (ліва стопа)
+marking-WGMeridianMarkingColorBandsFootLFoot-color_bands_foot_l_foot = Кольорові смуги (стопа) (ліва стопа)
 
-marking-WGMeridianMarkingColorBandsFootRFoot = Color Bands (Foot) (Right Foot)
-marking-WGMeridianMarkingColorBandsFootRFoot-color_bands_foot_r_foot = Color Bands (Foot) (Right Foot)
+marking-WGMeridianMarkingColorBandsFootRFoot = Кольорові смуги (стопа) (права стопа)
+marking-WGMeridianMarkingColorBandsFootRFoot-color_bands_foot_r_foot = Кольорові смуги (стопа) (права стопа)
 
-marking-WGMeridianMarkingColorBandsLLeg = Color Bands (Left Leg)
-marking-WGMeridianMarkingColorBandsLLeg-color_bands_l_leg = Color Bands (Left Leg)
+marking-WGMeridianMarkingColorBandsLLeg = Кольорові смуги (ліва нога)
+marking-WGMeridianMarkingColorBandsLLeg-color_bands_l_leg = Кольорові смуги (ліва нога)
 
-marking-WGMeridianMarkingColorBandsRLeg = Color Bands (Right Leg)
-marking-WGMeridianMarkingColorBandsRLeg-color_bands_r_leg = Color Bands (Right Leg)
+marking-WGMeridianMarkingColorBandsRLeg = Кольорові смуги (права нога)
+marking-WGMeridianMarkingColorBandsRLeg-color_bands_r_leg = Кольорові смуги (права нога)
 
-marking-WGMeridianMarkingCorgiLFoot = Corgi (Left Foot)
-marking-WGMeridianMarkingCorgiLFoot-corgi_l_foot = Corgi (Left Foot)
+marking-WGMeridianMarkingCorgiLFoot = Корґі (ліва стопа)
+marking-WGMeridianMarkingCorgiLFoot-corgi_l_foot = Корґі (ліва стопа)
 
-marking-WGMeridianMarkingCorgiLLeg = Corgi (Left Leg)
-marking-WGMeridianMarkingCorgiLLeg-corgi_l_leg = Corgi (Left Leg)
+marking-WGMeridianMarkingCorgiLLeg = Корґі (ліва нога)
+marking-WGMeridianMarkingCorgiLLeg-corgi_l_leg = Корґі (ліва нога)
 
-marking-WGMeridianMarkingCorgiRFoot = Corgi (Right Foot)
-marking-WGMeridianMarkingCorgiRFoot-corgi_r_foot = Corgi (Right Foot)
+marking-WGMeridianMarkingCorgiRFoot = Корґі (права стопа)
+marking-WGMeridianMarkingCorgiRFoot-corgi_r_foot = Корґі (права стопа)
 
-marking-WGMeridianMarkingCorgiRLeg = Corgi (Right Leg)
-marking-WGMeridianMarkingCorgiRLeg-corgi_r_leg = Corgi (Right Leg)
+marking-WGMeridianMarkingCorgiRLeg = Корґі (права нога)
+marking-WGMeridianMarkingCorgiRLeg-corgi_r_leg = Корґі (права нога)
 
-marking-WGMeridianMarkingCorvidLLeg = Corvid (Left Leg)
-marking-WGMeridianMarkingCorvidLLeg-corvid_l_leg = Corvid (Left Leg)
+marking-WGMeridianMarkingCorvidLLeg = Вороновий візерунок (ліва нога)
+marking-WGMeridianMarkingCorvidLLeg-corvid_l_leg = Вороновий візерунок (ліва нога)
 
-marking-WGMeridianMarkingCorvidRLeg = Corvid (Right Leg)
-marking-WGMeridianMarkingCorvidRLeg-corvid_r_leg = Corvid (Right Leg)
+marking-WGMeridianMarkingCorvidRLeg = Вороновий візерунок (права нога)
+marking-WGMeridianMarkingCorvidRLeg-corvid_r_leg = Вороновий візерунок (права нога)
 
-marking-WGMeridianMarkingDalmatianLFoot = Dalmatian (Left Foot)
-marking-WGMeridianMarkingDalmatianLFoot-dalmatian_l_foot = Dalmatian (Left Foot)
+marking-WGMeridianMarkingDalmatianLFoot = Далматинець (ліва стопа)
+marking-WGMeridianMarkingDalmatianLFoot-dalmatian_l_foot = Далматинець (ліва стопа)
 
-marking-WGMeridianMarkingDalmatianLLeg = Dalmatian (Left Leg)
-marking-WGMeridianMarkingDalmatianLLeg-dalmatian_l_leg = Dalmatian (Left Leg)
+marking-WGMeridianMarkingDalmatianLLeg = Далматинець (ліва нога)
+marking-WGMeridianMarkingDalmatianLLeg-dalmatian_l_leg = Далматинець (ліва нога)
 
-marking-WGMeridianMarkingDalmatianRFoot = Dalmatian (Right Foot)
-marking-WGMeridianMarkingDalmatianRFoot-dalmatian_r_foot = Dalmatian (Right Foot)
+marking-WGMeridianMarkingDalmatianRFoot = Далматинець (права стопа)
+marking-WGMeridianMarkingDalmatianRFoot-dalmatian_r_foot = Далматинець (права стопа)
 
-marking-WGMeridianMarkingDalmatianRLeg = Dalmatian (Right Leg)
-marking-WGMeridianMarkingDalmatianRLeg-dalmatian_r_leg = Dalmatian (Right Leg)
+marking-WGMeridianMarkingDalmatianRLeg = Далматинець (права нога)
+marking-WGMeridianMarkingDalmatianRLeg-dalmatian_r_leg = Далматинець (права нога)
 
-marking-WGMeridianMarkingDatasharkLFoot = Datashark (Left Foot)
-marking-WGMeridianMarkingDatasharkLFoot-datashark_l_foot = Datashark (Left Foot)
+marking-WGMeridianMarkingDatasharkLFoot = Датаакула (ліва стопа)
+marking-WGMeridianMarkingDatasharkLFoot-datashark_l_foot = Датаакула (ліва стопа)
 
-marking-WGMeridianMarkingDatasharkLLeg = Datashark (Left Leg)
-marking-WGMeridianMarkingDatasharkLLeg-datashark_l_leg = Datashark (Left Leg)
+marking-WGMeridianMarkingDatasharkLLeg = Датаакула (ліва нога)
+marking-WGMeridianMarkingDatasharkLLeg-datashark_l_leg = Датаакула (ліва нога)
 
-marking-WGMeridianMarkingDatasharkRFoot = Datashark (Right Foot)
-marking-WGMeridianMarkingDatasharkRFoot-datashark_r_foot = Datashark (Right Foot)
+marking-WGMeridianMarkingDatasharkRFoot = Датаакула (права стопа)
+marking-WGMeridianMarkingDatasharkRFoot-datashark_r_foot = Датаакула (права стопа)
 
-marking-WGMeridianMarkingDatasharkRLeg = Datashark (Right Leg)
-marking-WGMeridianMarkingDatasharkRLeg-datashark_r_leg = Datashark (Right Leg)
+marking-WGMeridianMarkingDatasharkRLeg = Датаакула (права нога)
+marking-WGMeridianMarkingDatasharkRLeg-datashark_r_leg = Датаакула (права нога)
 
-marking-WGMeridianMarkingDeathheadGrayscaleLFoot = Deathhead Grayscale (Left Foot)
-marking-WGMeridianMarkingDeathheadGrayscaleLFoot-deathhead_grayscale_l_foot = Deathhead Grayscale (Left Foot)
+marking-WGMeridianMarkingDeathheadGrayscaleLFoot = Мертва голова, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingDeathheadGrayscaleLFoot-deathhead_grayscale_l_foot = Мертва голова, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingDeathheadGrayscaleLLeg = Deathhead Grayscale (Left Leg)
-marking-WGMeridianMarkingDeathheadGrayscaleLLeg-deathhead_grayscale_l_leg = Deathhead Grayscale (Left Leg)
+marking-WGMeridianMarkingDeathheadGrayscaleLLeg = Мертва голова, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingDeathheadGrayscaleLLeg-deathhead_grayscale_l_leg = Мертва голова, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingDeathheadGrayscaleRFoot = Deathhead Grayscale (Right Foot)
-marking-WGMeridianMarkingDeathheadGrayscaleRFoot-deathhead_grayscale_r_foot = Deathhead Grayscale (Right Foot)
+marking-WGMeridianMarkingDeathheadGrayscaleRFoot = Мертва голова, відтінки сірого (права стопа)
+marking-WGMeridianMarkingDeathheadGrayscaleRFoot-deathhead_grayscale_r_foot = Мертва голова, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingDeathheadGrayscaleRLeg = Deathhead Grayscale (Right Leg)
-marking-WGMeridianMarkingDeathheadGrayscaleRLeg-deathhead_grayscale_r_leg = Deathhead Grayscale (Right Leg)
+marking-WGMeridianMarkingDeathheadGrayscaleRLeg = Мертва голова, відтінки сірого (права нога)
+marking-WGMeridianMarkingDeathheadGrayscaleRLeg-deathhead_grayscale_r_leg = Мертва голова, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingDeerLFoot = Deer (Left Foot)
-marking-WGMeridianMarkingDeerLFoot-deer_l_foot = Deer (Left Foot)
+marking-WGMeridianMarkingDeerLFoot = Олень (ліва стопа)
+marking-WGMeridianMarkingDeerLFoot-deer_l_foot = Олень (ліва стопа)
 
-marking-WGMeridianMarkingDeerLLeg = Deer (Left Leg)
-marking-WGMeridianMarkingDeerLLeg-deer_l_leg = Deer (Left Leg)
+marking-WGMeridianMarkingDeerLLeg = Олень (ліва нога)
+marking-WGMeridianMarkingDeerLLeg-deer_l_leg = Олень (ліва нога)
 
-marking-WGMeridianMarkingDeerRFoot = Deer (Right Foot)
-marking-WGMeridianMarkingDeerRFoot-deer_r_foot = Deer (Right Foot)
+marking-WGMeridianMarkingDeerRFoot = Олень (права стопа)
+marking-WGMeridianMarkingDeerRFoot-deer_r_foot = Олень (права стопа)
 
-marking-WGMeridianMarkingDeerRLeg = Deer (Right Leg)
-marking-WGMeridianMarkingDeerRLeg-deer_r_leg = Deer (Right Leg)
+marking-WGMeridianMarkingDeerRLeg = Олень (права нога)
+marking-WGMeridianMarkingDeerRLeg-deer_r_leg = Олень (права нога)
 
-marking-WGMeridianMarkingDogLFoot = Dog (Left Foot)
-marking-WGMeridianMarkingDogLFoot-dog_l_foot = Dog (Left Foot)
+marking-WGMeridianMarkingDogLFoot = Пес (ліва стопа)
+marking-WGMeridianMarkingDogLFoot-dog_l_foot = Пес (ліва стопа)
 
-marking-WGMeridianMarkingDogLLeg = Dog (Left Leg)
-marking-WGMeridianMarkingDogLLeg-dog_l_leg = Dog (Left Leg)
+marking-WGMeridianMarkingDogLLeg = Пес (ліва нога)
+marking-WGMeridianMarkingDogLLeg-dog_l_leg = Пес (ліва нога)
 
-marking-WGMeridianMarkingDogRFoot = Dog (Right Foot)
-marking-WGMeridianMarkingDogRFoot-dog_r_foot = Dog (Right Foot)
+marking-WGMeridianMarkingDogRFoot = Пес (права стопа)
+marking-WGMeridianMarkingDogRFoot-dog_r_foot = Пес (права стопа)
 
-marking-WGMeridianMarkingDogRLeg = Dog (Right Leg)
-marking-WGMeridianMarkingDogRLeg-dog_r_leg = Dog (Right Leg)
+marking-WGMeridianMarkingDogRLeg = Пес (права нога)
+marking-WGMeridianMarkingDogRLeg-dog_r_leg = Пес (права нога)
 
-marking-WGMeridianMarkingDogSpotLFoot = Dog Spot (Left Foot)
-marking-WGMeridianMarkingDogSpotLFoot-dog_spot_l_foot = Dog Spot (Left Foot)
+marking-WGMeridianMarkingDogSpotLFoot = Собачі плями (ліва стопа)
+marking-WGMeridianMarkingDogSpotLFoot-dog_spot_l_foot = Собачі плями (ліва стопа)
 
-marking-WGMeridianMarkingDogSpotRFoot = Dog Spot (Right Foot)
-marking-WGMeridianMarkingDogSpotRFoot-dog_spot_r_foot = Dog Spot (Right Foot)
+marking-WGMeridianMarkingDogSpotRFoot = Собачі плями (права стопа)
+marking-WGMeridianMarkingDogSpotRFoot-dog_spot_r_foot = Собачі плями (права стопа)
 
-marking-WGMeridianMarkingFennecLFoot = Fennec (Left Foot)
-marking-WGMeridianMarkingFennecLFoot-fennec_l_foot = Fennec (Left Foot)
+marking-WGMeridianMarkingFennecLFoot = Фенек (ліва стопа)
+marking-WGMeridianMarkingFennecLFoot-fennec_l_foot = Фенек (ліва стопа)
 
-marking-WGMeridianMarkingFennecLLeg = Fennec (Left Leg)
-marking-WGMeridianMarkingFennecLLeg-fennec_l_leg = Fennec (Left Leg)
+marking-WGMeridianMarkingFennecLLeg = Фенек (ліва нога)
+marking-WGMeridianMarkingFennecLLeg-fennec_l_leg = Фенек (ліва нога)
 
-marking-WGMeridianMarkingFennecRFoot = Fennec (Right Foot)
-marking-WGMeridianMarkingFennecRFoot-fennec_r_foot = Fennec (Right Foot)
+marking-WGMeridianMarkingFennecRFoot = Фенек (права стопа)
+marking-WGMeridianMarkingFennecRFoot-fennec_r_foot = Фенек (права стопа)
 
-marking-WGMeridianMarkingFennecRLeg = Fennec (Right Leg)
-marking-WGMeridianMarkingFennecRLeg-fennec_r_leg = Fennec (Right Leg)
+marking-WGMeridianMarkingFennecRLeg = Фенек (права нога)
+marking-WGMeridianMarkingFennecRLeg-fennec_r_leg = Фенек (права нога)
 
-marking-WGMeridianMarkingFlooferSockLFoot = Floofer Sock (Left Foot)
-marking-WGMeridianMarkingFlooferSockLFoot-floofer_sock_l_foot = Floofer Sock (Left Foot)
+marking-WGMeridianMarkingFlooferSockLFoot = Пухнасті шкарпетки (ліва стопа)
+marking-WGMeridianMarkingFlooferSockLFoot-floofer_sock_l_foot = Пухнасті шкарпетки (ліва стопа)
 
-marking-WGMeridianMarkingFlooferSockLLeg = Floofer Sock (Left Leg)
-marking-WGMeridianMarkingFlooferSockLLeg-floofer_sock_l_leg = Floofer Sock (Left Leg)
+marking-WGMeridianMarkingFlooferSockLLeg = Пухнасті шкарпетки (ліва нога)
+marking-WGMeridianMarkingFlooferSockLLeg-floofer_sock_l_leg = Пухнасті шкарпетки (ліва нога)
 
-marking-WGMeridianMarkingFlooferSockRFoot = Floofer Sock (Right Foot)
-marking-WGMeridianMarkingFlooferSockRFoot-floofer_sock_r_foot = Floofer Sock (Right Foot)
+marking-WGMeridianMarkingFlooferSockRFoot = Пухнасті шкарпетки (права стопа)
+marking-WGMeridianMarkingFlooferSockRFoot-floofer_sock_r_foot = Пухнасті шкарпетки (права стопа)
 
-marking-WGMeridianMarkingFlooferSockRLeg = Floofer Sock (Right Leg)
-marking-WGMeridianMarkingFlooferSockRLeg-floofer_sock_r_leg = Floofer Sock (Right Leg)
+marking-WGMeridianMarkingFlooferSockRLeg = Пухнасті шкарпетки (права нога)
+marking-WGMeridianMarkingFlooferSockRLeg-floofer_sock_r_leg = Пухнасті шкарпетки (права нога)
 
-marking-WGMeridianMarkingFoxLLeg = Fox (Left Leg)
-marking-WGMeridianMarkingFoxLLeg-fox_l_leg = Fox (Left Leg)
+marking-WGMeridianMarkingFoxLLeg = Лисиця (ліва нога)
+marking-WGMeridianMarkingFoxLLeg-fox_l_leg = Лисиця (ліва нога)
 
-marking-WGMeridianMarkingFoxRLeg = Fox (Right Leg)
-marking-WGMeridianMarkingFoxRLeg-fox_r_leg = Fox (Right Leg)
+marking-WGMeridianMarkingFoxRLeg = Лисиця (права нога)
+marking-WGMeridianMarkingFoxRLeg-fox_r_leg = Лисиця (права нога)
 
-marking-WGMeridianMarkingGothicGrayscaleLFoot = Gothic Grayscale (Left Foot)
-marking-WGMeridianMarkingGothicGrayscaleLFoot-gothic_grayscale_l_foot = Gothic Grayscale (Left Foot)
+marking-WGMeridianMarkingGothicGrayscaleLFoot = Готичний візерунок, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingGothicGrayscaleLFoot-gothic_grayscale_l_foot = Готичний візерунок, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingGothicGrayscaleLLeg = Gothic Grayscale (Left Leg)
-marking-WGMeridianMarkingGothicGrayscaleLLeg-gothic_grayscale_l_leg = Gothic Grayscale (Left Leg)
+marking-WGMeridianMarkingGothicGrayscaleLLeg = Готичний візерунок, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingGothicGrayscaleLLeg-gothic_grayscale_l_leg = Готичний візерунок, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingGothicGrayscaleRFoot = Gothic Grayscale (Right Foot)
-marking-WGMeridianMarkingGothicGrayscaleRFoot-gothic_grayscale_r_foot = Gothic Grayscale (Right Foot)
+marking-WGMeridianMarkingGothicGrayscaleRFoot = Готичний візерунок, відтінки сірого (права стопа)
+marking-WGMeridianMarkingGothicGrayscaleRFoot-gothic_grayscale_r_foot = Готичний візерунок, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingGothicGrayscaleRLeg = Gothic Grayscale (Right Leg)
-marking-WGMeridianMarkingGothicGrayscaleRLeg-gothic_grayscale_r_leg = Gothic Grayscale (Right Leg)
+marking-WGMeridianMarkingGothicGrayscaleRLeg = Готичний візерунок, відтінки сірого (права нога)
+marking-WGMeridianMarkingGothicGrayscaleRLeg-gothic_grayscale_r_leg = Готичний візерунок, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingGuilmonMarkLFoot = Guilmon Mark (Left Foot)
-marking-WGMeridianMarkingGuilmonMarkLFoot-guilmon_mark_l_foot = Guilmon Mark (Left Foot)
+marking-WGMeridianMarkingGuilmonMarkLFoot = Візерунок Ґілмона (ліва стопа)
+marking-WGMeridianMarkingGuilmonMarkLFoot-guilmon_mark_l_foot = Візерунок Ґілмона (ліва стопа)
 
-marking-WGMeridianMarkingGuilmonMarkLLeg = Guilmon Mark (Left Leg)
-marking-WGMeridianMarkingGuilmonMarkLLeg-guilmon_mark_l_leg = Guilmon Mark (Left Leg)
+marking-WGMeridianMarkingGuilmonMarkLLeg = Візерунок Ґілмона (ліва нога)
+marking-WGMeridianMarkingGuilmonMarkLLeg-guilmon_mark_l_leg = Візерунок Ґілмона (ліва нога)
 
-marking-WGMeridianMarkingGuilmonMarkRFoot = Guilmon Mark (Right Foot)
-marking-WGMeridianMarkingGuilmonMarkRFoot-guilmon_mark_r_foot = Guilmon Mark (Right Foot)
+marking-WGMeridianMarkingGuilmonMarkRFoot = Візерунок Ґілмона (права стопа)
+marking-WGMeridianMarkingGuilmonMarkRFoot-guilmon_mark_r_foot = Візерунок Ґілмона (права стопа)
 
-marking-WGMeridianMarkingGuilmonMarkRLeg = Guilmon Mark (Right Leg)
-marking-WGMeridianMarkingGuilmonMarkRLeg-guilmon_mark_r_leg = Guilmon Mark (Right Leg)
+marking-WGMeridianMarkingGuilmonMarkRLeg = Візерунок Ґілмона (права нога)
+marking-WGMeridianMarkingGuilmonMarkRLeg-guilmon_mark_r_leg = Візерунок Ґілмона (права нога)
 
-marking-WGMeridianMarkingHarlequinLFoot = Harlequin (Left Foot)
-marking-WGMeridianMarkingHarlequinLFoot-harlequin_l_foot = Harlequin (Left Foot)
+marking-WGMeridianMarkingHarlequinLFoot = Арлекін (ліва стопа)
+marking-WGMeridianMarkingHarlequinLFoot-harlequin_l_foot = Арлекін (ліва стопа)
 
-marking-WGMeridianMarkingHarlequinLLeg = Harlequin (Left Leg)
-marking-WGMeridianMarkingHarlequinLLeg-harlequin_l_leg = Harlequin (Left Leg)
+marking-WGMeridianMarkingHarlequinLLeg = Арлекін (ліва нога)
+marking-WGMeridianMarkingHarlequinLLeg-harlequin_l_leg = Арлекін (ліва нога)
 
-marking-WGMeridianMarkingHarlequinReversedRFoot = Harlequin Reversed (Right Foot)
-marking-WGMeridianMarkingHarlequinReversedRFoot-harlequin_reversed_r_foot = Harlequin Reversed (Right Foot)
+marking-WGMeridianMarkingHarlequinReversedRFoot = Обернений арлекін (права стопа)
+marking-WGMeridianMarkingHarlequinReversedRFoot-harlequin_reversed_r_foot = Обернений арлекін (права стопа)
 
-marking-WGMeridianMarkingHarlequinReversedRLeg = Harlequin Reversed (Right Leg)
-marking-WGMeridianMarkingHarlequinReversedRLeg-harlequin_reversed_r_leg = Harlequin Reversed (Right Leg)
+marking-WGMeridianMarkingHarlequinReversedRLeg = Обернений арлекін (права нога)
+marking-WGMeridianMarkingHarlequinReversedRLeg-harlequin_reversed_r_leg = Обернений арлекін (права нога)
 
-marking-WGMeridianMarkingHarpyClawsLFoot = Harpy Claws (Left Foot)
-marking-WGMeridianMarkingHarpyClawsLFoot-harpy_claws_l_foot = Harpy Claws (Left Foot)
+marking-WGMeridianMarkingHarpyClawsLFoot = Кігті гарпії (ліва стопа)
+marking-WGMeridianMarkingHarpyClawsLFoot-harpy_claws_l_foot = Кігті гарпії (ліва стопа)
 
-marking-WGMeridianMarkingHarpyClawsLLeg = Harpy Claws (Left Leg)
-marking-WGMeridianMarkingHarpyClawsLLeg-harpy_claws_l_leg = Harpy Claws (Left Leg)
+marking-WGMeridianMarkingHarpyClawsLLeg = Кігті гарпії (ліва нога)
+marking-WGMeridianMarkingHarpyClawsLLeg-harpy_claws_l_leg = Кігті гарпії (ліва нога)
 
-marking-WGMeridianMarkingHarpyClawsRFoot = Harpy Claws (Right Foot)
-marking-WGMeridianMarkingHarpyClawsRFoot-harpy_claws_r_foot = Harpy Claws (Right Foot)
+marking-WGMeridianMarkingHarpyClawsRFoot = Кігті гарпії (права стопа)
+marking-WGMeridianMarkingHarpyClawsRFoot-harpy_claws_r_foot = Кігті гарпії (права стопа)
 
-marking-WGMeridianMarkingHarpyClawsRLeg = Harpy Claws (Right Leg)
-marking-WGMeridianMarkingHarpyClawsRLeg-harpy_claws_r_leg = Harpy Claws (Right Leg)
+marking-WGMeridianMarkingHarpyClawsRLeg = Кігті гарпії (права нога)
+marking-WGMeridianMarkingHarpyClawsRLeg-harpy_claws_r_leg = Кігті гарпії (права нога)
 
-marking-WGMeridianMarkingHarpyLowerLegsLFoot = Harpy Lower Legs (Left Foot)
-marking-WGMeridianMarkingHarpyLowerLegsLFoot-harpy_lower_legs_l_foot = Harpy Lower Legs (Left Foot)
+marking-WGMeridianMarkingHarpyLowerLegsLFoot = Гомілки гарпії (ліва стопа)
+marking-WGMeridianMarkingHarpyLowerLegsLFoot-harpy_lower_legs_l_foot = Гомілки гарпії (ліва стопа)
 
-marking-WGMeridianMarkingHarpyLowerLegsLLeg = Harpy Lower Legs (Left Leg)
-marking-WGMeridianMarkingHarpyLowerLegsLLeg-harpy_lower_legs_l_leg = Harpy Lower Legs (Left Leg)
+marking-WGMeridianMarkingHarpyLowerLegsLLeg = Гомілки гарпії (ліва нога)
+marking-WGMeridianMarkingHarpyLowerLegsLLeg-harpy_lower_legs_l_leg = Гомілки гарпії (ліва нога)
 
-marking-WGMeridianMarkingHarpyLowerLegsRFoot = Harpy Lower Legs (Right Foot)
-marking-WGMeridianMarkingHarpyLowerLegsRFoot-harpy_lower_legs_r_foot = Harpy Lower Legs (Right Foot)
+marking-WGMeridianMarkingHarpyLowerLegsRFoot = Гомілки гарпії (права стопа)
+marking-WGMeridianMarkingHarpyLowerLegsRFoot-harpy_lower_legs_r_foot = Гомілки гарпії (права стопа)
 
-marking-WGMeridianMarkingHarpyLowerLegsRLeg = Harpy Lower Legs (Right Leg)
-marking-WGMeridianMarkingHarpyLowerLegsRLeg-harpy_lower_legs_r_leg = Harpy Lower Legs (Right Leg)
+marking-WGMeridianMarkingHarpyLowerLegsRLeg = Гомілки гарпії (права нога)
+marking-WGMeridianMarkingHarpyLowerLegsRLeg-harpy_lower_legs_r_leg = Гомілки гарпії (права нога)
 
-marking-WGMeridianMarkingHarpyUpperLegsLLeg = Harpy Upper Legs (Left Leg)
-marking-WGMeridianMarkingHarpyUpperLegsLLeg-harpy_upper_legs_l_leg = Harpy Upper Legs (Left Leg)
+marking-WGMeridianMarkingHarpyUpperLegsLLeg = Стегна гарпії (ліва нога)
+marking-WGMeridianMarkingHarpyUpperLegsLLeg-harpy_upper_legs_l_leg = Стегна гарпії (ліва нога)
 
-marking-WGMeridianMarkingHarpyUpperLegsRLeg = Harpy Upper Legs (Right Leg)
-marking-WGMeridianMarkingHarpyUpperLegsRLeg-harpy_upper_legs_r_leg = Harpy Upper Legs (Right Leg)
+marking-WGMeridianMarkingHarpyUpperLegsRLeg = Стегна гарпії (права нога)
+marking-WGMeridianMarkingHarpyUpperLegsRLeg-harpy_upper_legs_r_leg = Стегна гарпії (права нога)
 
-marking-WGMeridianMarkingHawkLLeg = Hawk (Left Leg)
-marking-WGMeridianMarkingHawkLLeg-hawk_l_leg = Hawk (Left Leg)
+marking-WGMeridianMarkingHawkLLeg = Яструб (ліва нога)
+marking-WGMeridianMarkingHawkLLeg-hawk_l_leg = Яструб (ліва нога)
 
-marking-WGMeridianMarkingHawkRLeg = Hawk (Right Leg)
-marking-WGMeridianMarkingHawkRLeg-hawk_r_leg = Hawk (Right Leg)
+marking-WGMeridianMarkingHawkRLeg = Яструб (права нога)
+marking-WGMeridianMarkingHawkRLeg-hawk_r_leg = Яструб (права нога)
 
-marking-WGMeridianMarkingHawkTalonLFoot = Hawk Talon (Left Foot)
-marking-WGMeridianMarkingHawkTalonLFoot-hawk_talon_l_foot = Hawk Talon (Left Foot)
+marking-WGMeridianMarkingHawkTalonLFoot = Кіготь яструба (ліва стопа)
+marking-WGMeridianMarkingHawkTalonLFoot-hawk_talon_l_foot = Кіготь яструба (ліва стопа)
 
-marking-WGMeridianMarkingHawkTalonLLeg = Hawk Talon (Left Leg)
-marking-WGMeridianMarkingHawkTalonLLeg-hawk_talon_l_leg = Hawk Talon (Left Leg)
+marking-WGMeridianMarkingHawkTalonLLeg = Кіготь яструба (ліва нога)
+marking-WGMeridianMarkingHawkTalonLLeg-hawk_talon_l_leg = Кіготь яструба (ліва нога)
 
-marking-WGMeridianMarkingHawkTalonRFoot = Hawk Talon (Right Foot)
-marking-WGMeridianMarkingHawkTalonRFoot-hawk_talon_r_foot = Hawk Talon (Right Foot)
+marking-WGMeridianMarkingHawkTalonRFoot = Кіготь яструба (права стопа)
+marking-WGMeridianMarkingHawkTalonRFoot-hawk_talon_r_foot = Кіготь яструба (права стопа)
 
-marking-WGMeridianMarkingHawkTalonRLeg = Hawk Talon (Right Leg)
-marking-WGMeridianMarkingHawkTalonRLeg-hawk_talon_r_leg = Hawk Talon (Right Leg)
+marking-WGMeridianMarkingHawkTalonRLeg = Кіготь яструба (права нога)
+marking-WGMeridianMarkingHawkTalonRLeg-hawk_talon_r_leg = Кіготь яструба (права нога)
 
-marking-WGMeridianMarkingHuskyLFoot = Husky (Left Foot)
-marking-WGMeridianMarkingHuskyLFoot-husky_l_foot = Husky (Left Foot)
+marking-WGMeridianMarkingHuskyLFoot = Хаскі (ліва стопа)
+marking-WGMeridianMarkingHuskyLFoot-husky_l_foot = Хаскі (ліва стопа)
 
-marking-WGMeridianMarkingHuskyLLeg = Husky (Left Leg)
-marking-WGMeridianMarkingHuskyLLeg-husky_l_leg = Husky (Left Leg)
+marking-WGMeridianMarkingHuskyLLeg = Хаскі (ліва нога)
+marking-WGMeridianMarkingHuskyLLeg-husky_l_leg = Хаскі (ліва нога)
 
-marking-WGMeridianMarkingHuskyRFoot = Husky (Right Foot)
-marking-WGMeridianMarkingHuskyRFoot-husky_r_foot = Husky (Right Foot)
+marking-WGMeridianMarkingHuskyRFoot = Хаскі (права стопа)
+marking-WGMeridianMarkingHuskyRFoot-husky_r_foot = Хаскі (права стопа)
 
-marking-WGMeridianMarkingHuskyRLeg = Husky (Right Leg)
-marking-WGMeridianMarkingHuskyRLeg-husky_r_leg = Husky (Right Leg)
+marking-WGMeridianMarkingHuskyRLeg = Хаскі (права нога)
+marking-WGMeridianMarkingHuskyRLeg-husky_r_leg = Хаскі (права нога)
 
-marking-WGMeridianMarkingHyenaLFoot = Hyena (Left Foot)
-marking-WGMeridianMarkingHyenaLFoot-hyena_l_foot = Hyena (Left Foot)
+marking-WGMeridianMarkingHyenaLFoot = Гієна (ліва стопа)
+marking-WGMeridianMarkingHyenaLFoot-hyena_l_foot = Гієна (ліва стопа)
 
-marking-WGMeridianMarkingHyenaLLeg = Hyena (Left Leg)
-marking-WGMeridianMarkingHyenaLLeg-hyena_l_leg = Hyena (Left Leg)
+marking-WGMeridianMarkingHyenaLLeg = Гієна (ліва нога)
+marking-WGMeridianMarkingHyenaLLeg-hyena_l_leg = Гієна (ліва нога)
 
-marking-WGMeridianMarkingHyenaRFoot = Hyena (Right Foot)
-marking-WGMeridianMarkingHyenaRFoot-hyena_r_foot = Hyena (Right Foot)
+marking-WGMeridianMarkingHyenaRFoot = Гієна (права стопа)
+marking-WGMeridianMarkingHyenaRFoot-hyena_r_foot = Гієна (права стопа)
 
-marking-WGMeridianMarkingHyenaRLeg = Hyena (Right Leg)
-marking-WGMeridianMarkingHyenaRLeg-hyena_r_leg = Hyena (Right Leg)
+marking-WGMeridianMarkingHyenaRLeg = Гієна (права нога)
+marking-WGMeridianMarkingHyenaRLeg-hyena_r_leg = Гієна (права нога)
 
-marking-WGMeridianMarkingJungleGrayscaleLFoot = Jungle Grayscale (Left Foot)
-marking-WGMeridianMarkingJungleGrayscaleLFoot-jungle_grayscale_l_foot = Jungle Grayscale (Left Foot)
+marking-WGMeridianMarkingJungleGrayscaleLFoot = Джунглі, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingJungleGrayscaleLFoot-jungle_grayscale_l_foot = Джунглі, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingJungleGrayscaleLLeg = Jungle Grayscale (Left Leg)
-marking-WGMeridianMarkingJungleGrayscaleLLeg-jungle_grayscale_l_leg = Jungle Grayscale (Left Leg)
+marking-WGMeridianMarkingJungleGrayscaleLLeg = Джунглі, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingJungleGrayscaleLLeg-jungle_grayscale_l_leg = Джунглі, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingJungleGrayscaleRFoot = Jungle Grayscale (Right Foot)
-marking-WGMeridianMarkingJungleGrayscaleRFoot-jungle_grayscale_r_foot = Jungle Grayscale (Right Foot)
+marking-WGMeridianMarkingJungleGrayscaleRFoot = Джунглі, відтінки сірого (права стопа)
+marking-WGMeridianMarkingJungleGrayscaleRFoot-jungle_grayscale_r_foot = Джунглі, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingJungleGrayscaleRLeg = Jungle Grayscale (Right Leg)
-marking-WGMeridianMarkingJungleGrayscaleRLeg-jungle_grayscale_r_leg = Jungle Grayscale (Right Leg)
+marking-WGMeridianMarkingJungleGrayscaleRLeg = Джунглі, відтінки сірого (права нога)
+marking-WGMeridianMarkingJungleGrayscaleRLeg-jungle_grayscale_r_leg = Джунглі, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingLegBandLLeg = Leg Band (Left Leg)
-marking-WGMeridianMarkingLegBandLLeg-leg_band_l_leg = Leg Band (Left Leg)
+marking-WGMeridianMarkingLegBandLLeg = Смуга на нозі (ліва нога)
+marking-WGMeridianMarkingLegBandLLeg-leg_band_l_leg = Смуга на нозі (ліва нога)
 
-marking-WGMeridianMarkingLegBandRLeg = Leg Band (Right Leg)
-marking-WGMeridianMarkingLegBandRLeg-leg_band_r_leg = Leg Band (Right Leg)
+marking-WGMeridianMarkingLegBandRLeg = Смуга на нозі (права нога)
+marking-WGMeridianMarkingLegBandRLeg-leg_band_r_leg = Смуга на нозі (права нога)
 
-marking-WGMeridianMarkingLightbearerLFoot = Lightbearer (Left Foot)
-marking-WGMeridianMarkingLightbearerLFoot-lightbearer_l_foot = Lightbearer (Left Foot)
+marking-WGMeridianMarkingLightbearerLFoot = Світлоносець (ліва стопа)
+marking-WGMeridianMarkingLightbearerLFoot-lightbearer_l_foot = Світлоносець (ліва стопа)
 
-marking-WGMeridianMarkingLightbearerLLeg = Lightbearer (Left Leg)
-marking-WGMeridianMarkingLightbearerLLeg-lightbearer_l_leg = Lightbearer (Left Leg)
+marking-WGMeridianMarkingLightbearerLLeg = Світлоносець (ліва нога)
+marking-WGMeridianMarkingLightbearerLLeg-lightbearer_l_leg = Світлоносець (ліва нога)
 
-marking-WGMeridianMarkingLightbearerRFoot = Lightbearer (Right Foot)
-marking-WGMeridianMarkingLightbearerRFoot-lightbearer_r_foot = Lightbearer (Right Foot)
+marking-WGMeridianMarkingLightbearerRFoot = Світлоносець (права стопа)
+marking-WGMeridianMarkingLightbearerRFoot-lightbearer_r_foot = Світлоносець (права стопа)
 
-marking-WGMeridianMarkingLightbearerRLeg = Lightbearer (Right Leg)
-marking-WGMeridianMarkingLightbearerRLeg-lightbearer_r_leg = Lightbearer (Right Leg)
+marking-WGMeridianMarkingLightbearerRLeg = Світлоносець (права нога)
+marking-WGMeridianMarkingLightbearerRLeg-lightbearer_r_leg = Світлоносець (права нога)
 
-marking-WGMeridianMarkingLoversGrayscaleLFoot = Lovers Grayscale (Left Foot)
-marking-WGMeridianMarkingLoversGrayscaleLFoot-lovers_grayscale_l_foot = Lovers Grayscale (Left Foot)
+marking-WGMeridianMarkingLoversGrayscaleLFoot = Закохані, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingLoversGrayscaleLFoot-lovers_grayscale_l_foot = Закохані, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingLoversGrayscaleLLeg = Lovers Grayscale (Left Leg)
-marking-WGMeridianMarkingLoversGrayscaleLLeg-lovers_grayscale_l_leg = Lovers Grayscale (Left Leg)
+marking-WGMeridianMarkingLoversGrayscaleLLeg = Закохані, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingLoversGrayscaleLLeg-lovers_grayscale_l_leg = Закохані, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingLoversGrayscaleRFoot = Lovers Grayscale (Right Foot)
-marking-WGMeridianMarkingLoversGrayscaleRFoot-lovers_grayscale_r_foot = Lovers Grayscale (Right Foot)
+marking-WGMeridianMarkingLoversGrayscaleRFoot = Закохані, відтінки сірого (права стопа)
+marking-WGMeridianMarkingLoversGrayscaleRFoot-lovers_grayscale_r_foot = Закохані, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingLoversGrayscaleRLeg = Lovers Grayscale (Right Leg)
-marking-WGMeridianMarkingLoversGrayscaleRLeg-lovers_grayscale_r_leg = Lovers Grayscale (Right Leg)
+marking-WGMeridianMarkingLoversGrayscaleRLeg = Закохані, відтінки сірого (права нога)
+marking-WGMeridianMarkingLoversGrayscaleRLeg-lovers_grayscale_r_leg = Закохані, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingLowerLimbLFoot = Lower Limb (Left Foot)
-marking-WGMeridianMarkingLowerLimbLFoot-lower_limb_l_foot = Lower Limb (Left Foot)
+marking-WGMeridianMarkingLowerLimbLFoot = Нижня кінцівка (ліва стопа)
+marking-WGMeridianMarkingLowerLimbLFoot-lower_limb_l_foot = Нижня кінцівка (ліва стопа)
 
-marking-WGMeridianMarkingLowerLimbLLeg = Lower Limb (Left Leg)
-marking-WGMeridianMarkingLowerLimbLLeg-lower_limb_l_leg = Lower Limb (Left Leg)
+marking-WGMeridianMarkingLowerLimbLLeg = Нижня кінцівка (ліва нога)
+marking-WGMeridianMarkingLowerLimbLLeg-lower_limb_l_leg = Нижня кінцівка (ліва нога)
 
-marking-WGMeridianMarkingLowerLimbRFoot = Lower Limb (Right Foot)
-marking-WGMeridianMarkingLowerLimbRFoot-lower_limb_r_foot = Lower Limb (Right Foot)
+marking-WGMeridianMarkingLowerLimbRFoot = Нижня кінцівка (права стопа)
+marking-WGMeridianMarkingLowerLimbRFoot-lower_limb_r_foot = Нижня кінцівка (права стопа)
 
-marking-WGMeridianMarkingLowerLimbRLeg = Lower Limb (Right Leg)
-marking-WGMeridianMarkingLowerLimbRLeg-lower_limb_r_leg = Lower Limb (Right Leg)
+marking-WGMeridianMarkingLowerLimbRLeg = Нижня кінцівка (права нога)
+marking-WGMeridianMarkingLowerLimbRLeg-lower_limb_r_leg = Нижня кінцівка (права нога)
 
-marking-WGMeridianMarkingMoonflyGrayscaleLFoot = Moonfly Grayscale (Left Foot)
-marking-WGMeridianMarkingMoonflyGrayscaleLFoot-moonfly_grayscale_l_foot = Moonfly Grayscale (Left Foot)
+marking-WGMeridianMarkingMoonflyGrayscaleLFoot = Місячний метелик, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingMoonflyGrayscaleLFoot-moonfly_grayscale_l_foot = Місячний метелик, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingMoonflyGrayscaleLLeg = Moonfly Grayscale (Left Leg)
-marking-WGMeridianMarkingMoonflyGrayscaleLLeg-moonfly_grayscale_l_leg = Moonfly Grayscale (Left Leg)
+marking-WGMeridianMarkingMoonflyGrayscaleLLeg = Місячний метелик, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingMoonflyGrayscaleLLeg-moonfly_grayscale_l_leg = Місячний метелик, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingMoonflyGrayscaleRFoot = Moonfly Grayscale (Right Foot)
-marking-WGMeridianMarkingMoonflyGrayscaleRFoot-moonfly_grayscale_r_foot = Moonfly Grayscale (Right Foot)
+marking-WGMeridianMarkingMoonflyGrayscaleRFoot = Місячний метелик, відтінки сірого (права стопа)
+marking-WGMeridianMarkingMoonflyGrayscaleRFoot-moonfly_grayscale_r_foot = Місячний метелик, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingMoonflyGrayscaleRLeg = Moonfly Grayscale (Right Leg)
-marking-WGMeridianMarkingMoonflyGrayscaleRLeg-moonfly_grayscale_r_leg = Moonfly Grayscale (Right Leg)
+marking-WGMeridianMarkingMoonflyGrayscaleRLeg = Місячний метелик, відтінки сірого (права нога)
+marking-WGMeridianMarkingMoonflyGrayscaleRLeg-moonfly_grayscale_r_leg = Місячний метелик, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingOakwormGrayscaleLFoot = Oakworm Grayscale (Left Foot)
-marking-WGMeridianMarkingOakwormGrayscaleLFoot-oakworm_grayscale_l_foot = Oakworm Grayscale (Left Foot)
+marking-WGMeridianMarkingOakwormGrayscaleLFoot = Дубовий шовкопряд, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingOakwormGrayscaleLFoot-oakworm_grayscale_l_foot = Дубовий шовкопряд, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingOakwormGrayscaleLLeg = Oakworm Grayscale (Left Leg)
-marking-WGMeridianMarkingOakwormGrayscaleLLeg-oakworm_grayscale_l_leg = Oakworm Grayscale (Left Leg)
+marking-WGMeridianMarkingOakwormGrayscaleLLeg = Дубовий шовкопряд, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingOakwormGrayscaleLLeg-oakworm_grayscale_l_leg = Дубовий шовкопряд, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingOakwormGrayscaleRFoot = Oakworm Grayscale (Right Foot)
-marking-WGMeridianMarkingOakwormGrayscaleRFoot-oakworm_grayscale_r_foot = Oakworm Grayscale (Right Foot)
+marking-WGMeridianMarkingOakwormGrayscaleRFoot = Дубовий шовкопряд, відтінки сірого (права стопа)
+marking-WGMeridianMarkingOakwormGrayscaleRFoot-oakworm_grayscale_r_foot = Дубовий шовкопряд, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingOakwormGrayscaleRLeg = Oakworm Grayscale (Right Leg)
-marking-WGMeridianMarkingOakwormGrayscaleRLeg-oakworm_grayscale_r_leg = Oakworm Grayscale (Right Leg)
+marking-WGMeridianMarkingOakwormGrayscaleRLeg = Дубовий шовкопряд, відтінки сірого (права нога)
+marking-WGMeridianMarkingOakwormGrayscaleRLeg-oakworm_grayscale_r_leg = Дубовий шовкопряд, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingOtieLFoot = Otie (Left Foot)
-marking-WGMeridianMarkingOtieLFoot-otie_l_foot = Otie (Left Foot)
+marking-WGMeridianMarkingOtieLFoot = Оті (ліва стопа)
+marking-WGMeridianMarkingOtieLFoot-otie_l_foot = Оті (ліва стопа)
 
-marking-WGMeridianMarkingOtieRFoot = Otie (Right Foot)
-marking-WGMeridianMarkingOtieRFoot-otie_r_foot = Otie (Right Foot)
+marking-WGMeridianMarkingOtieRFoot = Оті (права стопа)
+marking-WGMeridianMarkingOtieRFoot-otie_r_foot = Оті (права стопа)
 
-marking-WGMeridianMarkingOtieSpotLFoot = Otie Spot (Left Foot)
-marking-WGMeridianMarkingOtieSpotLFoot-otie_spot_l_foot = Otie Spot (Left Foot)
+marking-WGMeridianMarkingOtieSpotLFoot = Плями Оті (ліва стопа)
+marking-WGMeridianMarkingOtieSpotLFoot-otie_spot_l_foot = Плями Оті (ліва стопа)
 
-marking-WGMeridianMarkingOtieSpotLLeg = Otie Spot (Left Leg)
-marking-WGMeridianMarkingOtieSpotLLeg-otie_spot_l_leg = Otie Spot (Left Leg)
+marking-WGMeridianMarkingOtieSpotLLeg = Плями Оті (ліва нога)
+marking-WGMeridianMarkingOtieSpotLLeg-otie_spot_l_leg = Плями Оті (ліва нога)
 
-marking-WGMeridianMarkingOtieSpotRFoot = Otie Spot (Right Foot)
-marking-WGMeridianMarkingOtieSpotRFoot-otie_spot_r_foot = Otie Spot (Right Foot)
+marking-WGMeridianMarkingOtieSpotRFoot = Плями Оті (права стопа)
+marking-WGMeridianMarkingOtieSpotRFoot-otie_spot_r_foot = Плями Оті (права стопа)
 
-marking-WGMeridianMarkingOtieSpotRLeg = Otie Spot (Right Leg)
-marking-WGMeridianMarkingOtieSpotRLeg-otie_spot_r_leg = Otie Spot (Right Leg)
+marking-WGMeridianMarkingOtieSpotRLeg = Плями Оті (права нога)
+marking-WGMeridianMarkingOtieSpotRLeg-otie_spot_r_leg = Плями Оті (права нога)
 
-marking-WGMeridianMarkingPantherLFoot = Panther (Left Foot)
-marking-WGMeridianMarkingPantherLFoot-panther_l_foot = Panther (Left Foot)
+marking-WGMeridianMarkingPantherLFoot = Пантера (ліва стопа)
+marking-WGMeridianMarkingPantherLFoot-panther_l_foot = Пантера (ліва стопа)
 
-marking-WGMeridianMarkingPantherLLeg = Panther (Left Leg)
-marking-WGMeridianMarkingPantherLLeg-panther_l_leg = Panther (Left Leg)
+marking-WGMeridianMarkingPantherLLeg = Пантера (ліва нога)
+marking-WGMeridianMarkingPantherLLeg-panther_l_leg = Пантера (ліва нога)
 
-marking-WGMeridianMarkingPantherRFoot = Panther (Right Foot)
-marking-WGMeridianMarkingPantherRFoot-panther_r_foot = Panther (Right Foot)
+marking-WGMeridianMarkingPantherRFoot = Пантера (права стопа)
+marking-WGMeridianMarkingPantherRFoot-panther_r_foot = Пантера (права стопа)
 
-marking-WGMeridianMarkingPantherRLeg = Panther (Right Leg)
-marking-WGMeridianMarkingPantherRLeg-panther_r_leg = Panther (Right Leg)
+marking-WGMeridianMarkingPantherRLeg = Пантера (права нога)
+marking-WGMeridianMarkingPantherRLeg-panther_r_leg = Пантера (права нога)
 
-marking-WGMeridianMarkingPossumSockLFoot = Possum Sock (Left Foot)
-marking-WGMeridianMarkingPossumSockLFoot-possum_sock_l_foot = Possum Sock (Left Foot)
+marking-WGMeridianMarkingPossumSockLFoot = Шкарпетки опосума (ліва стопа)
+marking-WGMeridianMarkingPossumSockLFoot-possum_sock_l_foot = Шкарпетки опосума (ліва стопа)
 
-marking-WGMeridianMarkingPossumSockRFoot = Possum Sock (Right Foot)
-marking-WGMeridianMarkingPossumSockRFoot-possum_sock_r_foot = Possum Sock (Right Foot)
+marking-WGMeridianMarkingPossumSockRFoot = Шкарпетки опосума (права стопа)
+marking-WGMeridianMarkingPossumSockRFoot-possum_sock_r_foot = Шкарпетки опосума (права стопа)
 
-marking-WGMeridianMarkingRaccoonLLeg = Raccoon (Left Leg)
-marking-WGMeridianMarkingRaccoonLLeg-raccoon_l_leg = Raccoon (Left Leg)
+marking-WGMeridianMarkingRaccoonLLeg = Єнот (ліва нога)
+marking-WGMeridianMarkingRaccoonLLeg-raccoon_l_leg = Єнот (ліва нога)
 
-marking-WGMeridianMarkingRaccoonRLeg = Raccoon (Right Leg)
-marking-WGMeridianMarkingRaccoonRLeg-raccoon_r_leg = Raccoon (Right Leg)
+marking-WGMeridianMarkingRaccoonRLeg = Єнот (права нога)
+marking-WGMeridianMarkingRaccoonRLeg-raccoon_r_leg = Єнот (права нога)
 
-marking-WGMeridianMarkingRaccoonSpotLFoot = Raccoon Spot (Left Foot)
-marking-WGMeridianMarkingRaccoonSpotLFoot-raccoon_spot_l_foot = Raccoon Spot (Left Foot)
+marking-WGMeridianMarkingRaccoonSpotLFoot = Єнотові плями (ліва стопа)
+marking-WGMeridianMarkingRaccoonSpotLFoot-raccoon_spot_l_foot = Єнотові плями (ліва стопа)
 
-marking-WGMeridianMarkingRaccoonSpotLLeg = Raccoon Spot (Left Leg)
-marking-WGMeridianMarkingRaccoonSpotLLeg-raccoon_spot_l_leg = Raccoon Spot (Left Leg)
+marking-WGMeridianMarkingRaccoonSpotLLeg = Єнотові плями (ліва нога)
+marking-WGMeridianMarkingRaccoonSpotLLeg-raccoon_spot_l_leg = Єнотові плями (ліва нога)
 
-marking-WGMeridianMarkingRaccoonSpotRFoot = Raccoon Spot (Right Foot)
-marking-WGMeridianMarkingRaccoonSpotRFoot-raccoon_spot_r_foot = Raccoon Spot (Right Foot)
+marking-WGMeridianMarkingRaccoonSpotRFoot = Єнотові плями (права стопа)
+marking-WGMeridianMarkingRaccoonSpotRFoot-raccoon_spot_r_foot = Єнотові плями (права стопа)
 
-marking-WGMeridianMarkingRaccoonSpotRLeg = Raccoon Spot (Right Leg)
-marking-WGMeridianMarkingRaccoonSpotRLeg-raccoon_spot_r_leg = Raccoon Spot (Right Leg)
+marking-WGMeridianMarkingRaccoonSpotRLeg = Єнотові плями (права нога)
+marking-WGMeridianMarkingRaccoonSpotRLeg-raccoon_spot_r_leg = Єнотові плями (права нога)
 
-marking-WGMeridianMarkingRaggedGrayscaleLFoot = Ragged Grayscale (Left Foot)
-marking-WGMeridianMarkingRaggedGrayscaleLFoot-ragged_grayscale_l_foot = Ragged Grayscale (Left Foot)
+marking-WGMeridianMarkingRaggedGrayscaleLFoot = Пошарпаний візерунок, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingRaggedGrayscaleLFoot-ragged_grayscale_l_foot = Пошарпаний візерунок, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingRaggedGrayscaleLLeg = Ragged Grayscale (Left Leg)
-marking-WGMeridianMarkingRaggedGrayscaleLLeg-ragged_grayscale_l_leg = Ragged Grayscale (Left Leg)
+marking-WGMeridianMarkingRaggedGrayscaleLLeg = Пошарпаний візерунок, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingRaggedGrayscaleLLeg-ragged_grayscale_l_leg = Пошарпаний візерунок, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingRaggedGrayscaleRFoot = Ragged Grayscale (Right Foot)
-marking-WGMeridianMarkingRaggedGrayscaleRFoot-ragged_grayscale_r_foot = Ragged Grayscale (Right Foot)
+marking-WGMeridianMarkingRaggedGrayscaleRFoot = Пошарпаний візерунок, відтінки сірого (права стопа)
+marking-WGMeridianMarkingRaggedGrayscaleRFoot-ragged_grayscale_r_foot = Пошарпаний візерунок, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingRaggedGrayscaleRLeg = Ragged Grayscale (Right Leg)
-marking-WGMeridianMarkingRaggedGrayscaleRLeg-ragged_grayscale_r_leg = Ragged Grayscale (Right Leg)
+marking-WGMeridianMarkingRaggedGrayscaleRLeg = Пошарпаний візерунок, відтінки сірого (права нога)
+marking-WGMeridianMarkingRaggedGrayscaleRLeg-ragged_grayscale_r_leg = Пошарпаний візерунок, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingRatPawLFoot = Rat Paw (Left Foot)
-marking-WGMeridianMarkingRatPawLFoot-rat_paw_l_foot = Rat Paw (Left Foot)
+marking-WGMeridianMarkingRatPawLFoot = Щуряча лапа (ліва стопа)
+marking-WGMeridianMarkingRatPawLFoot-rat_paw_l_foot = Щуряча лапа (ліва стопа)
 
-marking-WGMeridianMarkingRatPawLLeg = Rat Paw (Left Leg)
-marking-WGMeridianMarkingRatPawLLeg-rat_paw_l_leg = Rat Paw (Left Leg)
+marking-WGMeridianMarkingRatPawLLeg = Щуряча лапа (ліва нога)
+marking-WGMeridianMarkingRatPawLLeg-rat_paw_l_leg = Щуряча лапа (ліва нога)
 
-marking-WGMeridianMarkingRatPawRFoot = Rat Paw (Right Foot)
-marking-WGMeridianMarkingRatPawRFoot-rat_paw_r_foot = Rat Paw (Right Foot)
+marking-WGMeridianMarkingRatPawRFoot = Щуряча лапа (права стопа)
+marking-WGMeridianMarkingRatPawRFoot-rat_paw_r_foot = Щуряча лапа (права стопа)
 
-marking-WGMeridianMarkingRatPawRLeg = Rat Paw (Right Leg)
-marking-WGMeridianMarkingRatPawRLeg-rat_paw_r_leg = Rat Paw (Right Leg)
+marking-WGMeridianMarkingRatPawRLeg = Щуряча лапа (права нога)
+marking-WGMeridianMarkingRatPawRLeg-rat_paw_r_leg = Щуряча лапа (права нога)
 
-marking-WGMeridianMarkingRatSpotLLeg = Rat Spot (Left Leg)
-marking-WGMeridianMarkingRatSpotLLeg-rat_spot_l_leg = Rat Spot (Left Leg)
+marking-WGMeridianMarkingRatSpotLLeg = Щурячі плями (ліва нога)
+marking-WGMeridianMarkingRatSpotLLeg-rat_spot_l_leg = Щурячі плями (ліва нога)
 
-marking-WGMeridianMarkingRatSpotRLeg = Rat Spot (Right Leg)
-marking-WGMeridianMarkingRatSpotRLeg-rat_spot_r_leg = Rat Spot (Right Leg)
+marking-WGMeridianMarkingRatSpotRLeg = Щурячі плями (права нога)
+marking-WGMeridianMarkingRatSpotRLeg-rat_spot_r_leg = Щурячі плями (права нога)
 
-marking-WGMeridianMarkingRedPandaLFoot = Red Panda (Left Foot)
-marking-WGMeridianMarkingRedPandaLFoot-red_panda_l_foot = Red Panda (Left Foot)
+marking-WGMeridianMarkingRedPandaLFoot = Мала панда (ліва стопа)
+marking-WGMeridianMarkingRedPandaLFoot-red_panda_l_foot = Мала панда (ліва стопа)
 
-marking-WGMeridianMarkingRedPandaLLeg = Red Panda (Left Leg)
-marking-WGMeridianMarkingRedPandaLLeg-red_panda_l_leg = Red Panda (Left Leg)
+marking-WGMeridianMarkingRedPandaLLeg = Мала панда (ліва нога)
+marking-WGMeridianMarkingRedPandaLLeg-red_panda_l_leg = Мала панда (ліва нога)
 
-marking-WGMeridianMarkingRedPandaRFoot = Red Panda (Right Foot)
-marking-WGMeridianMarkingRedPandaRFoot-red_panda_r_foot = Red Panda (Right Foot)
+marking-WGMeridianMarkingRedPandaRFoot = Мала панда (права стопа)
+marking-WGMeridianMarkingRedPandaRFoot-red_panda_r_foot = Мала панда (права стопа)
 
-marking-WGMeridianMarkingRedPandaRLeg = Red Panda (Right Leg)
-marking-WGMeridianMarkingRedPandaRLeg-red_panda_r_leg = Red Panda (Right Leg)
+marking-WGMeridianMarkingRedPandaRLeg = Мала панда (права нога)
+marking-WGMeridianMarkingRedPandaRLeg-red_panda_r_leg = Мала панда (права нога)
 
-marking-WGMeridianMarkingReddishGrayscaleLFoot = Reddish Grayscale (Left Foot)
-marking-WGMeridianMarkingReddishGrayscaleLFoot-reddish_grayscale_l_foot = Reddish Grayscale (Left Foot)
+marking-WGMeridianMarkingReddishGrayscaleLFoot = Червонуватий візерунок, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingReddishGrayscaleLFoot-reddish_grayscale_l_foot = Червонуватий візерунок, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingReddishGrayscaleLLeg = Reddish Grayscale (Left Leg)
-marking-WGMeridianMarkingReddishGrayscaleLLeg-reddish_grayscale_l_leg = Reddish Grayscale (Left Leg)
+marking-WGMeridianMarkingReddishGrayscaleLLeg = Червонуватий візерунок, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingReddishGrayscaleLLeg-reddish_grayscale_l_leg = Червонуватий візерунок, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingReddishGrayscaleRFoot = Reddish Grayscale (Right Foot)
-marking-WGMeridianMarkingReddishGrayscaleRFoot-reddish_grayscale_r_foot = Reddish Grayscale (Right Foot)
+marking-WGMeridianMarkingReddishGrayscaleRFoot = Червонуватий візерунок, відтінки сірого (права стопа)
+marking-WGMeridianMarkingReddishGrayscaleRFoot-reddish_grayscale_r_foot = Червонуватий візерунок, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingReddishGrayscaleRLeg = Reddish Grayscale (Right Leg)
-marking-WGMeridianMarkingReddishGrayscaleRLeg-reddish_grayscale_r_leg = Reddish Grayscale (Right Leg)
+marking-WGMeridianMarkingReddishGrayscaleRLeg = Червонуватий візерунок, відтінки сірого (права нога)
+marking-WGMeridianMarkingReddishGrayscaleRLeg-reddish_grayscale_r_leg = Червонуватий візерунок, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingSabresuneLFoot = Sabresune (Left Foot)
-marking-WGMeridianMarkingSabresuneLFoot-sabresune_l_foot = Sabresune (Left Foot)
+marking-WGMeridianMarkingSabresuneLFoot = Сабрезуне (ліва стопа)
+marking-WGMeridianMarkingSabresuneLFoot-sabresune_l_foot = Сабрезуне (ліва стопа)
 
-marking-WGMeridianMarkingSabresuneLLeg = Sabresune (Left Leg)
-marking-WGMeridianMarkingSabresuneLLeg-sabresune_l_leg = Sabresune (Left Leg)
+marking-WGMeridianMarkingSabresuneLLeg = Сабрезуне (ліва нога)
+marking-WGMeridianMarkingSabresuneLLeg-sabresune_l_leg = Сабрезуне (ліва нога)
 
-marking-WGMeridianMarkingSabresuneRFoot = Sabresune (Right Foot)
-marking-WGMeridianMarkingSabresuneRFoot-sabresune_r_foot = Sabresune (Right Foot)
+marking-WGMeridianMarkingSabresuneRFoot = Сабрезуне (права стопа)
+marking-WGMeridianMarkingSabresuneRFoot-sabresune_r_foot = Сабрезуне (права стопа)
 
-marking-WGMeridianMarkingSabresuneRLeg = Sabresune (Right Leg)
-marking-WGMeridianMarkingSabresuneRLeg-sabresune_r_leg = Sabresune (Right Leg)
+marking-WGMeridianMarkingSabresuneRLeg = Сабрезуне (права нога)
+marking-WGMeridianMarkingSabresuneRLeg-sabresune_r_leg = Сабрезуне (права нога)
 
-marking-WGMeridianMarkingScolipedeLFoot = Scolipede (Left Foot)
-marking-WGMeridianMarkingScolipedeLFoot-scolipede_l_foot = Scolipede (Left Foot)
+marking-WGMeridianMarkingScolipedeLFoot = Сколіпід (ліва стопа)
+marking-WGMeridianMarkingScolipedeLFoot-scolipede_l_foot = Сколіпід (ліва стопа)
 
-marking-WGMeridianMarkingScolipedeLLeg = Scolipede (Left Leg)
-marking-WGMeridianMarkingScolipedeLLeg-scolipede_l_leg = Scolipede (Left Leg)
+marking-WGMeridianMarkingScolipedeLLeg = Сколіпід (ліва нога)
+marking-WGMeridianMarkingScolipedeLLeg-scolipede_l_leg = Сколіпід (ліва нога)
 
-marking-WGMeridianMarkingScolipedeRFoot = Scolipede (Right Foot)
-marking-WGMeridianMarkingScolipedeRFoot-scolipede_r_foot = Scolipede (Right Foot)
+marking-WGMeridianMarkingScolipedeRFoot = Сколіпід (права стопа)
+marking-WGMeridianMarkingScolipedeRFoot-scolipede_r_foot = Сколіпід (права стопа)
 
-marking-WGMeridianMarkingScolipedeRLeg = Scolipede (Right Leg)
-marking-WGMeridianMarkingScolipedeRLeg-scolipede_r_leg = Scolipede (Right Leg)
+marking-WGMeridianMarkingScolipedeRLeg = Сколіпід (права нога)
+marking-WGMeridianMarkingScolipedeRLeg-scolipede_r_leg = Сколіпід (права нога)
 
-marking-WGMeridianMarkingShepherdLLeg = Shepherd (Left Leg)
-marking-WGMeridianMarkingShepherdLLeg-shepherd_l_leg = Shepherd (Left Leg)
+marking-WGMeridianMarkingShepherdLLeg = Вівчарка (ліва нога)
+marking-WGMeridianMarkingShepherdLLeg-shepherd_l_leg = Вівчарка (ліва нога)
 
-marking-WGMeridianMarkingShepherdRLeg = Shepherd (Right Leg)
-marking-WGMeridianMarkingShepherdRLeg-shepherd_r_leg = Shepherd (Right Leg)
+marking-WGMeridianMarkingShepherdRLeg = Вівчарка (права нога)
+marking-WGMeridianMarkingShepherdRLeg-shepherd_r_leg = Вівчарка (права нога)
 
-marking-WGMeridianMarkingSkunkLLeg = Skunk (Left Leg)
-marking-WGMeridianMarkingSkunkLLeg-skunk_l_leg = Skunk (Left Leg)
+marking-WGMeridianMarkingSkunkLLeg = Скунс (ліва нога)
+marking-WGMeridianMarkingSkunkLLeg-skunk_l_leg = Скунс (ліва нога)
 
-marking-WGMeridianMarkingSkunkRLeg = Skunk (Right Leg)
-marking-WGMeridianMarkingSkunkRLeg-skunk_r_leg = Skunk (Right Leg)
+marking-WGMeridianMarkingSkunkRLeg = Скунс (права нога)
+marking-WGMeridianMarkingSkunkRLeg-skunk_r_leg = Скунс (права нога)
 
-marking-WGMeridianMarkingSplotchesLFoot = Splotches (Left Foot)
-marking-WGMeridianMarkingSplotchesLFoot-splotches_l_foot = Splotches (Left Foot)
+marking-WGMeridianMarkingSplotchesLFoot = Плями (ліва стопа)
+marking-WGMeridianMarkingSplotchesLFoot-splotches_l_foot = Плями (ліва стопа)
 
-marking-WGMeridianMarkingSplotchesLLeg = Splotches (Left Leg)
-marking-WGMeridianMarkingSplotchesLLeg-splotches_l_leg = Splotches (Left Leg)
+marking-WGMeridianMarkingSplotchesLLeg = Плями (ліва нога)
+marking-WGMeridianMarkingSplotchesLLeg-splotches_l_leg = Плями (ліва нога)
 
-marking-WGMeridianMarkingSplotchesRFoot = Splotches (Right Foot)
-marking-WGMeridianMarkingSplotchesRFoot-splotches_r_foot = Splotches (Right Foot)
+marking-WGMeridianMarkingSplotchesRFoot = Плями (права стопа)
+marking-WGMeridianMarkingSplotchesRFoot-splotches_r_foot = Плями (права стопа)
 
-marking-WGMeridianMarkingSplotchesRLeg = Splotches (Right Leg)
-marking-WGMeridianMarkingSplotchesRLeg-splotches_r_leg = Splotches (Right Leg)
+marking-WGMeridianMarkingSplotchesRLeg = Плями (права нога)
+marking-WGMeridianMarkingSplotchesRLeg-splotches_r_leg = Плями (права нога)
 
-marking-WGMeridianMarkingTattooInfinityLLeg = Tattoo - Infinity (Left Leg)
-marking-WGMeridianMarkingTattooInfinityLLeg-tattoo_infinity_l_leg = Tattoo - Infinity (Left Leg)
+marking-WGMeridianMarkingTattooInfinityLLeg = Татуювання «Нескінченність» (ліва нога)
+marking-WGMeridianMarkingTattooInfinityLLeg-tattoo_infinity_l_leg = Татуювання «Нескінченність» (ліва нога)
 
-marking-WGMeridianMarkingTattooInfinityRLeg = Tattoo - Infinity (Right Leg)
-marking-WGMeridianMarkingTattooInfinityRLeg-tattoo_infinity_r_leg = Tattoo - Infinity (Right Leg)
+marking-WGMeridianMarkingTattooInfinityRLeg = Татуювання «Нескінченність» (права нога)
+marking-WGMeridianMarkingTattooInfinityRLeg-tattoo_infinity_r_leg = Татуювання «Нескінченність» (права нога)
 
-marking-WGMeridianMarkingTattooTigerFootLFoot = Tattoo - Tiger (Foot) (Left Foot)
-marking-WGMeridianMarkingTattooTigerFootLFoot-tattoo_tiger_foot_l_foot = Tattoo - Tiger (Foot) (Left Foot)
+marking-WGMeridianMarkingTattooTigerFootLFoot = Татуювання «Тигр» (стопа) (ліва стопа)
+marking-WGMeridianMarkingTattooTigerFootLFoot-tattoo_tiger_foot_l_foot = Татуювання «Тигр» (стопа) (ліва стопа)
 
-marking-WGMeridianMarkingTattooTigerFootRFoot = Tattoo - Tiger (Foot) (Right Foot)
-marking-WGMeridianMarkingTattooTigerFootRFoot-tattoo_tiger_foot_r_foot = Tattoo - Tiger (Foot) (Right Foot)
+marking-WGMeridianMarkingTattooTigerFootRFoot = Татуювання «Тигр» (стопа) (права стопа)
+marking-WGMeridianMarkingTattooTigerFootRFoot-tattoo_tiger_foot_r_foot = Татуювання «Тигр» (стопа) (права стопа)
 
-marking-WGMeridianMarkingTattooTigerLLeg = Tattoo - Tiger (Left Leg)
-marking-WGMeridianMarkingTattooTigerLLeg-tattoo_tiger_l_leg = Tattoo - Tiger (Left Leg)
+marking-WGMeridianMarkingTattooTigerLLeg = Татуювання «Тигр» (ліва нога)
+marking-WGMeridianMarkingTattooTigerLLeg-tattoo_tiger_l_leg = Татуювання «Тигр» (ліва нога)
 
-marking-WGMeridianMarkingTattooTigerRLeg = Tattoo - Tiger (Right Leg)
-marking-WGMeridianMarkingTattooTigerRLeg-tattoo_tiger_r_leg = Tattoo - Tiger (Right Leg)
+marking-WGMeridianMarkingTattooTigerRLeg = Татуювання «Тигр» (права нога)
+marking-WGMeridianMarkingTattooTigerRLeg-tattoo_tiger_r_leg = Татуювання «Тигр» (права нога)
 
-marking-WGMeridianMarkingTigerSpotLLeg = Tiger Spot (Left Leg)
-marking-WGMeridianMarkingTigerSpotLLeg-tiger_spot_l_leg = Tiger Spot (Left Leg)
+marking-WGMeridianMarkingTigerSpotLLeg = Тигрові плями (ліва нога)
+marking-WGMeridianMarkingTigerSpotLLeg-tiger_spot_l_leg = Тигрові плями (ліва нога)
 
-marking-WGMeridianMarkingTigerSpotRLeg = Tiger Spot (Right Leg)
-marking-WGMeridianMarkingTigerSpotRLeg-tiger_spot_r_leg = Tiger Spot (Right Leg)
+marking-WGMeridianMarkingTigerSpotRLeg = Тигрові плями (права нога)
+marking-WGMeridianMarkingTigerSpotRLeg-tiger_spot_r_leg = Тигрові плями (права нога)
 
-marking-WGMeridianMarkingTigerStripeLFoot = Tiger Stripe (Left Foot)
-marking-WGMeridianMarkingTigerStripeLFoot-tiger_stripe_l_foot = Tiger Stripe (Left Foot)
+marking-WGMeridianMarkingTigerStripeLFoot = Тигрові смуги (ліва стопа)
+marking-WGMeridianMarkingTigerStripeLFoot-tiger_stripe_l_foot = Тигрові смуги (ліва стопа)
 
-marking-WGMeridianMarkingTigerStripeLLeg = Tiger Stripe (Left Leg)
-marking-WGMeridianMarkingTigerStripeLLeg-tiger_stripe_l_leg = Tiger Stripe (Left Leg)
+marking-WGMeridianMarkingTigerStripeLLeg = Тигрові смуги (ліва нога)
+marking-WGMeridianMarkingTigerStripeLLeg-tiger_stripe_l_leg = Тигрові смуги (ліва нога)
 
-marking-WGMeridianMarkingTigerStripeRFoot = Tiger Stripe (Right Foot)
-marking-WGMeridianMarkingTigerStripeRFoot-tiger_stripe_r_foot = Tiger Stripe (Right Foot)
+marking-WGMeridianMarkingTigerStripeRFoot = Тигрові смуги (права стопа)
+marking-WGMeridianMarkingTigerStripeRFoot-tiger_stripe_r_foot = Тигрові смуги (права стопа)
 
-marking-WGMeridianMarkingTigerStripeRLeg = Tiger Stripe (Right Leg)
-marking-WGMeridianMarkingTigerStripeRLeg-tiger_stripe_r_leg = Tiger Stripe (Right Leg)
+marking-WGMeridianMarkingTigerStripeRLeg = Тигрові смуги (права нога)
+marking-WGMeridianMarkingTigerStripeRLeg-tiger_stripe_r_leg = Тигрові смуги (права нога)
 
-marking-WGMeridianMarkingUpperLimbLLeg = Upper Limb (Left Leg)
-marking-WGMeridianMarkingUpperLimbLLeg-upper_limb_l_leg = Upper Limb (Left Leg)
+marking-WGMeridianMarkingUpperLimbLLeg = Верхня кінцівка (ліва нога)
+marking-WGMeridianMarkingUpperLimbLLeg-upper_limb_l_leg = Верхня кінцівка (ліва нога)
 
-marking-WGMeridianMarkingUpperLimbRLeg = Upper Limb (Right Leg)
-marking-WGMeridianMarkingUpperLimbRLeg-upper_limb_r_leg = Upper Limb (Right Leg)
+marking-WGMeridianMarkingUpperLimbRLeg = Верхня кінцівка (права нога)
+marking-WGMeridianMarkingUpperLimbRLeg-upper_limb_r_leg = Верхня кінцівка (права нога)
 
-marking-WGMeridianMarkingWhiteflyGrayscaleLFoot = Whitefly Grayscale (Left Foot)
-marking-WGMeridianMarkingWhiteflyGrayscaleLFoot-whitefly_grayscale_l_foot = Whitefly Grayscale (Left Foot)
+marking-WGMeridianMarkingWhiteflyGrayscaleLFoot = Білокрилка, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingWhiteflyGrayscaleLFoot-whitefly_grayscale_l_foot = Білокрилка, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingWhiteflyGrayscaleLLeg = Whitefly Grayscale (Left Leg)
-marking-WGMeridianMarkingWhiteflyGrayscaleLLeg-whitefly_grayscale_l_leg = Whitefly Grayscale (Left Leg)
+marking-WGMeridianMarkingWhiteflyGrayscaleLLeg = Білокрилка, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingWhiteflyGrayscaleLLeg-whitefly_grayscale_l_leg = Білокрилка, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingWhiteflyGrayscaleRFoot = Whitefly Grayscale (Right Foot)
-marking-WGMeridianMarkingWhiteflyGrayscaleRFoot-whitefly_grayscale_r_foot = Whitefly Grayscale (Right Foot)
+marking-WGMeridianMarkingWhiteflyGrayscaleRFoot = Білокрилка, відтінки сірого (права стопа)
+marking-WGMeridianMarkingWhiteflyGrayscaleRFoot-whitefly_grayscale_r_foot = Білокрилка, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingWhiteflyGrayscaleRLeg = Whitefly Grayscale (Right Leg)
-marking-WGMeridianMarkingWhiteflyGrayscaleRLeg-whitefly_grayscale_r_leg = Whitefly Grayscale (Right Leg)
+marking-WGMeridianMarkingWhiteflyGrayscaleRLeg = Білокрилка, відтінки сірого (права нога)
+marking-WGMeridianMarkingWhiteflyGrayscaleRLeg-whitefly_grayscale_r_leg = Білокрилка, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingWitchwingGrayscaleLFoot = Witchwing Grayscale (Left Foot)
-marking-WGMeridianMarkingWitchwingGrayscaleLFoot-witchwing_grayscale_l_foot = Witchwing Grayscale (Left Foot)
+marking-WGMeridianMarkingWitchwingGrayscaleLFoot = Відьмине крило, відтінки сірого (ліва стопа)
+marking-WGMeridianMarkingWitchwingGrayscaleLFoot-witchwing_grayscale_l_foot = Відьмине крило, відтінки сірого (ліва стопа)
 
-marking-WGMeridianMarkingWitchwingGrayscaleLLeg = Witchwing Grayscale (Left Leg)
-marking-WGMeridianMarkingWitchwingGrayscaleLLeg-witchwing_grayscale_l_leg = Witchwing Grayscale (Left Leg)
+marking-WGMeridianMarkingWitchwingGrayscaleLLeg = Відьмине крило, відтінки сірого (ліва нога)
+marking-WGMeridianMarkingWitchwingGrayscaleLLeg-witchwing_grayscale_l_leg = Відьмине крило, відтінки сірого (ліва нога)
 
-marking-WGMeridianMarkingWitchwingGrayscaleRFoot = Witchwing Grayscale (Right Foot)
-marking-WGMeridianMarkingWitchwingGrayscaleRFoot-witchwing_grayscale_r_foot = Witchwing Grayscale (Right Foot)
+marking-WGMeridianMarkingWitchwingGrayscaleRFoot = Відьмине крило, відтінки сірого (права стопа)
+marking-WGMeridianMarkingWitchwingGrayscaleRFoot-witchwing_grayscale_r_foot = Відьмине крило, відтінки сірого (права стопа)
 
-marking-WGMeridianMarkingWitchwingGrayscaleRLeg = Witchwing Grayscale (Right Leg)
-marking-WGMeridianMarkingWitchwingGrayscaleRLeg-witchwing_grayscale_r_leg = Witchwing Grayscale (Right Leg)
+marking-WGMeridianMarkingWitchwingGrayscaleRLeg = Відьмине крило, відтінки сірого (права нога)
+marking-WGMeridianMarkingWitchwingGrayscaleRLeg-witchwing_grayscale_r_leg = Відьмине крило, відтінки сірого (права нога)
 
-marking-WGMeridianMarkingWolfSpotLLeg = Wolf Spot (Left Leg)
-marking-WGMeridianMarkingWolfSpotLLeg-wolf_spot_l_leg = Wolf Spot (Left Leg)
+marking-WGMeridianMarkingWolfSpotLLeg = Вовчі плями (ліва нога)
+marking-WGMeridianMarkingWolfSpotLLeg-wolf_spot_l_leg = Вовчі плями (ліва нога)
 
-marking-WGMeridianMarkingWolfSpotRLeg = Wolf Spot (Right Leg)
-marking-WGMeridianMarkingWolfSpotRLeg-wolf_spot_r_leg = Wolf Spot (Right Leg)
+marking-WGMeridianMarkingWolfSpotRLeg = Вовчі плями (права нога)
+marking-WGMeridianMarkingWolfSpotRLeg-wolf_spot_r_leg = Вовчі плями (права нога)
 
-marking-WGMeridianMarkingXenoLLeg = Xeno (Left Leg)
-marking-WGMeridianMarkingXenoLLeg-xeno_l_leg = Xeno (Left Leg)
+marking-WGMeridianMarkingXenoLLeg = Ксено (ліва нога)
+marking-WGMeridianMarkingXenoLLeg-xeno_l_leg = Ксено (ліва нога)
 
-marking-WGMeridianMarkingXenoRLeg = Xeno (Right Leg)
-marking-WGMeridianMarkingXenoRLeg-xeno_r_leg = Xeno (Right Leg)
+marking-WGMeridianMarkingXenoRLeg = Ксено (права нога)
+marking-WGMeridianMarkingXenoRLeg-xeno_r_leg = Ксено (права нога)

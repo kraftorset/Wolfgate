@@ -1,14 +1,14 @@
 # Ported from HardLight/Starlight - Avali language
-language-Scratch-name = Scratch
-language-Scratch-description = A simplified, written dialect of the Avali and Resomi. Scratch is the galactic standard language model for the Illuminate. The origins of this language come from the pre-space age nomadic tribes, whose carvings and etchings into ice caves resemble the modern Scratch.
+language-Scratch-name = Скретч
+language-Scratch-description = Спрощений письмовий діалект авалі та резомі. Це стандартна галактична мова Ілюмінатів. Її витоки сягають до космічної ери: кочові племена вирізали знаки на стінах крижаних печер, схожі на сучасне письмо Скретчу.
 
 # Ported from HardLight - the Machine language prototype existed here without
 # display strings; Synth makes it reachable.
-language-Machine-name = Encoded Audio Language
-language-Machine-description = An efficient language of encoded tones developed by synthetics and cyborgs.
+language-Machine-name = Мова кодованого аудіо
+language-Machine-description = Ефективна мова кодованих тонів, якою спілкуються синтетики та кіборги.
 
 # Ported from HardLight/Starlight without display strings.
-language-Thaveyan-name = Thaveyan
-language-Thaveyan-description = The native language of the Thaven, a flowing tongue of soft, bubbling syllables.
-language-Carptongue-name = Carptongue
-language-Carptongue-description = The gurgling, blubbering noises of space carp. Glub.
+language-Thaveyan-name = Тавеян
+language-Thaveyan-description = Рідна мова тавенів — плавне мовлення з м’якими булькотливими складами.
+language-Carptongue-name = Короп’яча
+language-Carptongue-description = Булькотливі й хлюпотливі звуки космічних коропів. Буль.

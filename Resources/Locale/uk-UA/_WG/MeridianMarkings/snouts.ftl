@@ -1,73 +1,73 @@
-marking-WGMeridianSnoutAcrador1NormalAlt = Acrador 1 Snout (Normal) (Alt)
-marking-WGMeridianSnoutAcrador1NormalAlt-acrador_1_normal_alt_primary = Acrador 1 Snout (Normal) (Alt) (Primary)
-marking-WGMeridianSnoutAcrador1NormalAlt-acrador_1_normal_alt_secondary = Acrador 1 Snout (Normal) (Alt) (Secondary)
-marking-WGMeridianSnoutAcrador1NormalAlt-acrador_1_normal_alt_tertiary = Acrador 1 Snout (Normal) (Alt) (Tertiary)
+marking-WGMeridianSnoutAcrador1NormalAlt = Морда акрадора (звичайна, варіант 1)
+marking-WGMeridianSnoutAcrador1NormalAlt-acrador_1_normal_alt_primary = Морда акрадора (звичайна, варіант 1) (основний колір)
+marking-WGMeridianSnoutAcrador1NormalAlt-acrador_1_normal_alt_secondary = Морда акрадора (звичайна, варіант 1) (додатковий колір)
+marking-WGMeridianSnoutAcrador1NormalAlt-acrador_1_normal_alt_tertiary = Морда акрадора (звичайна, варіант 1) (третій колір)
 
-marking-WGMeridianSnoutBugNoAntennaeBelowHair = Bug Snout (No Antennae, Below Hair)
-marking-WGMeridianSnoutBugNoAntennaeBelowHair-bug_no_antennae_below_hair_primary = Bug Snout (No Antennae, Below Hair) (Primary)
-marking-WGMeridianSnoutBugNoAntennaeBelowHair-bug_no_antennae_below_hair_secondary = Bug Snout (No Antennae, Below Hair) (Secondary)
+marking-WGMeridianSnoutBugNoAntennaeBelowHair = Морда жука без вусиків, під волоссям
+marking-WGMeridianSnoutBugNoAntennaeBelowHair-bug_no_antennae_below_hair_primary = Морда жука без вусиків, під волоссям (основний колір)
+marking-WGMeridianSnoutBugNoAntennaeBelowHair-bug_no_antennae_below_hair_secondary = Морда жука без вусиків, під волоссям (додатковий колір)
 
-marking-WGMeridianSnoutCanineAlt = Canine Snout (Alt)
-marking-WGMeridianSnoutCanineAlt-canine_alt_primary = Canine Snout (Alt) (Primary)
-marking-WGMeridianSnoutCanineAlt-canine_alt_secondary = Canine Snout (Alt) (Secondary)
-marking-WGMeridianSnoutCanineAlt-canine_alt_tertiary = Canine Snout (Alt) (Tertiary)
+marking-WGMeridianSnoutCanineAlt = Морда пса (варіант)
+marking-WGMeridianSnoutCanineAlt-canine_alt_primary = Морда пса (варіант) (основний колір)
+marking-WGMeridianSnoutCanineAlt-canine_alt_secondary = Морда пса (варіант) (додатковий колір)
+marking-WGMeridianSnoutCanineAlt-canine_alt_tertiary = Морда пса (варіант) (третій колір)
 
-marking-WGMeridianSnoutCorvidBeak = Corvid Beak
-marking-WGMeridianSnoutCorvidBeak-corvid_beak_primary = Corvid Beak
+marking-WGMeridianSnoutCorvidBeak = Дзьоб ворона
+marking-WGMeridianSnoutCorvidBeak-corvid_beak_primary = Дзьоб ворона
 
-marking-WGMeridianSnoutDragonfly = Dragonfly Snout
-marking-WGMeridianSnoutDragonfly-dragonfly_primary = Dragonfly Snout (Primary)
-marking-WGMeridianSnoutDragonfly-dragonfly_secondary = Dragonfly Snout (Secondary)
+marking-WGMeridianSnoutDragonfly = Морда бабки
+marking-WGMeridianSnoutDragonfly-dragonfly_primary = Морда бабки (основний колір)
+marking-WGMeridianSnoutDragonfly-dragonfly_secondary = Морда бабки (додатковий колір)
 
-marking-WGMeridianSnoutHusky = Husky Snout
-marking-WGMeridianSnoutHusky-husky_primary = Husky Snout (Primary)
-marking-WGMeridianSnoutHusky-husky_secondary = Husky Snout (Secondary)
+marking-WGMeridianSnoutHusky = Морда хаскі
+marking-WGMeridianSnoutHusky-husky_primary = Морда хаскі (основний колір)
+marking-WGMeridianSnoutHusky-husky_secondary = Морда хаскі (додатковий колір)
 
-marking-WGMeridianSnoutMammalShortALT = Mammal, Short ALT Snout
-marking-WGMeridianSnoutMammalShortALT-mammal_short_alt_primary = Mammal, Short ALT Snout (Primary)
-marking-WGMeridianSnoutMammalShortALT-mammal_short_alt_secondary = Mammal, Short ALT Snout (Secondary)
-marking-WGMeridianSnoutMammalShortALT-mammal_short_alt_tertiary = Mammal, Short ALT Snout (Tertiary)
+marking-WGMeridianSnoutMammalShortALT = Коротка морда ссавця (варіант)
+marking-WGMeridianSnoutMammalShortALT-mammal_short_alt_primary = Коротка морда ссавця (варіант) (основний колір)
+marking-WGMeridianSnoutMammalShortALT-mammal_short_alt_secondary = Коротка морда ссавця (варіант) (додатковий колір)
+marking-WGMeridianSnoutMammalShortALT-mammal_short_alt_tertiary = Коротка морда ссавця (варіант) (третій колір)
 
-marking-WGMeridianSnoutMandiblesTop = Mandibles (Top)
-marking-WGMeridianSnoutMandiblesTop-mandibles_top_primary = Mandibles (Top)
+marking-WGMeridianSnoutMandiblesTop = Верхні мандибули
+marking-WGMeridianSnoutMandiblesTop-mandibles_top_primary = Верхні мандибули
 
-marking-WGMeridianSnoutPorcineTusks = Porcine + Tusks Snout
-marking-WGMeridianSnoutPorcineTusks-porcine_tusks_primary = Porcine + Tusks Snout (Primary)
-marking-WGMeridianSnoutPorcineTusks-porcine_tusks_secondary = Porcine + Tusks Snout (Secondary)
-marking-WGMeridianSnoutPorcineTusks-porcine_tusks_tertiary = Porcine + Tusks Snout (Tertiary)
+marking-WGMeridianSnoutPorcineTusks = Свиняча морда з бивнями
+marking-WGMeridianSnoutPorcineTusks-porcine_tusks_primary = Свиняча морда з бивнями (основний колір)
+marking-WGMeridianSnoutPorcineTusks-porcine_tusks_secondary = Свиняча морда з бивнями (додатковий колір)
+marking-WGMeridianSnoutPorcineTusks-porcine_tusks_tertiary = Свиняча морда з бивнями (третій колір)
 
-marking-WGMeridianSnoutPorcine = Porcine Snout
-marking-WGMeridianSnoutPorcine-porcine_primary = Porcine Snout (Primary)
-marking-WGMeridianSnoutPorcine-porcine_secondary = Porcine Snout (Secondary)
+marking-WGMeridianSnoutPorcine = Свиняча морда
+marking-WGMeridianSnoutPorcine-porcine_primary = Свиняча морда (основний колір)
+marking-WGMeridianSnoutPorcine-porcine_secondary = Свиняча морда (додатковий колір)
 
-marking-WGMeridianSnoutProtogenWithBolt = Protogen - With Bolt Snout
-marking-WGMeridianSnoutProtogenWithBolt-protogen_with_bolt_primary = Protogen - With Bolt Snout (Primary)
-marking-WGMeridianSnoutProtogenWithBolt-protogen_with_bolt_secondary = Protogen - With Bolt Snout (Secondary)
-marking-WGMeridianSnoutProtogenWithBolt-protogen_with_bolt_tertiary = Protogen - With Bolt Snout (Tertiary)
+marking-WGMeridianSnoutProtogenWithBolt = Морда протогена з болтом
+marking-WGMeridianSnoutProtogenWithBolt-protogen_with_bolt_primary = Морда протогена з болтом (основний колір)
+marking-WGMeridianSnoutProtogenWithBolt-protogen_with_bolt_secondary = Морда протогена з болтом (додатковий колір)
+marking-WGMeridianSnoutProtogenWithBolt-protogen_with_bolt_tertiary = Морда протогена з болтом (третій колір)
 
-marking-WGMeridianSnoutProtogen = Protogen Snout
-marking-WGMeridianSnoutProtogen-protogen_primary = Protogen Snout (Primary)
-marking-WGMeridianSnoutProtogen-protogen_secondary = Protogen Snout (Secondary)
-marking-WGMeridianSnoutProtogen-protogen_tertiary = Protogen Snout (Tertiary)
+marking-WGMeridianSnoutProtogen = Морда протогена
+marking-WGMeridianSnoutProtogen-protogen_primary = Морда протогена (основний колір)
+marking-WGMeridianSnoutProtogen-protogen_secondary = Морда протогена (додатковий колір)
+marking-WGMeridianSnoutProtogen-protogen_tertiary = Морда протогена (третій колір)
 
-marking-WGMeridianSnoutRamatanRound = Ramatan Snout (Round)
-marking-WGMeridianSnoutRamatanRound-ramatan_round_primary = Ramatan Snout (Round) (Primary)
-marking-WGMeridianSnoutRamatanRound-ramatan_round_secondary = Ramatan Snout (Round) (Secondary)
-marking-WGMeridianSnoutRamatanRound-ramatan_round_tertiary = Ramatan Snout (Round) (Tertiary)
+marking-WGMeridianSnoutRamatanRound = Кругла морда раматана
+marking-WGMeridianSnoutRamatanRound-ramatan_round_primary = Кругла морда раматана (основний колір)
+marking-WGMeridianSnoutRamatanRound-ramatan_round_secondary = Кругла морда раматана (додатковий колір)
+marking-WGMeridianSnoutRamatanRound-ramatan_round_tertiary = Кругла морда раматана (третій колір)
 
-marking-WGMeridianSnoutRoundDualTone = Round Dual-Tone Snout
-marking-WGMeridianSnoutRoundDualTone-round_dual_tone_primary = Round Dual-Tone Snout (Primary)
-marking-WGMeridianSnoutRoundDualTone-round_dual_tone_secondary = Round Dual-Tone Snout (Secondary)
+marking-WGMeridianSnoutRoundDualTone = Кругла двоколірна морда
+marking-WGMeridianSnoutRoundDualTone-round_dual_tone_primary = Кругла двоколірна морда (основний колір)
+marking-WGMeridianSnoutRoundDualTone-round_dual_tone_secondary = Кругла двоколірна морда (додатковий колір)
 
-marking-WGMeridianSnoutSharpDualTone = Sharp Dual-Tone Snout
-marking-WGMeridianSnoutSharpDualTone-sharp_dual_tone_primary = Sharp Dual-Tone Snout (Primary)
-marking-WGMeridianSnoutSharpDualTone-sharp_dual_tone_secondary = Sharp Dual-Tone Snout (Secondary)
+marking-WGMeridianSnoutSharpDualTone = Загострена двоколірна морда
+marking-WGMeridianSnoutSharpDualTone-sharp_dual_tone_primary = Загострена двоколірна морда (основний колір)
+marking-WGMeridianSnoutSharpDualTone-sharp_dual_tone_secondary = Загострена двоколірна морда (додатковий колір)
 
-marking-WGMeridianSnoutSnaggletooth = Snaggletooth Snout
-marking-WGMeridianSnoutSnaggletooth-snaggletooth_primary = Snaggletooth Snout (Primary)
-marking-WGMeridianSnoutSnaggletooth-snaggletooth_secondary = Snaggletooth Snout (Secondary)
-marking-WGMeridianSnoutSnaggletooth-snaggletooth_tertiary = Snaggletooth Snout (Tertiary)
+marking-WGMeridianSnoutSnaggletooth = Морда з кривими іклами
+marking-WGMeridianSnoutSnaggletooth-snaggletooth_primary = Морда з кривими іклами (основний колір)
+marking-WGMeridianSnoutSnaggletooth-snaggletooth_secondary = Морда з кривими іклами (додатковий колір)
+marking-WGMeridianSnoutSnaggletooth-snaggletooth_tertiary = Морда з кривими іклами (третій колір)
 
-marking-WGMeridianSnoutVulpTwoshade = Vulp Twoshade Snout
-marking-WGMeridianSnoutVulpTwoshade-vulp_twoshade_primary = Vulp Twoshade Snout (Primary)
-marking-WGMeridianSnoutVulpTwoshade-vulp_twoshade_secondary = Vulp Twoshade Snout (Secondary)
+marking-WGMeridianSnoutVulpTwoshade = Двоколірна морда вульпа
+marking-WGMeridianSnoutVulpTwoshade-vulp_twoshade_primary = Двоколірна морда вульпа (основний колір)
+marking-WGMeridianSnoutVulpTwoshade-vulp_twoshade_secondary = Двоколірна морда вульпа (додатковий колір)

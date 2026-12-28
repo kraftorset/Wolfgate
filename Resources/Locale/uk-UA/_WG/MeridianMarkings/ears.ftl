@@ -1,150 +1,150 @@
-marking-WGMeridianEarsAcradorShortAlt1 = Acrador Ears (Short) (Alt 1)
-marking-WGMeridianEarsAcradorShortAlt1-acrador_short_alt_1_primary = Acrador Ears (Short) (Alt 1) (Primary)
-marking-WGMeridianEarsAcradorShortAlt1-acrador_short_alt_1_secondary = Acrador Ears (Short) (Alt 1) (Secondary)
-marking-WGMeridianEarsAcradorShortAlt1-acrador_short_alt_1_tertiary = Acrador Ears (Short) (Alt 1) (Tertiary)
+marking-WGMeridianEarsAcradorShortAlt1 = Короткі вуха акрадора (варіант 1)
+marking-WGMeridianEarsAcradorShortAlt1-acrador_short_alt_1_primary = Короткі вуха акрадора (варіант 1) (основний колір)
+marking-WGMeridianEarsAcradorShortAlt1-acrador_short_alt_1_secondary = Короткі вуха акрадора (варіант 1) (додатковий колір)
+marking-WGMeridianEarsAcradorShortAlt1-acrador_short_alt_1_tertiary = Короткі вуха акрадора (варіант 1) (третій колір)
 
-marking-WGMeridianEarsAcradorLongAlt1 = Acrador Long Ears (Alt 1)
-marking-WGMeridianEarsAcradorLongAlt1-acrador_long_alt_1_primary = Acrador Long Ears (Alt 1) (Primary)
-marking-WGMeridianEarsAcradorLongAlt1-acrador_long_alt_1_secondary = Acrador Long Ears (Alt 1) (Secondary)
-marking-WGMeridianEarsAcradorLongAlt1-acrador_long_alt_1_tertiary = Acrador Long Ears (Alt 1) (Tertiary)
+marking-WGMeridianEarsAcradorLongAlt1 = Довгі вуха акрадора (варіант 1)
+marking-WGMeridianEarsAcradorLongAlt1-acrador_long_alt_1_primary = Довгі вуха акрадора (варіант 1) (основний колір)
+marking-WGMeridianEarsAcradorLongAlt1-acrador_long_alt_1_secondary = Довгі вуха акрадора (варіант 1) (додатковий колір)
+marking-WGMeridianEarsAcradorLongAlt1-acrador_long_alt_1_tertiary = Довгі вуха акрадора (варіант 1) (третій колір)
 
-marking-WGMeridianEarsBasicAntenna = Basic Antenna
-marking-WGMeridianEarsBasicAntenna-basic_antenna = Basic Antenna
+marking-WGMeridianEarsBasicAntenna = Звичайна антена
+marking-WGMeridianEarsBasicAntenna-basic_antenna = Звичайна антена
 
-marking-WGMeridianEarsBigWolf = Big Wolf Ears
-marking-WGMeridianEarsBigWolf-big_wolf_primary = Big Wolf Ears (Primary)
-marking-WGMeridianEarsBigWolf-big_wolf_secondary = Big Wolf Ears (Secondary)
+marking-WGMeridianEarsBigWolf = Великі вовчі вуха
+marking-WGMeridianEarsBigWolf-big_wolf_primary = Великі вовчі вуха (основний колір)
+marking-WGMeridianEarsBigWolf-big_wolf_secondary = Великі вовчі вуха (додатковий колір)
 
-marking-WGMeridianEarsBigWolfALT = Big Wolf Ears (ALT)
-marking-WGMeridianEarsBigWolfALT-big_wolf_alt_inner = Big Wolf Ears (ALT)
+marking-WGMeridianEarsBigWolfALT = Великі вовчі вуха (варіант)
+marking-WGMeridianEarsBigWolfALT-big_wolf_alt_inner = Великі вовчі вуха (варіант)
 
-marking-WGMeridianEarsBroadElfReversed = Broad Elf, Reversed Ears
-marking-WGMeridianEarsBroadElfReversed-broad_elf_reversed = Broad Elf, Reversed Ears
+marking-WGMeridianEarsBroadElfReversed = Широкі вивернуті ельфійські вуха
+marking-WGMeridianEarsBroadElfReversed-broad_elf_reversed = Широкі вивернуті ельфійські вуха
 
-marking-WGMeridianEarsCatBigColorableInner = Cat, Big Ears (Colorable Inner)
-marking-WGMeridianEarsCatBigColorableInner-cat_big_colorable_inner_primary = Cat, Big Ears (Colorable Inner) (Primary)
-marking-WGMeridianEarsCatBigColorableInner-cat_big_colorable_inner_secondary = Cat, Big Ears (Colorable Inner) (Secondary)
-marking-WGMeridianEarsCatBigColorableInner-cat_big_colorable_inner_primary_BEHIND = Cat, Big Ears (Colorable Inner) (Primary)
+marking-WGMeridianEarsCatBigColorableInner = Великі котячі вуха зі змінним кольором внутрішньої частини
+marking-WGMeridianEarsCatBigColorableInner-cat_big_colorable_inner_primary = Великі котячі вуха зі змінним кольором внутрішньої частини (основний колір)
+marking-WGMeridianEarsCatBigColorableInner-cat_big_colorable_inner_secondary = Великі котячі вуха зі змінним кольором внутрішньої частини (додатковий колір)
+marking-WGMeridianEarsCatBigColorableInner-cat_big_colorable_inner_primary_BEHIND = Великі котячі вуха зі змінним кольором внутрішньої частини (основний колір)
 
-marking-WGMeridianEarsCatFoldColorableInner = Cat, Fold Ears (Colorable Inner)
-marking-WGMeridianEarsCatFoldColorableInner-cat_fold_colorable_inner_primary = Cat, Fold Ears (Colorable Inner) (Primary)
-marking-WGMeridianEarsCatFoldColorableInner-cat_fold_colorable_inner_secondary = Cat, Fold Ears (Colorable Inner) (Secondary)
-marking-WGMeridianEarsCatFoldColorableInner-cat_fold_colorable_inner_primary_BEHIND = Cat, Fold Ears (Colorable Inner) (Primary)
+marking-WGMeridianEarsCatFoldColorableInner = Складені котячі вуха зі змінним кольором внутрішньої частини
+marking-WGMeridianEarsCatFoldColorableInner-cat_fold_colorable_inner_primary = Складені котячі вуха зі змінним кольором внутрішньої частини (основний колір)
+marking-WGMeridianEarsCatFoldColorableInner-cat_fold_colorable_inner_secondary = Складені котячі вуха зі змінним кольором внутрішньої частини (додатковий колір)
+marking-WGMeridianEarsCatFoldColorableInner-cat_fold_colorable_inner_primary_BEHIND = Складені котячі вуха зі змінним кольором внутрішньої частини (основний колір)
 
-marking-WGMeridianEarsCatLynxColorableInner = Cat, Lynx Ears (Colorable Inner)
-marking-WGMeridianEarsCatLynxColorableInner-cat_lynx_colorable_inner_primary = Cat, Lynx Ears (Colorable Inner) (Primary)
-marking-WGMeridianEarsCatLynxColorableInner-cat_lynx_colorable_inner_secondary = Cat, Lynx Ears (Colorable Inner) (Secondary)
-marking-WGMeridianEarsCatLynxColorableInner-cat_lynx_colorable_inner_primary_BEHIND = Cat, Lynx Ears (Colorable Inner) (Primary)
+marking-WGMeridianEarsCatLynxColorableInner = Рисячі вуха зі змінним кольором внутрішньої частини
+marking-WGMeridianEarsCatLynxColorableInner-cat_lynx_colorable_inner_primary = Рисячі вуха зі змінним кольором внутрішньої частини (основний колір)
+marking-WGMeridianEarsCatLynxColorableInner-cat_lynx_colorable_inner_secondary = Рисячі вуха зі змінним кольором внутрішньої частини (додатковий колір)
+marking-WGMeridianEarsCatLynxColorableInner-cat_lynx_colorable_inner_primary_BEHIND = Рисячі вуха зі змінним кольором внутрішньої частини (основний колір)
 
-marking-WGMeridianEarsCatMiqoteColorableInner = Cat, Miqo'te Ears (Colorable Inner)
-marking-WGMeridianEarsCatMiqoteColorableInner-cat_miqo_te_colorable_inner_primary = Cat, Miqo'te Ears (Colorable Inner) (Primary)
-marking-WGMeridianEarsCatMiqoteColorableInner-cat_miqo_te_colorable_inner_secondary = Cat, Miqo'te Ears (Colorable Inner) (Secondary)
-marking-WGMeridianEarsCatMiqoteColorableInner-cat_miqo_te_colorable_inner_primary_BEHIND = Cat, Miqo'te Ears (Colorable Inner) (Primary)
+marking-WGMeridianEarsCatMiqoteColorableInner = Котячі вуха міко зі змінним кольором внутрішньої частини
+marking-WGMeridianEarsCatMiqoteColorableInner-cat_miqo_te_colorable_inner_primary = Котячі вуха міко зі змінним кольором внутрішньої частини (основний колір)
+marking-WGMeridianEarsCatMiqoteColorableInner-cat_miqo_te_colorable_inner_secondary = Котячі вуха міко зі змінним кольором внутрішньої частини (додатковий колір)
+marking-WGMeridianEarsCatMiqoteColorableInner-cat_miqo_te_colorable_inner_primary_BEHIND = Котячі вуха міко зі змінним кольором внутрішньої частини (основний колір)
 
-marking-WGMeridianEarsCatRoundColorableInner = Cat, Round Ears (Colorable Inner)
-marking-WGMeridianEarsCatRoundColorableInner-cat_round_colorable_inner_primary = Cat, Round Ears (Colorable Inner) (Primary)
-marking-WGMeridianEarsCatRoundColorableInner-cat_round_colorable_inner_secondary = Cat, Round Ears (Colorable Inner) (Secondary)
-marking-WGMeridianEarsCatRoundColorableInner-cat_round_colorable_inner_primary_BEHIND = Cat, Round Ears (Colorable Inner) (Primary)
+marking-WGMeridianEarsCatRoundColorableInner = Круглі котячі вуха зі змінним кольором внутрішньої частини
+marking-WGMeridianEarsCatRoundColorableInner-cat_round_colorable_inner_primary = Круглі котячі вуха зі змінним кольором внутрішньої частини (основний колір)
+marking-WGMeridianEarsCatRoundColorableInner-cat_round_colorable_inner_secondary = Круглі котячі вуха зі змінним кольором внутрішньої частини (додатковий колір)
+marking-WGMeridianEarsCatRoundColorableInner-cat_round_colorable_inner_primary_BEHIND = Круглі котячі вуха зі змінним кольором внутрішньої частини (основний колір)
 
-marking-WGMeridianEarsCurvedRabbitEarsLarge = Curved Rabbit Ears (Large)
-marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_primary = Curved Rabbit Ears (Large) (Primary)
-marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_secondary = Curved Rabbit Ears (Large) (Secondary)
-marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_tertiary = Curved Rabbit Ears (Large) (Tertiary)
-marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_primary_BEHIND = Curved Rabbit Ears (Large) (Primary)
-marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_secondary_BEHIND = Curved Rabbit Ears (Large) (Secondary)
+marking-WGMeridianEarsCurvedRabbitEarsLarge = Великі вигнуті кролячі вуха
+marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_primary = Великі вигнуті кролячі вуха (основний колір)
+marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_secondary = Великі вигнуті кролячі вуха (додатковий колір)
+marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_tertiary = Великі вигнуті кролячі вуха (третій колір)
+marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_primary_BEHIND = Великі вигнуті кролячі вуха (основний колір)
+marking-WGMeridianEarsCurvedRabbitEarsLarge-curved_rabbit_ears_large_secondary_BEHIND = Великі вигнуті кролячі вуха (додатковий колір)
 
-marking-WGMeridianEarsExperiment = Experiment Ears
-marking-WGMeridianEarsExperiment-experiment = Experiment Ears
+marking-WGMeridianEarsExperiment = Експериментальні вуха
+marking-WGMeridianEarsExperiment-experiment = Експериментальні вуха
 
-marking-WGMeridianEarsEyeAntenna = Eye Antenna
-marking-WGMeridianEarsEyeAntenna-eye_antenna = Eye Antenna
+marking-WGMeridianEarsEyeAntenna = Антена-око
+marking-WGMeridianEarsEyeAntenna-eye_antenna = Антена-око
 
-marking-WGMeridianEarsFennecLarge = Fennec Large Ears
-marking-WGMeridianEarsFennecLarge-fennec_large_primary = Fennec Large Ears (Primary)
-marking-WGMeridianEarsFennecLarge-fennec_large_secondary = Fennec Large Ears (Secondary)
+marking-WGMeridianEarsFennecLarge = Великі вуха фенека
+marking-WGMeridianEarsFennecLarge-fennec_large_primary = Великі вуха фенека (основний колір)
+marking-WGMeridianEarsFennecLarge-fennec_large_secondary = Великі вуха фенека (додатковий колір)
 
-marking-WGMeridianEarsFennecLargeFlatSharp = Fennec Large Flat Sharp Ears
-marking-WGMeridianEarsFennecLargeFlatSharp-fennec_large_flat_sharp_primary = Fennec Large Flat Sharp Ears (Primary)
-marking-WGMeridianEarsFennecLargeFlatSharp-fennec_large_flat_sharp_secondary = Fennec Large Flat Sharp Ears (Secondary)
+marking-WGMeridianEarsFennecLargeFlatSharp = Великі пласкі загострені вуха фенека
+marking-WGMeridianEarsFennecLargeFlatSharp-fennec_large_flat_sharp_primary = Великі пласкі загострені вуха фенека (основний колір)
+marking-WGMeridianEarsFennecLargeFlatSharp-fennec_large_flat_sharp_secondary = Великі пласкі загострені вуха фенека (додатковий колір)
 
-marking-WGMeridianEarsFloppedRabbitEarsLarge = Flopped Rabbit Ears (Large)
-marking-WGMeridianEarsFloppedRabbitEarsLarge-flopped_rabbit_ears_large_primary = Flopped Rabbit Ears (Large)
-marking-WGMeridianEarsFloppedRabbitEarsLarge-flopped_rabbit_ears_large_primary_BEHIND = Flopped Rabbit Ears (Large)
+marking-WGMeridianEarsFloppedRabbitEarsLarge = Великі звислі кролячі вуха
+marking-WGMeridianEarsFloppedRabbitEarsLarge-flopped_rabbit_ears_large_primary = Великі звислі кролячі вуха
+marking-WGMeridianEarsFloppedRabbitEarsLarge-flopped_rabbit_ears_large_primary_BEHIND = Великі звислі кролячі вуха
 
-marking-WGMeridianEarsFloppy = Floppy Ears
-marking-WGMeridianEarsFloppy-floppy_primary = Floppy Ears (Primary)
-marking-WGMeridianEarsFloppy-floppy_secondary = Floppy Ears (Secondary)
-marking-WGMeridianEarsFloppy-floppy_tertiary = Floppy Ears (Tertiary)
+marking-WGMeridianEarsFloppy = Звислі вуха
+marking-WGMeridianEarsFloppy-floppy_primary = Звислі вуха (основний колір)
+marking-WGMeridianEarsFloppy-floppy_secondary = Звислі вуха (додатковий колір)
+marking-WGMeridianEarsFloppy-floppy_tertiary = Звислі вуха (третій колір)
 
-marking-WGMeridianEarsFourEars1 = Four Ears 1
-marking-WGMeridianEarsFourEars1-four_ears_1_primary = Four Ears 1 (Primary)
-marking-WGMeridianEarsFourEars1-four_ears_1_tertiary = Four Ears 1 (Tertiary)
+marking-WGMeridianEarsFourEars1 = Чотири вуха (варіант 1)
+marking-WGMeridianEarsFourEars1-four_ears_1_primary = Чотири вуха (варіант 1) (основний колір)
+marking-WGMeridianEarsFourEars1-four_ears_1_tertiary = Чотири вуха (варіант 1) (третій колір)
 
-marking-WGMeridianEarsFourEars3 = Four Ears 3
-marking-WGMeridianEarsFourEars3-four_ears_3_primary = Four Ears 3 (Primary)
-marking-WGMeridianEarsFourEars3-four_ears_3_tertiary = Four Ears 3 (Tertiary)
+marking-WGMeridianEarsFourEars3 = Чотири вуха (варіант 3)
+marking-WGMeridianEarsFourEars3-four_ears_3_primary = Чотири вуха (варіант 3) (основний колір)
+marking-WGMeridianEarsFourEars3-four_ears_3_tertiary = Чотири вуха (варіант 3) (третій колір)
 
-marking-WGMeridianEarsGeniculateAntenna = Geniculate Antenna
-marking-WGMeridianEarsGeniculateAntenna-geniculate_antenna = Geniculate Antenna
+marking-WGMeridianEarsGeniculateAntenna = Колінчаста антена
+marking-WGMeridianEarsGeniculateAntenna-geniculate_antenna = Колінчаста антена
 
-marking-WGMeridianEarsJackal = Jackal Ears
-marking-WGMeridianEarsJackal-jackal_primary = Jackal Ears (Primary)
-marking-WGMeridianEarsJackal-jackal_secondary = Jackal Ears (Secondary)
+marking-WGMeridianEarsJackal = Вуха шакала
+marking-WGMeridianEarsJackal-jackal_primary = Вуха шакала (основний колір)
+marking-WGMeridianEarsJackal-jackal_secondary = Вуха шакала (додатковий колір)
 
-marking-WGMeridianEarsMediumSetaceousAntenna = Medium Setaceous Antenna
-marking-WGMeridianEarsMediumSetaceousAntenna-medium_setaceous_antenna = Medium Setaceous Antenna
+marking-WGMeridianEarsMediumSetaceousAntenna = Середня щетиниста антена
+marking-WGMeridianEarsMediumSetaceousAntenna-medium_setaceous_antenna = Середня щетиниста антена
 
-marking-WGMeridianEarsProtogen = Protogen Ears 2
-marking-WGMeridianEarsProtogen-protogen_primary = Protogen Ears 2 (Primary)
-marking-WGMeridianEarsProtogen-protogen_secondary = Protogen Ears 2 (Secondary)
+marking-WGMeridianEarsProtogen = Вуха протогена (варіант 2)
+marking-WGMeridianEarsProtogen-protogen_primary = Вуха протогена (варіант 2) (основний колір)
+marking-WGMeridianEarsProtogen-protogen_secondary = Вуха протогена (варіант 2) (додатковий колір)
 
-marking-WGMeridianEarsRabbitLarge = Rabbit Ears (Large)
-marking-WGMeridianEarsRabbitLarge-rabbit_large_primary = Rabbit Ears (Large) (Primary)
-marking-WGMeridianEarsRabbitLarge-rabbit_large_secondary = Rabbit Ears (Large) (Secondary)
-marking-WGMeridianEarsRabbitLarge-rabbit_large_tertiary = Rabbit Ears (Large) (Tertiary)
+marking-WGMeridianEarsRabbitLarge = Великі кролячі вуха
+marking-WGMeridianEarsRabbitLarge-rabbit_large_primary = Великі кролячі вуха (основний колір)
+marking-WGMeridianEarsRabbitLarge-rabbit_large_secondary = Великі кролячі вуха (додатковий колір)
+marking-WGMeridianEarsRabbitLarge-rabbit_large_tertiary = Великі кролячі вуха (третій колір)
 
-marking-WGMeridianEarsRamatan = Ramatan Ears
-marking-WGMeridianEarsRamatan-ramatan_primary = Ramatan Ears (Primary)
-marking-WGMeridianEarsRamatan-ramatan_secondary = Ramatan Ears (Secondary)
+marking-WGMeridianEarsRamatan = Вуха раматана
+marking-WGMeridianEarsRamatan-ramatan_primary = Вуха раматана (основний колір)
+marking-WGMeridianEarsRamatan-ramatan_secondary = Вуха раматана (додатковий колір)
 
-marking-WGMeridianEarsRamatanDroopy = Ramatan Ears (Droopy)
-marking-WGMeridianEarsRamatanDroopy-ramatan_droopy_primary = Ramatan Ears (Droopy) (Primary)
-marking-WGMeridianEarsRamatanDroopy-ramatan_droopy_secondary = Ramatan Ears (Droopy) (Secondary)
+marking-WGMeridianEarsRamatanDroopy = Обвислі вуха раматана
+marking-WGMeridianEarsRamatanDroopy-ramatan_droopy_primary = Обвислі вуха раматана (основний колір)
+marking-WGMeridianEarsRamatanDroopy-ramatan_droopy_secondary = Обвислі вуха раматана (додатковий колір)
 
-marking-WGMeridianEarsRamatanFluffy = Ramatan Ears (Fluffy)
-marking-WGMeridianEarsRamatanFluffy-ramatan_fluffy_primary = Ramatan Ears (Fluffy) (Primary)
-marking-WGMeridianEarsRamatanFluffy-ramatan_fluffy_secondary = Ramatan Ears (Fluffy) (Secondary)
+marking-WGMeridianEarsRamatanFluffy = Пухнасті вуха раматана
+marking-WGMeridianEarsRamatanFluffy-ramatan_fluffy_primary = Пухнасті вуха раматана (основний колір)
+marking-WGMeridianEarsRamatanFluffy-ramatan_fluffy_secondary = Пухнасті вуха раматана (додатковий колір)
 
-marking-WGMeridianEarsRamatanLongFlop = Ramatan Ears (Long Flop)
-marking-WGMeridianEarsRamatanLongFlop-ramatan_long_flop_primary = Ramatan Ears (Long Flop) (Primary)
-marking-WGMeridianEarsRamatanLongFlop-ramatan_long_flop_secondary = Ramatan Ears (Long Flop) (Secondary)
+marking-WGMeridianEarsRamatanLongFlop = Довгі звислі вуха раматана
+marking-WGMeridianEarsRamatanLongFlop-ramatan_long_flop_primary = Довгі звислі вуха раматана (основний колір)
+marking-WGMeridianEarsRamatanLongFlop-ramatan_long_flop_secondary = Довгі звислі вуха раматана (додатковий колір)
 
-marking-WGMeridianEarsRamatanSharp = Ramatan Ears (Sharp)
-marking-WGMeridianEarsRamatanSharp-ramatan_sharp_primary = Ramatan Ears (Sharp) (Primary)
-marking-WGMeridianEarsRamatanSharp-ramatan_sharp_secondary = Ramatan Ears (Sharp) (Secondary)
+marking-WGMeridianEarsRamatanSharp = Загострені вуха раматана
+marking-WGMeridianEarsRamatanSharp-ramatan_sharp_primary = Загострені вуха раматана (основний колір)
+marking-WGMeridianEarsRamatanSharp-ramatan_sharp_secondary = Загострені вуха раматана (додатковий колір)
 
-marking-WGMeridianEarsRamatanShort = Ramatan Ears (Short)
-marking-WGMeridianEarsRamatanShort-ramatan_short_primary = Ramatan Ears (Short)
+marking-WGMeridianEarsRamatanShort = Короткі вуха раматана
+marking-WGMeridianEarsRamatanShort-ramatan_short_primary = Короткі вуха раматана
 
-marking-WGMeridianEarsRamatanTall = Ramatan Ears (Tall)
-marking-WGMeridianEarsRamatanTall-ramatan_tall_primary = Ramatan Ears (Tall) (Primary)
-marking-WGMeridianEarsRamatanTall-ramatan_tall_secondary = Ramatan Ears (Tall) (Secondary)
+marking-WGMeridianEarsRamatanTall = Високі вуха раматана
+marking-WGMeridianEarsRamatanTall-ramatan_tall_primary = Високі вуха раматана (основний колір)
+marking-WGMeridianEarsRamatanTall-ramatan_tall_secondary = Високі вуха раматана (додатковий колір)
 
-marking-WGMeridianEarsRoyalAntenna = Royal Antenna
-marking-WGMeridianEarsRoyalAntenna-royal_antenna = Royal Antenna
+marking-WGMeridianEarsRoyalAntenna = Королівська антена
+marking-WGMeridianEarsRoyalAntenna-royal_antenna = Королівська антена
 
-marking-WGMeridianEarsSandfoxLarge = Sandfox Ears (Large)
-marking-WGMeridianEarsSandfoxLarge-sandfox_large_primary = Sandfox Ears (Large) (Primary)
-marking-WGMeridianEarsSandfoxLarge-sandfox_large_secondary = Sandfox Ears (Large) (Secondary)
-marking-WGMeridianEarsSandfoxLarge-sandfox_large_tertiary = Sandfox Ears (Large) (Tertiary)
+marking-WGMeridianEarsSandfoxLarge = Великі вуха піщаної лисиці
+marking-WGMeridianEarsSandfoxLarge-sandfox_large_primary = Великі вуха піщаної лисиці (основний колір)
+marking-WGMeridianEarsSandfoxLarge-sandfox_large_secondary = Великі вуха піщаної лисиці (додатковий колір)
+marking-WGMeridianEarsSandfoxLarge-sandfox_large_tertiary = Великі вуха піщаної лисиці (третій колір)
 
-marking-WGMeridianEarsSetaceousAntenna = Setaceous Antenna
-marking-WGMeridianEarsSetaceousAntenna-setaceous_antenna = Setaceous Antenna
+marking-WGMeridianEarsSetaceousAntenna = Щетиниста антена
+marking-WGMeridianEarsSetaceousAntenna-setaceous_antenna = Щетиниста антена
 
-marking-WGMeridianEarsStraightAntenna = Straight Antenna
-marking-WGMeridianEarsStraightAntenna-straight_antenna = Straight Antenna
+marking-WGMeridianEarsStraightAntenna = Пряма антена
+marking-WGMeridianEarsStraightAntenna-straight_antenna = Пряма антена
 
-marking-WGMeridianEarsTallTippedEars = Tall Tipped Ears
-marking-WGMeridianEarsTallTippedEars-tall_tipped_ears_primary = Tall Tipped Ears (Primary)
-marking-WGMeridianEarsTallTippedEars-tall_tipped_ears_secondary = Tall Tipped Ears (Secondary)
-marking-WGMeridianEarsTallTippedEars-tall_tipped_ears_tertiary = Tall Tipped Ears (Tertiary)
+marking-WGMeridianEarsTallTippedEars = Високі вуха із загостреними кінчиками
+marking-WGMeridianEarsTallTippedEars-tall_tipped_ears_primary = Високі вуха із загостреними кінчиками (основний колір)
+marking-WGMeridianEarsTallTippedEars-tall_tipped_ears_secondary = Високі вуха із загостреними кінчиками (додатковий колір)
+marking-WGMeridianEarsTallTippedEars-tall_tipped_ears_tertiary = Високі вуха із загостреними кінчиками (третій колір)

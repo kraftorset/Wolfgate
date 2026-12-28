@@ -1,578 +1,578 @@
-marking-WGMeridianHairZeroPonytail = 'Zero' Ponytail
-marking-WGMeridianHairZeroPonytail-zero_ponytail = 'Zero' Ponytail
+marking-WGMeridianHairZeroPonytail = 'нульовий' хвіст
+marking-WGMeridianHairZeroPonytail-zero_ponytail = 'нульовий' хвіст
 
-marking-WGMeridianHairAfricanPigtails = African Pigtails
-marking-WGMeridianHairAfricanPigtails-african_pigtails = African Pigtails
+marking-WGMeridianHairAfricanPigtails = Африканські хвостики
+marking-WGMeridianHairAfricanPigtails-african_pigtails = Африканські хвостики
 
-marking-WGMeridianHairAfroHuge = Afro (Huge)
-marking-WGMeridianHairAfroHuge-afro_huge = Afro (Huge)
+marking-WGMeridianHairAfroHuge = Величезне афро
+marking-WGMeridianHairAfroHuge-afro_huge = Величезне афро
 
-marking-WGMeridianHairAfroOverEyes = Afro (Over Eyes)
-marking-WGMeridianHairAfroOverEyes-afro_over_eyes = Afro (Over Eyes)
+marking-WGMeridianHairAfroOverEyes = Афро, що закриває очі
+marking-WGMeridianHairAfroOverEyes-afro_over_eyes = Афро, що закриває очі
 
-marking-WGMeridianHairAfropuffDouble = Afropuff, Double
-marking-WGMeridianHairAfropuffDouble-afropuff_double = Afropuff, Double
+marking-WGMeridianHairAfropuffDouble = Подвійний афропучок
+marking-WGMeridianHairAfropuffDouble-afropuff_double = Подвійний афропучок
 
-marking-WGMeridianHairAfropuffLeft = Afropuff, Left
-marking-WGMeridianHairAfropuffLeft-afropuff_left = Afropuff, Left
+marking-WGMeridianHairAfropuffLeft = Афропучок збоку
+marking-WGMeridianHairAfropuffLeft-afropuff_left = Афропучок збоку
 
-marking-WGMeridianHairAllTheFuzz = All The Fuzz
-marking-WGMeridianHairAllTheFuzz-all_the_fuzz = All The Fuzz
+marking-WGMeridianHairAllTheFuzz = Пухнасте волосся
+marking-WGMeridianHairAllTheFuzz-all_the_fuzz = Пухнасте волосся
 
-marking-WGMeridianHairAmazon = Amazon
-marking-WGMeridianHairAmazon-amazon = Amazon
+marking-WGMeridianHairAmazon = Зачіска «Амазонка»
+marking-WGMeridianHairAmazon-amazon = Зачіска «Амазонка»
 
-marking-WGMeridianHairAnimeProtagonist = Anime Protagonist
-marking-WGMeridianHairAnimeProtagonist-anime_protagonist = Anime Protagonist
+marking-WGMeridianHairAnimeProtagonist = Зачіска головного героя аніме
+marking-WGMeridianHairAnimeProtagonist-anime_protagonist = Зачіска головного героя аніме
 
-marking-WGMeridianHairAstolfo = Astolfo
-marking-WGMeridianHairAstolfo-astolfo = Astolfo
+marking-WGMeridianHairAstolfo = Астольфо
+marking-WGMeridianHairAstolfo-astolfo = Астольфо
 
-marking-WGMeridianHairBaum = Baum
-marking-WGMeridianHairBaum-baum = Baum
+marking-WGMeridianHairBaum = Баум
+marking-WGMeridianHairBaum-baum = Баум
 
-marking-WGMeridianHairBeachwave = Beachwave
-marking-WGMeridianHairBeachwave-beachwave = Beachwave
+marking-WGMeridianHairBeachwave = Пляжні хвилі
+marking-WGMeridianHairBeachwave-beachwave = Пляжні хвилі
 
-marking-WGMeridianHairBedhead4x = Bedhead 4x
-marking-WGMeridianHairBedhead4x-bedhead_4x = Bedhead 4x
+marking-WGMeridianHairBedhead4x = Розпатлане волосся (×4)
+marking-WGMeridianHairBedhead4x-bedhead_4x = Розпатлане волосся (×4)
 
-marking-WGMeridianHairBigTails = Big Tails
-marking-WGMeridianHairBigTails-big_tails = Big Tails
+marking-WGMeridianHairBigTails = Об’ємні хвостики
+marking-WGMeridianHairBigTails-big_tails = Об’ємні хвостики
 
-marking-WGMeridianHairBiggerTails = Bigger Tails
-marking-WGMeridianHairBiggerTails-bigger_tails = Bigger Tails
+marking-WGMeridianHairBiggerTails = Дуже об’ємні хвостики
+marking-WGMeridianHairBiggerTails-bigger_tails = Дуже об’ємні хвостики
 
-marking-WGMeridianHairBluntBangs = Blunt Bangs
-marking-WGMeridianHairBluntBangs-blunt_bangs = Blunt Bangs
+marking-WGMeridianHairBluntBangs = Рівний чубчик
+marking-WGMeridianHairBluntBangs-blunt_bangs = Рівний чубчик
 
-marking-WGMeridianHairBluntBangsAlt = Blunt Bangs Alt
-marking-WGMeridianHairBluntBangsAlt-blunt_bangs_alt = Blunt Bangs Alt
+marking-WGMeridianHairBluntBangsAlt = Рівний чубчик (варіант)
+marking-WGMeridianHairBluntBangsAlt-blunt_bangs_alt = Рівний чубчик (варіант)
 
-marking-WGMeridianHairBobcutALT = Bobcut ALT
-marking-WGMeridianHairBobcutALT-bobcut_alt = Bobcut ALT
+marking-WGMeridianHairBobcutALT = Каре (варіант)
+marking-WGMeridianHairBobcutALT-bobcut_alt = Каре (варіант)
 
-marking-WGMeridianHairBobcutOverEye1 = Bobcut over eye 1
-marking-WGMeridianHairBobcutOverEye1-bobcut_over_eye_1 = Bobcut over eye 1
+marking-WGMeridianHairBobcutOverEye1 = Каре, що закриває око (варіант 1)
+marking-WGMeridianHairBobcutOverEye1-bobcut_over_eye_1 = Каре, що закриває око (варіант 1)
 
-marking-WGMeridianHairBobcutOverEye2 = Bobcut over eye 2
-marking-WGMeridianHairBobcutOverEye2-bobcut_over_eye_2 = Bobcut over eye 2
+marking-WGMeridianHairBobcutOverEye2 = Каре, що закриває око (варіант 2)
+marking-WGMeridianHairBobcutOverEye2-bobcut_over_eye_2 = Каре, що закриває око (варіант 2)
 
-marking-WGMeridianHairBobcutOverEye3 = Bobcut over eye 3
-marking-WGMeridianHairBobcutOverEye3-bobcut_over_eye_3 = Bobcut over eye 3
+marking-WGMeridianHairBobcutOverEye3 = Каре, що закриває око (варіант 3)
+marking-WGMeridianHairBobcutOverEye3-bobcut_over_eye_3 = Каре, що закриває око (варіант 3)
 
-marking-WGMeridianHairBonnie = Bonnie
-marking-WGMeridianHairBonnie-bonnie = Bonnie
+marking-WGMeridianHairBonnie = Бонні
+marking-WGMeridianHairBonnie-bonnie = Бонні
 
-marking-WGMeridianHairBonnieShort = Bonnie short
-marking-WGMeridianHairBonnieShort-bonnie_short = Bonnie short
+marking-WGMeridianHairBonnieShort = Коротка зачіска «Бонні»
+marking-WGMeridianHairBonnieShort-bonnie_short = Коротка зачіска «Бонні»
 
-marking-WGMeridianHairBowlCutOverEyes = Bowl Cut Over Eyes
-marking-WGMeridianHairBowlCutOverEyes-bowl_cut_over_eyes = Bowl Cut Over Eyes
+marking-WGMeridianHairBowlCutOverEyes = Стрижка під горщик, що закриває очі
+marking-WGMeridianHairBowlCutOverEyes-bowl_cut_over_eyes = Стрижка під горщик, що закриває очі
 
-marking-WGMeridianHairBunHead4 = Bun Head 4
-marking-WGMeridianHairBunHead4-bun_head_4 = Bun Head 4
+marking-WGMeridianHairBunHead4 = Пучок (варіант 4)
+marking-WGMeridianHairBunHead4-bun_head_4 = Пучок (варіант 4)
 
-marking-WGMeridianHairChinLengthBobCut = Chin-Length Bob Cut
-marking-WGMeridianHairChinLengthBobCut-chin_length_bob_cut = Chin-Length Bob Cut
+marking-WGMeridianHairChinLengthBobCut = Каре до підборіддя
+marking-WGMeridianHairChinLengthBobCut-chin_length_bob_cut = Каре до підборіддя
 
-marking-WGMeridianHairChunkyPonytail = Chunky Ponytail
-marking-WGMeridianHairChunkyPonytail-chunky_ponytail = Chunky Ponytail
+marking-WGMeridianHairChunkyPonytail = Об’ємний хвіст
+marking-WGMeridianHairChunkyPonytail-chunky_ponytail = Об’ємний хвіст
 
-marking-WGMeridianHairChunkyQuadBuns = Chunky Quad Buns
-marking-WGMeridianHairChunkyQuadBuns-chunky_quad_buns = Chunky Quad Buns
+marking-WGMeridianHairChunkyQuadBuns = Чотири об’ємні пучки
+marking-WGMeridianHairChunkyQuadBuns-chunky_quad_buns = Чотири об’ємні пучки
 
-marking-WGMeridianHairChunkyTwinBuns = Chunky Twin Buns
-marking-WGMeridianHairChunkyTwinBuns-chunky_twin_buns = Chunky Twin Buns
+marking-WGMeridianHairChunkyTwinBuns = Подвійні об’ємні пучки
+marking-WGMeridianHairChunkyTwinBuns-chunky_twin_buns = Подвійні об’ємні пучки
 
-marking-WGMeridianHairClean = Clean
-marking-WGMeridianHairClean-clean = Clean
+marking-WGMeridianHairClean = Охайна зачіска
+marking-WGMeridianHairClean-clean = Охайна зачіска
 
-marking-WGMeridianHairClown = Clown
-marking-WGMeridianHairClown-clown = Clown
+marking-WGMeridianHairClown = Зачіска клоуна
+marking-WGMeridianHairClown-clown = Зачіска клоуна
 
-marking-WGMeridianHairCoily = Coily
-marking-WGMeridianHairCoily-coily = Coily
+marking-WGMeridianHairCoily = Дрібні кучері
+marking-WGMeridianHairCoily-coily = Дрібні кучері
 
-marking-WGMeridianHairCombed = Combed
-marking-WGMeridianHairCombed-combed = Combed
+marking-WGMeridianHairCombed = Зачесане волосся
+marking-WGMeridianHairCombed-combed = Зачесане волосся
 
-marking-WGMeridianHairCombedBob = Combed Bob
-marking-WGMeridianHairCombedBob-combed_bob = Combed Bob
+marking-WGMeridianHairCombedBob = Зачесане каре
+marking-WGMeridianHairCombedBob-combed_bob = Зачесане каре
 
-marking-WGMeridianHairComet = Comet
-marking-WGMeridianHairComet-comet = Comet
+marking-WGMeridianHairComet = Комета
+marking-WGMeridianHairComet-comet = Комета
 
-marking-WGMeridianHairCotton = Cotton
-marking-WGMeridianHairCotton-cotton = Cotton
+marking-WGMeridianHairCotton = Бавовняна хмаринка
+marking-WGMeridianHairCotton-cotton = Бавовняна хмаринка
 
-marking-WGMeridianHairCottonAlt = Cotton (Alt)
-marking-WGMeridianHairCottonAlt-cotton_alt = Cotton (Alt)
+marking-WGMeridianHairCottonAlt = Бавовняний (варіант)
+marking-WGMeridianHairCottonAlt-cotton_alt = Бавовняний (варіант)
 
-marking-WGMeridianHairCountrySideBraid = Country Side-Braid
-marking-WGMeridianHairCountrySideBraid-country_side_braid = Country Side-Braid
+marking-WGMeridianHairCountrySideBraid = Сільська бічна коса
+marking-WGMeridianHairCountrySideBraid-country_side_braid = Сільська бічна коса
 
-marking-WGMeridianHairCurly = Curly
-marking-WGMeridianHairCurly-curly = Curly
+marking-WGMeridianHairCurly = Кучеряве волосся
+marking-WGMeridianHairCurly-curly = Кучеряве волосся
 
-marking-WGMeridianHairCurlyFront = Curly Front
-marking-WGMeridianHairCurlyFront-curly_front = Curly Front
+marking-WGMeridianHairCurlyFront = Кучері спереду
+marking-WGMeridianHairCurlyFront-curly_front = Кучері спереду
 
-marking-WGMeridianHairCurtains = Curtains
-marking-WGMeridianHairCurtains-curtains = Curtains
+marking-WGMeridianHairCurtains = Чубчик-шторки
+marking-WGMeridianHairCurtains-curtains = Чубчик-шторки
 
-marking-WGMeridianHairDawn = Dawn
-marking-WGMeridianHairDawn-dawn = Dawn
+marking-WGMeridianHairDawn = Світанок
+marking-WGMeridianHairDawn-dawn = Світанок
 
-marking-WGMeridianHairDiagonalBangs = Diagonal Bangs
-marking-WGMeridianHairDiagonalBangs-diagonal_bangs = Diagonal Bangs
+marking-WGMeridianHairDiagonalBangs = Діагональний чубчик
+marking-WGMeridianHairDiagonalBangs-diagonal_bangs = Діагональний чубчик
 
-marking-WGMeridianHairDoubleDrills = Double Drills
-marking-WGMeridianHairDoubleDrills-double_drills = Double Drills
+marking-WGMeridianHairDoubleDrills = Подвійні локони
+marking-WGMeridianHairDoubleDrills-double_drills = Подвійні локони
 
-marking-WGMeridianHairDreadtail = Dreadtail
-marking-WGMeridianHairDreadtail-dreadtail = Dreadtail
+marking-WGMeridianHairDreadtail = Хвіст із дредів
+marking-WGMeridianHairDreadtail-dreadtail = Хвіст із дредів
 
-marking-WGMeridianHairElegantBun = Elegant Bun
-marking-WGMeridianHairElegantBun-elegant_bun = Elegant Bun
+marking-WGMeridianHairElegantBun = Елегантний пучок
+marking-WGMeridianHairElegantBun-elegant_bun = Елегантний пучок
 
-marking-WGMeridianHairEmoShort = Emo Short
-marking-WGMeridianHairEmoShort-emo_short = Emo Short
+marking-WGMeridianHairEmoShort = Коротка зачіска емо
+marking-WGMeridianHairEmoShort-emo_short = Коротка зачіска емо
 
-marking-WGMeridianHairFingerwave = Fingerwave
-marking-WGMeridianHairFingerwave-fingerwave = Fingerwave
+marking-WGMeridianHairFingerwave = Хвилі пальцями
+marking-WGMeridianHairFingerwave-fingerwave = Хвилі пальцями
 
-marking-WGMeridianHairFlowerchild = Flowerchild
-marking-WGMeridianHairFlowerchild-flowerchild = Flowerchild
+marking-WGMeridianHairFlowerchild = Дитя квітів
+marking-WGMeridianHairFlowerchild-flowerchild = Дитя квітів
 
-marking-WGMeridianHairFlowerchildNoPonytail = Flowerchild (No Ponytail)
-marking-WGMeridianHairFlowerchildNoPonytail-flowerchild_no_ponytail = Flowerchild (No Ponytail)
+marking-WGMeridianHairFlowerchildNoPonytail = Дитя квітів (без хвоста)
+marking-WGMeridianHairFlowerchildNoPonytail-flowerchild_no_ponytail = Дитя квітів (без хвоста)
 
-marking-WGMeridianHairFlowerchildPonytailOnly = Flowerchild (Ponytail Only)
-marking-WGMeridianHairFlowerchildPonytailOnly-flowerchild_ponytail_only = Flowerchild (Ponytail Only)
+marking-WGMeridianHairFlowerchildPonytailOnly = Зачіска «Дитя квітів» (лише хвостик)
+marking-WGMeridianHairFlowerchildPonytailOnly-flowerchild_ponytail_only = Зачіска «Дитя квітів» (лише хвостик)
 
-marking-WGMeridianHairFluffball = Fluffball
-marking-WGMeridianHairFluffball-fluffball = Fluffball
+marking-WGMeridianHairFluffball = Пухнастик
+marking-WGMeridianHairFluffball-fluffball = Пухнастик
 
-marking-WGMeridianHairFluffy = Fluffy
-marking-WGMeridianHairFluffy-fluffy = Fluffy
+marking-WGMeridianHairFluffy = Пухнасте волосся
+marking-WGMeridianHairFluffy-fluffy = Пухнасте волосся
 
-marking-WGMeridianHairFluffyLong = Fluffy long
-marking-WGMeridianHairFluffyLong-fluffy_long = Fluffy long
+marking-WGMeridianHairFluffyLong = Довге пухнасте волосся
+marking-WGMeridianHairFluffyLong-fluffy_long = Довге пухнасте волосся
 
-marking-WGMeridianHairFluffyMess = Fluffy Mess
-marking-WGMeridianHairFluffyMess-fluffy_mess = Fluffy Mess
+marking-WGMeridianHairFluffyMess = Пухнаста скуйовджена зачіска
+marking-WGMeridianHairFluffyMess-fluffy_mess = Пухнаста скуйовджена зачіска
 
-marking-WGMeridianHairFluffyPonytail = Fluffy ponytail
-marking-WGMeridianHairFluffyPonytail-fluffy_ponytail = Fluffy ponytail
+marking-WGMeridianHairFluffyPonytail = Пухнастий хвіст
+marking-WGMeridianHairFluffyPonytail-fluffy_ponytail = Пухнастий хвіст
 
-marking-WGMeridianHairFluffyShort = Fluffy Short
-marking-WGMeridianHairFluffyShort-fluffy_short = Fluffy Short
+marking-WGMeridianHairFluffyShort = Коротке пухнасте волосся
+marking-WGMeridianHairFluffyShort-fluffy_short = Коротке пухнасте волосся
 
-marking-WGMeridianHairFortuneTeller = Fortune Teller
-marking-WGMeridianHairFortuneTeller-fortune_teller = Fortune Teller
+marking-WGMeridianHairFortuneTeller = Ворожка
+marking-WGMeridianHairFortuneTeller-fortune_teller = Ворожка
 
-marking-WGMeridianHairFrizzySidecut = Frizzy Sidecut
-marking-WGMeridianHairFrizzySidecut-frizzy_sidecut = Frizzy Sidecut
+marking-WGMeridianHairFrizzySidecut = Пухнасте волосся з бічним проділом
+marking-WGMeridianHairFrizzySidecut-frizzy_sidecut = Пухнасте волосся з бічним проділом
 
-marking-WGMeridianHairFroofyLong = Froofy Long
-marking-WGMeridianHairFroofyLong-froofy_long = Froofy Long
+marking-WGMeridianHairFroofyLong = Довге пухнасте волосся
+marking-WGMeridianHairFroofyLong-froofy_long = Довге пухнасте волосся
 
-marking-WGMeridianHairGeisha = Geisha
-marking-WGMeridianHairGeisha-geisha = Geisha
+marking-WGMeridianHairGeisha = Гейша
+marking-WGMeridianHairGeisha-geisha = Гейша
 
-marking-WGMeridianHairGentleBun = Gentle Bun
-marking-WGMeridianHairGentleBun-gentle_bun = Gentle Bun
+marking-WGMeridianHairGentleBun = М’яко зібраний пучок
+marking-WGMeridianHairGentleBun-gentle_bun = М’яко зібраний пучок
 
-marking-WGMeridianHairGentlyBrushed = Gently Brushed
-marking-WGMeridianHairGentlyBrushed-gently_brushed = Gently Brushed
+marking-WGMeridianHairGentlyBrushed = Легко зачесане волосся
+marking-WGMeridianHairGentlyBrushed-gently_brushed = Легко зачесане волосся
 
-marking-WGMeridianHairGlamMetal = Glam Metal
-marking-WGMeridianHairGlamMetal-glam_metal = Glam Metal
+marking-WGMeridianHairGlamMetal = Глем-метал
+marking-WGMeridianHairGlamMetal-glam_metal = Глем-метал
 
-marking-WGMeridianHairGorgon = Gorgon
-marking-WGMeridianHairGorgon-gorgon = Gorgon
+marking-WGMeridianHairGorgon = Горгона
+marking-WGMeridianHairGorgon-gorgon = Горгона
 
-marking-WGMeridianHairGrande = Grande
-marking-WGMeridianHairGrande-grande = Grande
+marking-WGMeridianHairGrande = Об’ємна зачіска
+marking-WGMeridianHairGrande-grande = Об’ємна зачіска
 
-marking-WGMeridianHairHairfre = Hairfre
-marking-WGMeridianHairHairfre-hairfre = Hairfre
+marking-WGMeridianHairHairfre = Без волосся
+marking-WGMeridianHairHairfre-hairfre = Без волосся
 
-marking-WGMeridianHairHalfBob = Half Bob
-marking-WGMeridianHairHalfBob-half_bob = Half Bob
+marking-WGMeridianHairHalfBob = Напівкаре
+marking-WGMeridianHairHalfBob-half_bob = Напівкаре
 
-marking-WGMeridianHairHalfShaveLongMessy = Half-shave long messy
-marking-WGMeridianHairHalfShaveLongMessy-half_shave_long_messy = Half-shave long messy
+marking-WGMeridianHairHalfShaveLongMessy = Довге розпатлане волосся з напівголеною головою
+marking-WGMeridianHairHalfShaveLongMessy-half_shave_long_messy = Довге розпатлане волосся з напівголеною головою
 
-marking-WGMeridianHairHalfShaved2 = Half-shaved 2
-marking-WGMeridianHairHalfShaved2-half_shaved_2 = Half-shaved 2
+marking-WGMeridianHairHalfShaved2 = Напівголена зачіска (варіант 2)
+marking-WGMeridianHairHalfShaved2-half_shaved_2 = Напівголена зачіска (варіант 2)
 
-marking-WGMeridianHairHalfShavedLong = Half-shaved Long
-marking-WGMeridianHairHalfShavedLong-half_shaved_long = Half-shaved Long
+marking-WGMeridianHairHalfShavedLong = Довге волосся з напівголеною головою
+marking-WGMeridianHairHalfShavedLong-half_shaved_long = Довге волосся з напівголеною головою
 
-marking-WGMeridianHairHalfShavedLong2 = Half-shaved long 2
-marking-WGMeridianHairHalfShavedLong2-half_shaved_long_2 = Half-shaved long 2
+marking-WGMeridianHairHalfShavedLong2 = Довге волосся з напівголеною головою (варіант 2)
+marking-WGMeridianHairHalfShavedLong2-half_shaved_long_2 = Довге волосся з напівголеною головою (варіант 2)
 
-marking-WGMeridianHairHalfShavedMessy = Half-shaved messy
-marking-WGMeridianHairHalfShavedMessy-half_shaved_messy = Half-shaved messy
+marking-WGMeridianHairHalfShavedMessy = Розпатлана зачіска з напівголеною головою
+marking-WGMeridianHairHalfShavedMessy-half_shaved_messy = Розпатлана зачіска з напівголеною головою
 
-marking-WGMeridianHairHightight = Hightight
-marking-WGMeridianHairHightight-hightight = Hightight
+marking-WGMeridianHairHightight = Високий андеркат
+marking-WGMeridianHairHightight-hightight = Високий андеркат
 
-marking-WGMeridianHairHightopSlant = Hightop Slant
-marking-WGMeridianHairHightopSlant-hightop_slant = Hightop Slant
+marking-WGMeridianHairHightopSlant = Косий високий кроп
+marking-WGMeridianHairHightopSlant-hightop_slant = Косий високий кроп
 
-marking-WGMeridianHairHoloTuber = Holo Tuber
-marking-WGMeridianHairHoloTuber-holo_tuber = Holo Tuber
+marking-WGMeridianHairHoloTuber = Голографічний пучок
+marking-WGMeridianHairHoloTuber-holo_tuber = Голографічний пучок
 
-marking-WGMeridianHairHyenaMane = Hyena mane
-marking-WGMeridianHairHyenaMane-hyena_mane = Hyena mane
+marking-WGMeridianHairHyenaMane = Грива гієни
+marking-WGMeridianHairHyenaMane-hyena_mane = Грива гієни
 
-marking-WGMeridianHairJay = Jay
-marking-WGMeridianHairJay-jay = Jay
+marking-WGMeridianHairJay = Джей
+marking-WGMeridianHairJay-jay = Джей
 
-marking-WGMeridianHairJessica = Jessica
-marking-WGMeridianHairJessica-jessica = Jessica
+marking-WGMeridianHairJessica = Джессіка
+marking-WGMeridianHairJessica-jessica = Джессіка
 
-marking-WGMeridianHairKhmuro = Khmuro
-marking-WGMeridianHairKhmuro-khmuro = Khmuro
+marking-WGMeridianHairKhmuro = Хмуро
+marking-WGMeridianHairKhmuro-khmuro = Хмуро
 
-marking-WGMeridianHairKillmonger = Killmonger
-marking-WGMeridianHairKillmonger-killmonger = Killmonger
+marking-WGMeridianHairKillmonger = Кілмонгер
+marking-WGMeridianHairKillmonger-killmonger = Кілмонгер
 
-marking-WGMeridianHairKobeni1 = Kobeni 1
-marking-WGMeridianHairKobeni1-kobeni_1 = Kobeni 1
+marking-WGMeridianHairKobeni1 = Зачіска «Кобені» (варіант 1)
+marking-WGMeridianHairKobeni1-kobeni_1 = Зачіска «Кобені» (варіант 1)
 
-marking-WGMeridianHairKobeni2 = Kobeni 2
-marking-WGMeridianHairKobeni2-kobeni_2 = Kobeni 2
+marking-WGMeridianHairKobeni2 = Зачіска «Кобені» (варіант 2)
+marking-WGMeridianHairKobeni2-kobeni_2 = Зачіска «Кобені» (варіант 2)
 
-marking-WGMeridianHairLongDreadlocks = Long Dreadlocks
-marking-WGMeridianHairLongDreadlocks-long_dreadlocks = Long Dreadlocks
+marking-WGMeridianHairLongDreadlocks = Довгі дреди
+marking-WGMeridianHairLongDreadlocks-long_dreadlocks = Довгі дреди
 
-marking-WGMeridianHairLongDreadsUp = Long Dreads Up
-marking-WGMeridianHairLongDreadsUp-long_dreads_up = Long Dreads Up
+marking-WGMeridianHairLongDreadsUp = Довгі дреди, зібрані догори
+marking-WGMeridianHairLongDreadsUp-long_dreads_up = Довгі дреди, зібрані догори
 
-marking-WGMeridianHairLongGloomyBangs = Long Gloomy Bangs
-marking-WGMeridianHairLongGloomyBangs-long_gloomy_bangs = Long Gloomy Bangs
+marking-WGMeridianHairLongGloomyBangs = Довгий похмурий чубчик
+marking-WGMeridianHairLongGloomyBangs-long_gloomy_bangs = Довгий похмурий чубчик
 
-marking-WGMeridianHairLongOverEyeAlt = Long Over Eye Alt
-marking-WGMeridianHairLongOverEyeAlt-long_over_eye_alt = Long Over Eye Alt
+marking-WGMeridianHairLongOverEyeAlt = Довга зачіска, що закриває око (варіант)
+marking-WGMeridianHairLongOverEyeAlt-long_over_eye_alt = Довга зачіска, що закриває око (варіант)
 
-marking-WGMeridianHairLongSidecut = Long Sidecut
-marking-WGMeridianHairLongSidecut-long_sidecut = Long Sidecut
+marking-WGMeridianHairLongSidecut = Довге волосся з бічним проділом
+marking-WGMeridianHairLongSidecut-long_sidecut = Довге волосся з бічним проділом
 
-marking-WGMeridianHairLongSideparted = Long Sideparted
-marking-WGMeridianHairLongSideparted-long_sideparted = Long Sideparted
+marking-WGMeridianHairLongSideparted = Довге волосся з бічним проділом
+marking-WGMeridianHairLongSideparted-long_sideparted = Довге волосся з бічним проділом
 
-marking-WGMeridianHairLongThinPonytail = Long thin ponytail
-marking-WGMeridianHairLongThinPonytail-long_thin_ponytail = Long thin ponytail
+marking-WGMeridianHairLongThinPonytail = Довгий тонкий хвіст
+marking-WGMeridianHairLongThinPonytail-long_thin_ponytail = Довгий тонкий хвіст
 
-marking-WGMeridianHairLongTwintails = Long twintails
-marking-WGMeridianHairLongTwintails-long_twintails = Long twintails
+marking-WGMeridianHairLongTwintails = Довгі подвійні хвостики
+marking-WGMeridianHairLongTwintails-long_twintails = Довгі подвійні хвостики
 
-marking-WGMeridianHairLongWavy = Long Wavy
-marking-WGMeridianHairLongWavy-long_wavy = Long Wavy
+marking-WGMeridianHairLongWavy = Довгий хвилястий
+marking-WGMeridianHairLongWavy-long_wavy = Довгий хвилястий
 
-marking-WGMeridianHairLongerALT = Longer ALT
-marking-WGMeridianHairLongerALT-longer_alt = Longer ALT
+marking-WGMeridianHairLongerALT = Довший варіант
+marking-WGMeridianHairLongerALT-longer_alt = Довший варіант
 
-marking-WGMeridianHairLooseSlicked = Loose Slicked
-marking-WGMeridianHairLooseSlicked-loose_slicked = Loose Slicked
+marking-WGMeridianHairLooseSlicked = Вільно зачесане назад
+marking-WGMeridianHairLooseSlicked-loose_slicked = Вільно зачесане назад
 
-marking-WGMeridianHairLowBun = Low bun
-marking-WGMeridianHairLowBun-low_bun = Low bun
+marking-WGMeridianHairLowBun = Низький пучок
+marking-WGMeridianHairLowBun-low_bun = Низький пучок
 
-marking-WGMeridianHairLowPonytail = Low ponytail
-marking-WGMeridianHairLowPonytail-low_ponytail = Low ponytail
+marking-WGMeridianHairLowPonytail = Низький хвіст
+marking-WGMeridianHairLowPonytail-low_ponytail = Низький хвіст
 
-marking-WGMeridianHairManbun = Manbun
-marking-WGMeridianHairManbun-manbun = Manbun
+marking-WGMeridianHairManbun = Чоловічий пучок
+marking-WGMeridianHairManbun-manbun = Чоловічий пучок
 
-marking-WGMeridianHairMcSqueeb = McSqueeb
-marking-WGMeridianHairMcSqueeb-mcsqueeb = McSqueeb
+marking-WGMeridianHairMcSqueeb = Максквіб
+marking-WGMeridianHairMcSqueeb-mcsqueeb = Максквіб
 
-marking-WGMeridianHairMediumBraid = Medium Braid
-marking-WGMeridianHairMediumBraid-medium_braid = Medium Braid
+marking-WGMeridianHairMediumBraid = Коса середньої довжини
+marking-WGMeridianHairMediumBraid-medium_braid = Коса середньої довжини
 
-marking-WGMeridianHairMediumGloomyBangs = Medium Gloomy Bangs
-marking-WGMeridianHairMediumGloomyBangs-medium_gloomy_bangs = Medium Gloomy Bangs
+marking-WGMeridianHairMediumGloomyBangs = Чубчик середньої довжини
+marking-WGMeridianHairMediumGloomyBangs-medium_gloomy_bangs = Чубчик середньої довжини
 
-marking-WGMeridianHairMermaid = Mermaid
-marking-WGMeridianHairMermaid-mermaid = Mermaid
+marking-WGMeridianHairMermaid = Русалчині хвилі
+marking-WGMeridianHairMermaid-mermaid = Русалчині хвилі
 
-marking-WGMeridianHairMirroredHalfBob = Mirrored Half Bob
-marking-WGMeridianHairMirroredHalfBob-mirrored_half_bob = Mirrored Half Bob
+marking-WGMeridianHairMirroredHalfBob = Дзеркальне напівкаре
+marking-WGMeridianHairMirroredHalfBob-mirrored_half_bob = Дзеркальне напівкаре
 
-marking-WGMeridianHairMisshapen = Misshapen
-marking-WGMeridianHairMisshapen-misshapen = Misshapen
+marking-WGMeridianHairMisshapen = Недбала форма
+marking-WGMeridianHairMisshapen-misshapen = Недбала форма
 
-marking-WGMeridianHairMohawkTall = Mohawk (Tall)
-marking-WGMeridianHairMohawkTall-mohawk_tall = Mohawk (Tall)
+marking-WGMeridianHairMohawkTall = Ірокез (високий)
+marking-WGMeridianHairMohawkTall-mohawk_tall = Ірокез (високий)
 
-marking-WGMeridianHairMohawkShort = Mohawk Short 2
-marking-WGMeridianHairMohawkShort-mohawk_short = Mohawk Short 2
+marking-WGMeridianHairMohawkShort = Короткий ірокез (варіант 2)
+marking-WGMeridianHairMohawkShort-mohawk_short = Короткий ірокез (варіант 2)
 
-marking-WGMeridianHairMoneyPiece = Money Piece
-marking-WGMeridianHairMoneyPiece-money_piece = Money Piece
+marking-WGMeridianHairMoneyPiece = Контрастні пасма біля обличчя
+marking-WGMeridianHairMoneyPiece-money_piece = Контрастні пасма біля обличчя
 
-marking-WGMeridianHairMorning = Morning
-marking-WGMeridianHairMorning-morning = Morning
+marking-WGMeridianHairMorning = Ранкове волосся
+marking-WGMeridianHairMorning-morning = Ранкове волосся
 
-marking-WGMeridianHairMullet = Mullet
-marking-WGMeridianHairMullet-mullet = Mullet
+marking-WGMeridianHairMullet = Стрижка малет
+marking-WGMeridianHairMullet-mullet = Стрижка малет
 
-marking-WGMeridianHairMulletWithRatTail = Mullet with Rat Tail
-marking-WGMeridianHairMulletWithRatTail-mullet_with_rat_tail = Mullet with Rat Tail
+marking-WGMeridianHairMulletWithRatTail = Малет із хвостиком
+marking-WGMeridianHairMulletWithRatTail-mullet_with_rat_tail = Малет із хвостиком
 
-marking-WGMeridianHairNewYou = New You
-marking-WGMeridianHairNewYou-new_you = New You
+marking-WGMeridianHairNewYou = Новий образ
+marking-WGMeridianHairNewYou-new_you = Новий образ
 
-marking-WGMeridianHairOverEar1 = Over ear 1
-marking-WGMeridianHairOverEar1-over_ear_1 = Over ear 1
+marking-WGMeridianHairOverEar1 = Вухо (верхній шар, варіант 1)
+marking-WGMeridianHairOverEar1-over_ear_1 = Вухо (верхній шар, варіант 1)
 
-marking-WGMeridianHairOverEye2 = Over Eye 2
-marking-WGMeridianHairOverEye2-over_eye_2 = Over Eye 2
+marking-WGMeridianHairOverEye2 = Око (верхній шар, варіант 2)
+marking-WGMeridianHairOverEye2-over_eye_2 = Око (верхній шар, варіант 2)
 
-marking-WGMeridianHairPhoenix = Phoenix
-marking-WGMeridianHairPhoenix-phoenix = Phoenix
+marking-WGMeridianHairPhoenix = Фенікс
+marking-WGMeridianHairPhoenix-phoenix = Фенікс
 
-marking-WGMeridianHairPhoenixHalfShaven = Phoenix Half-Shaven
-marking-WGMeridianHairPhoenixHalfShaven-phoenix_half_shaven = Phoenix Half-Shaven
+marking-WGMeridianHairPhoenixHalfShaven = Фенікс із напівголеною головою
+marking-WGMeridianHairPhoenixHalfShaven-phoenix_half_shaven = Фенікс із напівголеною головою
 
-marking-WGMeridianHairPigtailsAntenna = Pigtails (Antenna)
-marking-WGMeridianHairPigtailsAntenna-pigtails_antenna = Pigtails (Antenna)
+marking-WGMeridianHairPigtailsAntenna = Хвостики-антени
+marking-WGMeridianHairPigtailsAntenna-pigtails_antenna = Хвостики-антени
 
-marking-WGMeridianHairPigtailsCupid = Pigtails (Cupid)
-marking-WGMeridianHairPigtailsCupid-pigtails_cupid = Pigtails (Cupid)
+marking-WGMeridianHairPigtailsCupid = Хвостики «Купідон»
+marking-WGMeridianHairPigtailsCupid-pigtails_cupid = Хвостики «Купідон»
 
-marking-WGMeridianHairPigtails4 = Pigtails 4
-marking-WGMeridianHairPigtails4-pigtails_4 = Pigtails 4
+marking-WGMeridianHairPigtails4 = Хвостики (варіант 4)
+marking-WGMeridianHairPigtails4-pigtails_4 = Хвостики (варіант 4)
 
-marking-WGMeridianHairPigtails5 = Pigtails 5
-marking-WGMeridianHairPigtails5-pigtails_5 = Pigtails 5
+marking-WGMeridianHairPigtails5 = Хвостики (варіант 5)
+marking-WGMeridianHairPigtails5-pigtails_5 = Хвостики (варіант 5)
 
-marking-WGMeridianHairPonytailFro = Ponytail (Fro)
-marking-WGMeridianHairPonytailFro-ponytail_fro = Ponytail (Fro)
+marking-WGMeridianHairPonytailFro = Хвіст з афротекстурою
+marking-WGMeridianHairPonytailFro-ponytail_fro = Хвіст з афротекстурою
 
-marking-WGMeridianHairPonytailWavy = Ponytail (Wavy)
-marking-WGMeridianHairPonytailWavy-ponytail_wavy = Ponytail (Wavy)
+marking-WGMeridianHairPonytailWavy = Хвилястий хвіст
+marking-WGMeridianHairPonytailWavy-ponytail_wavy = Хвилястий хвіст
 
-marking-WGMeridianHairPonytailALT = Ponytail ALT
-marking-WGMeridianHairPonytailALT-ponytail_alt = Ponytail ALT
+marking-WGMeridianHairPonytailALT = Хвіст (варіант)
+marking-WGMeridianHairPonytailALT-ponytail_alt = Хвіст (варіант)
 
-marking-WGMeridianHairPonytailFeminine = Ponytail Feminine
-marking-WGMeridianHairPonytailFeminine-ponytail_feminine = Ponytail Feminine
+marking-WGMeridianHairPonytailFeminine = Жіночий хвіст
+marking-WGMeridianHairPonytailFeminine-ponytail_feminine = Жіночий хвіст
 
-marking-WGMeridianHairPonytailScythe = Ponytail Scythe
-marking-WGMeridianHairPonytailScythe-ponytail_scythe = Ponytail Scythe
+marking-WGMeridianHairPonytailScythe = Хвіст-коса
+marking-WGMeridianHairPonytailScythe-ponytail_scythe = Хвіст-коса
 
-marking-WGMeridianHairPoofy2 = Poofy 2
-marking-WGMeridianHairPoofy2-poofy_2 = Poofy 2
+marking-WGMeridianHairPoofy2 = Пишне волосся 2
+marking-WGMeridianHairPoofy2-poofy_2 = Пишне волосся 2
 
-marking-WGMeridianHairQuadCurls = Quad Curls
-marking-WGMeridianHairQuadCurls-quad_curls = Quad Curls
+marking-WGMeridianHairQuadCurls = Чотири кучері
+marking-WGMeridianHairQuadCurls-quad_curls = Чотири кучері
 
-marking-WGMeridianHairRingTails = Ring Tails
-marking-WGMeridianHairRingTails-ring_tails = Ring Tails
+marking-WGMeridianHairRingTails = Кільчасті хвостики
+marking-WGMeridianHairRingTails-ring_tails = Кільчасті хвостики
 
-marking-WGMeridianHairRows1 = Rows 1
-marking-WGMeridianHairRows1-rows_1 = Rows 1
+marking-WGMeridianHairRows1 = Ряди 1
+marking-WGMeridianHairRows1-rows_1 = Ряди 1
 
-marking-WGMeridianHairRows2 = Rows 2
-marking-WGMeridianHairRows2-rows_2 = Rows 2
+marking-WGMeridianHairRows2 = Ряди 2
+marking-WGMeridianHairRows2-rows_2 = Ряди 2
 
-marking-WGMeridianHairRoyalCurls = Royal Curls
-marking-WGMeridianHairRoyalCurls-royal_curls = Royal Curls
+marking-WGMeridianHairRoyalCurls = Королівський кучері
+marking-WGMeridianHairRoyalCurls-royal_curls = Королівський кучері
 
-marking-WGMeridianHairRunner = Runner
-marking-WGMeridianHairRunner-runner = Runner
+marking-WGMeridianHairRunner = Бігун
+marking-WGMeridianHairRunner-runner = Бігун
 
-marking-WGMeridianHairRunnerBun = Runner Bun
-marking-WGMeridianHairRunnerBun-runner_bun = Runner Bun
+marking-WGMeridianHairRunnerBun = Пучок бігуна
+marking-WGMeridianHairRunnerBun-runner_bun = Пучок бігуна
 
-marking-WGMeridianHairSabitsuki = Sabitsuki
-marking-WGMeridianHairSabitsuki-sabitsuki = Sabitsuki
+marking-WGMeridianHairSabitsuki = Сабіцукі
+marking-WGMeridianHairSabitsuki-sabitsuki = Сабіцукі
 
-marking-WGMeridianHairSadako = Sadako
-marking-WGMeridianHairSadako-sadako = Sadako
+marking-WGMeridianHairSadako = Садако
+marking-WGMeridianHairSadako-sadako = Садако
 
-marking-WGMeridianHairSergeant = Sergeant
-marking-WGMeridianHairSergeant-sergeant = Sergeant
+marking-WGMeridianHairSergeant = Сержант
+marking-WGMeridianHairSergeant-sergeant = Сержант
 
-marking-WGMeridianHairShaggy = Shaggy
-marking-WGMeridianHairShaggy-shaggy = Shaggy
+marking-WGMeridianHairShaggy = Кудлате
+marking-WGMeridianHairShaggy-shaggy = Кудлате
 
-marking-WGMeridianHairShortBangs2 = Short Bangs 2
-marking-WGMeridianHairShortBangs2-short_bangs_2 = Short Bangs 2
+marking-WGMeridianHairShortBangs2 = Короткий чубчик (варіант 2)
+marking-WGMeridianHairShortBangs2-short_bangs_2 = Короткий чубчик (варіант 2)
 
-marking-WGMeridianHairShortFluffyPonytail = Short fluffy ponytail
-marking-WGMeridianHairShortFluffyPonytail-short_fluffy_ponytail = Short fluffy ponytail
+marking-WGMeridianHairShortFluffyPonytail = Короткий пухнастий хвіст
+marking-WGMeridianHairShortFluffyPonytail-short_fluffy_ponytail = Короткий пухнастий хвіст
 
-marking-WGMeridianHairShortTassles = Short Tassles
-marking-WGMeridianHairShortTassles-short_tassles = Short Tassles
+marking-WGMeridianHairShortTassles = Короткі пасма
+marking-WGMeridianHairShortTassles-short_tassles = Короткі пасма
 
-marking-WGMeridianHairShortTwintails = Short twintails
-marking-WGMeridianHairShortTwintails-short_twintails = Short twintails
+marking-WGMeridianHairShortTwintails = Короткі подвійні хвостики
+marking-WGMeridianHairShortTwintails-short_twintails = Короткі подвійні хвостики
 
-marking-WGMeridianHairShortWavy = Short Wavy
-marking-WGMeridianHairShortWavy-short_wavy = Short Wavy
+marking-WGMeridianHairShortWavy = Короткий хвилястий
+marking-WGMeridianHairShortWavy-short_wavy = Короткий хвилястий
 
-marking-WGMeridianHairShorterBangs = Shorter Bangs
-marking-WGMeridianHairShorterBangs-shorter_bangs = Shorter Bangs
+marking-WGMeridianHairShorterBangs = Ще коротший чубчик
+marking-WGMeridianHairShorterBangs-shorter_bangs = Ще коротший чубчик
 
-marking-WGMeridianHairShorterLongBedhead = Shorter Long Bedhead
-marking-WGMeridianHairShorterLongBedhead-shorter_long_bedhead = Shorter Long Bedhead
+marking-WGMeridianHairShorterLongBedhead = Коротше розпатлане волосся
+marking-WGMeridianHairShorterLongBedhead-shorter_long_bedhead = Коротше розпатлане волосся
 
-marking-WGMeridianHairShy = Shy
-marking-WGMeridianHairShy-shy = Shy
+marking-WGMeridianHairShy = Сором’язливе
+marking-WGMeridianHairShy-shy = Сором’язливе
 
-marking-WGMeridianHairSidecutBang = Sidecut Bang
-marking-WGMeridianHairSidecutBang-sidecut_bang = Sidecut Bang
+marking-WGMeridianHairSidecutBang = Бічний проділ із чубчиком
+marking-WGMeridianHairSidecutBang-sidecut_bang = Бічний проділ із чубчиком
 
-marking-WGMeridianHairSidewaysPonytail = Sideways ponytail
-marking-WGMeridianHairSidewaysPonytail-sideways_ponytail = Sideways ponytail
+marking-WGMeridianHairSidewaysPonytail = Бічний хвіст
+marking-WGMeridianHairSidewaysPonytail-sideways_ponytail = Бічний хвіст
 
-marking-WGMeridianHairSimple = Simple
-marking-WGMeridianHairSimple-simple = Simple
+marking-WGMeridianHairSimple = Проста зачіска
+marking-WGMeridianHairSimple-simple = Проста зачіска
 
-marking-WGMeridianHairSimplePonytail = Simple Ponytail
-marking-WGMeridianHairSimplePonytail-simple_ponytail = Simple Ponytail
+marking-WGMeridianHairSimplePonytail = Простий хвіст
+marking-WGMeridianHairSimplePonytail-simple_ponytail = Простий хвіст
 
-marking-WGMeridianHairSimplePonytailAlt = Simple Ponytail Alt
-marking-WGMeridianHairSimplePonytailAlt-simple_ponytail_alt = Simple Ponytail Alt
+marking-WGMeridianHairSimplePonytailAlt = Простий Хвіст (варіант)
+marking-WGMeridianHairSimplePonytailAlt-simple_ponytail_alt = Простий Хвіст (варіант)
 
-marking-WGMeridianHairSimpleShort = Simple short
-marking-WGMeridianHairSimpleShort-simple_short = Simple short
+marking-WGMeridianHairSimpleShort = Коротке просте волосся
+marking-WGMeridianHairSimpleShort-simple_short = Коротке просте волосся
 
-marking-WGMeridianHairSingedBlownBack = Singed Blown Back
-marking-WGMeridianHairSingedBlownBack-singed_blown_back = Singed Blown Back
+marking-WGMeridianHairSingedBlownBack = Обпалене волосся, зачесане назад
+marking-WGMeridianHairSingedBlownBack-singed_blown_back = Обпалене волосся, зачесане назад
 
-marking-WGMeridianHairSingedPigtails = Singed Pigtails
-marking-WGMeridianHairSingedPigtails-singed_pigtails = Singed Pigtails
+marking-WGMeridianHairSingedPigtails = Обпалені хвостики
+marking-WGMeridianHairSingedPigtails-singed_pigtails = Обпалені хвостики
 
-marking-WGMeridianHairSleaze = Sleaze
-marking-WGMeridianHairSleaze-sleaze = Sleaze
+marking-WGMeridianHairSleaze = Недбале
+marking-WGMeridianHairSleaze-sleaze = Недбале
 
-marking-WGMeridianHairSlightlyMessy = Slightly Messy
-marking-WGMeridianHairSlightlyMessy-slightly_messy = Slightly Messy
+marking-WGMeridianHairSlightlyMessy = Трохи розпатлане
+marking-WGMeridianHairSlightlyMessy-slightly_messy = Трохи розпатлане
 
-marking-WGMeridianHairSlimeBlobby = Slime Blobby
-marking-WGMeridianHairSlimeBlobby-slime_blobby = Slime Blobby
+marking-WGMeridianHairSlimeBlobby = Слиз: грудочки
+marking-WGMeridianHairSlimeBlobby-slime_blobby = Слиз: грудочки
 
-marking-WGMeridianHairSlimeDroplet = Slime Droplet
-marking-WGMeridianHairSlimeDroplet-slime_droplet = Slime Droplet
+marking-WGMeridianHairSlimeDroplet = Слиз: краплі
+marking-WGMeridianHairSlimeDroplet-slime_droplet = Слиз: краплі
 
-marking-WGMeridianHairSlimeFringeLong = Slime Fringe Long
-marking-WGMeridianHairSlimeFringeLong-slime_fringe_long = Slime Fringe Long
+marking-WGMeridianHairSlimeFringeLong = Довгий слизовий чубчик
+marking-WGMeridianHairSlimeFringeLong-slime_fringe_long = Довгий слизовий чубчик
 
-marking-WGMeridianHairSlimeJelly = Slime Jelly
-marking-WGMeridianHairSlimeJelly-slime_jelly = Slime Jelly
+marking-WGMeridianHairSlimeJelly = Слиз: желе
+marking-WGMeridianHairSlimeJelly-slime_jelly = Слиз: желе
 
-marking-WGMeridianHairSlimePonytailHigh = Slime Ponytail High
-marking-WGMeridianHairSlimePonytailHigh-slime_ponytail_high = Slime Ponytail High
+marking-WGMeridianHairSlimePonytailHigh = Високий хвіст зі слизу
+marking-WGMeridianHairSlimePonytailHigh-slime_ponytail_high = Високий хвіст зі слизу
 
-marking-WGMeridianHairSlimePonytailLow = Slime Ponytail Low
-marking-WGMeridianHairSlimePonytailLow-slime_ponytail_low = Slime Ponytail Low
+marking-WGMeridianHairSlimePonytailLow = Низький хвіст зі слизу
+marking-WGMeridianHairSlimePonytailLow-slime_ponytail_low = Низький хвіст зі слизу
 
-marking-WGMeridianHairSlimeSpikes = Slime Spikes
-marking-WGMeridianHairSlimeSpikes-slime_spikes = Slime Spikes
+marking-WGMeridianHairSlimeSpikes = Слизові шипи
+marking-WGMeridianHairSlimeSpikes-slime_spikes = Слизові шипи
 
-marking-WGMeridianHairSlimeTails = Slime Tails
-marking-WGMeridianHairSlimeTails-slime_tails = Slime Tails
+marking-WGMeridianHairSlimeTails = Слизові хвости
+marking-WGMeridianHairSlimeTails-slime_tails = Слизові хвости
 
-marking-WGMeridianHairSlimeTails2 = Slime Tails 2
-marking-WGMeridianHairSlimeTails2-slime_tails_2 = Slime Tails 2
+marking-WGMeridianHairSlimeTails2 = Слизові хвости (варіант 2)
+marking-WGMeridianHairSlimeTails2-slime_tails_2 = Слизові хвости (варіант 2)
 
-marking-WGMeridianHairSlimeTendrils = Slime Tendrils
-marking-WGMeridianHairSlimeTendrils-slime_tendrils = Slime Tendrils
+marking-WGMeridianHairSlimeTendrils = Слизові відростки
+marking-WGMeridianHairSlimeTendrils-slime_tendrils = Слизові відростки
 
-marking-WGMeridianHairSpicy = Spicy
-marking-WGMeridianHairSpicy-spicy = Spicy
+marking-WGMeridianHairSpicy = Зухвале
+marking-WGMeridianHairSpicy-spicy = Зухвале
 
-marking-WGMeridianHairSpikeyLong = Spikey Long
-marking-WGMeridianHairSpikeyLong-spikey_long = Spikey Long
+marking-WGMeridianHairSpikeyLong = Довге волосся, укладене їжачком
+marking-WGMeridianHairSpikeyLong-spikey_long = Довге волосся, укладене їжачком
 
-marking-WGMeridianHairSpiky4 = Spiky 4
-marking-WGMeridianHairSpiky4-spiky_4 = Spiky 4
+marking-WGMeridianHairSpiky4 = Їжачком 4
+marking-WGMeridianHairSpiky4-spiky_4 = Їжачком 4
 
-marking-WGMeridianHairStacy = Stacy
-marking-WGMeridianHairStacy-stacy = Stacy
+marking-WGMeridianHairStacy = Стейсі
+marking-WGMeridianHairStacy-stacy = Стейсі
 
-marking-WGMeridianHairStraight = Straight
-marking-WGMeridianHairStraight-straight = Straight
+marking-WGMeridianHairStraight = Пряме волосся
+marking-WGMeridianHairStraight-straight = Пряме волосся
 
-marking-WGMeridianHairStrict = Strict
-marking-WGMeridianHairStrict-strict = Strict
+marking-WGMeridianHairStrict = Стримана зачіска
+marking-WGMeridianHairStrict-strict = Стримана зачіска
 
-marking-WGMeridianHairStrictLong = Strict long
-marking-WGMeridianHairStrictLong-strict_long = Strict long
+marking-WGMeridianHairStrictLong = Довге охайне волосся
+marking-WGMeridianHairStrictLong-strict_long = Довге охайне волосся
 
-marking-WGMeridianHairStrictShort = Strict short
-marking-WGMeridianHairStrictShort-strict_short = Strict short
+marking-WGMeridianHairStrictShort = Коротке охайне волосся
+marking-WGMeridianHairStrictShort-strict_short = Коротке охайне волосся
 
-marking-WGMeridianHairSwirlCurlsAlt = Swirl Curls Alt
-marking-WGMeridianHairSwirlCurlsAlt-swirl_curls_alt = Swirl Curls Alt
+marking-WGMeridianHairSwirlCurlsAlt = Кучері спіраллю (варіант)
+marking-WGMeridianHairSwirlCurlsAlt-swirl_curls_alt = Кучері спіраллю (варіант)
 
-marking-WGMeridianHairSwirlyCurls = Swirly Curls
-marking-WGMeridianHairSwirlyCurls-swirly_curls = Swirly Curls
+marking-WGMeridianHairSwirlyCurls = Кучері спіраллю
+marking-WGMeridianHairSwirlyCurls-swirly_curls = Кучері спіраллю
 
-marking-WGMeridianHairTayama = Tayama
-marking-WGMeridianHairTayama-tayama = Tayama
+marking-WGMeridianHairTayama = Таяма
+marking-WGMeridianHairTayama-tayama = Таяма
 
-marking-WGMeridianHairTeshariMohawk = Teshari Mohawk
-marking-WGMeridianHairTeshariMohawk-teshari_mohawk = Teshari Mohawk
+marking-WGMeridianHairTeshariMohawk = Тешарі ірокез
+marking-WGMeridianHairTeshariMohawk-teshari_mohawk = Тешарі ірокез
 
-marking-WGMeridianHairTeshariMohawkAlt = Teshari Mohawk Alt
-marking-WGMeridianHairTeshariMohawkAlt-teshari_mohawk_alt = Teshari Mohawk Alt
+marking-WGMeridianHairTeshariMohawkAlt = Тешарі ірокез варіант
+marking-WGMeridianHairTeshariMohawkAlt-teshari_mohawk_alt = Тешарі ірокез варіант
 
-marking-WGMeridianHairThickPonytail = Thick Ponytail
-marking-WGMeridianHairThickPonytail-thick_ponytail = Thick Ponytail
+marking-WGMeridianHairThickPonytail = Товстий хвіст
+marking-WGMeridianHairThickPonytail-thick_ponytail = Товстий хвіст
 
-marking-WGMeridianHairTriBun = Tri Bun
-marking-WGMeridianHairTriBun-tri_bun = Tri Bun
+marking-WGMeridianHairTriBun = Три пучки
+marking-WGMeridianHairTriBun-tri_bun = Три пучки
 
-marking-WGMeridianHairTriBunLong = Tri Bun Long
-marking-WGMeridianHairTriBunLong-tri_bun_long = Tri Bun Long
+marking-WGMeridianHairTriBunLong = Три довгі пучки
+marking-WGMeridianHairTriBunLong-tri_bun_long = Три довгі пучки
 
-marking-WGMeridianHairTwintailFloor = Twintail Floor
-marking-WGMeridianHairTwintailFloor-twintail_floor = Twintail Floor
+marking-WGMeridianHairTwintailFloor = Довгі подвійні хвости
+marking-WGMeridianHairTwintailFloor-twintail_floor = Довгі подвійні хвости
 
-marking-WGMeridianHairTwintailsWavy = Twintails (Wavy)
-marking-WGMeridianHairTwintailsWavy-twintails_wavy = Twintails (Wavy)
+marking-WGMeridianHairTwintailsWavy = Хвилясті подвійні хвостики
+marking-WGMeridianHairTwintailsWavy-twintails_wavy = Хвилясті подвійні хвостики
 
-marking-WGMeridianHairTwintails2 = Twintails 2
-marking-WGMeridianHairTwintails2-twintails_2 = Twintails 2
+marking-WGMeridianHairTwintails2 = Подвійні хвостики (варіант 2)
+marking-WGMeridianHairTwintails2-twintails_2 = Подвійні хвостики (варіант 2)
 
-marking-WGMeridianHairUpwards = Upwards
-marking-WGMeridianHairUpwards-upwards = Upwards
+marking-WGMeridianHairUpwards = Зачесане догори волосся
+marking-WGMeridianHairUpwards-upwards = Зачесане догори волосся
 
-marking-WGMeridianHairVeryLongGloomyBangs = Very Long Gloomy Bangs
-marking-WGMeridianHairVeryLongGloomyBangs-very_long_gloomy_bangs = Very Long Gloomy Bangs
+marking-WGMeridianHairVeryLongGloomyBangs = Дуже довгий чубчик, що закриває обличчя
+marking-WGMeridianHairVeryLongGloomyBangs-very_long_gloomy_bangs = Дуже довгий чубчик, що закриває обличчя
 
-marking-WGMeridianHairVictory = Victory
-marking-WGMeridianHairVictory-victory = Victory
+marking-WGMeridianHairVictory = Перемога
+marking-WGMeridianHairVictory-victory = Перемога
 
-marking-WGMeridianHairViolet = Violet
-marking-WGMeridianHairViolet-violet = Violet
+marking-WGMeridianHairViolet = Фіолетовий
+marking-WGMeridianHairViolet-violet = Фіолетовий
 
-marking-WGMeridianHairVioletPonytail = Violet Ponytail
-marking-WGMeridianHairVioletPonytail-violet_ponytail = Violet Ponytail
+marking-WGMeridianHairVioletPonytail = Фіолетовий хвіст
+marking-WGMeridianHairVioletPonytail-violet_ponytail = Фіолетовий хвіст
 
-marking-WGMeridianHairViper = Viper
-marking-WGMeridianHairViper-viper = Viper
+marking-WGMeridianHairViper = Гадюка
+marking-WGMeridianHairViper-viper = Гадюка
 
-marking-WGMeridianHairVolajuPompless = Volaju Pompless
-marking-WGMeridianHairVolajuPompless-volaju_pompless = Volaju Pompless
+marking-WGMeridianHairVolajuPompless = Волажу без помпадура
+marking-WGMeridianHairVolajuPompless-volaju_pompless = Волажу без помпадура
 
-marking-WGMeridianHairWife = Wife
-marking-WGMeridianHairWife-wife = Wife
+marking-WGMeridianHairWife = Дружина
+marking-WGMeridianHairWife-wife = Дружина
 
-marking-WGMeridianHairWolfcut = Wolfcut
-marking-WGMeridianHairWolfcut-wolfcut = Wolfcut
+marking-WGMeridianHairWolfcut = Вовча стрижка
+marking-WGMeridianHairWolfcut-wolfcut = Вовча стрижка
 
-marking-WGMeridianHairZiegler = Ziegler
-marking-WGMeridianHairZiegler-ziegler = Ziegler
+marking-WGMeridianHairZiegler = Циглер
+marking-WGMeridianHairZiegler-ziegler = Циглер
 
-marking-WGMeridianHairZoey = Zoey
-marking-WGMeridianHairZoey-zoey = Zoey
+marking-WGMeridianHairZoey = Зої
+marking-WGMeridianHairZoey-zoey = Зої

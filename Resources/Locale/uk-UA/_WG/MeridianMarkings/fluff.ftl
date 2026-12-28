@@ -1,48 +1,48 @@
-marking-WGMeridianFluffDeathshead = Deathshead Fluff
-marking-WGMeridianFluffDeathshead-deathshead = Deathshead Fluff
+marking-WGMeridianFluffDeathshead = Пух мертвоголовки
+marking-WGMeridianFluffDeathshead-deathshead = Пух мертвоголовки
 
-marking-WGMeridianFluffFirewatch = Firewatch Fluff
-marking-WGMeridianFluffFirewatch-firewatch = Firewatch Fluff
+marking-WGMeridianFluffFirewatch = Пух пожежного наглядача
+marking-WGMeridianFluffFirewatch-firewatch = Пух пожежного наглядача
 
-marking-WGMeridianFluffHarpyFluff = Harpy Fluff
-marking-WGMeridianFluffHarpyFluff-harpy_fluff = Harpy Fluff
+marking-WGMeridianFluffHarpyFluff = Пух гарпії
+marking-WGMeridianFluffHarpyFluff-harpy_fluff = Пух гарпії
 
-marking-WGMeridianFluffInsectFemaleTertiary = Insect female Fluff (Tertiary)
-marking-WGMeridianFluffInsectFemaleTertiary-insect_female_tertiary = Insect female Fluff (Tertiary)
+marking-WGMeridianFluffInsectFemaleTertiary = Пух комахи (жіночий) (третій колір)
+marking-WGMeridianFluffInsectFemaleTertiary-insect_female_tertiary = Пух комахи (жіночий) (третій колір)
 
-marking-WGMeridianFluffInsectMaleTertiary = Insect male Fluff (Tertiary)
-marking-WGMeridianFluffInsectMaleTertiary-insect_male_tertiary = Insect male Fluff (Tertiary)
+marking-WGMeridianFluffInsectMaleTertiary = Пух комахи (чоловічий) (третій колір)
+marking-WGMeridianFluffInsectMaleTertiary-insect_male_tertiary = Пух комахи (чоловічий) (третій колір)
 
-marking-WGMeridianFluffInsectoid = Insectoid Fluff
-marking-WGMeridianFluffInsectoid-insectoid = Insectoid Fluff
+marking-WGMeridianFluffInsectoid = Пух комахоподібного
+marking-WGMeridianFluffInsectoid-insectoid = Пух комахоподібного
 
-marking-WGMeridianFluffJungle = Jungle Fluff
-marking-WGMeridianFluffJungle-jungle = Jungle Fluff
+marking-WGMeridianFluffJungle = Пух джунглів
+marking-WGMeridianFluffJungle-jungle = Пух джунглів
 
-marking-WGMeridianFluffMoonFly = Moon Fly Fluff
-marking-WGMeridianFluffMoonFly-moon_fly = Moon Fly Fluff
+marking-WGMeridianFluffMoonFly = Пух місячної мухи
+marking-WGMeridianFluffMoonFly-moon_fly = Пух місячної мухи
 
-marking-WGMeridianFluffOakWorm = Oak Worm Fluff
-marking-WGMeridianFluffOakWorm-oak_worm = Oak Worm Fluff
+marking-WGMeridianFluffOakWorm = Пух дубового черв’яка
+marking-WGMeridianFluffOakWorm-oak_worm = Пух дубового черв’яка
 
-marking-WGMeridianFluffPlain = Plain Fluff
-marking-WGMeridianFluffPlain-plain = Plain Fluff
+marking-WGMeridianFluffPlain = Простий пух
+marking-WGMeridianFluffPlain-plain = Простий пух
 
-marking-WGMeridianFluffPoison = Poison Fluff
-marking-WGMeridianFluffPoison-poison = Poison Fluff
+marking-WGMeridianFluffPoison = Отруйний пух
+marking-WGMeridianFluffPoison-poison = Отруйний пух
 
-marking-WGMeridianFluffSnowDualColor = Snow Fluff (Dual-Color)
-marking-WGMeridianFluffSnowDualColor-snow_dual_color_primary = Snow Fluff (Dual-Color) (Primary)
-marking-WGMeridianFluffSnowDualColor-snow_dual_color_secondary = Snow Fluff (Dual-Color) (Secondary)
+marking-WGMeridianFluffSnowDualColor = Двоколірний сніговий пух
+marking-WGMeridianFluffSnowDualColor-snow_dual_color_primary = Двоколірний сніговий пух (основний колір)
+marking-WGMeridianFluffSnowDualColor-snow_dual_color_secondary = Двоколірний сніговий пух (додатковий колір)
 
-marking-WGMeridianFluffTeshariMane = Teshari Mane
-marking-WGMeridianFluffTeshariMane-teshari_mane = Teshari Mane
+marking-WGMeridianFluffTeshariMane = Грива тешарі
+marking-WGMeridianFluffTeshariMane-teshari_mane = Грива тешарі
 
-marking-WGMeridianFluffThick = Thick Fluff
-marking-WGMeridianFluffThick-thick = Thick Fluff
+marking-WGMeridianFluffThick = Густий пух
+marking-WGMeridianFluffThick-thick = Густий пух
 
-marking-WGMeridianFluffWhiteFly = White Fly Fluff
-marking-WGMeridianFluffWhiteFly-white_fly = White Fly Fluff
+marking-WGMeridianFluffWhiteFly = Пух білої мухи
+marking-WGMeridianFluffWhiteFly-white_fly = Пух білої мухи
 
-marking-WGMeridianFluffWitchWing = Witch Wing Fluff
-marking-WGMeridianFluffWitchWing-witch_wing = Witch Wing Fluff
+marking-WGMeridianFluffWitchWing = Пух відьомського крила
+marking-WGMeridianFluffWitchWing-witch_wing = Пух відьомського крила

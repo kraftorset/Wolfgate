@@ -1,251 +1,251 @@
-marking-WGMeridianMarkingAkulaHead = Akula (Head)
-marking-WGMeridianMarkingAkulaHead-akula_head = Akula (Head)
+marking-WGMeridianMarkingAkulaHead = Акула (голова)
+marking-WGMeridianMarkingAkulaHead-akula_head = Акула (голова)
 
-marking-WGMeridianMarkingAkulaHighlightHead = Akula Highlight (Head)
-marking-WGMeridianMarkingAkulaHighlightHead-akula_highlight_head = Akula Highlight (Head)
+marking-WGMeridianMarkingAkulaHighlightHead = Яскраві акценти акули (голова)
+marking-WGMeridianMarkingAkulaHighlightHead-akula_highlight_head = Яскраві акценти акули (голова)
 
-marking-WGMeridianMarkingAnimeEyesInnerHead = Anime Eyes (Inner) (Head)
-marking-WGMeridianMarkingAnimeEyesInnerHead-anime_eyes_inner_head = Anime Eyes (Inner) (Head)
+marking-WGMeridianMarkingAnimeEyesInnerHead = Очі в стилі аніме (внутрішній шар) (голова)
+marking-WGMeridianMarkingAnimeEyesInnerHead-anime_eyes_inner_head = Очі в стилі аніме (внутрішній шар) (голова)
 
-marking-WGMeridianMarkingBackStripeHead = Back Stripe (Head)
-marking-WGMeridianMarkingBackStripeHead-back_stripe_head = Back Stripe (Head)
+marking-WGMeridianMarkingBackStripeHead = Смуга на спині (голова)
+marking-WGMeridianMarkingBackStripeHead-back_stripe_head = Смуга на спині (голова)
 
-marking-WGMeridianMarkingBatHead = Bat (Head)
-marking-WGMeridianMarkingBatHead-bat_head = Bat (Head)
+marking-WGMeridianMarkingBatHead = Кажан (голова)
+marking-WGMeridianMarkingBatHead-bat_head = Кажан (голова)
 
-marking-WGMeridianMarkingBeeHead = Bee (Head)
-marking-WGMeridianMarkingBeeHead-bee_head = Bee (Head)
+marking-WGMeridianMarkingBeeHead = Бджола (голова)
+marking-WGMeridianMarkingBeeHead-bee_head = Бджола (голова)
 
-marking-WGMeridianMarkingBellySlimHead = Belly Slim (Head)
-marking-WGMeridianMarkingBellySlimHead-belly_slim_head = Belly Slim (Head)
+marking-WGMeridianMarkingBellySlimHead = Підтягнутий живіт (голова)
+marking-WGMeridianMarkingBellySlimHead-belly_slim_head = Підтягнутий живіт (голова)
 
-marking-WGMeridianMarkingBlankRoundFaceUseWithMonsterMouthHead = Blank round face (use with monster mouth) (Head)
-marking-WGMeridianMarkingBlankRoundFaceUseWithMonsterMouthHead-blank_round_face_use_with_monster_mouth_head = Blank round face (use with monster mouth) (Head)
+marking-WGMeridianMarkingBlankRoundFaceUseWithMonsterMouthHead = Кругле обличчя без рис (до пащі чудовиська) (голова)
+marking-WGMeridianMarkingBlankRoundFaceUseWithMonsterMouthHead-blank_round_face_use_with_monster_mouth_head = Кругле обличчя без рис (до пащі чудовиська) (голова)
 
-marking-WGMeridianMarkingBovineHead = Bovine (Head)
-marking-WGMeridianMarkingBovineHead-bovine_head = Bovine (Head)
+marking-WGMeridianMarkingBovineHead = Бичачий візерунок (голова)
+marking-WGMeridianMarkingBovineHead-bovine_head = Бичачий візерунок (голова)
 
-marking-WGMeridianMarkingBovineSpotHead = Bovine Spot (Head)
-marking-WGMeridianMarkingBovineSpotHead-bovine_spot_head = Bovine Spot (Head)
+marking-WGMeridianMarkingBovineSpotHead = Бичачі плями (голова)
+marking-WGMeridianMarkingBovineSpotHead-bovine_spot_head = Бичачі плями (голова)
 
-marking-WGMeridianMarkingBurntOffGrayscaleHead = Burnt Off Grayscale (Head)
-marking-WGMeridianMarkingBurntOffGrayscaleHead-burnt_off_grayscale_head = Burnt Off Grayscale (Head)
+marking-WGMeridianMarkingBurntOffGrayscaleHead = Обпалений візерунок, відтінки сірого (голова)
+marking-WGMeridianMarkingBurntOffGrayscaleHead-burnt_off_grayscale_head = Обпалений візерунок, відтінки сірого (голова)
 
-marking-WGMeridianMarkingClownCrossHead = Clown Cross (Head)
-marking-WGMeridianMarkingClownCrossHead-clown_cross_head = Clown Cross (Head)
+marking-WGMeridianMarkingClownCrossHead = Клоунський хрест (голова)
+marking-WGMeridianMarkingClownCrossHead-clown_cross_head = Клоунський хрест (голова)
 
-marking-WGMeridianMarkingClownLipsHead = Clown Lips (Head)
-marking-WGMeridianMarkingClownLipsHead-clown_lips_head = Clown Lips (Head)
+marking-WGMeridianMarkingClownLipsHead = Клоунські губи (голова)
+marking-WGMeridianMarkingClownLipsHead-clown_lips_head = Клоунські губи (голова)
 
-marking-WGMeridianMarkingCorgiHead = Corgi (Head)
-marking-WGMeridianMarkingCorgiHead-corgi_head = Corgi (Head)
+marking-WGMeridianMarkingCorgiHead = Корґі (голова)
+marking-WGMeridianMarkingCorgiHead-corgi_head = Корґі (голова)
 
-marking-WGMeridianMarkingCorvidHead = Corvid (Head)
-marking-WGMeridianMarkingCorvidHead-corvid_head = Corvid (Head)
+marking-WGMeridianMarkingCorvidHead = Вороновий візерунок (голова)
+marking-WGMeridianMarkingCorvidHead-corvid_head = Вороновий візерунок (голова)
 
-marking-WGMeridianMarkingDalmatianHead = Dalmatian (Head)
-marking-WGMeridianMarkingDalmatianHead-dalmatian_head = Dalmatian (Head)
+marking-WGMeridianMarkingDalmatianHead = Далматинець (голова)
+marking-WGMeridianMarkingDalmatianHead-dalmatian_head = Далматинець (голова)
 
-marking-WGMeridianMarkingDatasharkHead = Datashark (Head)
-marking-WGMeridianMarkingDatasharkHead-datashark_head = Datashark (Head)
+marking-WGMeridianMarkingDatasharkHead = Датаакула (голова)
+marking-WGMeridianMarkingDatasharkHead-datashark_head = Датаакула (голова)
 
-marking-WGMeridianMarkingDeathheadGrayscaleHead = Deathhead Grayscale (Head)
-marking-WGMeridianMarkingDeathheadGrayscaleHead-deathhead_grayscale_head = Deathhead Grayscale (Head)
+marking-WGMeridianMarkingDeathheadGrayscaleHead = Мертва голова, відтінки сірого (голова)
+marking-WGMeridianMarkingDeathheadGrayscaleHead-deathhead_grayscale_head = Мертва голова, відтінки сірого (голова)
 
-marking-WGMeridianMarkingDeerHead = Deer (Head)
-marking-WGMeridianMarkingDeerHead-deer_head = Deer (Head)
+marking-WGMeridianMarkingDeerHead = Олень (голова)
+marking-WGMeridianMarkingDeerHead-deer_head = Олень (голова)
 
-marking-WGMeridianMarkingDogSpotHead = Dog Spot (Head)
-marking-WGMeridianMarkingDogSpotHead-dog_spot_head = Dog Spot (Head)
+marking-WGMeridianMarkingDogSpotHead = Собачі плями (голова)
+marking-WGMeridianMarkingDogSpotHead-dog_spot_head = Собачі плями (голова)
 
-marking-WGMeridianMarkingDrakeEyesHead = Drake Eyes (Head)
-marking-WGMeridianMarkingDrakeEyesHead-drake_eyes_head = Drake Eyes (Head)
+marking-WGMeridianMarkingDrakeEyesHead = Драконячі очі (голова)
+marking-WGMeridianMarkingDrakeEyesHead-drake_eyes_head = Драконячі очі (голова)
 
-marking-WGMeridianMarkingEarsHead = Ears (Head)
-marking-WGMeridianMarkingEarsHead-ears_head = Ears (Head)
+marking-WGMeridianMarkingEarsHead = Вуха (голова)
+marking-WGMeridianMarkingEarsHead-ears_head = Вуха (голова)
 
-marking-WGMeridianMarkingEeveeHead = Eevee (Head)
-marking-WGMeridianMarkingEeveeHead-eevee_head = Eevee (Head)
+marking-WGMeridianMarkingEeveeHead = Іві (голова)
+marking-WGMeridianMarkingEeveeHead-eevee_head = Іві (голова)
 
-marking-WGMeridianMarkingEyeBagsHead = Eye Bags (Head)
-marking-WGMeridianMarkingEyeBagsHead-eye_bags_head = Eye Bags (Head)
+marking-WGMeridianMarkingEyeBagsHead = Мішки під очима (голова)
+marking-WGMeridianMarkingEyeBagsHead-eye_bags_head = Мішки під очима (голова)
 
-marking-WGMeridianMarkingEyelinerHead = Eyeliner (Head)
-marking-WGMeridianMarkingEyelinerHead-eyeliner_head = Eyeliner (Head)
+marking-WGMeridianMarkingEyelinerHead = Підводка для очей (голова)
+marking-WGMeridianMarkingEyelinerHead-eyeliner_head = Підводка для очей (голова)
 
-marking-WGMeridianMarkingFennecHead = Fennec (Head)
-marking-WGMeridianMarkingFennecHead-fennec_head = Fennec (Head)
+marking-WGMeridianMarkingFennecHead = Фенек (голова)
+marking-WGMeridianMarkingFennecHead-fennec_head = Фенек (голова)
 
-marking-WGMeridianMarkingFloofHead = Floof (Head)
-marking-WGMeridianMarkingFloofHead-floof_head = Floof (Head)
+marking-WGMeridianMarkingFloofHead = Пухнастість (голова)
+marking-WGMeridianMarkingFloofHead-floof_head = Пухнастість (голова)
 
-marking-WGMeridianMarkingFlushedCheeksHead = Flushed Cheeks (Head)
-marking-WGMeridianMarkingFlushedCheeksHead-flushed_cheeks_head = Flushed Cheeks (Head)
+marking-WGMeridianMarkingFlushedCheeksHead = Рум’яні щоки (голова)
+marking-WGMeridianMarkingFlushedCheeksHead-flushed_cheeks_head = Рум’яні щоки (голова)
 
-marking-WGMeridianMarkingFourEyesHead = Four Eyes (Head)
-marking-WGMeridianMarkingFourEyesHead-four_eyes_head = Four Eyes (Head)
+marking-WGMeridianMarkingFourEyesHead = Чотири ока (голова)
+marking-WGMeridianMarkingFourEyesHead-four_eyes_head = Чотири ока (голова)
 
-marking-WGMeridianMarkingFoxHead = Fox (Head)
-marking-WGMeridianMarkingFoxHead-fox_head = Fox (Head)
+marking-WGMeridianMarkingFoxHead = Лисиця (голова)
+marking-WGMeridianMarkingFoxHead-fox_head = Лисиця (голова)
 
-marking-WGMeridianMarkingGothicGrayscaleHead = Gothic Grayscale (Head)
-marking-WGMeridianMarkingGothicGrayscaleHead-gothic_grayscale_head = Gothic Grayscale (Head)
+marking-WGMeridianMarkingGothicGrayscaleHead = Готичний візерунок, відтінки сірого (голова)
+marking-WGMeridianMarkingGothicGrayscaleHead-gothic_grayscale_head = Готичний візерунок, відтінки сірого (голова)
 
-marking-WGMeridianMarkingGuilmonMarkHead = Guilmon Mark (Head)
-marking-WGMeridianMarkingGuilmonMarkHead-guilmon_mark_head = Guilmon Mark (Head)
+marking-WGMeridianMarkingGuilmonMarkHead = Візерунок Ґілмона (голова)
+marking-WGMeridianMarkingGuilmonMarkHead-guilmon_mark_head = Візерунок Ґілмона (голова)
 
-marking-WGMeridianMarkingHarlequinHead = Harlequin (Head)
-marking-WGMeridianMarkingHarlequinHead-harlequin_head = Harlequin (Head)
+marking-WGMeridianMarkingHarlequinHead = Арлекін (голова)
+marking-WGMeridianMarkingHarlequinHead-harlequin_head = Арлекін (голова)
 
-marking-WGMeridianMarkingHarlequinReversedHead = Harlequin Reversed (Head)
-marking-WGMeridianMarkingHarlequinReversedHead-harlequin_reversed_head = Harlequin Reversed (Head)
+marking-WGMeridianMarkingHarlequinReversedHead = Обернений арлекін (голова)
+marking-WGMeridianMarkingHarlequinReversedHead-harlequin_reversed_head = Обернений арлекін (голова)
 
-marking-WGMeridianMarkingHawkHead = Hawk (Head)
-marking-WGMeridianMarkingHawkHead-hawk_head = Hawk (Head)
+marking-WGMeridianMarkingHawkHead = Яструб (голова)
+marking-WGMeridianMarkingHawkHead-hawk_head = Яструб (голова)
 
-marking-WGMeridianMarkingHuskyHead = Husky (Head)
-marking-WGMeridianMarkingHuskyHead-husky_head = Husky (Head)
+marking-WGMeridianMarkingHuskyHead = Хаскі (голова)
+marking-WGMeridianMarkingHuskyHead-husky_head = Хаскі (голова)
 
-marking-WGMeridianMarkingHyenaHead = Hyena (Head)
-marking-WGMeridianMarkingHyenaHead-hyena_head = Hyena (Head)
+marking-WGMeridianMarkingHyenaHead = Гієна (голова)
+marking-WGMeridianMarkingHyenaHead-hyena_head = Гієна (голова)
 
-marking-WGMeridianMarkingHyenaSideHead = Hyena Side (Head)
-marking-WGMeridianMarkingHyenaSideHead-hyena_side_head = Hyena Side (Head)
+marking-WGMeridianMarkingHyenaSideHead = Візерунок гієни на боці (голова)
+marking-WGMeridianMarkingHyenaSideHead-hyena_side_head = Візерунок гієни на боці (голова)
 
-marking-WGMeridianMarkingInsectAntennaeHead = Insect Antennae (Head)
-marking-WGMeridianMarkingInsectAntennaeHead-insect_antennae_head = Insect Antennae (Head)
+marking-WGMeridianMarkingInsectAntennaeHead = Вусики комахи (голова)
+marking-WGMeridianMarkingInsectAntennaeHead-insect_antennae_head = Вусики комахи (голова)
 
-marking-WGMeridianMarkingJungleGrayscaleHead = Jungle Grayscale (Head)
-marking-WGMeridianMarkingJungleGrayscaleHead-jungle_grayscale_head = Jungle Grayscale (Head)
+marking-WGMeridianMarkingJungleGrayscaleHead = Джунглі, відтінки сірого (голова)
+marking-WGMeridianMarkingJungleGrayscaleHead-jungle_grayscale_head = Джунглі, відтінки сірого (голова)
 
-marking-WGMeridianMarkingLargeEyesHead = Large Eyes (Head)
-marking-WGMeridianMarkingLargeEyesHead-large_eyes_head = Large Eyes (Head)
+marking-WGMeridianMarkingLargeEyesHead = Великі очі (голова)
+marking-WGMeridianMarkingLargeEyesHead-large_eyes_head = Великі очі (голова)
 
-marking-WGMeridianMarkingLightbearerHead = Lightbearer (Head)
-marking-WGMeridianMarkingLightbearerHead-lightbearer_head = Lightbearer (Head)
+marking-WGMeridianMarkingLightbearerHead = Світлоносець (голова)
+marking-WGMeridianMarkingLightbearerHead-lightbearer_head = Світлоносець (голова)
 
-marking-WGMeridianMarkingLoversGrayscaleHead = Lovers Grayscale (Head)
-marking-WGMeridianMarkingLoversGrayscaleHead-lovers_grayscale_head = Lovers Grayscale (Head)
+marking-WGMeridianMarkingLoversGrayscaleHead = Закохані, відтінки сірого (голова)
+marking-WGMeridianMarkingLoversGrayscaleHead-lovers_grayscale_head = Закохані, відтінки сірого (голова)
 
-marking-WGMeridianMarkingMonsterMouthHead = Monster Mouth (Head)
-marking-WGMeridianMarkingMonsterMouthHead-monster_mouth_head = Monster Mouth (Head)
+marking-WGMeridianMarkingMonsterMouthHead = Паща чудовиська (голова)
+marking-WGMeridianMarkingMonsterMouthHead-monster_mouth_head = Паща чудовиська (голова)
 
-marking-WGMeridianMarkingMonsterMouthWhiteHead = Monster Mouth (White) (Head)
-marking-WGMeridianMarkingMonsterMouthWhiteHead-monster_mouth_white_head = Monster Mouth (White) (Head)
+marking-WGMeridianMarkingMonsterMouthWhiteHead = Паща чудовиська (білий шар) (голова)
+marking-WGMeridianMarkingMonsterMouthWhiteHead-monster_mouth_white_head = Паща чудовиська (білий шар) (голова)
 
-marking-WGMeridianMarkingMonsterMouthWhiteEyeCompatibleHead = Monster Mouth (White, eye-compatible) (Head)
-marking-WGMeridianMarkingMonsterMouthWhiteEyeCompatibleHead-monster_mouth_white_eye_compatible_head = Monster Mouth (White, eye-compatible) (Head)
+marking-WGMeridianMarkingMonsterMouthWhiteEyeCompatibleHead = Паща чудовиська (білий шар, сумісний з очима) (голова)
+marking-WGMeridianMarkingMonsterMouthWhiteEyeCompatibleHead-monster_mouth_white_eye_compatible_head = Паща чудовиська (білий шар, сумісний з очима) (голова)
 
-marking-WGMeridianMarkingMonsterMouth2Head = Monster Mouth 2 (Head)
-marking-WGMeridianMarkingMonsterMouth2Head-monster_mouth_2_head = Monster Mouth 2 (Head)
+marking-WGMeridianMarkingMonsterMouth2Head = Паща чудовиська 2 (голова)
+marking-WGMeridianMarkingMonsterMouth2Head-monster_mouth_2_head = Паща чудовиська 2 (голова)
 
-marking-WGMeridianMarkingMoonflyGrayscaleHead = Moonfly Grayscale (Head)
-marking-WGMeridianMarkingMoonflyGrayscaleHead-moonfly_grayscale_head = Moonfly Grayscale (Head)
+marking-WGMeridianMarkingMoonflyGrayscaleHead = Місячний метелик, відтінки сірого (голова)
+marking-WGMeridianMarkingMoonflyGrayscaleHead-moonfly_grayscale_head = Місячний метелик, відтінки сірого (голова)
 
-marking-WGMeridianMarkingOakwormGrayscaleHead = Oakworm Grayscale (Head)
-marking-WGMeridianMarkingOakwormGrayscaleHead-oakworm_grayscale_head = Oakworm Grayscale (Head)
+marking-WGMeridianMarkingOakwormGrayscaleHead = Дубовий шовкопряд, відтінки сірого (голова)
+marking-WGMeridianMarkingOakwormGrayscaleHead-oakworm_grayscale_head = Дубовий шовкопряд, відтінки сірого (голова)
 
-marking-WGMeridianMarkingOrcaHead = Orca (Head)
-marking-WGMeridianMarkingOrcaHead-orca_head = Orca (Head)
+marking-WGMeridianMarkingOrcaHead = Косатка (голова)
+marking-WGMeridianMarkingOrcaHead-orca_head = Косатка (голова)
 
-marking-WGMeridianMarkingOtieHead = Otie (Head)
-marking-WGMeridianMarkingOtieHead-otie_head = Otie (Head)
+marking-WGMeridianMarkingOtieHead = Оті (голова)
+marking-WGMeridianMarkingOtieHead-otie_head = Оті (голова)
 
-marking-WGMeridianMarkingOtieSpotHead = Otie Spot (Head)
-marking-WGMeridianMarkingOtieSpotHead-otie_spot_head = Otie Spot (Head)
+marking-WGMeridianMarkingOtieSpotHead = Плями Оті (голова)
+marking-WGMeridianMarkingOtieSpotHead-otie_spot_head = Плями Оті (голова)
 
-marking-WGMeridianMarkingOtterHead = Otter (Head)
-marking-WGMeridianMarkingOtterHead-otter_head = Otter (Head)
+marking-WGMeridianMarkingOtterHead = Видра (голова)
+marking-WGMeridianMarkingOtterHead-otter_head = Видра (голова)
 
-marking-WGMeridianMarkingOtterHeadHead = Otter Head (Head)
-marking-WGMeridianMarkingOtterHeadHead-otter_head_head = Otter Head (Head)
+marking-WGMeridianMarkingOtterHeadHead = Голова видри (голова)
+marking-WGMeridianMarkingOtterHeadHead-otter_head_head = Голова видри (голова)
 
-marking-WGMeridianMarkingPantherHead = Panther (Head)
-marking-WGMeridianMarkingPantherHead-panther_head = Panther (Head)
+marking-WGMeridianMarkingPantherHead = Пантера (голова)
+marking-WGMeridianMarkingPantherHead-panther_head = Пантера (голова)
 
-marking-WGMeridianMarkingPilotHead = Pilot (Head)
-marking-WGMeridianMarkingPilotHead-pilot_head = Pilot (Head)
+marking-WGMeridianMarkingPilotHead = Пілот (голова)
+marking-WGMeridianMarkingPilotHead-pilot_head = Пілот (голова)
 
-marking-WGMeridianMarkingPilotJawHead = Pilot Jaw (Head)
-marking-WGMeridianMarkingPilotJawHead-pilot_jaw_head = Pilot Jaw (Head)
+marking-WGMeridianMarkingPilotJawHead = Щелепа пілота (голова)
+marking-WGMeridianMarkingPilotJawHead-pilot_jaw_head = Щелепа пілота (голова)
 
-marking-WGMeridianMarkingPossumHead = Possum (Head)
-marking-WGMeridianMarkingPossumHead-possum_head = Possum (Head)
+marking-WGMeridianMarkingPossumHead = Опосум (голова)
+marking-WGMeridianMarkingPossumHead-possum_head = Опосум (голова)
 
-marking-WGMeridianMarkingRaccoonHead = Raccoon (Head)
-marking-WGMeridianMarkingRaccoonHead-raccoon_head = Raccoon (Head)
+marking-WGMeridianMarkingRaccoonHead = Єнот (голова)
+marking-WGMeridianMarkingRaccoonHead-raccoon_head = Єнот (голова)
 
-marking-WGMeridianMarkingRaccoonSpotHead = Raccoon Spot (Head)
-marking-WGMeridianMarkingRaccoonSpotHead-raccoon_spot_head = Raccoon Spot (Head)
+marking-WGMeridianMarkingRaccoonSpotHead = Єнотові плями (голова)
+marking-WGMeridianMarkingRaccoonSpotHead-raccoon_spot_head = Єнотові плями (голова)
 
-marking-WGMeridianMarkingRaggedGrayscaleHead = Ragged Grayscale (Head)
-marking-WGMeridianMarkingRaggedGrayscaleHead-ragged_grayscale_head = Ragged Grayscale (Head)
+marking-WGMeridianMarkingRaggedGrayscaleHead = Пошарпаний візерунок, відтінки сірого (голова)
+marking-WGMeridianMarkingRaggedGrayscaleHead-ragged_grayscale_head = Пошарпаний візерунок, відтінки сірого (голова)
 
-marking-WGMeridianMarkingRatSpotHead = Rat Spot (Head)
-marking-WGMeridianMarkingRatSpotHead-rat_spot_head = Rat Spot (Head)
+marking-WGMeridianMarkingRatSpotHead = Щурячі плями (голова)
+marking-WGMeridianMarkingRatSpotHead-rat_spot_head = Щурячі плями (голова)
 
-marking-WGMeridianMarkingRedPandaHead = Red Panda (Head)
-marking-WGMeridianMarkingRedPandaHead-red_panda_head = Red Panda (Head)
+marking-WGMeridianMarkingRedPandaHead = Мала панда (голова)
+marking-WGMeridianMarkingRedPandaHead-red_panda_head = Мала панда (голова)
 
-marking-WGMeridianMarkingRedPandaHeadHead = Red Panda Head (Head)
-marking-WGMeridianMarkingRedPandaHeadHead-red_panda_head_head = Red Panda Head (Head)
+marking-WGMeridianMarkingRedPandaHeadHead = Голова малої панди (голова)
+marking-WGMeridianMarkingRedPandaHeadHead-red_panda_head_head = Голова малої панди (голова)
 
-marking-WGMeridianMarkingReddishGrayscaleHead = Reddish Grayscale (Head)
-marking-WGMeridianMarkingReddishGrayscaleHead-reddish_grayscale_head = Reddish Grayscale (Head)
+marking-WGMeridianMarkingReddishGrayscaleHead = Червонуватий візерунок, відтінки сірого (голова)
+marking-WGMeridianMarkingReddishGrayscaleHead-reddish_grayscale_head = Червонуватий візерунок, відтінки сірого (голова)
 
-marking-WGMeridianMarkingSabresuneHead = Sabresune (Head)
-marking-WGMeridianMarkingSabresuneHead-sabresune_head = Sabresune (Head)
+marking-WGMeridianMarkingSabresuneHead = Сабрезуне (голова)
+marking-WGMeridianMarkingSabresuneHead-sabresune_head = Сабрезуне (голова)
 
-marking-WGMeridianMarkingScleraHead = Sclera (Head)
-marking-WGMeridianMarkingScleraHead-sclera_head = Sclera (Head)
+marking-WGMeridianMarkingScleraHead = Білки очей (голова)
+marking-WGMeridianMarkingScleraHead-sclera_head = Білки очей (голова)
 
-marking-WGMeridianMarkingScolipedeHead = Scolipede (Head)
-marking-WGMeridianMarkingScolipedeHead-scolipede_head = Scolipede (Head)
+marking-WGMeridianMarkingScolipedeHead = Сколіпід (голова)
+marking-WGMeridianMarkingScolipedeHead-scolipede_head = Сколіпід (голова)
 
-marking-WGMeridianMarkingSergalHead = Sergal (Head)
-marking-WGMeridianMarkingSergalHead-sergal_head = Sergal (Head)
+marking-WGMeridianMarkingSergalHead = Серґал (голова)
+marking-WGMeridianMarkingSergalHead-sergal_head = Серґал (голова)
 
-marking-WGMeridianMarkingSharkHead = Shark (Head)
-marking-WGMeridianMarkingSharkHead-shark_head = Shark (Head)
+marking-WGMeridianMarkingSharkHead = Акула (голова)
+marking-WGMeridianMarkingSharkHead-shark_head = Акула (голова)
 
-marking-WGMeridianMarkingShepherdSpotHead = Shepherd Spot (Head)
-marking-WGMeridianMarkingShepherdSpotHead-shepherd_spot_head = Shepherd Spot (Head)
+marking-WGMeridianMarkingShepherdSpotHead = Плями вівчарки (голова)
+marking-WGMeridianMarkingShepherdSpotHead-shepherd_spot_head = Плями вівчарки (голова)
 
-marking-WGMeridianMarkingSkunkHead = Skunk (Head)
-marking-WGMeridianMarkingSkunkHead-skunk_head = Skunk (Head)
+marking-WGMeridianMarkingSkunkHead = Скунс (голова)
+marking-WGMeridianMarkingSkunkHead-skunk_head = Скунс (голова)
 
-marking-WGMeridianMarkingSlothHeadHead = Sloth Head (Head)
-marking-WGMeridianMarkingSlothHeadHead-sloth_head_head = Sloth Head (Head)
+marking-WGMeridianMarkingSlothHeadHead = Голова лінивця (голова)
+marking-WGMeridianMarkingSlothHeadHead-sloth_head_head = Голова лінивця (голова)
 
-marking-WGMeridianMarkingSplotchesHead = Splotches (Head)
-marking-WGMeridianMarkingSplotchesHead-splotches_head = Splotches (Head)
+marking-WGMeridianMarkingSplotchesHead = Плями (голова)
+marking-WGMeridianMarkingSplotchesHead-splotches_head = Плями (голова)
 
-marking-WGMeridianMarkingSplotchesSwappedHead = Splotches Swapped (Head)
-marking-WGMeridianMarkingSplotchesSwappedHead-splotches_swapped_head = Splotches Swapped (Head)
+marking-WGMeridianMarkingSplotchesSwappedHead = Обернені плями (голова)
+marking-WGMeridianMarkingSplotchesSwappedHead-splotches_swapped_head = Обернені плями (голова)
 
-marking-WGMeridianMarkingTajaranHead = Tajaran (Head)
-marking-WGMeridianMarkingTajaranHead-tajaran_head = Tajaran (Head)
+marking-WGMeridianMarkingTajaranHead = Таяран (голова)
+marking-WGMeridianMarkingTajaranHead-tajaran_head = Таяран (голова)
 
-marking-WGMeridianMarkingThreeEyesHead = Three Eyes (Head)
-marking-WGMeridianMarkingThreeEyesHead-three_eyes_head = Three Eyes (Head)
+marking-WGMeridianMarkingThreeEyesHead = Три ока (голова)
+marking-WGMeridianMarkingThreeEyesHead-three_eyes_head = Три ока (голова)
 
-marking-WGMeridianMarkingTigerSpotHead = Tiger Spot (Head)
-marking-WGMeridianMarkingTigerSpotHead-tiger_spot_head = Tiger Spot (Head)
+marking-WGMeridianMarkingTigerSpotHead = Тигрові плями (голова)
+marking-WGMeridianMarkingTigerSpotHead-tiger_spot_head = Тигрові плями (голова)
 
-marking-WGMeridianMarkingTigerStripeHead = Tiger Stripe (Head)
-marking-WGMeridianMarkingTigerStripeHead-tiger_stripe_head = Tiger Stripe (Head)
+marking-WGMeridianMarkingTigerStripeHead = Тигрові смуги (голова)
+marking-WGMeridianMarkingTigerStripeHead-tiger_stripe_head = Тигрові смуги (голова)
 
-marking-WGMeridianMarkingWhiteflyGrayscaleHead = Whitefly Grayscale (Head)
-marking-WGMeridianMarkingWhiteflyGrayscaleHead-whitefly_grayscale_head = Whitefly Grayscale (Head)
+marking-WGMeridianMarkingWhiteflyGrayscaleHead = Білокрилка, відтінки сірого (голова)
+marking-WGMeridianMarkingWhiteflyGrayscaleHead-whitefly_grayscale_head = Білокрилка, відтінки сірого (голова)
 
-marking-WGMeridianMarkingWitchwingGrayscaleHead = Witchwing Grayscale (Head)
-marking-WGMeridianMarkingWitchwingGrayscaleHead-witchwing_grayscale_head = Witchwing Grayscale (Head)
+marking-WGMeridianMarkingWitchwingGrayscaleHead = Відьмине крило, відтінки сірого (голова)
+marking-WGMeridianMarkingWitchwingGrayscaleHead-witchwing_grayscale_head = Відьмине крило, відтінки сірого (голова)
 
-marking-WGMeridianMarkingWolfHead = Wolf (Head)
-marking-WGMeridianMarkingWolfHead-wolf_head = Wolf (Head)
+marking-WGMeridianMarkingWolfHead = Вовк (голова)
+marking-WGMeridianMarkingWolfHead-wolf_head = Вовк (голова)
 
-marking-WGMeridianMarkingWolfSpotHead = Wolf Spot (Head)
-marking-WGMeridianMarkingWolfSpotHead-wolf_spot_head = Wolf Spot (Head)
+marking-WGMeridianMarkingWolfSpotHead = Вовчі плями (голова)
+marking-WGMeridianMarkingWolfSpotHead-wolf_spot_head = Вовчі плями (голова)
 
-marking-WGMeridianMarkingXenoHeadHead = Xeno Head (Head)
-marking-WGMeridianMarkingXenoHeadHead-xeno_head_head = Xeno Head (Head)
+marking-WGMeridianMarkingXenoHeadHead = Голова ксено (голова)
+marking-WGMeridianMarkingXenoHeadHead-xeno_head_head = Голова ксено (голова)

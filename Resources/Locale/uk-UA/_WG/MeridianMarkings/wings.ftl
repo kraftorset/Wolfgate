@@ -1,111 +1,111 @@
-marking-WGMeridianWingsAngel = Angel Wings
-marking-WGMeridianWingsAngel-angel = Angel Wings
-marking-WGMeridianWingsAngel-angel_BEHIND = Angel Wings
+marking-WGMeridianWingsAngel = Янгольські крила
+marking-WGMeridianWingsAngel-angel = Янгольські крила
+marking-WGMeridianWingsAngel-angel_BEHIND = Янгольські крила
 
-marking-WGMeridianWingsDragon = Dragon Wings
-marking-WGMeridianWingsDragon-dragon = Dragon Wings
-marking-WGMeridianWingsDragon-dragon_BEHIND = Dragon Wings
+marking-WGMeridianWingsDragon = Драконячі крила
+marking-WGMeridianWingsDragon-dragon = Драконячі крила
+marking-WGMeridianWingsDragon-dragon_BEHIND = Драконячі крила
 
-marking-WGMeridianWingsHalfSpiderlegsThick = Half Spiderlegs (Thick)
-marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_primary = Half Spiderlegs (Thick) (Primary)
-marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_secondary = Half Spiderlegs (Thick) (Secondary)
-marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_primary_BEHIND = Half Spiderlegs (Thick) (Primary)
-marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_secondary_BEHIND = Half Spiderlegs (Thick) (Secondary)
+marking-WGMeridianWingsHalfSpiderlegsThick = Товсті павучі ноги (половина)
+marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_primary = Товсті павучі ноги (половина) (основний колір)
+marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_secondary = Товсті павучі ноги (половина) (додатковий колір)
+marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_primary_BEHIND = Товсті павучі ноги (половина) (основний колір)
+marking-WGMeridianWingsHalfSpiderlegsThick-half_spiderlegs_thick_secondary_BEHIND = Товсті павучі ноги (половина) (додатковий колір)
 
-marking-WGMeridianWingsHarpyFluffyDualTone = Harpy Wings (Fluffy Dual-Tone)
-marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_primary = Harpy Wings (Fluffy Dual-Tone) (Primary)
-marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_secondary = Harpy Wings (Fluffy Dual-Tone) (Secondary)
-marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_primary_BEHIND = Harpy Wings (Fluffy Dual-Tone) (Primary)
-marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_secondary_BEHIND = Harpy Wings (Fluffy Dual-Tone) (Secondary)
+marking-WGMeridianWingsHarpyFluffyDualTone = Пухнасті двоколірні крила гарпії
+marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_primary = Пухнасті двоколірні крила гарпії (основний колір)
+marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_secondary = Пухнасті двоколірні крила гарпії (додатковий колір)
+marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_primary_BEHIND = Пухнасті двоколірні крила гарпії (основний колір)
+marking-WGMeridianWingsHarpyFluffyDualTone-harpy_fluffy_dual_tone_secondary_BEHIND = Пухнасті двоколірні крила гарпії (додатковий колір)
 
-marking-WGMeridianWingsHarpyFluffyDualToneTop = Harpy Wings (Fluffy Dual-Tone, Top)
-marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_primary = Harpy Wings (Fluffy Dual-Tone, Top) (Primary)
-marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_secondary = Harpy Wings (Fluffy Dual-Tone, Top) (Secondary)
-marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_primary_BEHIND = Harpy Wings (Fluffy Dual-Tone, Top) (Primary)
-marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_secondary_BEHIND = Harpy Wings (Fluffy Dual-Tone, Top) (Secondary)
+marking-WGMeridianWingsHarpyFluffyDualToneTop = Пухнасті двоколірні крила гарпії (верх)
+marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_primary = Пухнасті двоколірні крила гарпії (верх) (основний колір)
+marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_secondary = Пухнасті двоколірні крила гарпії (верх) (додатковий колір)
+marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_primary_BEHIND = Пухнасті двоколірні крила гарпії (верх) (основний колір)
+marking-WGMeridianWingsHarpyFluffyDualToneTop-harpy_fluffy_dual_tone_top_secondary_BEHIND = Пухнасті двоколірні крила гарпії (верх) (додатковий колір)
 
-marking-WGMeridianWingsInsectoidII = Insectoid II Wings
-marking-WGMeridianWingsInsectoidII-insectoid_ii = Insectoid II Wings
-marking-WGMeridianWingsInsectoidII-insectoid_ii_BEHIND = Insectoid II Wings
+marking-WGMeridianWingsInsectoidII = Крила комахоподібного II
+marking-WGMeridianWingsInsectoidII-insectoid_ii = Крила комахоподібного II
+marking-WGMeridianWingsInsectoidII-insectoid_ii_BEHIND = Крила комахоподібного II
 
-marking-WGMeridianWingsMantaRay = Manta Ray Wings
-marking-WGMeridianWingsMantaRay-manta_ray_primary = Manta Ray Wings (Primary)
-marking-WGMeridianWingsMantaRay-manta_ray_secondary = Manta Ray Wings (Secondary)
-marking-WGMeridianWingsMantaRay-manta_ray_primary_BEHIND = Manta Ray Wings (Primary)
-marking-WGMeridianWingsMantaRay-manta_ray_secondary_BEHIND = Manta Ray Wings (Secondary)
+marking-WGMeridianWingsMantaRay = Крила ската манти
+marking-WGMeridianWingsMantaRay-manta_ray_primary = Крила ската манти (основний колір)
+marking-WGMeridianWingsMantaRay-manta_ray_secondary = Крила ската манти (додатковий колір)
+marking-WGMeridianWingsMantaRay-manta_ray_primary_BEHIND = Крила ската манти (основний колір)
+marking-WGMeridianWingsMantaRay-manta_ray_secondary_BEHIND = Крила ската манти (додатковий колір)
 
-marking-WGMeridianWingsMantisAltTop = Mantis Alt Wings (Top)
-marking-WGMeridianWingsMantisAltTop-mantis_alt_top_primary = Mantis Alt Wings (Top) (Primary)
-marking-WGMeridianWingsMantisAltTop-mantis_alt_top_secondary = Mantis Alt Wings (Top) (Secondary)
-marking-WGMeridianWingsMantisAltTop-mantis_alt_top_primary_BEHIND = Mantis Alt Wings (Top) (Primary)
-marking-WGMeridianWingsMantisAltTop-mantis_alt_top_secondary_BEHIND = Mantis Alt Wings (Top) (Secondary)
+marking-WGMeridianWingsMantisAltTop = Крила богомола (варіант, верх)
+marking-WGMeridianWingsMantisAltTop-mantis_alt_top_primary = Крила богомола (варіант, верх) (основний колір)
+marking-WGMeridianWingsMantisAltTop-mantis_alt_top_secondary = Крила богомола (варіант, верх) (додатковий колір)
+marking-WGMeridianWingsMantisAltTop-mantis_alt_top_primary_BEHIND = Крила богомола (варіант, верх) (основний колір)
+marking-WGMeridianWingsMantisAltTop-mantis_alt_top_secondary_BEHIND = Крила богомола (варіант, верх) (додатковий колір)
 
-marking-WGMeridianWingsMantisTop = Mantis Wings (Top)
-marking-WGMeridianWingsMantisTop-mantis_top_primary = Mantis Wings (Top) (Primary)
-marking-WGMeridianWingsMantisTop-mantis_top_secondary = Mantis Wings (Top) (Secondary)
-marking-WGMeridianWingsMantisTop-mantis_top_primary_BEHIND = Mantis Wings (Top) (Primary)
-marking-WGMeridianWingsMantisTop-mantis_top_secondary_BEHIND = Mantis Wings (Top) (Secondary)
+marking-WGMeridianWingsMantisTop = Крила богомола (верх)
+marking-WGMeridianWingsMantisTop-mantis_top_primary = Крила богомола (верх) (основний колір)
+marking-WGMeridianWingsMantisTop-mantis_top_secondary = Крила богомола (верх) (додатковий колір)
+marking-WGMeridianWingsMantisTop-mantis_top_primary_BEHIND = Крила богомола (верх) (основний колір)
+marking-WGMeridianWingsMantisTop-mantis_top_secondary_BEHIND = Крила богомола (верх) (додатковий колір)
 
-marking-WGMeridianWingsMothBluespace = Moth Wings (Bluespace)
-marking-WGMeridianWingsMothBluespace-moth_bluespace = Moth Wings (Bluespace)
-marking-WGMeridianWingsMothBluespace-moth_bluespace_BEHIND = Moth Wings (Bluespace)
+marking-WGMeridianWingsMothBluespace = Крила метелика (блюспейс)
+marking-WGMeridianWingsMothBluespace-moth_bluespace = Крила метелика (блюспейс)
+marking-WGMeridianWingsMothBluespace-moth_bluespace_BEHIND = Крила метелика (блюспейс)
 
-marking-WGMeridianWingsMothCitheronia = Moth Wings (Citheronia)
-marking-WGMeridianWingsMothCitheronia-moth_citheronia_primary = Moth Wings (Citheronia) (Primary)
-marking-WGMeridianWingsMothCitheronia-moth_citheronia_secondary = Moth Wings (Citheronia) (Secondary)
-marking-WGMeridianWingsMothCitheronia-moth_citheronia_tertiary = Moth Wings (Citheronia) (Tertiary)
-marking-WGMeridianWingsMothCitheronia-moth_citheronia_primary_BEHIND = Moth Wings (Citheronia) (Primary)
-marking-WGMeridianWingsMothCitheronia-moth_citheronia_secondary_BEHIND = Moth Wings (Citheronia) (Secondary)
-marking-WGMeridianWingsMothCitheronia-moth_citheronia_tertiary_BEHIND = Moth Wings (Citheronia) (Tertiary)
+marking-WGMeridianWingsMothCitheronia = Крила метелика цитеронії
+marking-WGMeridianWingsMothCitheronia-moth_citheronia_primary = Крила метелика цитеронії (основний колір)
+marking-WGMeridianWingsMothCitheronia-moth_citheronia_secondary = Крила метелика цитеронії (додатковий колір)
+marking-WGMeridianWingsMothCitheronia-moth_citheronia_tertiary = Крила метелика цитеронії (третій колір)
+marking-WGMeridianWingsMothCitheronia-moth_citheronia_primary_BEHIND = Крила метелика цитеронії (основний колір)
+marking-WGMeridianWingsMothCitheronia-moth_citheronia_secondary_BEHIND = Крила метелика цитеронії (додатковий колір)
+marking-WGMeridianWingsMothCitheronia-moth_citheronia_tertiary_BEHIND = Крила метелика цитеронії (третій колір)
 
-marking-WGMeridianWingsMothClockwork = Moth Wings (Clockwork)
-marking-WGMeridianWingsMothClockwork-moth_clockwork = Moth Wings (Clockwork)
-marking-WGMeridianWingsMothClockwork-moth_clockwork_BEHIND = Moth Wings (Clockwork)
+marking-WGMeridianWingsMothClockwork = Заводні крила метелика
+marking-WGMeridianWingsMothClockwork-moth_clockwork = Заводні крила метелика
+marking-WGMeridianWingsMothClockwork-moth_clockwork_BEHIND = Заводні крила метелика
 
-marking-WGMeridianWingsMothLightbearer = Moth Wings (Lightbearer)
-marking-WGMeridianWingsMothLightbearer-moth_lightbearer = Moth Wings (Lightbearer)
-marking-WGMeridianWingsMothLightbearer-moth_lightbearer_BEHIND = Moth Wings (Lightbearer)
+marking-WGMeridianWingsMothLightbearer = Крила метелика-світлоносця
+marking-WGMeridianWingsMothLightbearer-moth_lightbearer = Крила метелика-світлоносця
+marking-WGMeridianWingsMothLightbearer-moth_lightbearer_BEHIND = Крила метелика-світлоносця
 
-marking-WGMeridianWingsMothStrawberry = Moth Wings (Strawberry)
-marking-WGMeridianWingsMothStrawberry-moth_strawberry = Moth Wings (Strawberry)
-marking-WGMeridianWingsMothStrawberry-moth_strawberry_BEHIND = Moth Wings (Strawberry)
+marking-WGMeridianWingsMothStrawberry = Полуничні крила метелика
+marking-WGMeridianWingsMothStrawberry-moth_strawberry = Полуничні крила метелика
+marking-WGMeridianWingsMothStrawberry-moth_strawberry_BEHIND = Полуничні крила метелика
 
-marking-WGMeridianWingsRobotic = Robotic Wings
-marking-WGMeridianWingsRobotic-robotic = Robotic Wings
-marking-WGMeridianWingsRobotic-robotic_BEHIND = Robotic Wings
+marking-WGMeridianWingsRobotic = Роботизовані крила
+marking-WGMeridianWingsRobotic-robotic = Роботизовані крила
+marking-WGMeridianWingsRobotic-robotic_BEHIND = Роботизовані крила
 
-marking-WGMeridianWingsSpiderlegsMechanical = Spiderlegs (Mechanical)
-marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_primary = Spiderlegs (Mechanical) (Primary)
-marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_secondary = Spiderlegs (Mechanical) (Secondary)
-marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_tertiary = Spiderlegs (Mechanical) (Tertiary)
-marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_primary_BEHIND = Spiderlegs (Mechanical) (Primary)
-marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_secondary_BEHIND = Spiderlegs (Mechanical) (Secondary)
-marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_tertiary_BEHIND = Spiderlegs (Mechanical) (Tertiary)
+marking-WGMeridianWingsSpiderlegsMechanical = Механічні павучі ноги
+marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_primary = Механічні павучі ноги (основний колір)
+marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_secondary = Механічні павучі ноги (додатковий колір)
+marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_tertiary = Механічні павучі ноги (третій колір)
+marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_primary_BEHIND = Механічні павучі ноги (основний колір)
+marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_secondary_BEHIND = Механічні павучі ноги (додатковий колір)
+marking-WGMeridianWingsSpiderlegsMechanical-spiderlegs_mechanical_tertiary_BEHIND = Механічні павучі ноги (третій колір)
 
-marking-WGMeridianWingsSpiderlegsSegmented = Spiderlegs (Segmented)
-marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_primary = Spiderlegs (Segmented) (Primary)
-marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_secondary = Spiderlegs (Segmented) (Secondary)
-marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_tertiary = Spiderlegs (Segmented) (Tertiary)
-marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_primary_BEHIND = Spiderlegs (Segmented) (Primary)
-marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_secondary_BEHIND = Spiderlegs (Segmented) (Secondary)
-marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_tertiary_BEHIND = Spiderlegs (Segmented) (Tertiary)
+marking-WGMeridianWingsSpiderlegsSegmented = Сегментовані павучі ноги
+marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_primary = Сегментовані павучі ноги (основний колір)
+marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_secondary = Сегментовані павучі ноги (додатковий колір)
+marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_tertiary = Сегментовані павучі ноги (третій колір)
+marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_primary_BEHIND = Сегментовані павучі ноги (основний колір)
+marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_secondary_BEHIND = Сегментовані павучі ноги (додатковий колір)
+marking-WGMeridianWingsSpiderlegsSegmented-spiderlegs_segmented_tertiary_BEHIND = Сегментовані павучі ноги (третій колір)
 
-marking-WGMeridianWingsSpiderlegsStriped = Spiderlegs (Striped)
-marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_primary = Spiderlegs (Striped) (Primary)
-marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_secondary = Spiderlegs (Striped) (Secondary)
-marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_primary_BEHIND = Spiderlegs (Striped) (Primary)
-marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_secondary_BEHIND = Spiderlegs (Striped) (Secondary)
+marking-WGMeridianWingsSpiderlegsStriped = Смугасті павучі ноги
+marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_primary = Смугасті павучі ноги (основний колір)
+marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_secondary = Смугасті павучі ноги (додатковий колір)
+marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_primary_BEHIND = Смугасті павучі ноги (основний колір)
+marking-WGMeridianWingsSpiderlegsStriped-spiderlegs_striped_secondary_BEHIND = Смугасті павучі ноги (додатковий колір)
 
-marking-WGMeridianWingsTarantula = Tarantula Wings
-marking-WGMeridianWingsTarantula-tarantula_primary = Tarantula Wings (Primary)
-marking-WGMeridianWingsTarantula-tarantula_secondary = Tarantula Wings (Secondary)
-marking-WGMeridianWingsTarantula-tarantula_primary_BEHIND = Tarantula Wings (Primary)
-marking-WGMeridianWingsTarantula-tarantula_secondary_BEHIND = Tarantula Wings (Secondary)
+marking-WGMeridianWingsTarantula = Крила тарантула
+marking-WGMeridianWingsTarantula-tarantula_primary = Крила тарантула (основний колір)
+marking-WGMeridianWingsTarantula-tarantula_secondary = Крила тарантула (додатковий колір)
+marking-WGMeridianWingsTarantula-tarantula_primary_BEHIND = Крила тарантула (основний колір)
+marking-WGMeridianWingsTarantula-tarantula_secondary_BEHIND = Крила тарантула (додатковий колір)
 
-marking-WGMeridianWingsTriWings = Tri-wings
-marking-WGMeridianWingsTriWings-tri_wings_primary = Tri-wings (Primary)
-marking-WGMeridianWingsTriWings-tri_wings_secondary = Tri-wings (Secondary)
-marking-WGMeridianWingsTriWings-tri_wings_tertiary = Tri-wings (Tertiary)
-marking-WGMeridianWingsTriWings-tri_wings_primary_BEHIND = Tri-wings (Primary)
-marking-WGMeridianWingsTriWings-tri_wings_secondary_BEHIND = Tri-wings (Secondary)
-marking-WGMeridianWingsTriWings-tri_wings_tertiary_BEHIND = Tri-wings (Tertiary)
+marking-WGMeridianWingsTriWings = Три крила
+marking-WGMeridianWingsTriWings-tri_wings_primary = Три крила (основний колір)
+marking-WGMeridianWingsTriWings-tri_wings_secondary = Три крила (додатковий колір)
+marking-WGMeridianWingsTriWings-tri_wings_tertiary = Три крила (третій колір)
+marking-WGMeridianWingsTriWings-tri_wings_primary_BEHIND = Три крила (основний колір)
+marking-WGMeridianWingsTriWings-tri_wings_secondary_BEHIND = Три крила (додатковий колір)
+marking-WGMeridianWingsTriWings-tri_wings_tertiary_BEHIND = Три крила (третій колір)
