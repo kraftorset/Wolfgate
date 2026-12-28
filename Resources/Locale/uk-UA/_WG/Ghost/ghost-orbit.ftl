@@ -71,8 +71,10 @@ wg-ghost-orbit-npcs-more = Ще {$count}; скористайтеся пошук�
 wg-ghost-orbit-distance = {$metres} м
 wg-ghost-orbit-distance-km = {$km} км
 wg-ghost-orbit-people = {$count ->
-    [one] 1 персонаж
-   *[other] {$count} персонажів
+    [one] {$count} персонаж
+    [few] {$count} персонажі
+    [many] {$count} персонажів
+   *[other] {$count} персонажа
 }
 
 wg-ghost-orbit-faction-independent = Незалежні
@@ -202,8 +204,10 @@ wg-ghost-orbit-tooltip-condition = Стан корпусу: {$percent}%
 wg-ghost-orbit-ship-line-tooltip = Переміститися до корабля «{$ship}»
 wg-ghost-orbit-over = над
 wg-ghost-orbit-tooltip-followers = {$count ->
-    [one] Стежить 1 привид
-   *[other] Стежать привиди: {$count}
+    [one] Стежить {$count} привид
+    [few] Стежать {$count} привиди
+    [many] Стежить {$count} привидів
+   *[other] Кількість привидів, які стежать: {$count}
 }
 wg-ghost-orbit-chat-link = (П)
 wg-ghost-orbit-chat-link-tooltip = Стежити за мовцем

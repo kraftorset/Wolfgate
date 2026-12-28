@@ -53,8 +53,10 @@ wg-ghost-hide-panel-undo-warning = Гравець знову бачитиме й
 wg-ghost-hide-panel-read-only = Для скасування приховування потрібен дозвіл адміністратора.
 wg-ghost-hide-panel-loading = Завантаження…
 wg-ghost-hide-panel-undone = { $count ->
-    [one] Скасовано 1 приховування.
-    *[other] Скасовано приховувань: {$count}.
+    [one] Скасовано {$count} приховування.
+    [few] Скасовано {$count} приховування.
+    [many] Скасовано {$count} приховувань.
+   *[other] Скасовано приховувань: {$count}.
 }
 wg-ghost-hide-panel-error = База даних не відповіла. Спробуйте ще раз.
 wg-ghost-hide-panel-more = Показано лише останні {$count} приховувань.
