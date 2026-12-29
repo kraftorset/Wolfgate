@@ -40,17 +40,22 @@ namespace Content.Shared.Shuttles.Systems
             }
 
             // WOLFGATE(Cyborgs) START: the state that ends the piloting on a client also takes the pause off and sends the relay
-            if (_wgTiming.ApplyingState)
+            // A pilot that is being deleted, such as an AI at the helm, can take no relay either.
+            if (_wgTiming.ApplyingState || TerminatingOrDeleted(uid))
                 return;
             // WOLFGATE END
 
             if (!TryComp<PausedPilotingRelayComponent>(uid, out var pausedRelay))
                 return;
 
-            if (pausedRelay.RelayTarget.IsValid() && Exists(pausedRelay.RelayTarget))
+            // WOLFGATE(Cyborgs) START: a relay set during the piloting, such as to an AI's new eye, replaces the paused one
+            // if (pausedRelay.RelayTarget.IsValid() && Exists(pausedRelay.RelayTarget))
+            //     _mover.SetRelay(uid, pausedRelay.RelayTarget);
+            // else
+            //     RemComp<RelayInputMoverComponent>(uid);
+            if (!HasComp<RelayInputMoverComponent>(uid) && !TerminatingOrDeleted(pausedRelay.RelayTarget))
                 _mover.SetRelay(uid, pausedRelay.RelayTarget);
-            else
-                RemComp<RelayInputMoverComponent>(uid);
+            // WOLFGATE END
 
             RemComp<PausedPilotingRelayComponent>(uid);
         }

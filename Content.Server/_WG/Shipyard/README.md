@@ -7,8 +7,7 @@ network addresses, wires, nav map data, charged machines such as gravity generat
 after which the ship's gunnery relinks as Shipmaster's fix does (`WGShipAdminSystem.QueueGunneryRelink`). The `ShipyardSystem` partials
 let an NPC trader stand in for a console and register a spawned ship to an owner with a deed. Also holds the medical
 responder ship voucher, the MMC Dredger (`WGDredger`), a salvage ship sold at the MMC shipyard, and the Carabela
-(`WGCarabela`), a salvage frigate with a mobile drydock sold at the civilian shipyard beside the Caracara, and the
-Reach (`WGReach`), a crewed civilian capital ship with a full set of departments.
+(`WGCarabela`), a salvage frigate with a mobile drydock sold at the civilian shipyard beside the Caracara.
 
 The seller is paid at once. `WGHullRetireSystem` then parks the sold hull on a paused map and copies and deletes it 4 ms
 per tick, so a sale doesn't stall the server. Before a copy, after `BeforeSerializationEvent` has run,
@@ -78,6 +77,7 @@ between players keep their own air.
 - [`Content.IntegrationTests/Tests/_WG/Shipyard/CyborgCardSaleTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/CyborgCardSaleTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Shipyard/IronmanShipPurchaseTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/IronmanShipPurchaseTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Shipyard/ShipPurchaseTitleTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/ShipPurchaseTitleTest.cs)
+- [`Content.IntegrationTests/Tests/_WG/Shipyard/ShipSerialRenameTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/ShipSerialRenameTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Shipyard/ShipyardAsyncPurchaseTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/ShipyardAsyncPurchaseTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Shipyard/UsedShipContainedUnsavableTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/UsedShipContainedUnsavableTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Shipyard/UsedShipDeadKeysTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Shipyard/UsedShipDeadKeysTest.cs)
@@ -111,7 +111,6 @@ between players keep their own air.
 - [`Resources/Prototypes/_WG/Shipyard/Mieyo/tetsukuzu.yml`](../../../Resources/Prototypes/_WG/Shipyard/Mieyo/tetsukuzu.yml)
 - [`Resources/Prototypes/_WG/Shipyard/pearl.yml`](../../../Resources/Prototypes/_WG/Shipyard/pearl.yml)
 - [`Resources/Prototypes/_WG/Shipyard/prosecutor.yml`](../../../Resources/Prototypes/_WG/Shipyard/prosecutor.yml)
-- [`Resources/Prototypes/_WG/Shipyard/reach.yml`](../../../Resources/Prototypes/_WG/Shipyard/reach.yml)
 - [`Resources/Prototypes/_WG/Shipyard/Reaver/despot.yml`](../../../Resources/Prototypes/_WG/Shipyard/Reaver/despot.yml)
 - [`Resources/Prototypes/_WG/Shipyard/Reaver/huolian.yml`](../../../Resources/Prototypes/_WG/Shipyard/Reaver/huolian.yml)
 - [`Resources/Prototypes/_WG/Shipyard/Reaver/jackal.yml`](../../../Resources/Prototypes/_WG/Shipyard/Reaver/jackal.yml)
@@ -161,7 +160,6 @@ between players keep their own air.
 - [`Resources/SharedMaps/_WG/Shipyard/Shuttles/Mieyo/tetsukuzu.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/Mieyo/tetsukuzu.yml)
 - [`Resources/SharedMaps/_WG/Shipyard/Shuttles/pearl.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/pearl.yml)
 - [`Resources/SharedMaps/_WG/Shipyard/Shuttles/prosecutor.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/prosecutor.yml)
-- [`Resources/SharedMaps/_WG/Shipyard/Shuttles/reach.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/reach.yml)
 - [`Resources/SharedMaps/_WG/Shipyard/Shuttles/Reaver/despot.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/Reaver/despot.yml)
 - [`Resources/SharedMaps/_WG/Shipyard/Shuttles/Reaver/huolian.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/Reaver/huolian.yml)
 - [`Resources/SharedMaps/_WG/Shipyard/Shuttles/Reaver/jackal.yml`](../../../Resources/SharedMaps/_WG/Shipyard/Shuttles/Reaver/jackal.yml)
@@ -187,13 +185,16 @@ between players keep their own air.
 - [`Content.Client/_NF/Shipyard/UI/ShipyardConsoleMenu.xaml.cs`](../../../Content.Client/_NF/Shipyard/UI/ShipyardConsoleMenu.xaml.cs): the air a bought ship is delivered with
 - [`Content.Server/_Mono/Shipyard/ShipyardVoucherSystem.cs`](../../_Mono/Shipyard/ShipyardVoucherSystem.cs): every voucher runs out, so a kept card showed "infinite" with one use left
 - [`Content.Server/_NF/Shipyard/Systems/ShipyardSystem.Consoles.cs`](../../_NF/Shipyard/Systems/ShipyardSystem.Consoles.cs)
+  - a design code of several parts and three digits
   - set below, so a refused redemption starts no cooldown
   - the cooldown starts only with a redemption that goes through
   - refuse the sale when the bank share can't be taken; an Ironman's frozen balance bought ships for free
   - a buying card with no crew record (an agent ID) gets one, so ship doors can be keyed to it
   - cold or warm air, if the buyer picked it
+  - a serial longer than the limit, such as MIL-SRP-833, survives a rename too
   - read before the sale takes the ship apart
   - a card keyed to the sold ship's records goes back to having none
+  - the full name, so this deed keeps the serial as well
 - [`Content.Server/_NF/Shipyard/Systems/ShipyardSystem.cs`](../../_NF/Shipyard/Systems/ShipyardSystem.cs)
   - a sold hull waits some ticks to be taken apart, and isn't sold twice
   - last look at the grid, with its deed, before it goes. See _WG/Shipyard.
