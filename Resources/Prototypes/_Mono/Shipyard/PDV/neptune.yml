@@ -5,8 +5,8 @@
   parent: BaseVesselIFFDisabled
   name: PDW Neptune
   description: Equipped with heavy frontal armor, 6 Fang heavy 57mms, and 2 Trident torpedoes. Good for dealing with heavier targets in head on brawls, but it lacks capabilities to fight nimble and small targets.
-  price: 208340
-  purchasable: false # voucher only - T2
+  price: 210000
+  purchasable: true # STNP: also available with the PDV T2 voucher
   category: Medium
   group: BlackMarket
   access: PDV
